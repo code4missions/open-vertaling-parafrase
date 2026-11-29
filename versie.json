@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenVertaling parafrase",
-    "version": "1.0.7",
-    "publishedAt": "2026-11-30T23:30:00Z",
-    "message": "Farizeeën en Sadduceeën met een hoofdletter, zoals in de Open Vertaling.",
+    "version": "1.0.8",
+    "publishedAt": "2026-11-30T23:50:00Z",
+    "message": "Aanspreking in de parafrase: mensen onderling je en jullie; u blijft tegenover gezag en ouderen, en U voor God en Jezus.",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

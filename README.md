@@ -30,6 +30,10 @@ De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `
 (de apocriefe boeken). Slugs, hoofdstukken en versnummers zijn gelijk aan die van de Open
 Vertaling.
 
+In `versie.json` staan `version` (het versienummer), `publishedAt` (wanneer die versie
+verscheen, UTC), `message` (wat er in die versie wijzigde) en de aantallen boeken,
+hoofdstukken en verzen. Wie de tekst overneemt, kan aan `version` zien of er iets nieuws is.
+
 ### Een boek: `boeken/<slug>.json`
 
 ```json

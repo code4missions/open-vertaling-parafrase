@@ -204,8 +204,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Farao's dochter zei tegen de moeder: Neem dit jongetje mee en geef hem voor mij borstvoeding. Ik zal u daarvoor betalen. De vrouw nam de jongen mee en gaf hem borstvoeding.",
-                    "html": "Farao's dochter zei tegen de moeder: <span class=\"direct-speech\"><i>Neem dit jongetje mee en geef hem voor mij borstvoeding. Ik zal u daarvoor betalen.</i></span> De vrouw nam de jongen mee en gaf hem borstvoeding."
+                    "text": "Farao's dochter zei tegen de moeder: Neem dit jongetje mee en geef hem voor mij borstvoeding. Ik zal je daarvoor betalen. De vrouw nam de jongen mee en gaf hem borstvoeding.",
+                    "html": "Farao's dochter zei tegen de moeder: <span class=\"direct-speech\"><i>Neem dit jongetje mee en geef hem voor mij borstvoeding. Ik zal je daarvoor betalen.</i></span> De vrouw nam de jongen mee en gaf hem borstvoeding."
                 },
                 {
                     "verse": 10,
@@ -1144,8 +1144,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarna zei de HEERE tegen Mozes: Zeg tegen Aäron: Strek uw hand met uw staf uit over de stromen, rivieren en poelen. Laat de kikkers over Egypte komen.",
-                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Zeg tegen Aäron: <span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Strek uw hand met uw staf uit over de stromen, rivieren en poelen. Laat de kikkers over Egypte komen.</i></span></i></span></i></span>"
+                    "text": "Daarna zei de HEERE tegen Mozes: Zeg tegen Aäron: Strek je hand met je staf uit over de stromen, rivieren en poelen. Laat de kikkers over Egypte komen.",
+                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Zeg tegen Aäron: <span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Strek je hand met je staf uit over de stromen, rivieren en poelen. Laat de kikkers over Egypte komen.</i></span></i></span></i></span>"
                 },
                 {
                     "verse": 6,
@@ -1199,8 +1199,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Daarna zei de HEERE tegen Mozes: Zeg tegen Aäron: Strek uw staf uit en sla op het stof van de aarde. Daardoor zal het stof in heel Egypte in luizen veranderen.",
-                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Zeg tegen Aäron: <span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Strek uw staf uit en sla op het stof van de aarde. Daardoor zal het stof in heel Egypte in luizen veranderen.</i></span></i></span></i></span>"
+                    "text": "Daarna zei de HEERE tegen Mozes: Zeg tegen Aäron: Strek je staf uit en sla op het stof van de aarde. Daardoor zal het stof in heel Egypte in luizen veranderen.",
+                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Zeg tegen Aäron: <span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Strek je staf uit en sla op het stof van de aarde. Daardoor zal het stof in heel Egypte in luizen veranderen.</i></span></i></span></i></span>"
                 },
                 {
                     "verse": 17,
@@ -1421,8 +1421,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Toen zei de HEERE tegen Mozes: Strek uw hand uit naar de hemel. Dan zal in heel Egypte hagel vallen op de mensen, het vee en alle planten op het veld.",
-                    "html": "Toen zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Strek uw hand uit naar de hemel. Dan zal in heel Egypte hagel vallen op de mensen, het vee en alle planten op het veld.</i></span>"
+                    "text": "Toen zei de HEERE tegen Mozes: Strek je hand uit naar de hemel. Dan zal in heel Egypte hagel vallen op de mensen, het vee en alle planten op het veld.",
+                    "html": "Toen zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Strek je hand uit naar de hemel. Dan zal in heel Egypte hagel vallen op de mensen, het vee en alle planten op het veld.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -1662,8 +1662,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Farao zei tegen Mozes: Ga bij mij weg! Zorg dat u nooit meer voor mij verschijnt. Want op de dag dat u mij weer ziet, zult u sterven!",
-                    "html": "Farao zei tegen Mozes: <span class=\"direct-speech\"><i>Ga bij mij weg! Zorg dat u nooit meer voor mij verschijnt. Want op de dag dat u mij weer ziet, zult u sterven!</i></span>"
+                    "text": "Farao zei tegen Mozes: Ga bij mij weg! Zorg dat je nooit meer voor mij verschijnt. Want op de dag dat je mij weer ziet, zul je sterven!",
+                    "html": "Farao zei tegen Mozes: <span class=\"direct-speech\"><i>Ga bij mij weg! Zorg dat je nooit meer voor mij verschijnt. Want op de dag dat je mij weer ziet, zul je sterven!</i></span>"
                 },
                 {
                     "verse": 29,
@@ -2278,8 +2278,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Hef uw staf op, strek uw hand uit over de zee en splijt haar. Dan kunnen de Israëlieten midden door de zee over droge grond gaan.",
-                    "html": "<span class=\"god-speaks\"><i>Hef uw staf op, strek uw hand uit over de zee en splijt haar. Dan kunnen de Israëlieten midden door de zee over droge grond gaan.</i></span>"
+                    "text": "Hef je staf op, strek je hand uit over de zee en splijt haar. Dan kunnen de Israëlieten midden door de zee over droge grond gaan.",
+                    "html": "<span class=\"god-speaks\"><i>Hef je staf op, strek je hand uit over de zee en splijt haar. Dan kunnen de Israëlieten midden door de zee over droge grond gaan.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -2328,8 +2328,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "De HEERE zei tegen Mozes: Strek uw hand uit over de zee. Dan zal het water terugstromen over de Egyptenaren, hun strijdwagens en hun ruiters.",
-                    "html": "De HEERE zei tegen Mozes: <span class=\"god-speaks\"><i>Strek uw hand uit over de zee. Dan zal het water terugstromen over de Egyptenaren, hun strijdwagens en hun ruiters.</i></span>"
+                    "text": "De HEERE zei tegen Mozes: Strek je hand uit over de zee. Dan zal het water terugstromen over de Egyptenaren, hun strijdwagens en hun ruiters.",
+                    "html": "De HEERE zei tegen Mozes: <span class=\"god-speaks\"><i>Strek je hand uit over de zee. Dan zal het water terugstromen over de Egyptenaren, hun strijdwagens en hun ruiters.</i></span>"
                 },
                 {
                     "verse": 27,
@@ -2890,8 +2890,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Jethro liet Mozes weten: Ik, uw schoonvader Jethro, kom naar u toe met uw vrouw en haar twee zonen.",
-                    "html": "Jethro liet Mozes weten: <span class=\"direct-speech\"><i>Ik, uw schoonvader Jethro, kom naar u toe met uw vrouw en haar twee zonen.</i></span>"
+                    "text": "Jethro liet Mozes weten: Ik, je schoonvader Jethro, kom naar je toe met je vrouw en haar twee zonen.",
+                    "html": "Jethro liet Mozes weten: <span class=\"direct-speech\"><i>Ik, je schoonvader Jethro, kom naar je toe met je vrouw en haar twee zonen.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -5491,8 +5491,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: Dit zijn uw goden, Israël, die u uit Egypte hebben geleid.",
-                    "html": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: <span class=\"direct-speech\"><i>Dit zijn uw goden, Israël, die u uit Egypte hebben geleid.</i></span>"
+                    "text": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: Dit zijn je goden, Israël, die je uit Egypte hebben geleid.",
+                    "html": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: <span class=\"direct-speech\"><i>Dit zijn je goden, Israël, die je uit Egypte hebben geleid.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5511,8 +5511,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Zij zijn al snel afgeweken van de weg die ik hun had opgedragen. Zij hebben een gegoten kalf gemaakt, ervoor geknield en eraan geofferd. Ze zeiden: Dit zijn uw goden, Israël, die u uit Egypte hebben geleid.",
-                    "html": "<span class=\"god-speaks\"><i>Zij zijn al snel afgeweken van de weg die ik hun had opgedragen. Zij hebben een gegoten kalf gemaakt, ervoor geknield en eraan geofferd. Ze zeiden: <span class=\"direct-speech\"><i>Dit zijn uw goden, Israël, die u uit Egypte hebben geleid.</i></span></i></span>"
+                    "text": "Zij zijn al snel afgeweken van de weg die ik hun had opgedragen. Zij hebben een gegoten kalf gemaakt, ervoor geknield en eraan geofferd. Ze zeiden: Dit zijn je goden, Israël, die je uit Egypte hebben geleid.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zijn al snel afgeweken van de weg die ik hun had opgedragen. Zij hebben een gegoten kalf gemaakt, ervoor geknield en eraan geofferd. Ze zeiden: <span class=\"direct-speech\"><i>Dit zijn je goden, Israël, die je uit Egypte hebben geleid.</i></span></i></span>"
                 },
                 {
                     "verse": 9,

@@ -1,0 +1,349 @@
+{
+    "book": {
+        "slug": "maleachi",
+        "name": "Maleachi",
+        "testament": "OT",
+        "order": 39
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Ik heb jullie liefgehad",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Jakob en Ezau"
+                },
+                {
+                    "verse": 6,
+                    "title": "Offers die niets waard zijn"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De last van het woord van de HEERE aan Israël, door Maleachi.",
+                    "html": "De last van het woord van de HEERE aan Israël, door Maleachi."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik heb jullie liefgehad, zegt de HEERE. Maar jullie zeggen: waarin hebt U ons liefgehad? Was Ezau niet de broer van Jakob, zegt de HEERE? Toch heb ik Jakob liefgehad.",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb jullie liefgehad, zegt de HEERE. Maar jullie zeggen: <span class=\"direct-speech\"><i>waarin hebt U ons liefgehad? Was Ezau niet de broer van Jakob, zegt de HEERE? Toch heb ik Jakob liefgehad.</i></span></i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Maar Ezau heb ik gehaat. Ik heb zijn bergen tot een woestenij gemaakt en zijn erfdeel aan de jakhalzen van de woestijn gegeven.",
+                    "html": "<span class=\"god-speaks\"><i>Maar Ezau heb ik gehaat. Ik heb zijn bergen tot een woestenij gemaakt en zijn erfdeel aan de jakhalzen van de woestijn gegeven.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Edom zegt misschien: wij zijn verarmd, maar wij zullen de puinhopen weer opbouwen. Dan zegt de HEERE van de legermachten dit: zij mogen bouwen, maar ik zal afbreken. Men zal hen noemen: gebied van goddeloosheid, het volk op wie de HEERE voor altijd boos is.",
+                    "html": "<span class=\"god-speaks\"><i>Edom zegt misschien: <span class=\"direct-speech\"><i>wij zijn verarmd, maar wij zullen de puinhopen weer opbouwen. Dan zegt de HEERE van de legermachten dit: zij mogen bouwen, maar ik zal afbreken. Men zal hen noemen: gebied van goddeloosheid, het volk op wie de HEERE voor altijd boos is.</i></span></i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Jullie ogen zullen het zien en jullie zullen zeggen: de HEERE is groot, tot ver buiten het gebied van Israël.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie ogen zullen het zien en jullie zullen zeggen: <span class=\"direct-speech\"><i>de HEERE is groot, tot ver buiten het gebied van Israël.</i></span></i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Een zoon eert zijn vader en een dienaar zijn heer. Als ik dan een Vader ben, waar is dan mijn eer? En als ik een Heer ben, waar is dan het ontzag voor mij? Dat zegt de HEERE van de legermachten tegen jullie, priesters, die mijn naam verachten. Maar jullie zeggen: waarmee verachten wij Uw naam?",
+                    "html": "<span class=\"god-speaks\"><i>Een zoon eert zijn vader en een dienaar zijn heer. Als ik dan een Vader ben, waar is dan mijn eer? En als ik een Heer ben, waar is dan het ontzag voor mij? Dat zegt de HEERE van de legermachten tegen jullie, priesters, die mijn naam verachten. Maar jullie zeggen: <span class=\"direct-speech\"><i>waarmee verachten wij Uw naam?</i></span></i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Jullie brengen onrein brood op mijn altaar en zeggen: waarmee maken wij U onrein? Daarmee dat jullie zeggen: de tafel van de HEERE is niet belangrijk.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie brengen onrein brood op mijn altaar en zeggen: <span class=\"direct-speech\"><i>waarmee maken wij U onrein? Daarmee dat jullie zeggen:</i></span> <span class=\"direct-speech\"><i>de tafel van de HEERE is niet belangrijk.</i></span></i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Als jullie een blind dier brengen om te offeren, is dat niet erg? En als jullie een kreupel of ziek dier brengen, is dat niet erg? Bied het eens aan je gouverneur aan. Zou hij blij met je zijn? Zou hij je vriendelijk ontvangen? Dat zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Als jullie een blind dier brengen om te offeren, is dat niet erg? En als jullie een kreupel of ziek dier brengen, is dat niet erg? Bied het eens aan je gouverneur aan. Zou hij blij met je zijn? Zou hij je vriendelijk ontvangen? Dat zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Smeek nu toch bij God om genade voor ons. Dit is door jullie handen gebeurd. Zou Hij jullie dan vriendelijk ontvangen? Dat zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Smeek nu toch bij God om genade voor ons. Dit is door jullie handen gebeurd. Zou Hij jullie dan vriendelijk ontvangen? Dat zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Was er onder jullie maar iemand die de deuren sloot, zodat jullie niet voor niets het vuur op mijn altaar aanstaken. Ik heb geen vreugde in jullie, zegt de HEERE van de legermachten. Een graanoffer uit jullie hand neem ik niet aan.",
+                    "html": "<span class=\"god-speaks\"><i>Was er onder jullie maar iemand die de deuren sloot, zodat jullie niet voor niets het vuur op mijn altaar aanstaken. Ik heb geen vreugde in jullie, zegt de HEERE van de legermachten. Een graanoffer uit jullie hand neem ik niet aan.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Want van waar de zon opkomt tot waar zij ondergaat, zal mijn naam groot zijn onder de volken. Op elke plaats zal men mijn naam wierook brengen en een rein graanoffer. Want mijn naam zal groot zijn onder de volken, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Want van waar de zon opkomt tot waar zij ondergaat, zal mijn naam groot zijn onder de volken. Op elke plaats zal men mijn naam wierook brengen en een rein graanoffer. Want mijn naam zal groot zijn onder de volken, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Maar jullie ontheiligen hem door te zeggen: de tafel van de HEERE is onrein en wat zij opbrengt, is niets waard.",
+                    "html": "<span class=\"god-speaks\"><i>Maar jullie ontheiligen hem door te zeggen: <span class=\"direct-speech\"><i>de tafel van de HEERE is onrein en wat zij opbrengt, is niets waard.</i></span></i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Jullie zeggen ook: wat een last! En jullie blazen er minachtend over, zegt de HEERE van de legermachten. Jullie brengen geroofd, kreupel en ziek vee en dat brengen jullie als graanoffer. Zou ik dat aannemen uit jullie hand, zegt de HEERE?",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zeggen ook: <span class=\"direct-speech\"><i>wat een last! En jullie blazen er minachtend over, zegt de HEERE van de legermachten. Jullie brengen geroofd, kreupel en ziek vee en dat brengen jullie als graanoffer. Zou ik dat aannemen uit jullie hand, zegt de HEERE?</i></span></i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Vervloekt is de bedrieger die een gaaf mannetje in zijn kudde heeft. Hij belooft het aan de Heere, maar offert iets wat gebrekkig is. Want ik ben een grote Koning, zegt de HEERE van de legermachten, en mijn naam is ontzagwekkend onder de volken.",
+                    "html": "<span class=\"god-speaks\"><i>Vervloekt is de bedrieger die een gaaf mannetje in zijn kudde heeft. Hij belooft het aan de Heere, maar offert iets wat gebrekkig is. Want ik ben een grote Koning, zegt de HEERE van de legermachten, en mijn naam is ontzagwekkend onder de volken.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Het verbond met Levi",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De priesters zijn afgeweken"
+                },
+                {
+                    "verse": 10,
+                    "title": "Ontrouw aan de vrouw van je jeugd"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "En nu, priesters, dit gebod is voor jullie.",
+                    "html": "<span class=\"god-speaks\"><i>En nu, priesters, dit gebod is voor jullie.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Luister en neem het ter harte om mijn naam eer te geven, zegt de HEERE van de legermachten. Doen jullie dat niet, dan stuur ik de vloek naar jullie. Ik zal jullie zegeningen vervloeken. Ja, ik heb ze al vervloekt, omdat jullie het niet ter harte nemen.",
+                    "html": "<span class=\"god-speaks\"><i>Luister en neem het ter harte om mijn naam eer te geven, zegt de HEERE van de legermachten. Doen jullie dat niet, dan stuur ik de vloek naar jullie. Ik zal jullie zegeningen vervloeken. Ja, ik heb ze al vervloekt, omdat jullie het niet ter harte nemen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Kijk, ik zal jullie nageslacht bedreigen. Ik zal jullie mest in het gezicht strooien, de mest van jullie feesten. Men zal jullie ermee wegdragen.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal jullie nageslacht bedreigen. Ik zal jullie mest in het gezicht strooien, de mest van jullie feesten. Men zal jullie ermee wegdragen.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Dan zullen jullie weten dat ik dit gebod naar jullie gestuurd heb. Zo blijft mijn verbond met Levi bestaan, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zullen jullie weten dat ik dit gebod naar jullie gestuurd heb. Zo blijft mijn verbond met Levi bestaan, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Mijn verbond met hem was leven en vrede. Ik gaf hem die, zodat hij ontzag zou hebben. En hij had ontzag voor mij; voor mijn naam was hij vol eerbied.",
+                    "html": "<span class=\"god-speaks\"><i>Mijn verbond met hem was leven en vrede. Ik gaf hem die, zodat hij ontzag zou hebben. En hij had ontzag voor mij; voor mijn naam was hij vol eerbied.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Betrouwbaar onderwijs was in zijn mond en geen onrecht werd op zijn lippen gevonden. In vrede en oprechtheid ging hij met mij mee en velen bracht hij terug van hun schuld.",
+                    "html": "<span class=\"god-speaks\"><i>Betrouwbaar onderwijs was in zijn mond en geen onrecht werd op zijn lippen gevonden. In vrede en oprechtheid ging hij met mij mee en velen bracht hij terug van hun schuld.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Want de lippen van de priester moeten kennis bewaren. Uit zijn mond zoekt men onderwijs, want hij is een bode van de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Want de lippen van de priester moeten kennis bewaren. Uit zijn mond zoekt men onderwijs, want hij is een bode van de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar jullie zijn van de weg afgeweken. Jullie hebben velen laten struikelen door je onderwijs. Jullie hebben het verbond met Levi bedorven, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Maar jullie zijn van de weg afgeweken. Jullie hebben velen laten struikelen door je onderwijs. Jullie hebben het verbond met Levi bedorven, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Daarom heb ik jullie ook veracht en waardeloos gemaakt voor heel het volk. Want jullie houden mijn wegen niet en jullie kijken bij het onderwijs naar de persoon.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom heb ik jullie ook veracht en waardeloos gemaakt voor heel het volk. Want jullie houden mijn wegen niet en jullie kijken bij het onderwijs naar de persoon.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Hebben wij niet allemaal één Vader? Heeft niet één God ons geschapen? Waarom zijn wij dan ontrouw aan elkaar en ontheiligen wij het verbond van onze vaderen?",
+                    "html": "<span class=\"god-speaks\"><i>Hebben wij niet allemaal één Vader? Heeft niet één God ons geschapen? Waarom zijn wij dan ontrouw aan elkaar en ontheiligen wij het verbond van onze vaderen?</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Juda is ontrouw en er gebeurt iets afschuwelijks in Israël en in Jeruzalem. Want Juda ontheiligt het heiligdom van de HEERE, waar Hij van houdt. Hij is getrouwd met de dochter van een vreemde god.",
+                    "html": "<span class=\"god-speaks\"><i>Juda is ontrouw en er gebeurt iets afschuwelijks in Israël en in Jeruzalem. Want Juda ontheiligt het heiligdom van de HEERE, waar Hij van houdt. Hij is getrouwd met de dochter van een vreemde god.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De HEERE zal de man die dit doet uitroeien uit de tenten van Jakob. Dat geldt ook als hij een graanoffer aan de HEERE van de legermachten brengt.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE zal de man die dit doet uitroeien uit de tenten van Jakob. Dat geldt ook als hij een graanoffer aan de HEERE van de legermachten brengt.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En dit doen jullie ook. Jullie bedekken het altaar van de HEERE met tranen, met huilen en met gekreun. Daarom kijkt Hij niet meer naar het graanoffer en neemt Hij het niet meer met vreugde uit jullie hand aan.",
+                    "html": "<span class=\"god-speaks\"><i>En dit doen jullie ook. Jullie bedekken het altaar van de HEERE met tranen, met huilen en met gekreun. Daarom kijkt Hij niet meer naar het graanoffer en neemt Hij het niet meer met vreugde uit jullie hand aan.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Jullie zeggen: waarom dan? Omdat de HEERE getuige was tussen jou en de vrouw van je jeugd. Jij bent haar ontrouw geweest, terwijl zij jouw gezellin is en de vrouw van jouw verbond.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zeggen: <span class=\"direct-speech\"><i>waarom dan? Omdat de HEERE getuige was tussen jou en de vrouw van je jeugd. Jij bent haar ontrouw geweest, terwijl zij jouw gezellin is en de vrouw van jouw verbond.</i></span></i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Heeft Hij hen niet tot één gemaakt, met geest en al? En waarom die ene? Hij zocht nageslacht van God. Let dus op jezelf en wees niet ontrouw aan de vrouw van je jeugd.",
+                    "html": "<span class=\"god-speaks\"><i>Heeft Hij hen niet tot één gemaakt, met geest en al? En waarom die ene? Hij zocht nageslacht van God. Let dus op jezelf en wees niet ontrouw aan de vrouw van je jeugd.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Want de HEERE, de God van Israël, zegt dat Hij het wegsturen haat en dat geweld iemands kleed bedekt, zegt de HEERE van de legermachten. Let dus op jezelf en wees niet ontrouw.",
+                    "html": "<span class=\"god-speaks\"><i>Want de HEERE, de God van Israël, zegt dat Hij het wegsturen haat en dat geweld iemands kleed bedekt, zegt de HEERE van de legermachten. Let dus op jezelf en wees niet ontrouw.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Jullie vermoeien de HEERE met jullie woorden. Toch zeggen jullie: waarmee vermoeien wij Hem? Daarmee dat jullie zeggen: iedereen die kwaad doet, is goed in de ogen van de HEERE en Hij is blij met hen. Of: waar is de God van het recht?",
+                    "html": "<span class=\"god-speaks\"><i>Jullie vermoeien de HEERE met jullie woorden. Toch zeggen jullie: <span class=\"direct-speech\"><i>waarmee vermoeien wij Hem? Daarmee dat jullie zeggen:</i></span> <span class=\"direct-speech\"><i>iedereen die kwaad doet, is goed in de ogen van de HEERE en Hij is blij met hen. Of:</i></span> <span class=\"direct-speech\"><i>waar is de God van het recht?</i></span></i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "De bode die de weg bereidt",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie kan de dag van Zijn komst verdragen?"
+                },
+                {
+                    "verse": 7,
+                    "title": "Breng de tienden binnen"
+                },
+                {
+                    "verse": 13,
+                    "title": "Een gedenkboek voor Zijn gezicht"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Kijk, ik stuur mijn bode. Hij zal de weg voor mij bereiden. Plotseling zal de Heer naar Zijn tempel komen, die jullie zoeken. Hij is de Engel van het verbond, naar wie jullie verlangen. Kijk, Hij komt, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik stuur mijn bode. Hij zal de weg voor mij bereiden. Plotseling zal de Heer naar Zijn tempel komen, die jullie zoeken. Hij is de Engel van het verbond, naar wie jullie verlangen. Kijk, Hij komt, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Maar wie kan de dag van Zijn komst verdragen? Wie kan standhouden als Hij verschijnt? Want Hij zal zijn als het vuur van een smid en als de zeep van een wolwasser.",
+                    "html": "<span class=\"god-speaks\"><i>Maar wie kan de dag van Zijn komst verdragen? Wie kan standhouden als Hij verschijnt? Want Hij zal zijn als het vuur van een smid en als de zeep van een wolwasser.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij zal gaan zitten om te louteren en zilver te reinigen. Hij zal de Levieten reinigen en hen louteren als goud en zilver. Dan zullen zij de HEERE een graanoffer brengen in gerechtigheid.",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal gaan zitten om te louteren en zilver te reinigen. Hij zal de Levieten reinigen en hen louteren als goud en zilver. Dan zullen zij de HEERE een graanoffer brengen in gerechtigheid.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Dan zal het graanoffer van Juda en Jeruzalem de HEERE bevallen, zoals in de dagen van vroeger en zoals in vroegere jaren.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal het graanoffer van Juda en Jeruzalem de HEERE bevallen, zoals in de dagen van vroeger en zoals in vroegere jaren.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik zal naar jullie toe komen om te oordelen. Ik zal een snelle getuige zijn tegen de tovenaars en de overspeligen, tegen wie vals zweren en wie het loon van een dagloner inhouden. Ook tegen wie de weduwe, de wees en de vreemdeling hun recht ontnemen en geen ontzag voor mij hebben, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal naar jullie toe komen om te oordelen. Ik zal een snelle getuige zijn tegen de tovenaars en de overspeligen, tegen wie vals zweren en wie het loon van een dagloner inhouden. Ook tegen wie de weduwe, de wees en de vreemdeling hun recht ontnemen en geen ontzag voor mij hebben, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Want ik, de HEERE, verander niet. Daarom zijn jullie, kinderen van Jakob, niet vernietigd.",
+                    "html": "<span class=\"god-speaks\"><i>Want ik, de HEERE, verander niet. Daarom zijn jullie, kinderen van Jakob, niet vernietigd.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Vanaf de dagen van jullie vaderen zijn jullie afgeweken van mijn regels en hebben jullie ze niet gehouden. Kom terug naar mij, dan zal ik naar jullie terugkomen, zegt de HEERE van de legermachten. Maar jullie zeggen: hoe moeten wij terugkomen?",
+                    "html": "<span class=\"god-speaks\"><i>Vanaf de dagen van jullie vaderen zijn jullie afgeweken van mijn regels en hebben jullie ze niet gehouden. Kom terug naar mij, dan zal ik naar jullie terugkomen, zegt de HEERE van de legermachten. Maar jullie zeggen: <span class=\"direct-speech\"><i>hoe moeten wij terugkomen?</i></span></i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Mag een mens God beroven? Toch beroven jullie mij. Jullie zeggen: waarmee beroven wij U? Met de tienden en de offergaven.",
+                    "html": "<span class=\"god-speaks\"><i>Mag een mens God beroven? Toch beroven jullie mij. Jullie zeggen: <span class=\"direct-speech\"><i>waarmee beroven wij U? Met de tienden en de offergaven.</i></span></i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Jullie zijn met een vloek vervloekt, want jullie beroven mij, heel het volk.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zijn met een vloek vervloekt, want jullie beroven mij, heel het volk.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Breng alle tienden naar het voorraadhuis, zodat er voedsel in mijn huis is. Stel mij daarin op de proef, zegt de HEERE van de legermachten. Dan zal ik de vensters van de hemel voor jullie openen en zegen uitgieten, meer dan genoeg.",
+                    "html": "<span class=\"god-speaks\"><i>Breng alle tienden naar het voorraadhuis, zodat er voedsel in mijn huis is. Stel mij daarin op de proef, zegt de HEERE van de legermachten. Dan zal ik de vensters van de hemel voor jullie openen en zegen uitgieten, meer dan genoeg.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik zal om jullie de vreter bestraffen, zodat hij de opbrengst van het land niet vernielt. De wijnstok op het veld zal zijn vrucht niet laten vallen, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal om jullie de vreter bestraffen, zodat hij de opbrengst van het land niet vernielt. De wijnstok op het veld zal zijn vrucht niet laten vallen, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Alle volken zullen jullie gelukkig noemen. Want jullie zullen een land zijn waar men graag is, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Alle volken zullen jullie gelukkig noemen. Want jullie zullen een land zijn waar men graag is, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Jullie woorden tegen mij zijn hard geworden, zegt de HEERE. Toch zeggen jullie: wat hebben wij dan tegen U gezegd?",
+                    "html": "<span class=\"god-speaks\"><i>Jullie woorden tegen mij zijn hard geworden, zegt de HEERE. Toch zeggen jullie: <span class=\"direct-speech\"><i>wat hebben wij dan tegen U gezegd?</i></span></i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Jullie zeggen: het is zinloos om God te dienen. Wat levert het op dat wij Zijn dienst waarnemen en dat wij in rouwkleren lopen voor het gezicht van de HEERE van de legermachten?",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zeggen: <span class=\"direct-speech\"><i>het is zinloos om God te dienen. Wat levert het op dat wij Zijn dienst waarnemen en dat wij in rouwkleren lopen voor het gezicht van de HEERE van de legermachten?</i></span></i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "En nu noemen wij de hoogmoedigen gelukkig. Wie goddeloos leven, worden opgebouwd. Zij stellen God op de proef en toch ontkomen zij.",
+                    "html": "<span class=\"god-speaks\"><i>En nu noemen wij de hoogmoedigen gelukkig. Wie goddeloos leven, worden opgebouwd. Zij stellen God op de proef en toch ontkomen zij.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Toen spraken zij die ontzag hebben voor de HEERE met elkaar. De HEERE lette erop en hoorde het. Er werd een gedenkboek voor Zijn gezicht geschreven voor wie ontzag hebben voor de HEERE en aan Zijn naam denken.",
+                    "html": "<span class=\"god-speaks\"><i>Toen spraken zij die ontzag hebben voor de HEERE met elkaar. De HEERE lette erop en hoorde het. Er werd een gedenkboek voor Zijn gezicht geschreven voor wie ontzag hebben voor de HEERE en aan Zijn naam denken.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Op de dag die ik maken zal, zullen zij mijn eigendom zijn, zegt de HEERE van de legermachten. Ik zal hen sparen zoals een man zijn zoon spaart die hem dient.",
+                    "html": "<span class=\"god-speaks\"><i>Op de dag die ik maken zal, zullen zij mijn eigendom zijn, zegt de HEERE van de legermachten. Ik zal hen sparen zoals een man zijn zoon spaart die hem dient.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Dan zullen jullie weer het verschil zien tussen de rechtvaardige en de goddeloze, tussen wie God dient en wie Hem niet dient.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zullen jullie weer het verschil zien tussen de rechtvaardige en de goddeloze, tussen wie God dient en wie Hem niet dient.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "De Zon van de gerechtigheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Die dag komt, brandend als een oven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Want kijk, die dag komt, brandend als een oven. Alle hoogmoedigen en iedereen die goddeloos leeft, zullen stoppels zijn. De dag die komt, zal hen in vlam zetten, zegt de HEERE van de legermachten. Hij zal hun wortel noch tak overlaten.",
+                    "html": "<span class=\"god-speaks\"><i>Want kijk, die dag komt, brandend als een oven. Alle hoogmoedigen en iedereen die goddeloos leeft, zullen stoppels zijn. De dag die komt, zal hen in vlam zetten, zegt de HEERE van de legermachten. Hij zal hun wortel noch tak overlaten.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Maar voor jullie die ontzag hebben voor mijn naam, zal de Zon van de gerechtigheid opgaan. Er zal genezing zijn onder Zijn vleugels. Jullie zullen naar buiten gaan en opspringen als kalveren uit de stal.",
+                    "html": "<span class=\"god-speaks\"><i>Maar voor jullie die ontzag hebben voor mijn naam, zal de Zon van de gerechtigheid opgaan. Er zal genezing zijn onder Zijn vleugels. Jullie zullen naar buiten gaan en opspringen als kalveren uit de stal.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie zullen de goddelozen vertrappen. Zij zullen as zijn onder jullie voetzolen, op de dag die ik maken zal, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zullen de goddelozen vertrappen. Zij zullen as zijn onder jullie voetzolen, op de dag die ik maken zal, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Denk aan de wet van Mozes, mijn knecht, die ik hem bij de Horeb voor heel Israël bevolen heb, met de regels en de bepalingen.",
+                    "html": "<span class=\"god-speaks\"><i>Denk aan de wet van Mozes, mijn knecht, die ik hem bij de Horeb voor heel Israël bevolen heb, met de regels en de bepalingen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Kijk, ik stuur de profeet Elia naar jullie toe, voordat de grote en ontzagwekkende dag van de HEERE komt.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik stuur de profeet Elia naar jullie toe, voordat de grote en ontzagwekkende dag van de HEERE komt.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij zal het hart van de vaderen naar de kinderen terugbrengen en het hart van de kinderen naar hun vaderen. Anders zou ik moeten komen en het land met de ban slaan.",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal het hart van de vaderen naar de kinderen terugbrengen en het hart van de kinderen naar hun vaderen. Anders zou ik moeten komen en het land met de ban slaan.</i></span>"
+                }
+            ]
+        }
+    ]
+}

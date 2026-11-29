@@ -1,0 +1,511 @@
+{
+    "book": {
+        "slug": "ruth",
+        "name": "Ruth",
+        "testament": "OT",
+        "order": 8
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Naomi en Ruth",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Elimelech en zijn gezin in Moab"
+                },
+                {
+                    "verse": 6,
+                    "title": "Ruth blijft bij Naomi"
+                },
+                {
+                    "verse": 19,
+                    "title": "Terug in Bethlehem"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "In de tijd dat de richters rechtspraken, was er hongersnood in het land. Daarom trok een man uit Bethlehem in Juda weg om als vreemdeling in het land van Moab te wonen. Hij ging met zijn vrouw en zijn twee zonen.",
+                    "html": "In de tijd dat de richters rechtspraken, was er hongersnood in het land. Daarom trok een man uit Bethlehem in Juda weg om als vreemdeling in het land van Moab te wonen. Hij ging met zijn vrouw en zijn twee zonen."
+                },
+                {
+                    "verse": 2,
+                    "text": "De man heette Elimelech, zijn vrouw Naomi, en zijn twee zonen Machlon en Chiljon. Het waren Efrathers uit Bethlehem in Juda. Zij kwamen in het land van Moab en bleven daar.",
+                    "html": "De man heette Elimelech, zijn vrouw Naomi, en zijn twee zonen Machlon en Chiljon. Het waren Efrathers uit Bethlehem in Juda. Zij kwamen in het land van Moab en bleven daar."
+                },
+                {
+                    "verse": 3,
+                    "text": "Elimelech, de man van Naomi, stierf. Zij bleef achter met haar twee zonen.",
+                    "html": "Elimelech, de man van Naomi, stierf. Zij bleef achter met haar twee zonen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Die trouwden met Moabitische vrouwen. De ene heette Orpa en de andere Ruth. Zij woonden daar ongeveer tien jaar.",
+                    "html": "Die trouwden met Moabitische vrouwen. De ene heette Orpa en de andere Ruth. Zij woonden daar ongeveer tien jaar."
+                },
+                {
+                    "verse": 5,
+                    "text": "Toen stierven ook Machlon en Chiljon. Zo bleef de vrouw achter zonder haar twee zonen en zonder haar man.",
+                    "html": "Toen stierven ook Machlon en Chiljon. Zo bleef de vrouw achter zonder haar twee zonen en zonder haar man."
+                },
+                {
+                    "verse": 6,
+                    "text": "Toen maakte zij zich met haar schoondochters klaar om uit het land van Moab terug te keren. Want zij had in Moab gehoord dat de HEERE naar Zijn volk had omgezien en hun brood had gegeven.",
+                    "html": "Toen maakte zij zich met haar schoondochters klaar om uit het land van Moab terug te keren. Want zij had in Moab gehoord dat de HEERE naar Zijn volk had omgezien en hun brood had gegeven."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zo vertrok zij uit de plaats waar zij had gewoond, samen met haar twee schoondochters. Zij gingen op weg om terug te keren naar het land van Juda.",
+                    "html": "Zo vertrok zij uit de plaats waar zij had gewoond, samen met haar twee schoondochters. Zij gingen op weg om terug te keren naar het land van Juda."
+                },
+                {
+                    "verse": 8,
+                    "text": "Toen zei Naomi tegen haar twee schoondochters: Ga terug, ieder naar het huis van haar moeder. Laat de HEERE goed voor jullie zijn, zoals jullie goed zijn geweest voor de doden en voor mij.",
+                    "html": "Toen zei Naomi tegen haar twee schoondochters: <span class=\"direct-speech\"><i>Ga terug, ieder naar het huis van haar moeder. Laat de HEERE goed voor jullie zijn, zoals jullie goed zijn geweest voor de doden en voor mij.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Laat de HEERE jullie geven dat jullie rust vinden, ieder in het huis van een man. Toen kuste zij hen, en zij begonnen luid te huilen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de HEERE jullie geven dat jullie rust vinden, ieder in het huis van een man.</i></span> Toen kuste zij hen, en zij begonnen luid te huilen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij zeiden tegen haar: Nee, wij gaan met u mee naar uw volk.",
+                    "html": "Zij zeiden tegen haar: <span class=\"direct-speech\"><i>Nee, wij gaan met u mee naar uw volk.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar Naomi zei: Ga terug, mijn dochters. Waarom zouden jullie met mij meegaan? Kan ik soms nog zonen krijgen die jullie man kunnen worden?",
+                    "html": "Maar Naomi zei: <span class=\"direct-speech\"><i>Ga terug, mijn dochters. Waarom zouden jullie met mij meegaan? Kan ik soms nog zonen krijgen die jullie man kunnen worden?</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Ga terug, mijn dochters, ga maar. Want ik ben te oud om nog te trouwen. Stel dat ik zeg: Ik heb nog hoop. Stel dat ik vannacht nog een man krijg en zelfs zonen baar.",
+                    "html": "<span class=\"direct-speech\"><i>Ga terug, mijn dochters, ga maar. Want ik ben te oud om nog te trouwen. Stel dat ik zeg: Ik heb nog hoop. Stel dat ik vannacht nog een man krijg en zelfs zonen baar.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Zouden jullie dan wachten tot zij groot zijn? Zouden jullie zolang ongetrouwd blijven? Nee, mijn dochters! Het is voor mij veel bitterder dan voor jullie, want de hand van de HEERE heeft zich tegen mij gekeerd.",
+                    "html": "<span class=\"direct-speech\"><i>Zouden jullie dan wachten tot zij groot zijn? Zouden jullie zolang ongetrouwd blijven? Nee, mijn dochters! Het is voor mij veel bitterder dan voor jullie, want de hand van de HEERE heeft zich tegen mij gekeerd.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen begonnen zij opnieuw luid te huilen. Orpa kuste haar schoonmoeder ten afscheid, maar Ruth bleef bij haar.",
+                    "html": "Toen begonnen zij opnieuw luid te huilen. Orpa kuste haar schoonmoeder ten afscheid, maar Ruth bleef bij haar."
+                },
+                {
+                    "verse": 15,
+                    "text": "Naomi zei: Kijk, je schoonzus is teruggegaan naar haar volk en haar goden. Ga jij ook terug, net als je schoonzus.",
+                    "html": "Naomi zei: <span class=\"direct-speech\"><i>Kijk, je schoonzus is teruggegaan naar haar volk en haar goden. Ga jij ook terug, net als je schoonzus.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar Ruth zei: Dring er niet bij mij op aan dat ik u verlaat en bij u vandaan ga. Want waar u heengaat, ga ik heen, en waar u overnacht, overnacht ik. Uw volk is mijn volk, en uw God is mijn God.",
+                    "html": "Maar Ruth zei: <span class=\"direct-speech\"><i>Dring er niet bij mij op aan dat ik u verlaat en bij u vandaan ga. Want waar u heengaat, ga ik heen, en waar u overnacht, overnacht ik. Uw volk is mijn volk, en uw God is mijn God.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Waar u sterft, zal ik sterven, en daar zal ik begraven worden. Laat de HEERE mij zo straffen en nog erger, als iets anders dan de dood ons scheidt!",
+                    "html": "<span class=\"direct-speech\"><i>Waar u sterft, zal ik sterven, en daar zal ik begraven worden. Laat de HEERE mij zo straffen en nog erger, als iets anders dan de dood ons scheidt!</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Toen Naomi zag dat Ruth vastbesloten was om met haar mee te gaan, drong zij niet meer aan.",
+                    "html": "Toen Naomi zag dat Ruth vastbesloten was om met haar mee te gaan, drong zij niet meer aan."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zo gingen die twee verder tot zij in Bethlehem kwamen. Toen zij in Bethlehem aankwamen, raakte de hele stad over hen in opschudding. De vrouwen zeiden: Is dat Naomi?",
+                    "html": "Zo gingen die twee verder tot zij in Bethlehem kwamen. Toen zij in Bethlehem aankwamen, raakte de hele stad over hen in opschudding. De vrouwen zeiden: <span class=\"direct-speech\"><i>Is dat Naomi?</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Maar zij zei tegen hen: Noem mij niet Naomi, noem mij Mara. Want de Almachtige heeft mij veel bitterheid aangedaan.",
+                    "html": "Maar zij zei tegen hen: <span class=\"direct-speech\"><i>Noem mij niet Naomi, noem mij Mara. Want de Almachtige heeft mij veel bitterheid aangedaan.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Vol ben ik weggegaan, maar leeg heeft de HEERE mij laten terugkeren. Waarom noemen jullie mij Naomi? De HEERE heeft tegen mij getuigd, en de Almachtige heeft mij kwaad gedaan.",
+                    "html": "<span class=\"direct-speech\"><i>Vol ben ik weggegaan, maar leeg heeft de HEERE mij laten terugkeren. Waarom noemen jullie mij Naomi? De HEERE heeft tegen mij getuigd, en de Almachtige heeft mij kwaad gedaan.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Zo kwam Naomi terug, samen met haar schoondochter Ruth, de Moabitische, die met haar uit het land van Moab was gekomen. Zij kwamen in Bethlehem aan in het begin van de gersteoogst.",
+                    "html": "Zo kwam Naomi terug, samen met haar schoondochter Ruth, de Moabitische, die met haar uit het land van Moab was gekomen. Zij kwamen in Bethlehem aan in het begin van de gersteoogst."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Ruth op het veld van Boaz",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ruth leest aren op"
+                },
+                {
+                    "verse": 8,
+                    "title": "Boaz is goed voor Ruth"
+                },
+                {
+                    "verse": 17,
+                    "title": "Ruth vertelt het aan Naomi"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Naomi had een bloedverwant van haar man, een rijke en aanzienlijke man uit de familie van Elimelech. Hij heette Boaz.",
+                    "html": "Naomi had een bloedverwant van haar man, een rijke en aanzienlijke man uit de familie van Elimelech. Hij heette Boaz."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ruth, de Moabitische, zei tegen Naomi: Laat mij toch naar het veld gaan om aren op te lezen achter iemand bij wie ik genade vind. Naomi zei tegen haar: Ga maar, mijn dochter.",
+                    "html": "Ruth, de Moabitische, zei tegen Naomi: <span class=\"direct-speech\"><i>Laat mij toch naar het veld gaan om aren op te lezen achter iemand bij wie ik genade vind.</i></span> Naomi zei tegen haar: <span class=\"direct-speech\"><i>Ga maar, mijn dochter.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Zij ging en las aren op in het veld, achter de maaiers. Zo kwam zij toevallig op het stuk land van Boaz, die uit de familie van Elimelech was.",
+                    "html": "Zij ging en las aren op in het veld, achter de maaiers. Zo kwam zij toevallig op het stuk land van Boaz, die uit de familie van Elimelech was."
+                },
+                {
+                    "verse": 4,
+                    "text": "En zie, Boaz kwam uit Bethlehem en zei tegen de maaiers: De HEERE zij met jullie! Zij zeiden tegen hem: De HEERE zegene u!",
+                    "html": "En zie, Boaz kwam uit Bethlehem en zei tegen de maaiers: <span class=\"direct-speech\"><i>De HEERE zij met jullie!</i></span> Zij zeiden tegen hem: <span class=\"direct-speech\"><i>De HEERE zegene u!</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Boaz vroeg aan de knecht die over de maaiers ging: Bij wie hoort deze jonge vrouw?",
+                    "html": "Boaz vroeg aan de knecht die over de maaiers ging: <span class=\"direct-speech\"><i>Bij wie hoort deze jonge vrouw?</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "De knecht die over de maaiers ging, zei: Dat is de Moabitische jonge vrouw die met Naomi uit het land van Moab is teruggekomen.",
+                    "html": "De knecht die over de maaiers ging, zei: <span class=\"direct-speech\"><i>Dat is de Moabitische jonge vrouw die met Naomi uit het land van Moab is teruggekomen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Zij heeft gevraagd: Laat mij toch achter de maaiers aren oplezen en tussen de schoven verzamelen. Zo is zij gekomen, en zij is hier van de morgen tot nu gebleven. Zij heeft maar even in het huis gerust.",
+                    "html": "<span class=\"direct-speech\"><i>Zij heeft gevraagd: Laat mij toch achter de maaiers aren oplezen en tussen de schoven verzamelen. Zo is zij gekomen, en zij is hier van de morgen tot nu gebleven. Zij heeft maar even in het huis gerust.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Toen zei Boaz tegen Ruth: Luister, mijn dochter. Ga niet in een ander veld aren oplezen. Ga ook niet hier weg, maar blijf dicht bij mijn meisjes.",
+                    "html": "Toen zei Boaz tegen Ruth: <span class=\"direct-speech\"><i>Luister, mijn dochter. Ga niet in een ander veld aren oplezen. Ga ook niet hier weg, maar blijf dicht bij mijn meisjes.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Houd je ogen op het veld waar zij maaien en ga achter hen aan. Ik heb de knechten opgedragen je niet aan te raken. Als je dorst hebt, ga dan naar de kruiken en drink van wat de knechten geschept hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Houd je ogen op het veld waar zij maaien en ga achter hen aan. Ik heb de knechten opgedragen je niet aan te raken. Als je dorst hebt, ga dan naar de kruiken en drink van wat de knechten geschept hebben.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Toen viel zij op haar knieën en boog zich met haar gezicht ter aarde. Zij zei tegen hem: Waarom heb ik genade gevonden in uw ogen, dat u naar mij omziet? Ik ben toch een vreemde?",
+                    "html": "Toen viel zij op haar knieën en boog zich met haar gezicht ter aarde. Zij zei tegen hem: <span class=\"direct-speech\"><i>Waarom heb ik genade gevonden in uw ogen, dat u naar mij omziet? Ik ben toch een vreemde?</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Boaz antwoordde haar: Mij is alles verteld wat je voor je schoonmoeder hebt gedaan na de dood van je man. Je hebt je vader, je moeder en je geboorteland verlaten. Je bent naar een volk gegaan dat je vroeger niet kende.",
+                    "html": "Boaz antwoordde haar: <span class=\"direct-speech\"><i>Mij is alles verteld wat je voor je schoonmoeder hebt gedaan na de dood van je man. Je hebt je vader, je moeder en je geboorteland verlaten. Je bent naar een volk gegaan dat je vroeger niet kende.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Laat de HEERE je belonen voor wat je gedaan hebt. Laat je loon volkomen zijn, van de HEERE, de God van Israël. Onder Zijn vleugels ben je gekomen om te schuilen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de HEERE je belonen voor wat je gedaan hebt. Laat je loon volkomen zijn, van de HEERE, de God van Israël. Onder Zijn vleugels ben je gekomen om te schuilen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Zij zei: Laat mij genade vinden in uw ogen, mijn heer. U hebt mij getroost en vriendelijk tot uw dienares gesproken, hoewel ik niet eens een van uw dienaressen ben.",
+                    "html": "Zij zei: <span class=\"direct-speech\"><i>Laat mij genade vinden in uw ogen, mijn heer. U hebt mij getroost en vriendelijk tot uw dienares gesproken, hoewel ik niet eens een van uw dienaressen ben.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen het etenstijd was, zei Boaz tegen haar: Kom hier en eet van het brood. Doop je stuk brood in de azijn. Zij ging naast de maaiers zitten. Hij gaf haar geroosterd graan, en zij at tot zij verzadigd was en hield nog over.",
+                    "html": "Toen het etenstijd was, zei Boaz tegen haar: <span class=\"direct-speech\"><i>Kom hier en eet van het brood. Doop je stuk brood in de azijn.</i></span> Zij ging naast de maaiers zitten. Hij gaf haar geroosterd graan, en zij at tot zij verzadigd was en hield nog over."
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen zij opstond om weer aren op te lezen, gaf Boaz zijn knechten opdracht: Laat haar ook tussen de schoven oplezen. Val haar niet lastig.",
+                    "html": "Toen zij opstond om weer aren op te lezen, gaf Boaz zijn knechten opdracht: <span class=\"direct-speech\"><i>Laat haar ook tussen de schoven oplezen. Val haar niet lastig.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Laat zelfs af en toe wat aren uit de bundels voor haar vallen. Laat die liggen, zodat zij ze kan oplezen, en berisp haar niet.",
+                    "html": "<span class=\"direct-speech\"><i>Laat zelfs af en toe wat aren uit de bundels voor haar vallen. Laat die liggen, zodat zij ze kan oplezen, en berisp haar niet.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zo las zij tot de avond aren op in dat veld. Zij klopte uit wat zij had opgelezen, en het was ongeveer 20 liter gerst.",
+                    "html": "Zo las zij tot de avond aren op in dat veld. Zij klopte uit wat zij had opgelezen, en het was ongeveer 20 liter gerst."
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij nam het mee en ging de stad in, en haar schoonmoeder zag wat zij had opgelezen. Ook haalde zij tevoorschijn wat zij na het eten had overgehouden, en gaf het haar.",
+                    "html": "Zij nam het mee en ging de stad in, en haar schoonmoeder zag wat zij had opgelezen. Ook haalde zij tevoorschijn wat zij na het eten had overgehouden, en gaf het haar."
+                },
+                {
+                    "verse": 19,
+                    "text": "Haar schoonmoeder vroeg haar: Waar heb je vandaag aren opgelezen? Waar heb je gewerkt? Gezegend is hij die naar je heeft omgezien! Zij vertelde haar schoonmoeder bij wie zij had gewerkt. Zij zei: De man bij wie ik vandaag heb gewerkt, heet Boaz.",
+                    "html": "Haar schoonmoeder vroeg haar: <span class=\"direct-speech\"><i>Waar heb je vandaag aren opgelezen? Waar heb je gewerkt? Gezegend is hij die naar je heeft omgezien!</i></span> Zij vertelde haar schoonmoeder bij wie zij had gewerkt. Zij zei: <span class=\"direct-speech\"><i>De man bij wie ik vandaag heb gewerkt, heet Boaz.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Toen zei Naomi tegen haar schoondochter: Gezegend is hij door de HEERE, Die Zijn goedheid niet heeft onthouden aan de levenden en aan de doden! Naomi zei verder tegen haar: Die man is familie van ons. Hij is een van onze lossers.",
+                    "html": "Toen zei Naomi tegen haar schoondochter: <span class=\"direct-speech\"><i>Gezegend is hij door de HEERE, Die Zijn goedheid niet heeft onthouden aan de levenden en aan de doden!</i></span> Naomi zei verder tegen haar: <span class=\"direct-speech\"><i>Die man is familie van ons. Hij is een van onze lossers.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Ruth, de Moabitische, zei: Hij heeft ook tegen mij gezegd: Blijf dicht bij mijn knechten, tot zij de hele oogst hebben binnengehaald.",
+                    "html": "Ruth, de Moabitische, zei: <span class=\"direct-speech\"><i>Hij heeft ook tegen mij gezegd: Blijf dicht bij mijn knechten, tot zij de hele oogst hebben binnengehaald.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Naomi zei tegen haar schoondochter Ruth: Het is goed, mijn dochter, dat je met zijn meisjes meegaat. Dan val je in een ander veld niemand in handen.",
+                    "html": "Naomi zei tegen haar schoondochter Ruth: <span class=\"direct-speech\"><i>Het is goed, mijn dochter, dat je met zijn meisjes meegaat. Dan val je in een ander veld niemand in handen.</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "Zo bleef zij dicht bij de meisjes van Boaz om aren op te lezen, tot het einde van de gersteoogst en de tarweoogst. En zij woonde bij haar schoonmoeder.",
+                    "html": "Zo bleef zij dicht bij de meisjes van Boaz om aren op te lezen, tot het einde van de gersteoogst en de tarweoogst. En zij woonde bij haar schoonmoeder."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Ruth op de dorsvloer",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het plan van Naomi"
+                },
+                {
+                    "verse": 6,
+                    "title": "Ruth en Boaz op de dorsvloer"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Naomi, haar schoonmoeder, zei tegen haar: Mijn dochter, moet ik niet een rustplaats voor je zoeken, zodat het je goed gaat?",
+                    "html": "Naomi, haar schoonmoeder, zei tegen haar: <span class=\"direct-speech\"><i>Mijn dochter, moet ik niet een rustplaats voor je zoeken, zodat het je goed gaat?</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Nu dan, Boaz, bij wiens meisjes je bent geweest, is toch familie van ons? Kijk, vannacht is hij op de dorsvloer de gerst aan het wannen.",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan, Boaz, bij wiens meisjes je bent geweest, is toch familie van ons? Kijk, vannacht is hij op de dorsvloer de gerst aan het wannen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Was je dus, zalf je, trek je kleren aan en ga naar de dorsvloer. Maar laat je niet aan de man zien voordat hij klaar is met eten en drinken.",
+                    "html": "<span class=\"direct-speech\"><i>Was je dus, zalf je, trek je kleren aan en ga naar de dorsvloer. Maar laat je niet aan de man zien voordat hij klaar is met eten en drinken.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Als hij gaat liggen, let dan goed op de plaats waar hij ligt. Ga dan naar hem toe, sla de deken bij zijn voeten open en ga daar liggen. Hij zal je dan zeggen wat je moet doen.",
+                    "html": "<span class=\"direct-speech\"><i>Als hij gaat liggen, let dan goed op de plaats waar hij ligt. Ga dan naar hem toe, sla de deken bij zijn voeten open en ga daar liggen. Hij zal je dan zeggen wat je moet doen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zei tegen haar: Alles wat u tegen mij zegt, zal ik doen.",
+                    "html": "Zij zei tegen haar: <span class=\"direct-speech\"><i>Alles wat u tegen mij zegt, zal ik doen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Zij ging naar de dorsvloer en deed alles wat haar schoonmoeder haar had opgedragen.",
+                    "html": "Zij ging naar de dorsvloer en deed alles wat haar schoonmoeder haar had opgedragen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Boaz at en dronk en was in een goede stemming. Toen ging hij liggen aan de rand van een hoop graan. Daarna kwam zij zachtjes naar hem toe, sloeg de deken bij zijn voeten open en ging liggen.",
+                    "html": "Boaz at en dronk en was in een goede stemming. Toen ging hij liggen aan de rand van een hoop graan. Daarna kwam zij zachtjes naar hem toe, sloeg de deken bij zijn voeten open en ging liggen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Midden in de nacht schrok de man wakker en keek om zich heen. En zie, er lag een vrouw bij zijn voeten.",
+                    "html": "Midden in de nacht schrok de man wakker en keek om zich heen. En zie, er lag een vrouw bij zijn voeten."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij vroeg: Wie ben jij? Zij zei: Ik ben Ruth, uw dienares. Sla uw vleugel uit over uw dienares, want u bent de losser.",
+                    "html": "Hij vroeg: <span class=\"direct-speech\"><i>Wie ben jij?</i></span> Zij zei: <span class=\"direct-speech\"><i>Ik ben Ruth, uw dienares. Sla uw vleugel uit over uw dienares, want u bent de losser.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Hij zei: Gezegend ben je door de HEERE, mijn dochter! Deze laatste daad van trouw is nog groter dan de eerste. Want je bent geen jonge mannen achterna gegaan, arm of rijk.",
+                    "html": "Hij zei: <span class=\"direct-speech\"><i>Gezegend ben je door de HEERE, mijn dochter! Deze laatste daad van trouw is nog groter dan de eerste. Want je bent geen jonge mannen achterna gegaan, arm of rijk.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Wees nu niet bang, mijn dochter. Alles wat je gezegd hebt, zal ik voor je doen. Want de hele stad van mijn volk weet dat je een voortreffelijke vrouw bent.",
+                    "html": "<span class=\"direct-speech\"><i>Wees nu niet bang, mijn dochter. Alles wat je gezegd hebt, zal ik voor je doen. Want de hele stad van mijn volk weet dat je een voortreffelijke vrouw bent.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Het is waar dat ik een losser ben. Maar er is nog een losser die nauwer verwant is dan ik.",
+                    "html": "<span class=\"direct-speech\"><i>Het is waar dat ik een losser ben. Maar er is nog een losser die nauwer verwant is dan ik.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Blijf hier vannacht. Als hij je morgenvroeg wil lossen, goed, laat hem dan lossen. Maar als hij je niet wil lossen, dan zal ik je lossen, zo waar de HEERE leeft. Blijf liggen tot de morgen.",
+                    "html": "<span class=\"direct-speech\"><i>Blijf hier vannacht. Als hij je morgenvroeg wil lossen, goed, laat hem dan lossen. Maar als hij je niet wil lossen, dan zal ik je lossen, zo waar de HEERE leeft. Blijf liggen tot de morgen.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Zo bleef zij bij zijn voeten liggen tot de morgen. Zij stond op voordat men elkaar kon herkennen. Want hij zei: Niemand mag weten dat er een vrouw op de dorsvloer is gekomen.",
+                    "html": "Zo bleef zij bij zijn voeten liggen tot de morgen. Zij stond op voordat men elkaar kon herkennen. Want hij zei: <span class=\"direct-speech\"><i>Niemand mag weten dat er een vrouw op de dorsvloer is gekomen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij zei ook: Geef de omslagdoek die je draagt, en houd hem op. Zij hield hem op, en hij mat zes maten gerst af en legde die op haar. Daarna ging hij naar de stad.",
+                    "html": "Hij zei ook: <span class=\"direct-speech\"><i>Geef de omslagdoek die je draagt, en houd hem op.</i></span> Zij hield hem op, en hij mat zes maten gerst af en legde die op haar. Daarna ging hij naar de stad."
+                },
+                {
+                    "verse": 16,
+                    "text": "Zij kwam bij haar schoonmoeder, die vroeg: Hoe is het gegaan, mijn dochter? Zij vertelde haar alles wat de man voor haar had gedaan.",
+                    "html": "Zij kwam bij haar schoonmoeder, die vroeg: <span class=\"direct-speech\"><i>Hoe is het gegaan, mijn dochter?</i></span> Zij vertelde haar alles wat de man voor haar had gedaan."
+                },
+                {
+                    "verse": 17,
+                    "text": "Zij zei ook: Deze zes maten gerst heeft hij mij gegeven. Want hij zei tegen mij: Kom niet met lege handen bij je schoonmoeder.",
+                    "html": "Zij zei ook: <span class=\"direct-speech\"><i>Deze zes maten gerst heeft hij mij gegeven. Want hij zei tegen mij: Kom niet met lege handen bij je schoonmoeder.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Naomi zei: Wacht rustig af, mijn dochter, tot je weet hoe het afloopt. Want die man zal niet rusten voordat hij de zaak vandaag heeft afgehandeld.",
+                    "html": "Naomi zei: <span class=\"direct-speech\"><i>Wacht rustig af, mijn dochter, tot je weet hoe het afloopt. Want die man zal niet rusten voordat hij de zaak vandaag heeft afgehandeld.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Boaz trouwt met Ruth",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "In de poort van Bethlehem"
+                },
+                {
+                    "verse": 13,
+                    "title": "De geboorte van Obed"
+                },
+                {
+                    "verse": 18,
+                    "title": "Het geslacht van Perez"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Boaz ging naar de poort en ging daar zitten. En zie, de losser over wie Boaz had gesproken, kwam voorbij. Boaz zei: Kom hier en ga hier zitten, jij daar! Hij kwam en ging zitten.",
+                    "html": "Boaz ging naar de poort en ging daar zitten. En zie, de losser over wie Boaz had gesproken, kwam voorbij. Boaz zei: <span class=\"direct-speech\"><i>Kom hier en ga hier zitten, jij daar!</i></span> Hij kwam en ging zitten."
+                },
+                {
+                    "verse": 2,
+                    "text": "Boaz nam tien mannen van de oudsten van de stad en zei: Ga hier zitten. Zij gingen zitten.",
+                    "html": "Boaz nam tien mannen van de oudsten van de stad en zei: <span class=\"direct-speech\"><i>Ga hier zitten.</i></span> Zij gingen zitten."
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen zei hij tegen de losser: Naomi, die uit het land van Moab is teruggekomen, verkoopt het stuk land dat van onze broer Elimelech was.",
+                    "html": "Toen zei hij tegen de losser: <span class=\"direct-speech\"><i>Naomi, die uit het land van Moab is teruggekomen, verkoopt het stuk land dat van onze broer Elimelech was.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik dacht: ik zal het je laten weten. Neem het over in het bijzijn van de inwoners en de oudsten van mijn volk. Als je het wilt lossen, los het dan. Maar als je het niet wilt lossen, zeg het mij dan, zodat ik het weet. Want er is niemand anders dan jij die het kan lossen, en ik kom na jou. Hij zei: Ik zal het lossen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik dacht: ik zal het je laten weten. Neem het over in het bijzijn van de inwoners en de oudsten van mijn volk. Als je het wilt lossen, los het dan. Maar als je het niet wilt lossen, zeg het mij dan, zodat ik het weet. Want er is niemand anders dan jij die het kan lossen, en ik kom na jou.</i></span> Hij zei: <span class=\"direct-speech\"><i>Ik zal het lossen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Maar Boaz zei: Op de dag dat je het land van Naomi overneemt, neem je het ook over van Ruth, de Moabitische. Zij is de vrouw van de overledene. Dan moet je de naam van de overledene op zijn erfdeel laten voortbestaan.",
+                    "html": "Maar Boaz zei: <span class=\"direct-speech\"><i>Op de dag dat je het land van Naomi overneemt, neem je het ook over van Ruth, de Moabitische. Zij is de vrouw van de overledene. Dan moet je de naam van de overledene op zijn erfdeel laten voortbestaan.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Toen zei de losser: Dan kan ik het niet voor mij lossen, want dan breng ik mijn eigen erfdeel in gevaar. Neem jij mijn recht van lossen maar over, want ik kan het niet lossen.",
+                    "html": "Toen zei de losser: <span class=\"direct-speech\"><i>Dan kan ik het niet voor mij lossen, want dan breng ik mijn eigen erfdeel in gevaar. Neem jij mijn recht van lossen maar over, want ik kan het niet lossen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Vroeger was dit in Israël de gewoonte bij het lossen en bij een ruil, om de hele zaak te bevestigen. De een trok zijn sandaal uit en gaf die aan de ander. Dat gold in Israël als bewijs.",
+                    "html": "Vroeger was dit in Israël de gewoonte bij het lossen en bij een ruil, om de hele zaak te bevestigen. De een trok zijn sandaal uit en gaf die aan de ander. Dat gold in Israël als bewijs."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zo zei de losser tegen Boaz: Neem jij het maar over. En hij trok zijn sandaal uit.",
+                    "html": "Zo zei de losser tegen Boaz: <span class=\"direct-speech\"><i>Neem jij het maar over.</i></span> En hij trok zijn sandaal uit."
+                },
+                {
+                    "verse": 9,
+                    "text": "Toen zei Boaz tegen de oudsten en het hele volk: Jullie zijn vandaag getuigen. Ik heb alles van Naomi overgenomen wat van Elimelech was, en alles wat van Chiljon en Machlon was.",
+                    "html": "Toen zei Boaz tegen de oudsten en het hele volk: <span class=\"direct-speech\"><i>Jullie zijn vandaag getuigen. Ik heb alles van Naomi overgenomen wat van Elimelech was, en alles wat van Chiljon en Machlon was.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ook neem ik Ruth, de Moabitische, de vrouw van Machlon, als mijn vrouw. Zo blijft de naam van de overledene op zijn erfdeel bestaan. Dan verdwijnt zijn naam niet onder zijn broers en uit de poort van zijn woonplaats. Jullie zijn vandaag getuigen.",
+                    "html": "<span class=\"direct-speech\"><i>Ook neem ik Ruth, de Moabitische, de vrouw van Machlon, als mijn vrouw. Zo blijft de naam van de overledene op zijn erfdeel bestaan. Dan verdwijnt zijn naam niet onder zijn broers en uit de poort van zijn woonplaats. Jullie zijn vandaag getuigen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Het hele volk in de poort en de oudsten zeiden: Wij zijn getuigen. Laat de HEERE de vrouw die in uw huis komt, maken als Rachel en Lea, die samen het huis van Israël hebben gebouwd. Wees sterk in Efratha en maak uw naam beroemd in Bethlehem!",
+                    "html": "Het hele volk in de poort en de oudsten zeiden: <span class=\"direct-speech\"><i>Wij zijn getuigen. Laat de HEERE de vrouw die in uw huis komt, maken als Rachel en Lea, die samen het huis van Israël hebben gebouwd. Wees sterk in Efratha en maak uw naam beroemd in Bethlehem!</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Laat uw huis worden als het huis van Perez, die Tamar aan Juda baarde. Laat dat komen uit de nakomelingen die de HEERE u bij deze jonge vrouw zal geven.",
+                    "html": "<span class=\"direct-speech\"><i>Laat uw huis worden als het huis van Perez, die Tamar aan Juda baarde. Laat dat komen uit de nakomelingen die de HEERE u bij deze jonge vrouw zal geven.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Zo nam Boaz Ruth, en zij werd zijn vrouw. Hij sliep met haar, en de HEERE gaf dat zij zwanger werd. Zij kreeg een zoon.",
+                    "html": "Zo nam Boaz Ruth, en zij werd zijn vrouw. Hij sliep met haar, en de HEERE gaf dat zij zwanger werd. Zij kreeg een zoon."
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen zeiden de vrouwen tegen Naomi: Geloofd zij de HEERE, Die u vandaag niet zonder losser heeft gelaten! Laat zijn naam beroemd worden in Israël!",
+                    "html": "Toen zeiden de vrouwen tegen Naomi: <span class=\"direct-speech\"><i>Geloofd zij de HEERE, Die u vandaag niet zonder losser heeft gelaten! Laat zijn naam beroemd worden in Israël!</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij zal u nieuwe levensmoed geven en u in uw ouderdom verzorgen. Want uw schoondochter, die van u houdt, heeft hem gebaard. Zij is voor u meer waard dan zeven zonen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal u nieuwe levensmoed geven en u in uw ouderdom verzorgen. Want uw schoondochter, die van u houdt, heeft hem gebaard. Zij is voor u meer waard dan zeven zonen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Naomi nam het kind, legde het op haar schoot en werd zijn verzorgster.",
+                    "html": "Naomi nam het kind, legde het op haar schoot en werd zijn verzorgster."
+                },
+                {
+                    "verse": 17,
+                    "text": "De buurvrouwen gaven hem een naam. Zij zeiden: Er is een zoon geboren voor Naomi. Zij noemden hem Obed. Hij is de vader van Isaï, de vader van David.",
+                    "html": "De buurvrouwen gaven hem een naam. Zij zeiden: <span class=\"direct-speech\"><i>Er is een zoon geboren voor Naomi.</i></span> Zij noemden hem Obed. Hij is de vader van Isaï, de vader van David."
+                },
+                {
+                    "verse": 18,
+                    "text": "Dit is het geslacht van Perez: Perez was de vader van Hezron.",
+                    "html": "Dit is het geslacht van Perez: Perez was de vader van Hezron."
+                },
+                {
+                    "verse": 19,
+                    "text": "Hezron was de vader van Ram, en Ram de vader van Amminadab.",
+                    "html": "Hezron was de vader van Ram, en Ram de vader van Amminadab."
+                },
+                {
+                    "verse": 20,
+                    "text": "Amminadab was de vader van Nahesson, en Nahesson de vader van Salma.",
+                    "html": "Amminadab was de vader van Nahesson, en Nahesson de vader van Salma."
+                },
+                {
+                    "verse": 21,
+                    "text": "Salmon was de vader van Boaz, en Boaz de vader van Obed.",
+                    "html": "Salmon was de vader van Boaz, en Boaz de vader van Obed."
+                },
+                {
+                    "verse": 22,
+                    "text": "Obed was de vader van Isaï, en Isaï de vader van David.",
+                    "html": "Obed was de vader van Isaï, en Isaï de vader van David."
+                }
+            ]
+        }
+    ]
+}

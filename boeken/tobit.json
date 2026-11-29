@@ -1,0 +1,1674 @@
+{
+    "book": {
+        "slug": "tobit",
+        "name": "Tobit",
+        "testament": "AP",
+        "order": 42
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Ik begroef de doden in Nineve",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het geslacht van Tobit"
+                },
+                {
+                    "verse": 3,
+                    "title": "Ik ging naar Jeruzalem toen de anderen afvielen"
+                },
+                {
+                    "verse": 10,
+                    "title": "Ik at niet van het eten van de volken"
+                },
+                {
+                    "verse": 19,
+                    "title": "Ik begroef de doden en moest vluchten"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het boek van de geschiedenis van Tobit, de zoon van Tobiël, de zoon van Ananiël, de zoon van Aduël, de zoon van Gabaël, uit de familie van Azaël, uit de stam Nafthali.",
+                    "html": "Het boek van de geschiedenis van Tobit, de zoon van Tobiël, de zoon van Ananiël, de zoon van Aduël, de zoon van Gabaël, uit de familie van Azaël, uit de stam Nafthali."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij werd als gevangene weggevoerd in de tijd van Enemessar, de koning van Assyrië. Hij kwam uit Thisbe, dat rechts van de stad ligt die eigenlijk Nafthali heet, boven Aser, in Galilea.",
+                    "html": "Hij werd als gevangene weggevoerd in de tijd van Enemessar, de koning van Assyrië. Hij kwam uit Thisbe, dat rechts van de stad ligt die eigenlijk Nafthali heet, boven Aser, in Galilea."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik, Tobit, heb heel mijn leven de wegen van de waarheid en de gerechtigheid gegaan. Ik heb veel weggegeven aan mijn volksgenoten, aan het volk dat samen met mij naar Nineve in Assyrië was weggevoerd.",
+                    "html": "Ik, Tobit, heb heel mijn leven de wegen van de waarheid en de gerechtigheid gegaan. Ik heb veel weggegeven aan mijn volksgenoten, aan het volk dat samen met mij naar Nineve in Assyrië was weggevoerd."
+                },
+                {
+                    "verse": 4,
+                    "text": "Toen ik nog jong was en in mijn eigen land woonde, in Israël, keerde de hele stam Nafthali, de stam van mijn vader, zich af van het huis van God in Jeruzalem, dat uit alle stammen van Israël was uitgekozen.",
+                    "html": "Toen ik nog jong was en in mijn eigen land woonde, in Israël, keerde de hele stam Nafthali, de stam van mijn vader, zich af van het huis van God in Jeruzalem, dat uit alle stammen van Israël was uitgekozen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl.",
+                    "html": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik reisde vaak als enige naar Jeruzalem voor de feestdagen, zoals heel Israël voor altijd is opgedragen. Ik nam de eerste opbrengst en het tiende deel van de oogst mee, en de eerste wol, en gaf dat aan de priesters, de zonen van Aäron, bij het altaar.",
+                    "html": "Ik reisde vaak als enige naar Jeruzalem voor de feestdagen, zoals heel Israël voor altijd is opgedragen. Ik nam de eerste opbrengst en het tiende deel van de oogst mee, en de eerste wol, en gaf dat aan de priesters, de zonen van Aäron, bij het altaar."
+                },
+                {
+                    "verse": 7,
+                    "text": "Het eerste tiende deel van alle opbrengst gaf ik aan de nakomelingen van Aäron die in Jeruzalem dienst deden. Het tweede tiende deel verkocht ik, en ik ging op reis en besteedde het elk jaar in Jeruzalem.",
+                    "html": "Het eerste tiende deel van alle opbrengst gaf ik aan de nakomelingen van Aäron die in Jeruzalem dienst deden. Het tweede tiende deel verkocht ik, en ik ging op reis en besteedde het elk jaar in Jeruzalem."
+                },
+                {
+                    "verse": 8,
+                    "text": "Het derde deel gaf ik aan wie er recht op hadden, zoals Debora, de moeder van mijn vader, mij had opgedragen, want mijn vader was gestorven en ik was wees.",
+                    "html": "Het derde deel gaf ik aan wie er recht op hadden, zoals Debora, de moeder van mijn vader, mij had opgedragen, want mijn vader was gestorven en ik was wees."
+                },
+                {
+                    "verse": 9,
+                    "text": "Toen ik volwassen was, trouwde ik met Anna, uit onze eigen familie, en bij haar kreeg ik Tobias.",
+                    "html": "Toen ik volwassen was, trouwde ik met Anna, uit onze eigen familie, en bij haar kreeg ik Tobias."
+                },
+                {
+                    "verse": 10,
+                    "text": "Toen ik als gevangene naar Nineve was weggevoerd,",
+                    "html": "Toen ik als gevangene naar Nineve was weggevoerd,"
+                },
+                {
+                    "verse": 11,
+                    "text": "aten al mijn volksgenoten en mijn familieleden van het eten van de volken,",
+                    "html": "aten al mijn volksgenoten en mijn familieleden van het eten van de volken,"
+                },
+                {
+                    "verse": 12,
+                    "text": "maar ik hield mij in en at daar niet van,",
+                    "html": "maar ik hield mij in en at daar niet van,"
+                },
+                {
+                    "verse": 13,
+                    "text": "omdat ik met heel mijn hart aan de Heere dacht.",
+                    "html": "omdat ik met heel mijn hart aan de Heere dacht."
+                },
+                {
+                    "verse": 14,
+                    "text": "De Allerhoogste gaf mij genade en aanzien bij Enemessar, en ik werd zijn inkoper.",
+                    "html": "De Allerhoogste gaf mij genade en aanzien bij Enemessar, en ik werd zijn inkoper."
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik reisde naar Medië,",
+                    "html": "Ik reisde naar Medië,"
+                },
+                {
+                    "verse": 16,
+                    "text": "en ik gaf tien talenten zilver in bewaring aan Gabaël, de broer van Gabriël, in de stad Rages in Medië.",
+                    "html": "en ik gaf tien talenten zilver in bewaring aan Gabaël, de broer van Gabriël, in de stad Rages in Medië."
+                },
+                {
+                    "verse": 17,
+                    "text": "Toen Enemessar gestorven was, werd zijn zoon Sanherib koning in zijn plaats.",
+                    "html": "Toen Enemessar gestorven was, werd zijn zoon Sanherib koning in zijn plaats."
+                },
+                {
+                    "verse": 18,
+                    "text": "Zijn bewind was onrustig, en ik kon niet meer naar Medië reizen.",
+                    "html": "Zijn bewind was onrustig, en ik kon niet meer naar Medië reizen."
+                },
+                {
+                    "verse": 19,
+                    "text": "In de tijd van Enemessar had ik veel weggegeven aan mijn volksgenoten.",
+                    "html": "In de tijd van Enemessar had ik veel weggegeven aan mijn volksgenoten."
+                },
+                {
+                    "verse": 20,
+                    "text": "Ik gaf mijn brood aan wie honger hadden en kleren aan wie niets aanhadden. Zag ik iemand uit mijn volk die gestorven was en bij de muur van Nineve was neergegooid, dan begroef ik hem.",
+                    "html": "Ik gaf mijn brood aan wie honger hadden en kleren aan wie niets aanhadden. Zag ik iemand uit mijn volk die gestorven was en bij de muur van Nineve was neergegooid, dan begroef ik hem."
+                },
+                {
+                    "verse": 21,
+                    "text": "Als koning Sanherib iemand had gedood die uit Judea gevlucht was, haalde ik hem stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden.",
+                    "html": "Als koning Sanherib iemand had gedood die uit Judea gevlucht was, haalde ik hem stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden."
+                },
+                {
+                    "verse": 22,
+                    "text": "Een van de inwoners van Nineve ging naar de koning en vertelde hem dat ik die mensen begroef. Ik verstopte mij, en toen ik begreep dat men mij zocht om te doden, ben ik uit angst gevlucht.",
+                    "html": "Een van de inwoners van Nineve ging naar de koning en vertelde hem dat ik die mensen begroef. Ik verstopte mij, en toen ik begreep dat men mij zocht om te doden, ben ik uit angst gevlucht."
+                },
+                {
+                    "verse": 23,
+                    "text": "Al mijn bezit werd geplunderd. Mij bleef niets over dan Anna, mijn vrouw, en Tobias, mijn zoon.",
+                    "html": "Al mijn bezit werd geplunderd. Mij bleef niets over dan Anna, mijn vrouw, en Tobias, mijn zoon."
+                },
+                {
+                    "verse": 24,
+                    "text": "Er gingen nog geen vijfenvijftig dagen voorbij of twee van zijn zonen doodden hem. Zij vluchtten naar het gebergte Ararat, en zijn zoon Assar-Haddon werd koning in zijn plaats. Die stelde Achiachar aan, de zoon van Anaël, mijn broer, over alle rekeningen en over heel het bestuur van zijn vader.",
+                    "html": "Er gingen nog geen vijfenvijftig dagen voorbij of twee van zijn zonen doodden hem. Zij vluchtten naar het gebergte Ararat, en zijn zoon Assar-Haddon werd koning in zijn plaats. Die stelde Achiachar aan, de zoon van Anaël, mijn broer, over alle rekeningen en over heel het bestuur van zijn vader."
+                },
+                {
+                    "verse": 25,
+                    "text": "Achiachar deed een goed woord voor mij, en ik kwam terug in Nineve. Achiachar was schenker, zegelbewaarder, huisbestuurder en rekenmeester, en Assar-Haddon maakte hem tweede man naast zichzelf. Hij was de zoon van mijn broer.",
+                    "html": "Achiachar deed een goed woord voor mij, en ik kwam terug in Nineve. Achiachar was schenker, zegelbewaarder, huisbestuurder en rekenmeester, en Assar-Haddon maakte hem tweede man naast zichzelf. Hij was de zoon van mijn broer."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Ik werd blind door de mussen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een dode op de markt"
+                },
+                {
+                    "verse": 10,
+                    "title": "Ik werd blind"
+                },
+                {
+                    "verse": 12,
+                    "title": "Het bokje van Anna"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen ik weer thuis was gekomen en mijn vrouw Anna en mijn zoon Tobias mij waren teruggegeven,",
+                    "html": "Toen ik weer thuis was gekomen en mijn vrouw Anna en mijn zoon Tobias mij waren teruggegeven,"
+                },
+                {
+                    "verse": 2,
+                    "text": "werd er op het Pinksterfeest, het heilige feest van de zeven weken, een goede maaltijd voor mij klaargemaakt. Ik ging aanliggen om te eten, zag veel eten staan en zei tegen mijn zoon: Ga naar buiten en breng iemand van onze volksgenoten mee die gebrek lijdt en aan de Heere denkt. Kijk, ik wacht op je.",
+                    "html": "werd er op het Pinksterfeest, het heilige feest van de zeven weken, een goede maaltijd voor mij klaargemaakt. Ik ging aanliggen om te eten, zag veel eten staan en zei tegen mijn zoon: <span class=\"direct-speech\"><i>Ga naar buiten en breng iemand van onze volksgenoten mee die gebrek lijdt en aan de Heere denkt. Kijk, ik wacht op je.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij kwam terug en zei: Vader, er ligt iemand van ons volk gewurgd op de markt.",
+                    "html": "Hij kwam terug en zei: <span class=\"direct-speech\"><i>Vader, er ligt iemand van ons volk gewurgd op de markt.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik sprong op nog voor ik iets gegeten had, droeg hem weg naar een huis en wachtte tot de zon onder zou gaan.",
+                    "html": "Ik sprong op nog voor ik iets gegeten had, droeg hem weg naar een huis en wachtte tot de zon onder zou gaan."
+                },
+                {
+                    "verse": 5,
+                    "text": "Toen ik terugkwam, waste ik mij en at mijn brood met verdriet.",
+                    "html": "Toen ik terugkwam, waste ik mij en at mijn brood met verdriet."
+                },
+                {
+                    "verse": 6,
+                    "text": "En ik dacht aan de profetie van Amos, die gezegd had:",
+                    "html": "En ik dacht aan de profetie van Amos, die gezegd had:"
+                },
+                {
+                    "verse": 7,
+                    "text": "Jullie feestdagen zullen veranderen in rouw en al jullie vreugde in geween. En ik huilde.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie feestdagen zullen veranderen in rouw en al jullie vreugde in geween.</i></span> En ik huilde."
+                },
+                {
+                    "verse": 8,
+                    "text": "Toen de zon onder was, ging ik naar buiten, maakte een graf en begroef hem.",
+                    "html": "Toen de zon onder was, ging ik naar buiten, maakte een graf en begroef hem."
+                },
+                {
+                    "verse": 9,
+                    "text": "De buren lachten mij uit en zeiden: Is hij nog steeds niet bang om daarom gedood te worden? Hij is al eens op de vlucht geweest, en kijk, daar begraaft hij weer een dode.",
+                    "html": "De buren lachten mij uit en zeiden: <span class=\"direct-speech\"><i>Is hij nog steeds niet bang om daarom gedood te worden? Hij is al eens op de vlucht geweest, en kijk, daar begraaft hij weer een dode.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Diezelfde nacht kwam ik terug van het begraven. Omdat ik onrein was, sliep ik bij de muur van de binnenplaats, met mijn gezicht onbedekt. Ik wist niet dat er mussen in de muur zaten.",
+                    "html": "Diezelfde nacht kwam ik terug van het begraven. Omdat ik onrein was, sliep ik bij de muur van de binnenplaats, met mijn gezicht onbedekt. Ik wist niet dat er mussen in de muur zaten."
+                },
+                {
+                    "verse": 11,
+                    "text": "Mijn ogen stonden open, en de mussen lieten hun warme mest in mijn ogen vallen. Er kwamen witte vlekken op mijn ogen. Ik ging naar de dokters, maar zij hielpen mij niet. Achiachar onderhield mij, totdat ik naar Elymaïs vertrok.",
+                    "html": "Mijn ogen stonden open, en de mussen lieten hun warme mest in mijn ogen vallen. Er kwamen witte vlekken op mijn ogen. Ik ging naar de dokters, maar zij hielpen mij niet. Achiachar onderhield mij, totdat ik naar Elymaïs vertrok."
+                },
+                {
+                    "verse": 12,
+                    "text": "Mijn vrouw Anna maakte handwerk van wol in de vrouwenvertrekken.",
+                    "html": "Mijn vrouw Anna maakte handwerk van wol in de vrouwenvertrekken."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zij stuurde het naar de eigenaars, en die gaven haar haar loon en daarbovenop nog een bokje.",
+                    "html": "Zij stuurde het naar de eigenaars, en die gaven haar haar loon en daarbovenop nog een bokje."
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen zij bij mij kwam, begon het te blaten. Ik zei tegen haar: Waar komt dat bokje vandaan? Is het niet gestolen? Geef het terug aan de rechtmatige eigenaar, want wij mogen niet eten wat gestolen is. Zij zei: Het is mij als geschenk gegeven, boven op mijn loon. Maar ik geloofde haar niet en zei dat zij het aan de eigenaars terug moest geven.",
+                    "html": "Toen zij bij mij kwam, begon het te blaten. Ik zei tegen haar: <span class=\"direct-speech\"><i>Waar komt dat bokje vandaan? Is het niet gestolen? Geef het terug aan de rechtmatige eigenaar, want wij mogen niet eten wat gestolen is.</i></span> Zij zei: <span class=\"direct-speech\"><i>Het is mij als geschenk gegeven, boven op mijn loon.</i></span> Maar ik geloofde haar niet en zei dat zij het aan de eigenaars terug moest geven."
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik werd heel boos op haar, maar zij antwoordde mij: Waar zijn nu je goede gaven en je gerechtigheid? Kijk, iedereen weet wat er van jou geworden is.",
+                    "html": "Ik werd heel boos op haar, maar zij antwoordde mij: <span class=\"direct-speech\"><i>Waar zijn nu je goede gaven en je gerechtigheid? Kijk, iedereen weet wat er van jou geworden is.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Twee gebeden op dezelfde dag",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het gebed van Tobit"
+                },
+                {
+                    "verse": 7,
+                    "title": "Sara wordt bespot"
+                },
+                {
+                    "verse": 13,
+                    "title": "Het gebed van Sara"
+                },
+                {
+                    "verse": 24,
+                    "title": "Rafaël wordt gestuurd"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen werd ik verdrietig en huilde. Ik bad met pijn in mijn hart en zei:",
+                    "html": "Toen werd ik verdrietig en huilde. Ik bad met pijn in mijn hart en zei:"
+                },
+                {
+                    "verse": 2,
+                    "text": "Heere, U bent rechtvaardig. Al Uw wegen zijn barmhartigheid en waarheid, en U spreekt een waar en rechtvaardig oordeel, voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Heere, U bent rechtvaardig. Al Uw wegen zijn barmhartigheid en waarheid, en U spreekt een waar en rechtvaardig oordeel, voor altijd.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Denk aan mij en zie mij aan. Straf mij niet voor mijn zonden en voor wat ik zonder het te weten verkeerd deed, en ook niet voor de zonden van mijn voorouders, die tegen U gezondigd hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Denk aan mij en zie mij aan. Straf mij niet voor mijn zonden en voor wat ik zonder het te weten verkeerd deed, en ook niet voor de zonden van mijn voorouders, die tegen U gezondigd hebben.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Want zij waren ongehoorzaam aan Uw geboden, en U hebt ons overgegeven aan plundering, gevangenschap en dood, en gemaakt tot een spot bij alle volken waaronder wij verstrooid zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Want zij waren ongehoorzaam aan Uw geboden, en U hebt ons overgegeven aan plundering, gevangenschap en dood, en gemaakt tot een spot bij alle volken waaronder wij verstrooid zijn.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "En nu, Heere, Uw oordelen zijn talrijk en waar. Doe met mij wat nodig is om mijn zonden en die van mijn voorouders, want wij hebben Uw geboden niet gedaan en zijn niet oprecht voor U geweest.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, Heere, Uw oordelen zijn talrijk en waar. Doe met mij wat nodig is om mijn zonden en die van mijn voorouders, want wij hebben Uw geboden niet gedaan en zijn niet oprecht voor U geweest.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "En nu zeg ik: doe met mij wat U goed vindt. Geef bevel dat mijn geest van mij wordt weggenomen, zodat ik losgemaakt word en tot aarde word. Het is beter voor mij te sterven dan te leven, want ik heb valse verwijten gehoord en er is veel verdriet in mij. Geef bevel dat ik nu uit deze nood verlost word en opgenomen word op de eeuwige plaats, en keer Uw gezicht niet van mij af.",
+                    "html": "<span class=\"direct-speech\"><i>En nu zeg ik: doe met mij wat U goed vindt. Geef bevel dat mijn geest van mij wordt weggenomen, zodat ik losgemaakt word en tot aarde word. Het is beter voor mij te sterven dan te leven, want ik heb valse verwijten gehoord en er is veel verdriet in mij. Geef bevel dat ik nu uit deze nood verlost word en opgenomen word op de eeuwige plaats, en keer Uw gezicht niet van mij af.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Op precies diezelfde dag gebeurde het dat Sara, een dochter van Raguël in Ecbatana in Medië, ook werd bespot, en wel door de dienstmeisjes van haar vader.",
+                    "html": "Op precies diezelfde dag gebeurde het dat Sara, een dochter van Raguël in Ecbatana in Medië, ook werd bespot, en wel door de dienstmeisjes van haar vader."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zij was namelijk aan zeven mannen gegeven, en de boze geest Asmodeüs had die gedood voordat zij met haar samen waren geweest zoals dat bij vrouwen gaat.",
+                    "html": "Zij was namelijk aan zeven mannen gegeven, en de boze geest Asmodeüs had die gedood voordat zij met haar samen waren geweest zoals dat bij vrouwen gaat."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij zeiden tegen haar: Word je nog steeds niet wijs, jij die je mannen wurgt?",
+                    "html": "Zij zeiden tegen haar: <span class=\"direct-speech\"><i>Word je nog steeds niet wijs, jij die je mannen wurgt?</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Je hebt nu zeven mannen gehad, en naar geen van hen word je genoemd.",
+                    "html": "<span class=\"direct-speech\"><i>Je hebt nu zeven mannen gehad, en naar geen van hen word je genoemd.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Waarom sla je ons om hen? Als zij dood zijn, ga dan met hen mee. Laat ons nooit een zoon of dochter van jou zien.",
+                    "html": "<span class=\"direct-speech\"><i>Waarom sla je ons om hen? Als zij dood zijn, ga dan met hen mee. Laat ons nooit een zoon of dochter van jou zien.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen zij dit hoorde, werd zij zo verdrietig dat zij zich wilde ophangen. Maar zij zei: Ik ben de enige dochter van mijn vader. Als ik dit doe, is het een schande voor hem en breng ik zijn oude dag met verdriet in het graf.",
+                    "html": "Toen zij dit hoorde, werd zij zo verdrietig dat zij zich wilde ophangen. Maar zij zei: <span class=\"direct-speech\"><i>Ik ben de enige dochter van mijn vader. Als ik dit doe, is het een schande voor hem en breng ik zijn oude dag met verdriet in het graf.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En zij bad bij het raam en zei:",
+                    "html": "En zij bad bij het raam en zei:"
+                },
+                {
+                    "verse": 14,
+                    "text": "Gezegend bent U, Heere, mijn God, en gezegend is Uw heerlijke naam, die heilig en kostbaar is voor altijd. Laten al Uw werken U prijzen, voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Gezegend bent U, Heere, mijn God, en gezegend is Uw heerlijke naam, die heilig en kostbaar is voor altijd. Laten al Uw werken U prijzen, voor altijd.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "En nu, Heere, ik heb mijn ogen en mijn gezicht naar U opgeheven.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, Heere, ik heb mijn ogen en mijn gezicht naar U opgeheven.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Ik heb gevraagd of U mij van de aarde zou wegnemen, zodat ik geen spot meer hoef te horen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb gevraagd of U mij van de aarde zou wegnemen, zodat ik geen spot meer hoef te horen.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "U weet, Heere, dat ik vrij ben van elke schuld tegenover een man.",
+                    "html": "<span class=\"direct-speech\"><i>U weet, Heere, dat ik vrij ben van elke schuld tegenover een man.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik heb mijn naam niet bevuild, en ook de naam van mijn vader niet, in het land waar wij gevangen zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb mijn naam niet bevuild, en ook de naam van mijn vader niet, in het land waar wij gevangen zijn.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik ben het enige kind van mijn vader. Hij heeft geen kind dat zijn erfgenaam zal zijn,",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben het enige kind van mijn vader. Hij heeft geen kind dat zijn erfgenaam zal zijn,</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "en geen naaste bloedverwant of zoon voor wie ik mijzelf als vrouw zou kunnen bewaren.",
+                    "html": "<span class=\"direct-speech\"><i>en geen naaste bloedverwant of zoon voor wie ik mijzelf als vrouw zou kunnen bewaren.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Zeven zijn er al omgekomen. Wat heeft het leven mij dan nog te bieden?",
+                    "html": "<span class=\"direct-speech\"><i>Zeven zijn er al omgekomen. Wat heeft het leven mij dan nog te bieden?</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "En als het U niet goeddunkt mij te doden,",
+                    "html": "<span class=\"direct-speech\"><i>En als het U niet goeddunkt mij te doden,</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "geef dan bevel dat men naar mij omziet en zich over mij ontfermt, en zorg dat ik geen spot meer hoef te horen.",
+                    "html": "<span class=\"direct-speech\"><i>geef dan bevel dat men naar mij omziet en zich over mij ontfermt, en zorg dat ik geen spot meer hoef te horen.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "Het gebed van deze twee werd gehoord voor de heerlijkheid van de grote God.",
+                    "html": "Het gebed van deze twee werd gehoord voor de heerlijkheid van de grote God."
+                },
+                {
+                    "verse": 25,
+                    "text": "Rafaël werd gestuurd om hen beiden te genezen: om de witte vlekken van de ogen van Tobit weg te nemen, om Sara, de dochter van Raguël, aan Tobias, de zoon van Tobit, tot vrouw te geven, en om de boze geest Asmodeüs te binden, omdat het Tobias toekwam haar als erfdeel te krijgen. Op datzelfde moment kwam Tobit thuis en kwam Sara, de dochter van Raguël, van haar bovenkamer naar beneden.",
+                    "html": "Rafaël werd gestuurd om hen beiden te genezen: om de witte vlekken van de ogen van Tobit weg te nemen, om Sara, de dochter van Raguël, aan Tobias, de zoon van Tobit, tot vrouw te geven, en om de boze geest Asmodeüs te binden, omdat het Tobias toekwam haar als erfdeel te krijgen. Op datzelfde moment kwam Tobit thuis en kwam Sara, de dochter van Raguël, van haar bovenkamer naar beneden."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Wat Tobit zijn zoon meegaf",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Begraaf mij en eer je moeder"
+                },
+                {
+                    "verse": 6,
+                    "title": "Geef weg van wat je hebt"
+                },
+                {
+                    "verse": 13,
+                    "title": "Trouw binnen je eigen volk"
+                },
+                {
+                    "verse": 15,
+                    "title": "Leef zo dat het je goed gaat"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Op die dag dacht Tobit aan het geld dat hij bij Gabaël in Rages in Medië in bewaring had gegeven.",
+                    "html": "Op die dag dacht Tobit aan het geld dat hij bij Gabaël in Rages in Medië in bewaring had gegeven."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij zei bij zichzelf: Ik heb om de dood gebeden. Waarom roep ik dan mijn zoon Tobias niet, om het hem te vertellen voordat ik sterf? En hij riep hem en zei:",
+                    "html": "Hij zei bij zichzelf: <span class=\"direct-speech\"><i>Ik heb om de dood gebeden. Waarom roep ik dan mijn zoon Tobias niet, om het hem te vertellen voordat ik sterf?</i></span> En hij riep hem en zei:"
+                },
+                {
+                    "verse": 3,
+                    "text": "Kind, als ik sterf, begraaf mij dan, en behandel je moeder niet met minachting. Eer haar heel je leven, doe wat haar goeddoet en bedroef haar niet.",
+                    "html": "<span class=\"direct-speech\"><i>Kind, als ik sterf, begraaf mij dan, en behandel je moeder niet met minachting. Eer haar heel je leven, doe wat haar goeddoet en bedroef haar niet.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Denk eraan, kind, dat zij om jou veel gevaar heeft doorstaan in haar lichaam.",
+                    "html": "<span class=\"direct-speech\"><i>Denk eraan, kind, dat zij om jou veel gevaar heeft doorstaan in haar lichaam.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Als zij gestorven is, begraaf haar dan naast mij, in één graf.",
+                    "html": "<span class=\"direct-speech\"><i>Als zij gestorven is, begraaf haar dan naast mij, in één graf.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Denk, kind, je hele leven aan de Heere onze God. Wil niet zondigen en Zijn geboden niet overtreden. Doe wat rechtvaardig is, alle dagen van je leven, en ga niet de wegen van het onrecht. Want als je eerlijk handelt, zal het je goed gaan in je werk, net als iedereen die doet wat rechtvaardig is.",
+                    "html": "<span class=\"direct-speech\"><i>Denk, kind, je hele leven aan de Heere onze God. Wil niet zondigen en Zijn geboden niet overtreden. Doe wat rechtvaardig is, alle dagen van je leven, en ga niet de wegen van het onrecht. Want als je eerlijk handelt, zal het je goed gaan in je werk, net als iedereen die doet wat rechtvaardig is.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Geef weg van wat je hebt. Kijk niet gierig als je geeft, en keer je gezicht niet af van wie arm is, dan zal God Zijn gezicht ook niet van jou afkeren.",
+                    "html": "<span class=\"direct-speech\"><i>Geef weg van wat je hebt. Kijk niet gierig als je geeft, en keer je gezicht niet af van wie arm is, dan zal God Zijn gezicht ook niet van jou afkeren.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Geef naar wat je hebt: heb je veel, geef dan veel.",
+                    "html": "<span class=\"direct-speech\"><i>Geef naar wat je hebt: heb je veel, geef dan veel.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Heb je weinig, wees dan niet bang om ook van dat weinige te geven.",
+                    "html": "<span class=\"direct-speech\"><i>Heb je weinig, wees dan niet bang om ook van dat weinige te geven.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Want zo leg je voor jezelf een goede schat weg voor de dag van de nood.",
+                    "html": "<span class=\"direct-speech\"><i>Want zo leg je voor jezelf een goede schat weg voor de dag van de nood.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Want wie geeft, wordt gered van de dood en komt niet in het donker terecht.",
+                    "html": "<span class=\"direct-speech\"><i>Want wie geeft, wordt gered van de dood en komt niet in het donker terecht.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Want wat je weggeeft is een goede gave, voor iedereen die het doet, in de tegenwoordigheid van de Allerhoogste.",
+                    "html": "<span class=\"direct-speech\"><i>Want wat je weggeeft is een goede gave, voor iedereen die het doet, in de tegenwoordigheid van de Allerhoogste.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Kind, houd je ver van ontucht. Neem een vrouw uit de familie van je voorouders en neem geen vreemde vrouw die niet uit de stam van je vader komt, want wij zijn kinderen van de profeten. Noach, Abraham, Izak en Jakob zijn onze voorouders van oudsher. Denk eraan, kind, dat zij allemaal vrouwen namen uit hun eigen volk, en dat zij gezegend zijn in hun kinderen; hun nageslacht zal de aarde erven.",
+                    "html": "<span class=\"direct-speech\"><i>Kind, houd je ver van ontucht. Neem een vrouw uit de familie van je voorouders en neem geen vreemde vrouw die niet uit de stam van je vader komt, want wij zijn kinderen van de profeten. Noach, Abraham, Izak en Jakob zijn onze voorouders van oudsher. Denk eraan, kind, dat zij allemaal vrouwen namen uit hun eigen volk, en dat zij gezegend zijn in hun kinderen; hun nageslacht zal de aarde erven.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En nu, kind, houd van je volksgenoten. Voel je in je hart niet te goed voor hen, voor de zonen en dochters van je volk, zodat je uit hen een vrouw neemt. Want in hoogmoed zit verval en veel onrust, en in trots zit achteruitgang en groot gebrek; trots is de moeder van de honger.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, kind, houd van je volksgenoten. Voel je in je hart niet te goed voor hen, voor de zonen en dochters van je volk, zodat je uit hen een vrouw neemt. Want in hoogmoed zit verval en veel onrust, en in trots zit achteruitgang en groot gebrek; trots is de moeder van de honger.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Laat het loon van iemand die voor je gewerkt heeft niet bij je overnachten, maar geef het hem meteen. Als je God gediend hebt, zal het je vergoed worden.",
+                    "html": "<span class=\"direct-speech\"><i>Laat het loon van iemand die voor je gewerkt heeft niet bij je overnachten, maar geef het hem meteen. Als je God gediend hebt, zal het je vergoed worden.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Kind, let op jezelf in alles wat je doet en wees verstandig in je omgang met anderen. Doe niemand aan wat hij haat. Drink geen wijn tot je dronken bent, en laat dronkenschap niet met je meereizen op je weg.",
+                    "html": "<span class=\"direct-speech\"><i>Kind, let op jezelf in alles wat je doet en wees verstandig in je omgang met anderen. Doe niemand aan wat hij haat. Drink geen wijn tot je dronken bent, en laat dronkenschap niet met je meereizen op je weg.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Geef van je brood aan wie honger heeft en van je kleren aan wie niets aanheeft. Alles wat je over hebt, geef dat weg, en kijk niet gierig als je geeft.",
+                    "html": "<span class=\"direct-speech\"><i>Geef van je brood aan wie honger heeft en van je kleren aan wie niets aanheeft. Alles wat je over hebt, geef dat weg, en kijk niet gierig als je geeft.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Geef royaal brood bij het graf van de rechtvaardigen, maar geef het niet aan wie zondigen.",
+                    "html": "<span class=\"direct-speech\"><i>Geef royaal brood bij het graf van de rechtvaardigen, maar geef het niet aan wie zondigen.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Vraag raad aan ieder die verstandig is, en veracht een goede raad nooit.",
+                    "html": "<span class=\"direct-speech\"><i>Vraag raad aan ieder die verstandig is, en veracht een goede raad nooit.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Prijs de Heere altijd, en vraag Hem of je wegen recht mogen zijn en of al je paden en al je plannen goed mogen aflopen. Want geen enkel volk heeft de raad in zichzelf; de Heere zelf geeft al het goede, en wie Hij wil, vernedert Hij, zoals het Hem goeddunkt. En nu, kind, denk aan wat ik je opdraag en laat het niet uit je hart verdwijnen.",
+                    "html": "<span class=\"direct-speech\"><i>Prijs de Heere altijd, en vraag Hem of je wegen recht mogen zijn en of al je paden en al je plannen goed mogen aflopen. Want geen enkel volk heeft de raad in zichzelf; de Heere zelf geeft al het goede, en wie Hij wil, vernedert Hij, zoals het Hem goeddunkt. En nu, kind, denk aan wat ik je opdraag en laat het niet uit je hart verdwijnen.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "En nu wijs ik je op de tien talenten zilver die ik bij Gabaël, de zoon van Gabrias, in Rages in Medië in bewaring heb gegeven. Wees niet bang, kind, omdat wij arm geworden zijn. Je hebt veel, als je ontzag hebt voor God, elke zonde laat staan en doet wat Hem goeddunkt.",
+                    "html": "<span class=\"direct-speech\"><i>En nu wijs ik je op de tien talenten zilver die ik bij Gabaël, de zoon van Gabrias, in Rages in Medië in bewaring heb gegeven. Wees niet bang, kind, omdat wij arm geworden zijn. Je hebt veel, als je ontzag hebt voor God, elke zonde laat staan en doet wat Hem goeddunkt.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Een reisgenoot die een engel is",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Tobias zoekt een reisgenoot"
+                },
+                {
+                    "verse": 11,
+                    "title": "Tobit vraagt naar zijn afkomst"
+                },
+                {
+                    "verse": 23,
+                    "title": "Anna huilt om haar zoon"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Tobias antwoordde: Vader, alles wat u mij opdraagt, zal ik doen.",
+                    "html": "Tobias antwoordde: <span class=\"direct-speech\"><i>Vader, alles wat u mij opdraagt, zal ik doen.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Maar hoe kan ik dat geld krijgen, terwijl ik hem niet ken?",
+                    "html": "<span class=\"direct-speech\"><i>Maar hoe kan ik dat geld krijgen, terwijl ik hem niet ken?</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen gaf hij hem het schuldbewijs en zei tegen hem:",
+                    "html": "Toen gaf hij hem het schuldbewijs en zei tegen hem:"
+                },
+                {
+                    "verse": 4,
+                    "text": "Zoek een man die met je meegaat, zolang ik nog leef, en ik zal hem loon geven. Ga op reis en haal het geld op.",
+                    "html": "<span class=\"direct-speech\"><i>Zoek een man die met je meegaat, zolang ik nog leef, en ik zal hem loon geven. Ga op reis en haal het geld op.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij ging weg om een man te zoeken, en hij vond Rafaël.",
+                    "html": "Hij ging weg om een man te zoeken, en hij vond Rafaël."
+                },
+                {
+                    "verse": 6,
+                    "text": "Dat was een engel, maar hij wist het niet.",
+                    "html": "Dat was een engel, maar hij wist het niet."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij zei tegen hem: Zou u met mij mee kunnen gaan naar Rages in Medië?",
+                    "html": "Hij zei tegen hem: <span class=\"direct-speech\"><i>Zou u met mij mee kunnen gaan naar Rages in Medië?</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Bent u daar ook bekend?",
+                    "html": "<span class=\"direct-speech\"><i>Bent u daar ook bekend?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "De engel zei tegen hem: Ik zal met je meegaan, want ik heb bij onze broeder Gabaël gelogeerd.",
+                    "html": "De engel zei tegen hem: <span class=\"angel-speaks\"><i>Ik zal met je meegaan, want ik heb bij onze broeder Gabaël gelogeerd.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Tobias zei tegen hem: Wacht op mij, ik ga het mijn vader zeggen. En hij zei tegen hem: Ga maar en blijf niet lang weg.",
+                    "html": "Tobias zei tegen hem: <span class=\"direct-speech\"><i>Wacht op mij, ik ga het mijn vader zeggen.</i></span> En hij zei tegen hem: <span class=\"angel-speaks\"><i>Ga maar en blijf niet lang weg.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Hij ging naar binnen en zei tegen zijn vader: Kijk, ik heb iemand gevonden die met mij mee zal reizen. En hij zei: Roep hem bij mij, zodat ik kan horen uit welke stam hij komt en of hij te vertrouwen is om met jou mee te reizen. En hij riep hem.",
+                    "html": "Hij ging naar binnen en zei tegen zijn vader: <span class=\"direct-speech\"><i>Kijk, ik heb iemand gevonden die met mij mee zal reizen.</i></span> En hij zei: <span class=\"direct-speech\"><i>Roep hem bij mij, zodat ik kan horen uit welke stam hij komt en of hij te vertrouwen is om met jou mee te reizen.</i></span> En hij riep hem."
+                },
+                {
+                    "verse": 12,
+                    "text": "Hij kwam binnen en zij groetten elkaar.",
+                    "html": "Hij kwam binnen en zij groetten elkaar."
+                },
+                {
+                    "verse": 13,
+                    "text": "Tobit zei tegen hem: Broeder, uit welke stam en uit welke familie komt u? Vertel het mij.",
+                    "html": "Tobit zei tegen hem: <span class=\"direct-speech\"><i>Broeder, uit welke stam en uit welke familie komt u? Vertel het mij.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En hij zei tegen hem: Zoekt u een stam of een familie, of iemand die voor loon met uw zoon meereist? En Tobit zei tegen hem: Broeder, ik wilde graag uw familie en uw naam weten.",
+                    "html": "En hij zei tegen hem: <span class=\"angel-speaks\"><i>Zoekt u een stam of een familie, of iemand die voor loon met uw zoon meereist?</i></span> En Tobit zei tegen hem: <span class=\"direct-speech\"><i>Broeder, ik wilde graag uw familie en uw naam weten.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen zei hij: Ik ben Azarias, de zoon van de grote Ananias, een van uw volksgenoten.",
+                    "html": "Toen zei hij: <span class=\"angel-speaks\"><i>Ik ben Azarias, de zoon van de grote Ananias, een van uw volksgenoten.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "En Tobit zei: Welkom, broeder.",
+                    "html": "En Tobit zei: <span class=\"direct-speech\"><i>Welkom, broeder.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "En word niet boos op mij, omdat ik naar uw stam en uw familie gevraagd heb.",
+                    "html": "<span class=\"direct-speech\"><i>En word niet boos op mij, omdat ik naar uw stam en uw familie gevraagd heb.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "U bent ook mijn broeder, uit een eerlijke en goede familie. Want ik ken Ananias en Jonathan wel, de zonen van de grote Semeï.",
+                    "html": "<span class=\"direct-speech\"><i>U bent ook mijn broeder, uit een eerlijke en goede familie. Want ik ken Ananias en Jonathan wel, de zonen van de grote Semeï.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Wij zijn samen naar Jeruzalem gegaan om te aanbidden, en brachten daar de eerstgeboren dieren en het tiende deel van de oogst.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zijn samen naar Jeruzalem gegaan om te aanbidden, en brachten daar de eerstgeboren dieren en het tiende deel van de oogst.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "En zij lieten zich niet meeslepen in de afdwaling van onze volksgenoten.",
+                    "html": "<span class=\"direct-speech\"><i>En zij lieten zich niet meeslepen in de afdwaling van onze volksgenoten.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Broeder, u komt uit een groot geslacht. Maar zeg mij: welk loon zal ik u geven? Een drachme per dag en wat u nodig hebt, net als mijn zoon, en ik zal u boven op het loon nog iets toeleggen als jullie gezond terugkomen.",
+                    "html": "<span class=\"direct-speech\"><i>Broeder, u komt uit een groot geslacht. Maar zeg mij: welk loon zal ik u geven? Een drachme per dag en wat u nodig hebt, net als mijn zoon, en ik zal u boven op het loon nog iets toeleggen als jullie gezond terugkomen.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "En zo zijn zij het eens geworden.",
+                    "html": "En zo zijn zij het eens geworden."
+                },
+                {
+                    "verse": 23,
+                    "text": "En hij zei tegen Tobias: Maak je klaar voor de reis, en het ga jullie goed.",
+                    "html": "En hij zei tegen Tobias: <span class=\"direct-speech\"><i>Maak je klaar voor de reis, en het ga jullie goed.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "Zijn zoon maakte klaar wat voor de reis nodig was, en zijn vader zei tegen hem: Ga met deze man mee. God, die in de hemel woont, zal je weg voorspoedig maken, en de engel van God ga met jullie mee.",
+                    "html": "Zijn zoon maakte klaar wat voor de reis nodig was, en zijn vader zei tegen hem: <span class=\"direct-speech\"><i>Ga met deze man mee. God, die in de hemel woont, zal je weg voorspoedig maken, en de engel van God ga met jullie mee.</i></span>"
+                },
+                {
+                    "verse": 25,
+                    "text": "Zij gingen er samen op uit, en de hond van de jongen ging met hen mee. Anna, zijn moeder, huilde en zei tegen Tobit: Waarom hebt u ons kind weggestuurd? Is hij niet de stok in onze hand, als hij voor ons uit en in gaat?",
+                    "html": "Zij gingen er samen op uit, en de hond van de jongen ging met hen mee. Anna, zijn moeder, huilde en zei tegen Tobit: <span class=\"direct-speech\"><i>Waarom hebt u ons kind weggestuurd? Is hij niet de stok in onze hand, als hij voor ons uit en in gaat?</i></span>"
+                },
+                {
+                    "verse": 26,
+                    "text": "Was dat geld maar nooit ter sprake gekomen; had wat wij bij elkaar geschraapt hebben maar van onze zoon mogen zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Was dat geld maar nooit ter sprake gekomen; had wat wij bij elkaar geschraapt hebben maar van onze zoon mogen zijn.</i></span>"
+                },
+                {
+                    "verse": 27,
+                    "text": "Want wat de Heere ons gegeven heeft om van te leven, is genoeg voor ons.",
+                    "html": "<span class=\"direct-speech\"><i>Want wat de Heere ons gegeven heeft om van te leven, is genoeg voor ons.</i></span>"
+                },
+                {
+                    "verse": 28,
+                    "text": "En Tobit zei tegen haar: Maak je geen zorgen, zuster. Hij zal gezond terugkomen en je ogen zullen hem zien.",
+                    "html": "En Tobit zei tegen haar: <span class=\"direct-speech\"><i>Maak je geen zorgen, zuster. Hij zal gezond terugkomen en je ogen zullen hem zien.</i></span>"
+                },
+                {
+                    "verse": 29,
+                    "text": "Want een goede engel zal met hem meegaan, zijn reis zal voorspoedig zijn en hij zal gezond terugkomen. En zij hield op met huilen.",
+                    "html": "<span class=\"direct-speech\"><i>Want een goede engel zal met hem meegaan, zijn reis zal voorspoedig zijn en hij zal gezond terugkomen.</i></span> En zij hield op met huilen."
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "De vis in de Tigris",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Grijp die vis"
+                },
+                {
+                    "verse": 11,
+                    "title": "Sara zal je vrouw worden"
+                },
+                {
+                    "verse": 17,
+                    "title": "Wees niet bang voor de boze geest"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Zij gingen op weg en kwamen tegen de avond bij de rivier de Tigris, en overnachtten daar.",
+                    "html": "Zij gingen op weg en kwamen tegen de avond bij de rivier de Tigris, en overnachtten daar."
+                },
+                {
+                    "verse": 2,
+                    "text": "De jongen ging naar beneden om zich te wassen, en er schoot een vis op uit de rivier.",
+                    "html": "De jongen ging naar beneden om zich te wassen, en er schoot een vis op uit de rivier."
+                },
+                {
+                    "verse": 3,
+                    "text": "Die wilde de jongen verslinden.",
+                    "html": "Die wilde de jongen verslinden."
+                },
+                {
+                    "verse": 4,
+                    "text": "Maar de engel zei tegen hem: Grijp die vis.",
+                    "html": "Maar de engel zei tegen hem: <span class=\"angel-speaks\"><i>Grijp die vis.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "De jongen pakte de vis en gooide hem op het land.",
+                    "html": "De jongen pakte de vis en gooide hem op het land."
+                },
+                {
+                    "verse": 6,
+                    "text": "En de engel zei tegen hem: Snijd de vis open en neem het hart, de lever en de gal, en leg die apart om te bewaren.",
+                    "html": "En de engel zei tegen hem: <span class=\"angel-speaks\"><i>Snijd de vis open en neem het hart, de lever en de gal, en leg die apart om te bewaren.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "De jongen deed wat de engel hem gezegd had. De vis braadden en aten zij, en zij reisden samen verder tot zij in de buurt van Ecbatana kwamen.",
+                    "html": "De jongen deed wat de engel hem gezegd had. De vis braadden en aten zij, en zij reisden samen verder tot zij in de buurt van Ecbatana kwamen."
+                },
+                {
+                    "verse": 8,
+                    "text": "De jongen zei tegen de engel: Azarias, broeder, waar zijn het hart, de lever en de gal van deze vis voor?",
+                    "html": "De jongen zei tegen de engel: <span class=\"direct-speech\"><i>Azarias, broeder, waar zijn het hart, de lever en de gal van deze vis voor?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij zei tegen hem: Het hart en de lever: als iemand gekweld wordt door de duivel of een boze geest, moet je die voor die man of vrouw laten roken, en hij zal niet meer gekweld worden.",
+                    "html": "Hij zei tegen hem: <span class=\"angel-speaks\"><i>Het hart en de lever: als iemand gekweld wordt door de duivel of een boze geest, moet je die voor die man of vrouw laten roken, en hij zal niet meer gekweld worden.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "En strijk de gal op iemand die witte vlekken op zijn ogen heeft, en hij zal genezen.",
+                    "html": "<span class=\"angel-speaks\"><i>En strijk de gal op iemand die witte vlekken op zijn ogen heeft, en hij zal genezen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Toen zij bij Rages in de buurt gekomen waren,",
+                    "html": "Toen zij bij Rages in de buurt gekomen waren,"
+                },
+                {
+                    "verse": 12,
+                    "text": "zei de engel tegen de jongen: Broeder, wij zullen vandaag bij Raguël overnachten. Hij is familie van je en hij heeft één dochter, Sara. Ik zal over haar spreken, zodat zij jou tot vrouw gegeven wordt.",
+                    "html": "zei de engel tegen de jongen: <span class=\"angel-speaks\"><i>Broeder, wij zullen vandaag bij Raguël overnachten. Hij is familie van je en hij heeft één dochter, Sara. Ik zal over haar spreken, zodat zij jou tot vrouw gegeven wordt.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Want haar erfenis komt jou toe. Jij bent de enige die van haar geslacht over is, en zij is mooi en verstandig.",
+                    "html": "<span class=\"angel-speaks\"><i>Want haar erfenis komt jou toe. Jij bent de enige die van haar geslacht over is, en zij is mooi en verstandig.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En nu, luister naar mij. Ik zal haar vader aanspreken, en als wij terugkomen uit Rages, zullen wij de bruiloft houden. Want ik ken Raguël goed: hij zal haar aan geen andere man geven, want dan zou hij naar de wet van Mozes de dood schuldig zijn, omdat jij meer dan enig ander de erfenis moet ontvangen.",
+                    "html": "<span class=\"angel-speaks\"><i>En nu, luister naar mij. Ik zal haar vader aanspreken, en als wij terugkomen uit Rages, zullen wij de bruiloft houden. Want ik ken Raguël goed: hij zal haar aan geen andere man geven, want dan zou hij naar de wet van Mozes de dood schuldig zijn, omdat jij meer dan enig ander de erfenis moet ontvangen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen zei de jongen tegen de engel: Azarias, broeder, ik heb gehoord dat deze dochter aan zeven mannen gegeven is en dat zij allemaal in haar bruidskamer zijn omgekomen.",
+                    "html": "Toen zei de jongen tegen de engel: <span class=\"direct-speech\"><i>Azarias, broeder, ik heb gehoord dat deze dochter aan zeven mannen gegeven is en dat zij allemaal in haar bruidskamer zijn omgekomen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "En nu, ik ben het enige kind van mijn vader, en ik ben bang dat ik zal sterven als ik bij haar kom, net als de vorige mannen. Want een boze geest houdt van haar, die niemand kwaad doet behalve wie bij haar komen. Ik ben bang dat ik zal sterven en dat ik het leven van mijn vader en mijn moeder met verdriet om mij in hun graf breng; zij hebben geen andere zoon die hen begraven kan.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, ik ben het enige kind van mijn vader, en ik ben bang dat ik zal sterven als ik bij haar kom, net als de vorige mannen. Want een boze geest houdt van haar, die niemand kwaad doet behalve wie bij haar komen. Ik ben bang dat ik zal sterven en dat ik het leven van mijn vader en mijn moeder met verdriet om mij in hun graf breng; zij hebben geen andere zoon die hen begraven kan.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "En de engel zei tegen hem: Denk je niet meer aan de woorden waarmee je vader je opgedragen heeft een vrouw uit je eigen familie te nemen?",
+                    "html": "En de engel zei tegen hem: <span class=\"angel-speaks\"><i>Denk je niet meer aan de woorden waarmee je vader je opgedragen heeft een vrouw uit je eigen familie te nemen?</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "En nu, luister naar mij, broeder, want zij zal je vrouw worden. Maak je geen zorgen over die boze geest.",
+                    "html": "<span class=\"angel-speaks\"><i>En nu, luister naar mij, broeder, want zij zal je vrouw worden. Maak je geen zorgen over die boze geest.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Want vannacht nog zal zij je tot vrouw gegeven worden, en als je de bruidskamer binnengaat, moet je as van het reukoffer nemen, daar het hart en de lever van de vis op leggen, en het laten roken.",
+                    "html": "<span class=\"angel-speaks\"><i>Want vannacht nog zal zij je tot vrouw gegeven worden, en als je de bruidskamer binnengaat, moet je as van het reukoffer nemen, daar het hart en de lever van de vis op leggen, en het laten roken.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "De boze geest zal het ruiken en vluchten, en hij zal in eeuwigheid niet terugkomen.",
+                    "html": "<span class=\"angel-speaks\"><i>De boze geest zal het ruiken en vluchten, en hij zal in eeuwigheid niet terugkomen.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Maar als je bij haar komt, sta dan allebei op en roep de barmhartige God aan. Hij zal jullie bewaren en Zich over jullie ontfermen.",
+                    "html": "<span class=\"angel-speaks\"><i>Maar als je bij haar komt, sta dan allebei op en roep de barmhartige God aan. Hij zal jullie bewaren en Zich over jullie ontfermen.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Wees niet bang, want zij is van eeuwigheid voor jou bestemd. Jij zult haar redden, zij zal met je meegaan, en ik zeg je dat je kinderen bij haar zult krijgen.",
+                    "html": "<span class=\"angel-speaks\"><i>Wees niet bang, want zij is van eeuwigheid voor jou bestemd. Jij zult haar redden, zij zal met je meegaan, en ik zeg je dat je kinderen bij haar zult krijgen.</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "Toen Tobias dat hoorde, kreeg hij haar lief en hing zijn hart aan haar. En zij kwamen in Ecbatana aan.",
+                    "html": "Toen Tobias dat hoorde, kreeg hij haar lief en hing zijn hart aan haar. En zij kwamen in Ecbatana aan."
+                }
+            ]
+        },
+        {
+            "chapter": 7,
+            "title": "In het huis van Raguël",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Raguël herkent de zoon van Tobit"
+                },
+                {
+                    "verse": 9,
+                    "title": "Tobias vraagt om Sara"
+                },
+                {
+                    "verse": 14,
+                    "title": "Raguël geeft haar aan hem"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Zij gingen naar het huis van Raguël. Sara kwam hen tegemoet, groette hen, en zij groetten haar terug.",
+                    "html": "Zij gingen naar het huis van Raguël. Sara kwam hen tegemoet, groette hen, en zij groetten haar terug."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij bracht hen het huis binnen, en Raguël zei tegen zijn vrouw Edna: Wat lijkt die jongen op Tobit, mijn neef.",
+                    "html": "Zij bracht hen het huis binnen, en Raguël zei tegen zijn vrouw Edna: <span class=\"direct-speech\"><i>Wat lijkt die jongen op Tobit, mijn neef.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "En Raguël vroeg hun: Waar komen jullie vandaan, broeders?",
+                    "html": "En Raguël vroeg hun: <span class=\"direct-speech\"><i>Waar komen jullie vandaan, broeders?</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Zij zeiden tegen hem: Wij komen uit de stam Nafthali, van de gevangenen in Nineve.",
+                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wij komen uit de stam Nafthali, van de gevangenen in Nineve.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij zei tegen hen: Kennen jullie Tobit, onze broeder? En zij zeiden: Ja, wij kennen hem goed.",
+                    "html": "Hij zei tegen hen: <span class=\"direct-speech\"><i>Kennen jullie Tobit, onze broeder?</i></span> En zij zeiden: <span class=\"direct-speech\"><i>Ja, wij kennen hem goed.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij zei tegen hen: Is hij gezond? Zij zeiden: Hij leeft nog en is gezond. En Tobias zei: Het is mijn vader.",
+                    "html": "Hij zei tegen hen: <span class=\"direct-speech\"><i>Is hij gezond?</i></span> Zij zeiden: <span class=\"direct-speech\"><i>Hij leeft nog en is gezond.</i></span> En Tobias zei: <span class=\"direct-speech\"><i>Het is mijn vader.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Raguël sprong op, kuste hem, huilde, zegende hem en zei tegen hem: Jij bent de zoon van een eerlijk en goed man. En toen hij hoorde dat Tobit zijn ogen verloren had, werd hij verdrietig en huilde.",
+                    "html": "Raguël sprong op, kuste hem, huilde, zegende hem en zei tegen hem: <span class=\"direct-speech\"><i>Jij bent de zoon van een eerlijk en goed man.</i></span> En toen hij hoorde dat Tobit zijn ogen verloren had, werd hij verdrietig en huilde."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ook zijn vrouw Edna en zijn dochter Sara huilden.",
+                    "html": "Ook zijn vrouw Edna en zijn dochter Sara huilden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij ontvingen hen vriendelijk, slachtten een ram uit de kudde en zetten hun veel eten voor. Maar Tobias zei tegen Rafaël: Broeder Azarias, spreek nu over wat u onderweg gezegd hebt, en laat de zaak in orde komen. En hij legde het aan Raguël voor.",
+                    "html": "Zij ontvingen hen vriendelijk, slachtten een ram uit de kudde en zetten hun veel eten voor. Maar Tobias zei tegen Rafaël: <span class=\"direct-speech\"><i>Broeder Azarias, spreek nu over wat u onderweg gezegd hebt, en laat de zaak in orde komen.</i></span> En hij legde het aan Raguël voor."
+                },
+                {
+                    "verse": 10,
+                    "text": "En Raguël zei tegen Tobias: Eet en drink en wees vrolijk, want jou komt het toe mijn dochter te nemen.",
+                    "html": "En Raguël zei tegen Tobias: <span class=\"direct-speech\"><i>Eet en drink en wees vrolijk, want jou komt het toe mijn dochter te nemen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar wat er ook gebeurt, wees vrolijk.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar wat er ook gebeurt, wees vrolijk.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "En Tobias zei: Ik zal hier niets eten voordat u het mij hebt toegezegd. Raguël zei: Neem haar vanaf nu tot je, zoals het hoort, want jij bent haar bloedverwant en zij is jouw verwante.",
+                    "html": "En Tobias zei: <span class=\"direct-speech\"><i>Ik zal hier niets eten voordat u het mij hebt toegezegd.</i></span> Raguël zei: <span class=\"direct-speech\"><i>Neem haar vanaf nu tot je, zoals het hoort, want jij bent haar bloedverwant en zij is jouw verwante.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En de barmhartige God geve jullie alles wat goed is.",
+                    "html": "<span class=\"direct-speech\"><i>En de barmhartige God geve jullie alles wat goed is.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Hij riep zijn dochter Sara, en zij kwam bij haar vader.",
+                    "html": "Hij riep zijn dochter Sara, en zij kwam bij haar vader."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij nam haar bij de hand, gaf haar aan Tobias tot vrouw en zei: Kijk, neem haar tot je naar de wet van Mozes en breng haar naar je vader. En hij zegende haar.",
+                    "html": "Hij nam haar bij de hand, gaf haar aan Tobias tot vrouw en zei: <span class=\"direct-speech\"><i>Kijk, neem haar tot je naar de wet van Mozes en breng haar naar je vader.</i></span> En hij zegende haar."
+                },
+                {
+                    "verse": 16,
+                    "text": "Hij riep zijn vrouw Edna, nam een boekje, schreef een huwelijksakte en verzegelde die.",
+                    "html": "Hij riep zijn vrouw Edna, nam een boekje, schreef een huwelijksakte en verzegelde die."
+                },
+                {
+                    "verse": 17,
+                    "text": "En zij begonnen te eten.",
+                    "html": "En zij begonnen te eten."
+                },
+                {
+                    "verse": 18,
+                    "text": "Daarna riep Raguël zijn vrouw Edna en zei tegen haar: Zuster, maak de andere kamer klaar en breng hen daarheen.",
+                    "html": "Daarna riep Raguël zijn vrouw Edna en zei tegen haar: <span class=\"direct-speech\"><i>Zuster, maak de andere kamer klaar en breng hen daarheen.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Zij deed wat hij zei. Zij bracht hen daarheen, en zij huilde en ving ook de tranen van haar dochter op.",
+                    "html": "Zij deed wat hij zei. Zij bracht hen daarheen, en zij huilde en ving ook de tranen van haar dochter op."
+                },
+                {
+                    "verse": 20,
+                    "text": "En zij zei tegen haar: Houd moed, dochter. De Heere van hemel en aarde geve je vreugde in plaats van dit verdriet. Houd moed, dochter.",
+                    "html": "En zij zei tegen haar: <span class=\"direct-speech\"><i>Houd moed, dochter. De Heere van hemel en aarde geve je vreugde in plaats van dit verdriet. Houd moed, dochter.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 8,
+            "title": "Het gebed in de bruidskamer",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De boze geest vlucht"
+                },
+                {
+                    "verse": 9,
+                    "title": "Raguël graaft een graf"
+                },
+                {
+                    "verse": 14,
+                    "title": "Geprezen bent U, God"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen zij de maaltijd beëindigd hadden, brachten zij Tobias bij haar.",
+                    "html": "Toen zij de maaltijd beëindigd hadden, brachten zij Tobias bij haar."
+                },
+                {
+                    "verse": 2,
+                    "text": "Toen hij naar binnen ging, dacht hij aan de woorden van Rafaël. Hij nam de as van het reukoffer, legde het hart en de lever van de vis erop en liet het roken.",
+                    "html": "Toen hij naar binnen ging, dacht hij aan de woorden van Rafaël. Hij nam de as van het reukoffer, legde het hart en de lever van de vis erop en liet het roken."
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen de boze geest die geur rook, vluchtte hij naar het uiterste van Egypte, en de engel bond hem daar.",
+                    "html": "Toen de boze geest die geur rook, vluchtte hij naar het uiterste van Egypte, en de engel bond hem daar."
+                },
+                {
+                    "verse": 4,
+                    "text": "Toen zij alleen waren, stond Tobias op van het bed en zei: Sta op, zuster, en laten wij bidden dat de Heere Zich over ons ontfermt.",
+                    "html": "Toen zij alleen waren, stond Tobias op van het bed en zei: <span class=\"direct-speech\"><i>Sta op, zuster, en laten wij bidden dat de Heere Zich over ons ontfermt.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "En Tobias begon te bidden: Gezegend bent U, God van onze voorouders, en geprezen is Uw naam, die heilig en heerlijk is voor altijd. Laten de hemel en al Uw schepselen U prijzen.",
+                    "html": "En Tobias begon te bidden: <span class=\"direct-speech\"><i>Gezegend bent U, God van onze voorouders, en geprezen is Uw naam, die heilig en heerlijk is voor altijd. Laten de hemel en al Uw schepselen U prijzen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "U hebt Adam gemaakt, en U hebt hem Eva, zijn vrouw, gegeven als hulp en steun. Uit hen is het menselijk geslacht geboren. U hebt gezegd: het is niet goed dat de mens alleen is; laten wij een hulp voor hem maken die bij hem past.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt Adam gemaakt, en U hebt hem Eva, zijn vrouw, gegeven als hulp en steun. Uit hen is het menselijk geslacht geboren. U hebt gezegd: het is niet goed dat de mens alleen is; laten wij een hulp voor hem maken die bij hem past.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "En nu, Heere, ik neem deze vrouw niet uit begeerte, maar in oprechtheid.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, Heere, ik neem deze vrouw niet uit begeerte, maar in oprechtheid.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Geef bevel dat men zich over mij ontfermt en dat ik samen met haar oud mag worden. En zij zei met hem: Amen. En zij sliepen die nacht allebei.",
+                    "html": "<span class=\"direct-speech\"><i>Geef bevel dat men zich over mij ontfermt en dat ik samen met haar oud mag worden.</i></span> En zij zei met hem: Amen. En zij sliepen die nacht allebei."
+                },
+                {
+                    "verse": 9,
+                    "text": "Raguël stond op, ging naar buiten en groef een graf. Hij zei: Zou ook deze niet gestorven zijn?",
+                    "html": "Raguël stond op, ging naar buiten en groef een graf. Hij zei: <span class=\"direct-speech\"><i>Zou ook deze niet gestorven zijn?</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Raguël kwam zijn huis binnen en zei tegen zijn vrouw Edna:",
+                    "html": "Raguël kwam zijn huis binnen en zei tegen zijn vrouw Edna:"
+                },
+                {
+                    "verse": 11,
+                    "text": "Stuur een van de dienstmeisjes en laat haar kijken of hij leeft. Zo niet, dan kan ik hem begraven zonder dat iemand het merkt.",
+                    "html": "<span class=\"direct-speech\"><i>Stuur een van de dienstmeisjes en laat haar kijken of hij leeft. Zo niet, dan kan ik hem begraven zonder dat iemand het merkt.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen het dienstmeisje de deur had opengedaan, ging zij naar binnen en vond hen allebei slapend.",
+                    "html": "Toen het dienstmeisje de deur had opengedaan, ging zij naar binnen en vond hen allebei slapend."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zij kwam weer naar buiten en vertelde hun dat hij leefde.",
+                    "html": "Zij kwam weer naar buiten en vertelde hun dat hij leefde."
+                },
+                {
+                    "verse": 14,
+                    "text": "En Raguël prees God en zei: Geprezen bent U, God, met alle zuivere en heilige lof. Laten Uw heiligen U prijzen, en al Uw schepselen, en al Uw engelen, en wie U hebt uitgekozen. Laten zij U prijzen tot in eeuwigheid. Geprezen bent U, dat U mij blij hebt gemaakt en dat mij niet is overkomen wat ik dacht. U hebt met ons gedaan naar Uw grote barmhartigheid.",
+                    "html": "En Raguël prees God en zei: <span class=\"direct-speech\"><i>Geprezen bent U, God, met alle zuivere en heilige lof. Laten Uw heiligen U prijzen, en al Uw schepselen, en al Uw engelen, en wie U hebt uitgekozen. Laten zij U prijzen tot in eeuwigheid. Geprezen bent U, dat U mij blij hebt gemaakt en dat mij niet is overkomen wat ik dacht. U hebt met ons gedaan naar Uw grote barmhartigheid.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Geprezen bent U, dat U Zich over deze twee enige kinderen hebt ontfermd. Wees hun barmhartig, Heere, en laat hun leven aflopen in gezondheid, met vreugde en barmhartigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U, dat U Zich over deze twee enige kinderen hebt ontfermd. Wees hun barmhartig, Heere, en laat hun leven aflopen in gezondheid, met vreugde en barmhartigheid.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "En hij gaf de knechten opdracht het graf dicht te gooien.",
+                    "html": "En hij gaf de knechten opdracht het graf dicht te gooien."
+                },
+                {
+                    "verse": 17,
+                    "text": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël liet Tobias met een eed beloven dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren.",
+                    "html": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël liet Tobias met een eed beloven dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren."
+                },
+                {
+                    "verse": 18,
+                    "text": "Daarna zou hij de helft van zijn bezit meenemen en gezond naar zijn vader reizen. De rest, zei hij, zul je krijgen wanneer ik en mijn vrouw gestorven zijn.",
+                    "html": "Daarna zou hij de helft van zijn bezit meenemen en gezond naar zijn vader reizen. De rest, zei hij, zul je krijgen wanneer ik en mijn vrouw gestorven zijn."
+                }
+            ]
+        },
+        {
+            "chapter": 9,
+            "title": "Het geld uit Rages",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Haal het geld voor mij op"
+                },
+                {
+                    "verse": 6,
+                    "title": "Gabaël komt naar de bruiloft"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Tobias riep Rafaël",
+                    "html": "Tobias riep Rafaël"
+                },
+                {
+                    "verse": 2,
+                    "text": "en zei tegen hem: Azarias, broeder,",
+                    "html": "en zei tegen hem: <span class=\"direct-speech\"><i>Azarias, broeder,</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "neem een knecht en twee kamelen mee en reis naar Rages in Medië, naar Gabaël. Haal het geld voor mij op en breng hem mee naar de bruiloft, want Raguël heeft gezworen dat ik hier niet weg zal gaan.",
+                    "html": "<span class=\"direct-speech\"><i>neem een knecht en twee kamelen mee en reis naar Rages in Medië, naar Gabaël. Haal het geld voor mij op en breng hem mee naar de bruiloft, want Raguël heeft gezworen dat ik hier niet weg zal gaan.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "En mijn vader telt de dagen.",
+                    "html": "<span class=\"direct-speech\"><i>En mijn vader telt de dagen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Als ik lang wegblijf, zal hij heel verdrietig worden.",
+                    "html": "<span class=\"direct-speech\"><i>Als ik lang wegblijf, zal hij heel verdrietig worden.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Rafaël reisde weg, overnachtte bij Gabaël en gaf hem het schuldbewijs.",
+                    "html": "Rafaël reisde weg, overnachtte bij Gabaël en gaf hem het schuldbewijs."
+                },
+                {
+                    "verse": 7,
+                    "text": "Die bracht de zakjes, nog verzegeld, bij hem en gaf ze aan hem.",
+                    "html": "Die bracht de zakjes, nog verzegeld, bij hem en gaf ze aan hem."
+                },
+                {
+                    "verse": 8,
+                    "text": "En 's morgens vroeg gingen zij samen op weg en kwamen bij de bruiloft. En Tobias zegende zijn vrouw.",
+                    "html": "En &apos;s morgens vroeg gingen zij samen op weg en kwamen bij de bruiloft. En Tobias zegende zijn vrouw."
+                }
+            ]
+        },
+        {
+            "chapter": 10,
+            "title": "Thuis wordt op hem gewacht",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Anna huilt om haar zoon"
+                },
+                {
+                    "verse": 10,
+                    "title": "Tobias neemt afscheid van Raguël"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Zijn vader Tobit telde elke dag. Toen de reisdagen voorbij waren en zij niet kwamen, zei Tobit: Zouden zij in verlegenheid zijn gebracht?",
+                    "html": "Zijn vader Tobit telde elke dag. Toen de reisdagen voorbij waren en zij niet kwamen, zei Tobit: <span class=\"direct-speech\"><i>Zouden zij in verlegenheid zijn gebracht?</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Of zou Gabaël gestorven zijn, zodat niemand hem het geld geeft?",
+                    "html": "<span class=\"direct-speech\"><i>Of zou Gabaël gestorven zijn, zodat niemand hem het geld geeft?</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "En hij werd heel verdrietig. Zijn vrouw zei tegen hem: Onze zoon is ergens omgekomen, want hij blijft zo lang weg.",
+                    "html": "En hij werd heel verdrietig. Zijn vrouw zei tegen hem: <span class=\"direct-speech\"><i>Onze zoon is ergens omgekomen, want hij blijft zo lang weg.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "En zij begon om hem te huilen.",
+                    "html": "En zij begon om hem te huilen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zei: Wat spijt het mij, mijn kind, dat ik je heb laten gaan, jij die het licht van mijn ogen was.",
+                    "html": "Zij zei: <span class=\"direct-speech\"><i>Wat spijt het mij, mijn kind, dat ik je heb laten gaan, jij die het licht van mijn ogen was.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "En Tobit zei tegen haar: Wees stil en maak je geen zorgen; hij is gezond.",
+                    "html": "En Tobit zei tegen haar: <span class=\"direct-speech\"><i>Wees stil en maak je geen zorgen; hij is gezond.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar zij zei tegen hem: Wees jij maar stil en bedrieg mij niet; mijn kind is omgekomen. En zij ging elke dag naar buiten, naar de weg waarlangs hij vertrokken was.",
+                    "html": "Maar zij zei tegen hem: <span class=\"direct-speech\"><i>Wees jij maar stil en bedrieg mij niet; mijn kind is omgekomen.</i></span> En zij ging elke dag naar buiten, naar de weg waarlangs hij vertrokken was."
+                },
+                {
+                    "verse": 8,
+                    "text": "Overdag at zij niet, en 's nachts hield zij niet op om haar zoon Tobias te bewenen,",
+                    "html": "Overdag at zij niet, en &apos;s nachts hield zij niet op om haar zoon Tobias te bewenen,"
+                },
+                {
+                    "verse": 9,
+                    "text": "totdat de veertien bruiloftsdagen voorbij waren, die Raguël hem met een eed had laten beloven daar door te brengen.",
+                    "html": "totdat de veertien bruiloftsdagen voorbij waren, die Raguël hem met een eed had laten beloven daar door te brengen."
+                },
+                {
+                    "verse": 10,
+                    "text": "En Tobias zei tegen Raguël: Laat mij gaan, want mijn vader en mijn moeder hopen niet meer dat zij mij zullen zien.",
+                    "html": "En Tobias zei tegen Raguël: <span class=\"direct-speech\"><i>Laat mij gaan, want mijn vader en mijn moeder hopen niet meer dat zij mij zullen zien.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Zijn schoonvader zei tegen hem: Blijf bij mij; ik zal iemand naar je vader sturen om hem te laten weten hoe het met je gaat. En Tobias zei: Nee, laat mij toch naar mijn vader gaan. Raguël stond op en gaf hem zijn vrouw Sara mee en de helft van zijn bezit: slaven, vee en geld.",
+                    "html": "Zijn schoonvader zei tegen hem: <span class=\"direct-speech\"><i>Blijf bij mij; ik zal iemand naar je vader sturen om hem te laten weten hoe het met je gaat.</i></span> En Tobias zei: <span class=\"direct-speech\"><i>Nee, laat mij toch naar mijn vader gaan.</i></span> Raguël stond op en gaf hem zijn vrouw Sara mee en de helft van zijn bezit: slaven, vee en geld."
+                },
+                {
+                    "verse": 12,
+                    "text": "Hij zegende hen en liet hen gaan, en zei: Kinderen, de God van de hemel geve jullie voorspoed, voordat ik sterf. En hij zei tegen zijn dochter: Houd de ouders van je man in ere; zij zijn nu jouw ouders. Laat mij goede berichten over je horen. En hij kuste haar.",
+                    "html": "Hij zegende hen en liet hen gaan, en zei: <span class=\"direct-speech\"><i>Kinderen, de God van de hemel geve jullie voorspoed, voordat ik sterf.</i></span> En hij zei tegen zijn dochter: <span class=\"direct-speech\"><i>Houd de ouders van je man in ere; zij zijn nu jouw ouders. Laat mij goede berichten over je horen.</i></span> En hij kuste haar."
+                },
+                {
+                    "verse": 13,
+                    "text": "En Edna zei tegen Tobias: Lieve broeder, de Heere van de hemel brenge je terug en geve mij dat ik jouw kinderen mag zien bij mijn dochter Sara, zodat ik mij mag verheugen voor de Heere. En kijk, ik geef je mijn dochter als een pand dat je toevertrouwd is; doe haar geen verdriet. Daarna vertrok Tobias en dankte God, die zijn weg voorspoedig gemaakt had. En hij zegende Raguël en zijn vrouw Edna.",
+                    "html": "En Edna zei tegen Tobias: <span class=\"direct-speech\"><i>Lieve broeder, de Heere van de hemel brenge je terug en geve mij dat ik jouw kinderen mag zien bij mijn dochter Sara, zodat ik mij mag verheugen voor de Heere. En kijk, ik geef je mijn dochter als een pand dat je toevertrouwd is; doe haar geen verdriet.</i></span> Daarna vertrok Tobias en dankte God, die zijn weg voorspoedig gemaakt had. En hij zegende Raguël en zijn vrouw Edna."
+                }
+            ]
+        },
+        {
+            "chapter": 11,
+            "title": "Tobit ziet weer",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Neem de gal van de vis mee"
+                },
+                {
+                    "verse": 6,
+                    "title": "Anna ziet haar zoon komen"
+                },
+                {
+                    "verse": 11,
+                    "title": "Geprezen bent U, God"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hij reisde verder totdat zij bij Nineve kwamen.",
+                    "html": "Hij reisde verder totdat zij bij Nineve kwamen."
+                },
+                {
+                    "verse": 2,
+                    "text": "En Rafaël zei tegen Tobias: Je weet, broeder, hoe je je vader hebt achtergelaten.",
+                    "html": "En Rafaël zei tegen Tobias: <span class=\"angel-speaks\"><i>Je weet, broeder, hoe je je vader hebt achtergelaten.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Laten wij vooruitlopen, vóór je vrouw, en het huis in orde maken.",
+                    "html": "<span class=\"angel-speaks\"><i>Laten wij vooruitlopen, vóór je vrouw, en het huis in orde maken.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "En neem de gal van de vis in je hand.",
+                    "html": "<span class=\"angel-speaks\"><i>En neem de gal van de vis in je hand.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij gingen op weg, en de hond liep achter hen aan.",
+                    "html": "Zij gingen op weg, en de hond liep achter hen aan."
+                },
+                {
+                    "verse": 6,
+                    "text": "Anna zat uit te kijken naar haar zoon op de weg. Zij zag hem aankomen en zei tegen zijn vader:",
+                    "html": "Anna zat uit te kijken naar haar zoon op de weg. Zij zag hem aankomen en zei tegen zijn vader:"
+                },
+                {
+                    "verse": 7,
+                    "text": "Kijk, uw zoon komt eraan, en de man die met hem meegereisd is. En Rafaël zei: Ik weet dat je vader zijn ogen zal opendoen.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, uw zoon komt eraan, en de man die met hem meegereisd is.</i></span> En Rafaël zei: <span class=\"angel-speaks\"><i>Ik weet dat je vader zijn ogen zal opendoen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Strijk de gal in zijn ogen. Als het prikt, zal hij ze wrijven, de witte vlekken wegwerpen, en hij zal je zien.",
+                    "html": "<span class=\"angel-speaks\"><i>Strijk de gal in zijn ogen. Als het prikt, zal hij ze wrijven, de witte vlekken wegwerpen, en hij zal je zien.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Anna liep naar hem toe, viel haar zoon om de hals en zei tegen hem: Kind, ik heb je gezien; nu wil ik wel sterven. En zij huilden allebei.",
+                    "html": "Anna liep naar hem toe, viel haar zoon om de hals en zei tegen hem: <span class=\"direct-speech\"><i>Kind, ik heb je gezien; nu wil ik wel sterven.</i></span> En zij huilden allebei."
+                },
+                {
+                    "verse": 10,
+                    "text": "Tobit kwam naar de deur en stootte zich daaraan. Zijn zoon liep hem tegemoet, greep zijn vader vast en streek de gal op de ogen van zijn vader. Hij zei: Houd moed, vader. Toen het prikte, wreef hij zijn ogen, en de witte vlekken lieten los uit de hoeken van zijn ogen.",
+                    "html": "Tobit kwam naar de deur en stootte zich daaraan. Zijn zoon liep hem tegemoet, greep zijn vader vast en streek de gal op de ogen van zijn vader. Hij zei: <span class=\"direct-speech\"><i>Houd moed, vader.</i></span> Toen het prikte, wreef hij zijn ogen, en de witte vlekken lieten los uit de hoeken van zijn ogen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Toen hij zijn zoon zag, viel hij hem om de hals, huilde en zei:",
+                    "html": "Toen hij zijn zoon zag, viel hij hem om de hals, huilde en zei:"
+                },
+                {
+                    "verse": 12,
+                    "text": "Geprezen bent U, God.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U, God.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En geprezen is Uw naam voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>En geprezen is Uw naam voor altijd.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En geprezen zijn al Uw heilige engelen, want U hebt mij gestraft en U hebt Zich over mij ontfermd.",
+                    "html": "<span class=\"direct-speech\"><i>En geprezen zijn al Uw heilige engelen, want U hebt mij gestraft en U hebt Zich over mij ontfermd.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Kijk, ik zie mijn zoon Tobias.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, ik zie mijn zoon Tobias.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Zijn zoon ging blij naar binnen",
+                    "html": "Zijn zoon ging blij naar binnen"
+                },
+                {
+                    "verse": 17,
+                    "text": "en vertelde zijn vader de grote dingen die in Medië gebeurd waren.",
+                    "html": "en vertelde zijn vader de grote dingen die in Medië gebeurd waren."
+                },
+                {
+                    "verse": 18,
+                    "text": "Tobit ging blij naar buiten, zijn schoondochter tegemoet, en prees God, tot aan de poort van Nineve. Wie hem zag lopen, verwonderde zich dat hij kon zien. Tobit erkende voor hen openlijk dat God Zich over hem ontfermd had. Toen hij bij zijn schoondochter Sara kwam, zegende hij haar en zei: Welkom, mijn dochter. Geprezen is God, die jou bij ons gebracht heeft, en ook je vader en je moeder. En er was blijdschap onder al zijn volksgenoten in Nineve.",
+                    "html": "Tobit ging blij naar buiten, zijn schoondochter tegemoet, en prees God, tot aan de poort van Nineve. Wie hem zag lopen, verwonderde zich dat hij kon zien. Tobit erkende voor hen openlijk dat God Zich over hem ontfermd had. Toen hij bij zijn schoondochter Sara kwam, zegende hij haar en zei: <span class=\"direct-speech\"><i>Welkom, mijn dochter. Geprezen is God, die jou bij ons gebracht heeft, en ook je vader en je moeder.</i></span> En er was blijdschap onder al zijn volksgenoten in Nineve."
+                },
+                {
+                    "verse": 19,
+                    "text": "Ook Achiachar en Nasbas, de zoon van zijn broer, kwamen bij hem.",
+                    "html": "Ook Achiachar en Nasbas, de zoon van zijn broer, kwamen bij hem."
+                },
+                {
+                    "verse": 20,
+                    "text": "En de bruiloft van Tobias werd zeven dagen lang met vreugde gevierd.",
+                    "html": "En de bruiloft van Tobias werd zeven dagen lang met vreugde gevierd."
+                }
+            ]
+        },
+        {
+            "chapter": 12,
+            "title": "Ik ben Rafaël",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het loon voor de reisgenoot"
+                },
+                {
+                    "verse": 7,
+                    "title": "Prijs God en houd Zijn werken niet verborgen"
+                },
+                {
+                    "verse": 12,
+                    "title": "Ik ben een van de zeven engelen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Tobit riep zijn zoon Tobias en zei tegen hem: Kijk, zoon, zorg dat je de man die met je meegegaan is zijn loon geeft, en daarbovenop moet hem nog iets toegelegd worden.",
+                    "html": "Tobit riep zijn zoon Tobias en zei tegen hem: <span class=\"direct-speech\"><i>Kijk, zoon, zorg dat je de man die met je meegegaan is zijn loon geeft, en daarbovenop moet hem nog iets toegelegd worden.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "En Tobias zei tegen hem: Vader, ik heb er geen moeite mee hem de helft te geven van alles wat ik meegebracht heb.",
+                    "html": "En Tobias zei tegen hem: <span class=\"direct-speech\"><i>Vader, ik heb er geen moeite mee hem de helft te geven van alles wat ik meegebracht heb.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Want hij heeft mij gezond bij u teruggebracht, mijn vrouw genezen, mijn geld opgehaald en u ook genezen. En de oude man zei: Hem zal recht gedaan worden.",
+                    "html": "<span class=\"direct-speech\"><i>Want hij heeft mij gezond bij u teruggebracht, mijn vrouw genezen, mijn geld opgehaald en u ook genezen.</i></span> En de oude man zei: <span class=\"direct-speech\"><i>Hem zal recht gedaan worden.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij riep de engel en zei tegen hem:",
+                    "html": "Hij riep de engel en zei tegen hem:"
+                },
+                {
+                    "verse": 5,
+                    "text": "Neem de helft van alles wat jullie meegebracht hebben,",
+                    "html": "<span class=\"direct-speech\"><i>Neem de helft van alles wat jullie meegebracht hebben,</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "en ga heen in vrede.",
+                    "html": "<span class=\"direct-speech\"><i>en ga heen in vrede.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Toen riep hij hen allebei apart en zei tegen hen: Prijs God en dank Hem, geef Hem eer en dank Hem waar iedereen bij is, om wat Hij voor jullie gedaan heeft. Het is goed dat men God prijst en Zijn naam hoog houdt en met eerbied vertelt wat Hij gedaan heeft. Wacht daarom niet met Hem te danken.",
+                    "html": "Toen riep hij hen allebei apart en zei tegen hen: <span class=\"angel-speaks\"><i>Prijs God en dank Hem, geef Hem eer en dank Hem waar iedereen bij is, om wat Hij voor jullie gedaan heeft. Het is goed dat men God prijst en Zijn naam hoog houdt en met eerbied vertelt wat Hij gedaan heeft. Wacht daarom niet met Hem te danken.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Want het is goed dat men het geheim van een koning bedekt houdt, maar het is heerlijk om de werken van God openbaar te maken. Doe goed, en het kwaad zal jullie niet treffen.",
+                    "html": "<span class=\"angel-speaks\"><i>Want het is goed dat men het geheim van een koning bedekt houdt, maar het is heerlijk om de werken van God openbaar te maken. Doe goed, en het kwaad zal jullie niet treffen.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Bidden met vasten, weggeven en rechtvaardig leven is een goede zaak. Weinig met gerechtigheid is beter dan veel met onrecht. Het is beter weg te geven dan goud als schat op te potten. Want wie geeft, wordt gered van de dood, en het wist elke zonde uit. Wie geven en rechtvaardig leven, zullen met leven verzadigd worden.",
+                    "html": "<span class=\"angel-speaks\"><i>Bidden met vasten, weggeven en rechtvaardig leven is een goede zaak. Weinig met gerechtigheid is beter dan veel met onrecht. Het is beter weg te geven dan goud als schat op te potten. Want wie geeft, wordt gered van de dood, en het wist elke zonde uit. Wie geven en rechtvaardig leven, zullen met leven verzadigd worden.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Maar wie zondigen, zijn vijanden van hun eigen leven.",
+                    "html": "<span class=\"angel-speaks\"><i>Maar wie zondigen, zijn vijanden van hun eigen leven.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik zal niets voor jullie verbergen. Ik heb al gezegd dat het goed is het geheim van een koning bedekt te houden, maar dat het heerlijk is de werken van God openbaar te maken.",
+                    "html": "<span class=\"angel-speaks\"><i>Ik zal niets voor jullie verbergen. Ik heb al gezegd dat het goed is het geheim van een koning bedekt te houden, maar dat het heerlijk is de werken van God openbaar te maken.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen jullie baden, jij en je schoondochter Sara, bracht ik de herinnering aan jullie gebed voor het gezicht van de Heilige.",
+                    "html": "<span class=\"angel-speaks\"><i>Toen jullie baden, jij en je schoondochter Sara, bracht ik de herinnering aan jullie gebed voor het gezicht van de Heilige.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En toen je de doden begroef, was ik ook bij je. Toen je er niet tegenop zag om op te staan en je maaltijd te verlaten om de doden in grafdoeken te wikkelen, was jouw goeddoen mij niet onbekend, maar ik was bij je.",
+                    "html": "<span class=\"angel-speaks\"><i>En toen je de doden begroef, was ik ook bij je. Toen je er niet tegenop zag om op te staan en je maaltijd te verlaten om de doden in grafdoeken te wikkelen, was jouw goeddoen mij niet onbekend, maar ik was bij je.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En nu heeft God mij gestuurd om jou te genezen, en je schoondochter Sara.",
+                    "html": "<span class=\"angel-speaks\"><i>En nu heeft God mij gestuurd om jou te genezen, en je schoondochter Sara.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik ben Rafaël, een van de zeven heilige engelen die de gebeden van de heiligen bij God brengen en binnengaan voor het gezicht van de heerlijkheid van de Heilige.",
+                    "html": "<span class=\"angel-speaks\"><i>Ik ben Rafaël, een van de zeven heilige engelen die de gebeden van de heiligen bij God brengen en binnengaan voor het gezicht van de heerlijkheid van de Heilige.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Zij schrokken allebei en vielen op hun gezicht, want zij waren bang.",
+                    "html": "Zij schrokken allebei en vielen op hun gezicht, want zij waren bang."
+                },
+                {
+                    "verse": 17,
+                    "text": "Maar hij zei tegen hen: Wees niet bang, want vrede zij met jullie. Prijs God.",
+                    "html": "Maar hij zei tegen hen: <span class=\"angel-speaks\"><i>Wees niet bang, want vrede zij met jullie. Prijs God.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Want ik ben niet gekomen door eigen goedheid, maar door de wil van onze God. Prijs Hem daarom voor altijd.",
+                    "html": "<span class=\"angel-speaks\"><i>Want ik ben niet gekomen door eigen goedheid, maar door de wil van onze God. Prijs Hem daarom voor altijd.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Al deze dagen hebben jullie mij gezien, maar ik heb niet gegeten en niet gedronken; jullie hebben een verschijning gezien.",
+                    "html": "<span class=\"angel-speaks\"><i>Al deze dagen hebben jullie mij gezien, maar ik heb niet gegeten en niet gedronken; jullie hebben een verschijning gezien.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "En nu, dank God, want ik ga omhoog naar Hem die mij gestuurd heeft. Schrijf alles wat er gebeurd is in een boek.",
+                    "html": "<span class=\"angel-speaks\"><i>En nu, dank God, want ik ga omhoog naar Hem die mij gestuurd heeft. Schrijf alles wat er gebeurd is in een boek.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Zij stonden op en zagen hem niet meer. En zij prezen openlijk de grote en wonderlijke werken van God, en dat de engel van de Heere door hen gezien was.",
+                    "html": "Zij stonden op en zagen hem niet meer. En zij prezen openlijk de grote en wonderlijke werken van God, en dat de engel van de Heere door hen gezien was."
+                }
+            ]
+        },
+        {
+            "chapter": 13,
+            "title": "Het danklied van Tobit",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Hij straft en Hij ontfermt Zich"
+                },
+                {
+                    "verse": 10,
+                    "title": "Jeruzalem, heilige stad"
+                },
+                {
+                    "verse": 17,
+                    "title": "Gebouwd met saffier en smaragd"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "En Tobit schreef een gebed om vreugde te geven, en zei:",
+                    "html": "En Tobit schreef een gebed om vreugde te geven, en zei:"
+                },
+                {
+                    "verse": 2,
+                    "text": "Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in het dodenrijk en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in het dodenrijk en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Dank Hem, kinderen van Israël, waar de volken bij zijn, want Hij heeft ons onder hen verstrooid. Laat daar Zijn grote heerlijkheid zien en verhef Hem waar alles wat leeft bij is, want Hij is onze Heere en God, onze Vader voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Dank Hem, kinderen van Israël, waar de volken bij zijn, want Hij heeft ons onder hen verstrooid. Laat daar Zijn grote heerlijkheid zien en verhef Hem waar alles wat leeft bij is, want Hij is onze Heere en God, onze Vader voor altijd.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij zal ons straffen om ons onrecht, en Hij zal Zich weer over ons ontfermen en ons bijeenbrengen uit alle volken waaronder Hij ons verstrooid heeft. Als jullie met heel je hart en heel je ziel naar Hem terugkeren om oprecht voor Hem te leven, dan zal Hij naar jullie terugkeren en Zijn gezicht niet voor jullie verbergen, en jullie zullen zien wat Hij met jullie doen zal.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal ons straffen om ons onrecht, en Hij zal Zich weer over ons ontfermen en ons bijeenbrengen uit alle volken waaronder Hij ons verstrooid heeft. Als jullie met heel je hart en heel je ziel naar Hem terugkeren om oprecht voor Hem te leven, dan zal Hij naar jullie terugkeren en Zijn gezicht niet voor jullie verbergen, en jullie zullen zien wat Hij met jullie doen zal.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "En jullie zullen Hem danken met heel je mond, en jullie zullen de Heere van de gerechtigheid prijzen en de Koning van de eeuwigheid hoog verheffen.",
+                    "html": "<span class=\"direct-speech\"><i>En jullie zullen Hem danken met heel je mond, en jullie zullen de Heere van de gerechtigheid prijzen en de Koning van de eeuwigheid hoog verheffen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "En ik zal Hem openlijk belijden in het land waar ik gevangen ben, en ik zal Zijn kracht en grote heerlijkheid laten zien aan een volk dat zondigt.",
+                    "html": "<span class=\"direct-speech\"><i>En ik zal Hem openlijk belijden in het land waar ik gevangen ben, en ik zal Zijn kracht en grote heerlijkheid laten zien aan een volk dat zondigt.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Keer terug, zondaars, en doe wat rechtvaardig is voor Zijn gezicht. Wie weet of Hij niet naar jullie omziet en jullie barmhartig is.",
+                    "html": "<span class=\"direct-speech\"><i>Keer terug, zondaars, en doe wat rechtvaardig is voor Zijn gezicht. Wie weet of Hij niet naar jullie omziet en jullie barmhartig is.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik zal mijn God hoog verheffen, en mijn ziel zal de Koning van de hemel prijzen en met vreugde zingen over Zijn grote heerlijkheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal mijn God hoog verheffen, en mijn ziel zal de Koning van de hemel prijzen en met vreugde zingen over Zijn grote heerlijkheid.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Laat iedereen spreken en Hem danken in gerechtigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Laat iedereen spreken en Hem danken in gerechtigheid.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Jeruzalem, heilige stad, Hij zal je straffen om wat je kinderen doen, en Hij zal Zich weer ontfermen over de kinderen van de rechtvaardigen.",
+                    "html": "<span class=\"direct-speech\"><i>Jeruzalem, heilige stad, Hij zal je straffen om wat je kinderen doen, en Hij zal Zich weer ontfermen over de kinderen van de rechtvaardigen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Dank de Heere, want Hij is goed, en prijs de Koning van de eeuwigheid, zodat Zijn woning in jou weer met vreugde gebouwd wordt,",
+                    "html": "<span class=\"direct-speech\"><i>Dank de Heere, want Hij is goed, en prijs de Koning van de eeuwigheid, zodat Zijn woning in jou weer met vreugde gebouwd wordt,</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "en Hij de gevangenen in jou blij maakt en de ellendigen in jou liefheeft, in alle geslachten van de wereld.",
+                    "html": "<span class=\"direct-speech\"><i>en Hij de gevangenen in jou blij maakt en de ellendigen in jou liefheeft, in alle geslachten van de wereld.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Veel volken zullen van ver komen naar de naam van God, de Heere, met gaven in hun handen, gaven voor de Koning van de hemel. Alle geslachten na elkaar zullen je prijzen en je vreugde brengen.",
+                    "html": "<span class=\"direct-speech\"><i>Veel volken zullen van ver komen naar de naam van God, de Heere, met gaven in hun handen, gaven voor de Koning van de hemel. Alle geslachten na elkaar zullen je prijzen en je vreugde brengen.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Vervloekt zijn allen die je haten. Gezegend daarentegen zijn allen die van je houden, voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Vervloekt zijn allen die je haten. Gezegend daarentegen zijn allen die van je houden, voor altijd.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Wees blij en verheug je om de kinderen van de rechtvaardigen, want zij zullen bijeengebracht worden en zij zullen de Heere van de rechtvaardigen prijzen.",
+                    "html": "<span class=\"direct-speech\"><i>Wees blij en verheug je om de kinderen van de rechtvaardigen, want zij zullen bijeengebracht worden en zij zullen de Heere van de rechtvaardigen prijzen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Gelukkig zijn zij die van je houden; zij zullen blij zijn om jouw vrede. Gelukkig zijn zij die verdriet hebben om al jouw straffen, want zij zullen zich over jou verheugen wanneer zij al jouw heerlijkheid gezien hebben, en zij zullen zich voor altijd verblijden.",
+                    "html": "<span class=\"direct-speech\"><i>Gelukkig zijn zij die van je houden; zij zullen blij zijn om jouw vrede. Gelukkig zijn zij die verdriet hebben om al jouw straffen, want zij zullen zich over jou verheugen wanneer zij al jouw heerlijkheid gezien hebben, en zij zullen zich voor altijd verblijden.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Laat mijn ziel God prijzen, de grote Koning.",
+                    "html": "<span class=\"direct-speech\"><i>Laat mijn ziel God prijzen, de grote Koning.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Want Jeruzalem zal met saffier en smaragd en met kostbare stenen gebouwd worden,",
+                    "html": "<span class=\"direct-speech\"><i>Want Jeruzalem zal met saffier en smaragd en met kostbare stenen gebouwd worden,</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "en je muren, je torens en je bolwerken met zuiver goud.",
+                    "html": "<span class=\"direct-speech\"><i>en je muren, je torens en je bolwerken met zuiver goud.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "En de straten van Jeruzalem zullen geplaveid worden met beril en karbonkel en stenen uit Ofir, en al haar wijken zullen zeggen: Halleluja. En zij zullen lofliederen zingen:",
+                    "html": "<span class=\"direct-speech\"><i>En de straten van Jeruzalem zullen geplaveid worden met beril en karbonkel en stenen uit Ofir, en al haar wijken zullen zeggen: Halleluja. En zij zullen lofliederen zingen:</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Geprezen is God, die ons verheven heeft, tot in alle eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen is God, die ons verheven heeft, tot in alle eeuwigheid.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 14,
+            "title": "De laatste woorden van Tobit",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Tobit werd oud"
+                },
+                {
+                    "verse": 6,
+                    "title": "Vertrek uit Nineve, want Jona had gelijk"
+                },
+                {
+                    "verse": 13,
+                    "title": "Hoe het met Tobias afliep"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Tobit hield op met danken.",
+                    "html": "Tobit hield op met danken."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij was achtenvijftig jaar oud toen hij zijn gezichtsvermogen verloor.",
+                    "html": "Hij was achtenvijftig jaar oud toen hij zijn gezichtsvermogen verloor."
+                },
+                {
+                    "verse": 3,
+                    "text": "Na acht jaar kon hij weer zien,",
+                    "html": "Na acht jaar kon hij weer zien,"
+                },
+                {
+                    "verse": 4,
+                    "text": "en hij gaf weg aan wie gebrek hadden.",
+                    "html": "en hij gaf weg aan wie gebrek hadden."
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij bleef ontzag hebben voor God de Heere en beleed Hem openlijk.",
+                    "html": "Hij bleef ontzag hebben voor God de Heere en beleed Hem openlijk."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij werd heel oud. Hij riep zijn zoon en zijn zes kleinzoons en zei tegen hem: Kind, neem je zonen mee. Kijk, ik ben oud geworden en het einde van mijn leven is nabij. Vertrek naar Medië, mijn kind, want ik houd het voor zeker dat alles gebeuren zal wat de profeet Jona over Nineve gezegd heeft, en dat het verwoest zal worden. In Medië zal het een tijd lang rustiger zijn. Onze volksgenoten zullen over de aarde verstrooid worden, weg uit het goede land, en Jeruzalem zal verlaten zijn, en het huis van God daarin zal verbrand worden en een tijd lang verlaten zijn.",
+                    "html": "Hij werd heel oud. Hij riep zijn zoon en zijn zes kleinzoons en zei tegen hem: <span class=\"direct-speech\"><i>Kind, neem je zonen mee. Kijk, ik ben oud geworden en het einde van mijn leven is nabij. Vertrek naar Medië, mijn kind, want ik houd het voor zeker dat alles gebeuren zal wat de profeet Jona over Nineve gezegd heeft, en dat het verwoest zal worden. In Medië zal het een tijd lang rustiger zijn. Onze volksgenoten zullen over de aarde verstrooid worden, weg uit het goede land, en Jeruzalem zal verlaten zijn, en het huis van God daarin zal verbrand worden en een tijd lang verlaten zijn.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "En God zal Zich weer over hen ontfermen en hen laten terugkeren naar het land. Zij zullen het huis bouwen, maar niet zoals het eerste was, totdat de tijden van de wereld vervuld zijn. Daarna zullen zij terugkeren uit hun gevangenschap en Jeruzalem prachtig opbouwen. Het huis van God zal daarin gebouwd worden, en het zal een heerlijk gebouw zijn voor alle geslachten van de wereld, zoals de profeten daarover gesproken hebben.",
+                    "html": "<span class=\"direct-speech\"><i>En God zal Zich weer over hen ontfermen en hen laten terugkeren naar het land. Zij zullen het huis bouwen, maar niet zoals het eerste was, totdat de tijden van de wereld vervuld zijn. Daarna zullen zij terugkeren uit hun gevangenschap en Jeruzalem prachtig opbouwen. Het huis van God zal daarin gebouwd worden, en het zal een heerlijk gebouw zijn voor alle geslachten van de wereld, zoals de profeten daarover gesproken hebben.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Alle volken zullen zich werkelijk bekeren, ontzag hebben voor God de Heere en hun afgoden begraven. Alle volken zullen de Heere prijzen, en Zijn volk zal de Heere belijden, en God zal Zijn volk verhogen. Allen die God de Heere liefhebben, zullen zich verheugen in waarheid en gerechtigheid en barmhartig zijn voor onze volksgenoten.",
+                    "html": "<span class=\"direct-speech\"><i>Alle volken zullen zich werkelijk bekeren, ontzag hebben voor God de Heere en hun afgoden begraven. Alle volken zullen de Heere prijzen, en Zijn volk zal de Heere belijden, en God zal Zijn volk verhogen. Allen die God de Heere liefhebben, zullen zich verheugen in waarheid en gerechtigheid en barmhartig zijn voor onze volksgenoten.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "En nu, mijn zoon, vertrek uit Nineve, want die dingen zullen zeker gebeuren die de profeet Jona gesproken heeft. Maar jij, bewaar de wet en de geboden, heb barmhartigheid lief en wees rechtvaardig, zodat het je goed gaat. Begraaf mij met eer, en mijn vrouw naast mij, en blijf niet langer in Nineve.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, mijn zoon, vertrek uit Nineve, want die dingen zullen zeker gebeuren die de profeet Jona gesproken heeft. Maar jij, bewaar de wet en de geboden, heb barmhartigheid lief en wees rechtvaardig, zodat het je goed gaat. Begraaf mij met eer, en mijn vrouw naast mij, en blijf niet langer in Nineve.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Mijn zoon, kijk wat Haman gedaan heeft met Achiachar, die hem opgevoed had: hoe hij hem uit het licht in het donker gebracht heeft, en wat hij hem vergolden heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn zoon, kijk wat Haman gedaan heeft met Achiachar, die hem opgevoed had: hoe hij hem uit het licht in het donker gebracht heeft, en wat hij hem vergolden heeft.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Achiachar werd wel gered, maar Haman kreeg zijn eigen loon en daalde af in het donker. Manasse gaf weg aan de armen en werd gered uit de val van de dood die zij voor hem gezet hadden, maar Haman viel in de val en kwam om.",
+                    "html": "<span class=\"direct-speech\"><i>Achiachar werd wel gered, maar Haman kreeg zijn eigen loon en daalde af in het donker. Manasse gaf weg aan de armen en werd gered uit de val van de dood die zij voor hem gezet hadden, maar Haman viel in de val en kwam om.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "En nu, mijn kind, zie wat weggeven doet en hoe rechtvaardigheid redt.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, mijn kind, zie wat weggeven doet en hoe rechtvaardigheid redt.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Toen hij dit gezegd had, gaf hij op zijn bed de geest. Hij was honderdachtenvijftig jaar oud, en zijn zoon begroef hem met eer.",
+                    "html": "Toen hij dit gezegd had, gaf hij op zijn bed de geest. Hij was honderdachtenvijftig jaar oud, en zijn zoon begroef hem met eer."
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen zijn moeder Anna gestorven was, begroef hij haar bij zijn vader. En Tobias vertrok met zijn vrouw en zijn zonen naar Ecbatana, naar zijn schoonvader Raguël.",
+                    "html": "Toen zijn moeder Anna gestorven was, begroef hij haar bij zijn vader. En Tobias vertrok met zijn vrouw en zijn zonen naar Ecbatana, naar zijn schoonvader Raguël."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij bereikte in eer een hoge leeftijd. Hij begroef zijn schoonvader en schoonmoeder met eer en erfde hun bezit en het bezit van zijn vader Tobit.",
+                    "html": "Hij bereikte in eer een hoge leeftijd. Hij begroef zijn schoonvader en schoonmoeder met eer en erfde hun bezit en het bezit van zijn vader Tobit."
+                },
+                {
+                    "verse": 16,
+                    "text": "Hij stierf in Ecbatana in Medië, honderdzevenentwintig jaar oud.",
+                    "html": "Hij stierf in Ecbatana in Medië, honderdzevenentwintig jaar oud."
+                },
+                {
+                    "verse": 17,
+                    "text": "Voordat hij stierf, hoorde hij nog van de val van Nineve, dat Nebukadnezar en Ahasveros ingenomen hadden, en hij was blij om Nineve voordat hij stierf.",
+                    "html": "Voordat hij stierf, hoorde hij nog van de val van Nineve, dat Nebukadnezar en Ahasveros ingenomen hadden, en hij was blij om Nineve voordat hij stierf."
+                }
+            ]
+        }
+    ]
+}

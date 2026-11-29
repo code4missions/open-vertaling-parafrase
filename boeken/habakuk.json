@@ -1,0 +1,342 @@
+{
+    "book": {
+        "slug": "habakuk",
+        "name": "Habakuk",
+        "testament": "OT",
+        "order": 35
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Hoelang nog, HEERE?",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De klacht van de profeet"
+                },
+                {
+                    "verse": 5,
+                    "title": "Ik laat de Chaldeeën opstaan"
+                },
+                {
+                    "verse": 12,
+                    "title": "Waarom zwijgt U?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De last die de profeet Habakuk gezien heeft.",
+                    "html": "De last die de profeet Habakuk gezien heeft."
+                },
+                {
+                    "verse": 2,
+                    "text": "HEERE, hoelang roep ik al om hulp en U hoort niet? Hoelang schreeuw ik al tot U om het geweld en U redt niet?",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, hoelang roep ik al om hulp en U hoort niet? Hoelang schreeuw ik al tot U om het geweld en U redt niet?</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Waarom laat U mij onrecht zien en kijkt U toe bij ellende? Verwoesting en geweld staan voor mij. Er is ruzie en de strijd laait op.",
+                    "html": "<span class=\"direct-speech\"><i>Waarom laat U mij onrecht zien en kijkt U toe bij ellende? Verwoesting en geweld staan voor mij. Er is ruzie en de strijd laait op.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Daarom verslapt de wet en komt het recht nooit tevoorschijn. Want de goddeloze omsingelt de rechtvaardige. Zo komt het recht verdraaid naar buiten.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom verslapt de wet en komt het recht nooit tevoorschijn. Want de goddeloze omsingelt de rechtvaardige. Zo komt het recht verdraaid naar buiten.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Kijk rond onder de volken en verbaas je, ja, sta versteld. Want ik doe in jullie dagen iets dat jullie niet zouden geloven als het verteld werd.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk rond onder de volken en verbaas je, ja, sta versteld. Want ik doe in jullie dagen iets dat jullie niet zouden geloven als het verteld werd.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Want kijk, ik laat de Chaldeeën opstaan, dat bittere en snelle volk. Zij trekken over de hele breedte van de aarde om woningen in bezit te nemen die niet van hen zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Want kijk, ik laat de Chaldeeën opstaan, dat bittere en snelle volk. Zij trekken over de hele breedte van de aarde om woningen in bezit te nemen die niet van hen zijn.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Zij zijn angstaanjagend en verschrikkelijk. Hun recht en hun macht komen uit henzelf.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zijn angstaanjagend en verschrikkelijk. Hun recht en hun macht komen uit henzelf.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters komen aangestormd en van ver. Zij vliegen als een arend die zich op zijn prooi stort.",
+                    "html": "<span class=\"god-speaks\"><i>Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters komen aangestormd en van ver. Zij vliegen als een arend die zich op zijn prooi stort.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij komen allemaal om geweld te doen. Hun gezichten zijn naar voren gericht. Zij verzamelen gevangenen als zand.",
+                    "html": "<span class=\"god-speaks\"><i>Zij komen allemaal om geweld te doen. Hun gezichten zijn naar voren gericht. Zij verzamelen gevangenen als zand.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij werpen een wal op en nemen haar in.",
+                    "html": "<span class=\"god-speaks\"><i>Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij werpen een wal op en nemen haar in.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Dan trekken zij verder als de wind en zij gaan voorbij. Zo maken zij zich schuldig, want zij maken hun eigen kracht tot hun god.",
+                    "html": "<span class=\"god-speaks\"><i>Dan trekken zij verder als de wind en zij gaan voorbij. Zo maken zij zich schuldig, want zij maken hun eigen kracht tot hun god.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Bent U niet van oudsher de HEERE, mijn God, mijn Heilige? Wij zullen niet sterven. HEERE, U hebt hem aangesteld om te oordelen. Rots, U hebt hem neergezet om te straffen.",
+                    "html": "<span class=\"direct-speech\"><i>Bent U niet van oudsher de HEERE, mijn God, mijn Heilige? Wij zullen niet sterven. HEERE, U hebt hem aangesteld om te oordelen. Rots, U hebt hem neergezet om te straffen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Uw ogen zijn te rein om het kwade aan te zien. U kunt ellende niet aanzien. Waarom kijkt U dan toe bij mensen die ontrouw handelen? Waarom zwijgt U als de goddeloze iemand verslindt die rechtvaardiger is dan hij?",
+                    "html": "<span class=\"direct-speech\"><i>Uw ogen zijn te rein om het kwade aan te zien. U kunt ellende niet aanzien. Waarom kijkt U dan toe bij mensen die ontrouw handelen? Waarom zwijgt U als de goddeloze iemand verslindt die rechtvaardiger is dan hij?</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Waarom maakt U de mensen als de vissen van de zee, als kruipende dieren die geen heerser hebben?",
+                    "html": "<span class=\"direct-speech\"><i>Waarom maakt U de mensen als de vissen van de zee, als kruipende dieren die geen heerser hebben?</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij haalt ze allemaal op met een haak. Hij sleept ze bijeen in zijn net en verzamelt ze in zijn sleepnet. Daarom is hij blij en juicht hij.",
+                    "html": "<span class=\"direct-speech\"><i>Hij haalt ze allemaal op met een haak. Hij sleept ze bijeen in zijn net en verzamelt ze in zijn sleepnet. Daarom is hij blij en juicht hij.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Daarom offert hij aan zijn net en brandt hij wierook voor zijn sleepnet. Want daardoor is zijn deel vet geworden en zijn voedsel overvloedig.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom offert hij aan zijn net en brandt hij wierook voor zijn sleepnet. Want daardoor is zijn deel vet geworden en zijn voedsel overvloedig.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zal hij daarom altijd zijn net blijven leegmaken? Zal hij zonder medelijden volken blijven doden?",
+                    "html": "<span class=\"direct-speech\"><i>Zal hij daarom altijd zijn net blijven leegmaken? Zal hij zonder medelijden volken blijven doden?</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "De rechtvaardige zal door zijn geloof leven",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Schrijf het visioen op"
+                },
+                {
+                    "verse": 6,
+                    "title": "Vijf keer wee"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik ging op mijn wachtpost staan en stelde mij op de vesting op. Ik hield de wacht om te zien wat Hij tegen mij zou zeggen en wat ik zou antwoorden op mijn klacht.",
+                    "html": "Ik ging op mijn wachtpost staan en stelde mij op de vesting op. Ik hield de wacht om te zien wat Hij tegen mij zou zeggen en wat ik zou antwoorden op mijn klacht."
+                },
+                {
+                    "verse": 2,
+                    "text": "Toen antwoordde de HEERE mij: Schrijf het visioen op. Zet het duidelijk op tafels, zodat wie het leest, er hard mee kan weglopen.",
+                    "html": "Toen antwoordde de HEERE mij: <span class=\"direct-speech\"><i>Schrijf het visioen op. Zet het duidelijk op tafels, zodat wie het leest, er hard mee kan weglopen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Want het visioen wacht op de vastgestelde tijd. Aan het einde zal het spreken en het zal niet liegen. Als het uitblijft, wacht er dan op. Want het komt zeker; het zal niet uitblijven.",
+                    "html": "<span class=\"god-speaks\"><i>Want het visioen wacht op de vastgestelde tijd. Aan het einde zal het spreken en het zal niet liegen. Als het uitblijft, wacht er dan op. Want het komt zeker; het zal niet uitblijven.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Kijk, wie opgeblazen is, is niet oprecht van binnen. Maar de rechtvaardige zal door zijn geloof leven.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, wie opgeblazen is, is niet oprecht van binnen. Maar de rechtvaardige zal door zijn geloof leven.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het dodenrijk. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.",
+                    "html": "<span class=\"god-speaks\"><i>De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het dodenrijk. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Zullen zij niet allemaal een spotlied over hem aanheffen, een raadsel vol spot? Men zal zeggen: Wee wie opstapelt wat niet van hem is. Hoelang nog? Wee wie zichzelf verrijkt met onderpanden.",
+                    "html": "<span class=\"direct-speech\"><i>Zullen zij niet allemaal een spotlied over hem aanheffen, een raadsel vol spot? Men zal zeggen: <span class=\"direct-speech\"><i>Wee wie opstapelt wat niet van hem is. Hoelang nog? Wee wie zichzelf verrijkt met onderpanden.</i></span></i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Zullen je schuldeisers niet plotseling opstaan? Zullen zij niet wakker worden en je laten beven? Dan word jij hun buit.",
+                    "html": "<span class=\"direct-speech\"><i>Zullen je schuldeisers niet plotseling opstaan? Zullen zij niet wakker worden en je laten beven? Dan word jij hun buit.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Jij hebt veel volken beroofd. Daarom zullen alle overgebleven volken jou beroven. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.",
+                    "html": "<span class=\"direct-speech\"><i>Jij hebt veel volken beroofd. Daarom zullen alle overgebleven volken jou beroven. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Wee wie oneerlijke winst maakt voor zijn huis, om zijn nest hoog te bouwen en zo te ontkomen aan het onheil.",
+                    "html": "<span class=\"direct-speech\"><i>Wee wie oneerlijke winst maakt voor zijn huis, om zijn nest hoog te bouwen en zo te ontkomen aan het onheil.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Je hebt schande bedacht voor je eigen huis. Door veel volken uit te roeien heb je tegen jezelf gezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Je hebt schande bedacht voor je eigen huis. Door veel volken uit te roeien heb je tegen jezelf gezondigd.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Want de steen roept uit de muur en de balk antwoordt hem uit het houtwerk.",
+                    "html": "<span class=\"direct-speech\"><i>Want de steen roept uit de muur en de balk antwoordt hem uit het houtwerk.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Wee wie een stad met bloed bouwt en een stad met onrecht sticht.",
+                    "html": "<span class=\"direct-speech\"><i>Wee wie een stad met bloed bouwt en een stad met onrecht sticht.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Kijk, komt het niet van de HEERE van de legermachten dat volken zich aftobben voor het vuur? Dat naties zich voor niets vermoeien?",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, komt het niet van de HEERE van de legermachten dat volken zich aftobben voor het vuur? Dat naties zich voor niets vermoeien?</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Want de aarde zal vol worden van de kennis van de heerlijkheid van de HEERE, zoals het water de bodem van de zee bedekt.",
+                    "html": "<span class=\"direct-speech\"><i>Want de aarde zal vol worden van de kennis van de heerlijkheid van de HEERE, zoals het water de bodem van de zee bedekt.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Wee wie zijn naaste te drinken geeft, wie zijn gif erbij schenkt en hem dronken maakt om naar zijn naaktheid te kijken.",
+                    "html": "<span class=\"direct-speech\"><i>Wee wie zijn naaste te drinken geeft, wie zijn gif erbij schenkt en hem dronken maakt om naar zijn naaktheid te kijken.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Je zult verzadigd worden met schande in plaats van eer. Drink nu zelf en wankel. De beker uit de rechterhand van de HEERE komt bij jou. Schande zal je eer bedekken.",
+                    "html": "<span class=\"direct-speech\"><i>Je zult verzadigd worden met schande in plaats van eer. Drink nu zelf en wankel. De beker uit de rechterhand van de HEERE komt bij jou. Schande zal je eer bedekken.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Want het geweld tegen de Libanon zal je bedekken. De verwoesting van de dieren zal je schrik aanjagen. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.",
+                    "html": "<span class=\"direct-speech\"><i>Want het geweld tegen de Libanon zal je bedekken. De verwoesting van de dieren zal je schrik aanjagen. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Wat heeft een gesneden beeld voor nut, als de maker het gesneden heeft? Wat een gegoten beeld, dat leugens leert? De maker vertrouwt op zijn eigen maaksel, terwijl hij stomme afgoden gemaakt heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Wat heeft een gesneden beeld voor nut, als de maker het gesneden heeft? Wat een gegoten beeld, dat leugens leert? De maker vertrouwt op zijn eigen maaksel, terwijl hij stomme afgoden gemaakt heeft.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Wee wie tegen een stuk hout zegt: word wakker! en tegen een stomme steen: sta op! Zou dat iets kunnen leren? Kijk, het is met goud en zilver overtrokken, maar er zit helemaal geen adem in.",
+                    "html": "<span class=\"direct-speech\"><i>Wee wie tegen een stuk hout zegt:</i></span> word wakker! en tegen een stomme steen: sta op! Zou dat iets kunnen leren? Kijk, het is met goud en zilver overtrokken, maar er zit helemaal geen adem in."
+                },
+                {
+                    "verse": 20,
+                    "text": "Maar de HEERE is in Zijn heilige tempel. Wees stil voor Hem, heel de aarde!",
+                    "html": "<span class=\"direct-speech\"><i>Maar de HEERE is in Zijn heilige tempel. Wees stil voor Hem, heel de aarde!</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Het gebed van Habakuk",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "God komt van Theman"
+                },
+                {
+                    "verse": 16,
+                    "title": "Toch zal ik juichen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Een gebed van de profeet Habakuk, op de wijs van klaagliederen.",
+                    "html": "Een gebed van de profeet Habakuk, op de wijs van klaagliederen."
+                },
+                {
+                    "verse": 2,
+                    "text": "HEERE, ik heb Uw boodschap gehoord en ik ben bang geworden. HEERE, houd Uw werk in leven midden in de jaren. Maak het bekend midden in de jaren. Denk in Uw toorn aan Uw ontferming.",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, ik heb Uw boodschap gehoord en ik ben bang geworden. HEERE, houd Uw werk in leven midden in de jaren. Maak het bekend midden in de jaren. Denk in Uw toorn aan Uw ontferming.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "God kwam van Theman en de Heilige van de berg Paran. Sela. Zijn pracht bedekte de hemel en de aarde was vol van Zijn lof.",
+                    "html": "<span class=\"direct-speech\"><i>God kwam van Theman en de Heilige van de berg Paran. Sela. Zijn pracht bedekte de hemel en de aarde was vol van Zijn lof.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Er was een glans als van licht. Stralen kwamen uit Zijn hand, en daar was Zijn kracht verborgen.",
+                    "html": "<span class=\"direct-speech\"><i>Er was een glans als van licht. Stralen kwamen uit Zijn hand, en daar was Zijn kracht verborgen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Voor Hem uit ging de pest en de koorts volgde Zijn voeten.",
+                    "html": "<span class=\"direct-speech\"><i>Voor Hem uit ging de pest en de koorts volgde Zijn voeten.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij stond stil en deed de aarde beven. Hij keek en liet de volken opschrikken. De eeuwige bergen werden verbrijzeld en de oude heuvels bogen zich. Zijn wegen zijn eeuwig.",
+                    "html": "<span class=\"direct-speech\"><i>Hij stond stil en deed de aarde beven. Hij keek en liet de volken opschrikken. De eeuwige bergen werden verbrijzeld en de oude heuvels bogen zich. Zijn wegen zijn eeuwig.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik zag de tenten van Kusan in nood. De tentdoeken van het land Midian trilden.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zag de tenten van Kusan in nood. De tentdoeken van het land Midian trilden.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Was de HEERE woedend op de rivieren? Was Uw toorn tegen de rivieren gericht? Was Uw woede tegen de zee, toen U op Uw paarden reed en op Uw wagens van redding?",
+                    "html": "<span class=\"direct-speech\"><i>Was de HEERE woedend op de rivieren? Was Uw toorn tegen de rivieren gericht? Was Uw woede tegen de zee, toen U op Uw paarden reed en op Uw wagens van redding?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "U haalde Uw boog tevoorschijn, zoals U met eden gezworen had. Sela. U spleet de aarde open met rivieren.",
+                    "html": "<span class=\"direct-speech\"><i>U haalde Uw boog tevoorschijn, zoals U met eden gezworen had. Sela. U spleet de aarde open met rivieren.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "De bergen zagen U en beefden. Een stortvloed ging voorbij. De diepte liet haar stem horen en hief haar handen omhoog.",
+                    "html": "<span class=\"direct-speech\"><i>De bergen zagen U en beefden. Een stortvloed ging voorbij. De diepte liet haar stem horen en hief haar handen omhoog.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "De zon en de maan bleven staan in hun woning. Uw pijlen gingen weg als licht en Uw speer flitste als de bliksem.",
+                    "html": "<span class=\"direct-speech\"><i>De zon en de maan bleven staan in hun woning. Uw pijlen gingen weg als licht en Uw speer flitste als de bliksem.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "In woede schreed U door het land. In toorn vertrapte U de volken.",
+                    "html": "<span class=\"direct-speech\"><i>In woede schreed U door het land. In toorn vertrapte U de volken.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "U trok uit om Uw volk te redden, om Uw gezalfde te redden. U verbrijzelde de kop van het huis van de goddeloze en legde het bloot van voet tot nek. Sela.",
+                    "html": "<span class=\"direct-speech\"><i>U trok uit om Uw volk te redden, om Uw gezalfde te redden. U verbrijzelde de kop van het huis van de goddeloze en legde het bloot van voet tot nek. Sela.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "U doorboorde met zijn eigen speren het hoofd van zijn krijgers. Zij stormden aan om mij te verstrooien. Zij juichten alsof zij in het verborgene de armen zouden verslinden.",
+                    "html": "<span class=\"direct-speech\"><i>U doorboorde met zijn eigen speren het hoofd van zijn krijgers. Zij stormden aan om mij te verstrooien. Zij juichten alsof zij in het verborgene de armen zouden verslinden.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "U betrad de zee met Uw paarden, de grote watermassa's.",
+                    "html": "<span class=\"direct-speech\"><i>U betrad de zee met Uw paarden, de grote watermassa's.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Ik hoorde het en mijn binnenste beefde. Bij dat geluid trilden mijn lippen. Mijn botten werden slap en mijn benen wankelden. Toch zal ik rustig wachten op de dag van benauwdheid, als die optrekt tegen het volk dat hem aanvalt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik hoorde het en mijn binnenste beefde. Bij dat geluid trilden mijn lippen. Mijn botten werden slap en mijn benen wankelden. Toch zal ik rustig wachten op de dag van benauwdheid, als die optrekt tegen het volk dat hem aanvalt.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Al zal de vijgenboom niet bloeien en al zit er geen vrucht aan de wijnstok. Al laat de olijfboom het afweten en brengen de velden geen voedsel voort. Al is er geen schaap meer in de kooi en geen rund meer in de stal.",
+                    "html": "<span class=\"direct-speech\"><i>Al zal de vijgenboom niet bloeien en al zit er geen vrucht aan de wijnstok. Al laat de olijfboom het afweten en brengen de velden geen voedsel voort. Al is er geen schaap meer in de kooi en geen rund meer in de stal.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Toch zal ik juichen in de HEERE. Ik zal blij zijn in de God die mij redt.",
+                    "html": "<span class=\"direct-speech\"><i>Toch zal ik juichen in de HEERE. Ik zal blij zijn in de God die mij redt.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij snaarspel.",
+                    "html": "<span class=\"direct-speech\"><i>De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij snaarspel.</i></span>"
+                }
+            ]
+        }
+    ]
+}

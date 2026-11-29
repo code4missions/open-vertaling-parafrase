@@ -1,0 +1,101 @@
+{
+    "book": {
+        "slug": "3johannes",
+        "name": "3 Johannes",
+        "testament": "NT",
+        "order": 80
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Volg het goede na",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Gajus en de gastvrijheid"
+                },
+                {
+                    "verse": 9,
+                    "title": "Diotrefes en Demetrius"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van de oudste. Aan de geliefde Gajus, die ik echt liefheb.",
+                    "html": "Van de oudste. Aan de geliefde Gajus, die ik echt liefheb."
+                },
+                {
+                    "verse": 2,
+                    "text": "Geliefde, ik hoop dat het je in alles goed gaat en dat je gezond bent, zoals het je ziel goed gaat.",
+                    "html": "Geliefde, ik hoop dat het je in alles goed gaat en dat je gezond bent, zoals het je ziel goed gaat."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik was heel blij toen er gelovigen kwamen die getuigden van jouw waarheid, en hoe jij in de waarheid leeft.",
+                    "html": "Ik was heel blij toen er gelovigen kwamen die getuigden van jouw waarheid, en hoe jij in de waarheid leeft."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik ken geen grotere blijdschap dan te horen dat mijn kinderen in de waarheid leven.",
+                    "html": "Ik ken geen grotere blijdschap dan te horen dat mijn kinderen in de waarheid leven."
+                },
+                {
+                    "verse": 5,
+                    "text": "Geliefde, je handelt trouw in alles wat je doet voor je medegelovigen, en zelfs voor vreemdelingen.",
+                    "html": "Geliefde, je handelt trouw in alles wat je doet voor je medegelovigen, en zelfs voor vreemdelingen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Zij hebben in de samenkomst getuigd van jouw liefde. Je doet er goed aan hen verder te helpen op een manier die God waard is.",
+                    "html": "Zij hebben in de samenkomst getuigd van jouw liefde. Je doet er goed aan hen verder te helpen op een manier die God waard is."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zij zijn namelijk voor Zijn Naam op weg gegaan en nemen niets aan van de volken.",
+                    "html": "Zij zijn namelijk voor Zijn Naam op weg gegaan en nemen niets aan van de volken."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wij horen zulke mensen te ontvangen. Dan worden wij medewerkers van de waarheid.",
+                    "html": "Wij horen zulke mensen te ontvangen. Dan worden wij medewerkers van de waarheid."
+                },
+                {
+                    "verse": 9,
+                    "text": "Ik heb aan de gemeenschap geschreven. Maar Diotrefes, die er graag de eerste wil zijn, aanvaardt ons niet.",
+                    "html": "Ik heb aan de gemeenschap geschreven. Maar Diotrefes, die er graag de eerste wil zijn, aanvaardt ons niet."
+                },
+                {
+                    "verse": 10,
+                    "text": "Kom ik daarom, dan zal ik zijn daden aan de orde stellen. Hij kletst met slechte woorden over ons. Daar blijft het niet bij: hij ontvangt zelf de gelovigen niet en houdt anderen die dat willen tegen. Hij gooit hen zelfs de gemeenschap uit.",
+                    "html": "Kom ik daarom, dan zal ik zijn daden aan de orde stellen. Hij kletst met slechte woorden over ons. Daar blijft het niet bij: hij ontvangt zelf de gelovigen niet en houdt anderen die dat willen tegen. Hij gooit hen zelfs de gemeenschap uit."
+                },
+                {
+                    "verse": 11,
+                    "text": "Geliefde, volg niet het kwade na, maar het goede. Wie goed doet, is uit God. Wie kwaad doet, heeft God niet gezien.",
+                    "html": "Geliefde, volg niet het kwade na, maar het goede. Wie goed doet, is uit God. Wie kwaad doet, heeft God niet gezien."
+                },
+                {
+                    "verse": 12,
+                    "text": "Over Demetrius getuigt iedereen goed, en de waarheid zelf ook. Wij getuigen ook, en jij weet dat ons getuigenis waar is.",
+                    "html": "Over Demetrius getuigt iedereen goed, en de waarheid zelf ook. Wij getuigen ook, en jij weet dat ons getuigenis waar is."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik had je veel te schrijven, maar ik wil je niet schrijven met inkt en pen.",
+                    "html": "Ik had je veel te schrijven, maar ik wil je niet schrijven met inkt en pen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik hoop je snel te zien, dan zullen wij persoonlijk spreken.",
+                    "html": "Ik hoop je snel te zien, dan zullen wij persoonlijk spreken."
+                },
+                {
+                    "verse": 15,
+                    "text": "Vrede voor jou. De vrienden groeten je. Groet de vrienden bij naam.",
+                    "html": "Vrede voor jou. De vrienden groeten je. Groet de vrienden bij naam."
+                }
+            ]
+        }
+    ]
+}

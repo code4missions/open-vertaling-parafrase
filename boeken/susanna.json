@@ -1,0 +1,362 @@
+{
+    "book": {
+        "slug": "susanna",
+        "name": "Susanna",
+        "testament": "AP",
+        "order": 50
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Susanna en de twee rechters",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Twee rechters uit het volk"
+                },
+                {
+                    "verse": 7,
+                    "title": "Zij loeren op haar in de tuin"
+                },
+                {
+                    "verse": 15,
+                    "title": "In de tuin"
+                },
+                {
+                    "verse": 28,
+                    "title": "Ter dood veroordeeld"
+                },
+                {
+                    "verse": 45,
+                    "title": "Daniël onderbreekt de gang naar de dood"
+                },
+                {
+                    "verse": 54,
+                    "title": "Onder welke boom?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Er woonde in Babel een man die Jojakim heette.",
+                    "html": "Er woonde in Babel een man die Jojakim heette."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij trouwde met een vrouw die Susanna heette, een dochter van Chelkias. Zij was heel mooi en had ontzag voor de Heere.",
+                    "html": "Hij trouwde met een vrouw die Susanna heette, een dochter van Chelkias. Zij was heel mooi en had ontzag voor de Heere."
+                },
+                {
+                    "verse": 3,
+                    "text": "Want haar ouders waren rechtvaardig en hadden hun dochter onderwezen volgens de wet van Mozes.",
+                    "html": "Want haar ouders waren rechtvaardig en hadden hun dochter onderwezen volgens de wet van Mozes."
+                },
+                {
+                    "verse": 4,
+                    "text": "Jojakim was heel rijk. Hij had een tuin naast zijn huis, en de Joden kwamen bij hem samen, omdat hij de aanzienlijkste van hen allen was.",
+                    "html": "Jojakim was heel rijk. Hij had een tuin naast zijn huis, en de Joden kwamen bij hem samen, omdat hij de aanzienlijkste van hen allen was."
+                },
+                {
+                    "verse": 5,
+                    "text": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten en rechters die het volk leken te leiden.",
+                    "html": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten en rechters die het volk leken te leiden."
+                },
+                {
+                    "verse": 6,
+                    "text": "Zij waren voortdurend in het huis van Jojakim, en iedereen die een rechtszaak had, kwam bij hen.",
+                    "html": "Zij waren voortdurend in het huis van Jojakim, en iedereen die een rechtszaak had, kwam bij hen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Als het volk 's middags vertrokken was, ging Susanna wandelen in de tuin van haar man.",
+                    "html": "Als het volk &apos;s middags vertrokken was, ging Susanna wandelen in de tuin van haar man."
+                },
+                {
+                    "verse": 8,
+                    "text": "De twee oudsten zagen haar elke dag de tuin in gaan en wandelen, en zij ontbrandden in begeerte naar haar.",
+                    "html": "De twee oudsten zagen haar elke dag de tuin in gaan en wandelen, en zij ontbrandden in begeerte naar haar."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij verdraaiden hun eigen verstand en wendden hun ogen af, zodat zij niet naar de hemel keken en niet aan rechtvaardige oordelen dachten.",
+                    "html": "Zij verdraaiden hun eigen verstand en wendden hun ogen af, zodat zij niet naar de hemel keken en niet aan rechtvaardige oordelen dachten."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij waren allebei op haar ontbrand, maar zij vertelden elkaar hun pijn niet,",
+                    "html": "Zij waren allebei op haar ontbrand, maar zij vertelden elkaar hun pijn niet,"
+                },
+                {
+                    "verse": 11,
+                    "text": "omdat zij zich schaamden om hun begeerte te vertellen en dat zij met haar wilden slapen.",
+                    "html": "omdat zij zich schaamden om hun begeerte te vertellen en dat zij met haar wilden slapen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Elke dag loerden zij op de kans om haar te zien.",
+                    "html": "Elke dag loerden zij op de kans om haar te zien."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zij zeiden tegen elkaar: Kom, laten wij naar huis gaan, want het is etenstijd.",
+                    "html": "Zij zeiden tegen elkaar: <span class=\"direct-speech\"><i>Kom, laten wij naar huis gaan, want het is etenstijd.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Zij gingen naar buiten en namen afscheid, maar zij keerden om en kwamen op hetzelfde moment weer samen. Toen zij elkaar naar de reden vroegen, bekenden zij elkaar hun begeerte. Toen spraken zij samen een geschikt moment af waarop zij haar alleen zouden kunnen treffen.",
+                    "html": "Zij gingen naar buiten en namen afscheid, maar zij keerden om en kwamen op hetzelfde moment weer samen. Toen zij elkaar naar de reden vroegen, bekenden zij elkaar hun begeerte. Toen spraken zij samen een geschikt moment af waarop zij haar alleen zouden kunnen treffen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen zij een goede dag hadden uitgekozen, kwam Susanna zoals zij dagelijks gewend was, alleen met twee dienstmeisjes, en zij wilde zich in de tuin wassen, want het was erg warm.",
+                    "html": "Toen zij een goede dag hadden uitgekozen, kwam Susanna zoals zij dagelijks gewend was, alleen met twee dienstmeisjes, en zij wilde zich in de tuin wassen, want het was erg warm."
+                },
+                {
+                    "verse": 16,
+                    "text": "Er was daar niemand behalve de twee oudsten, die zich verstopt hadden en op haar loerden.",
+                    "html": "Er was daar niemand behalve de twee oudsten, die zich verstopt hadden en op haar loerden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Zij zei tegen haar dienstmeisjes: Haal zalf en zeep voor mij en sluit de deuren van de tuin, zodat ik mij kan wassen.",
+                    "html": "Zij zei tegen haar dienstmeisjes: <span class=\"direct-speech\"><i>Haal zalf en zeep voor mij en sluit de deuren van de tuin, zodat ik mij kan wassen.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat haar opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden.",
+                    "html": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat haar opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden."
+                },
+                {
+                    "verse": 19,
+                    "text": "Toen de dienstmeisjes weg waren, stonden de twee oudsten op, liepen naar haar toe en zeiden:",
+                    "html": "Toen de dienstmeisjes weg waren, stonden de twee oudsten op, liepen naar haar toe en zeiden:"
+                },
+                {
+                    "verse": 20,
+                    "text": "Kijk, de deuren van de tuin zijn dicht en niemand ziet ons, en wij branden van verlangen naar je. Doe daarom wat wij willen en slaap met ons.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, de deuren van de tuin zijn dicht en niemand ziet ons, en wij branden van verlangen naar je. Doe daarom wat wij willen en slaap met ons.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Maar als je dat niet doet, zullen wij tegen je getuigen dat er een jongeman bij je was en dat je daarom je dienstmeisjes hebt weggestuurd.",
+                    "html": "<span class=\"direct-speech\"><i>Maar als je dat niet doet, zullen wij tegen je getuigen dat er een jongeman bij je was en dat je daarom je dienstmeisjes hebt weggestuurd.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Susanna zuchtte diep en zei: Ik zit van alle kanten klem. Want als ik dat doe, ben ik des doods; en als ik het niet doe, ontkom ik niet aan jullie handen.",
+                    "html": "Susanna zuchtte diep en zei: <span class=\"direct-speech\"><i>Ik zit van alle kanten klem. Want als ik dat doe, ben ik des doods; en als ik het niet doe, ontkom ik niet aan jullie handen.</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "Maar het is beter voor mij om het niet te doen en in jullie handen te vallen, dan te zondigen tegen de Heere.",
+                    "html": "<span class=\"direct-speech\"><i>Maar het is beter voor mij om het niet te doen en in jullie handen te vallen, dan te zondigen tegen de Heere.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "En Susanna riep met luide stem, en de twee oudsten schreeuwden tegen haar in.",
+                    "html": "En Susanna riep met luide stem, en de twee oudsten schreeuwden tegen haar in."
+                },
+                {
+                    "verse": 25,
+                    "text": "Een van hen rende weg en deed de deuren van de tuin open.",
+                    "html": "Een van hen rende weg en deed de deuren van de tuin open."
+                },
+                {
+                    "verse": 26,
+                    "text": "Toen de mensen van het huis het geschreeuw in de tuin hoorden, renden zij door de zijdeur naar binnen om te zien wat haar overkomen was.",
+                    "html": "Toen de mensen van het huis het geschreeuw in de tuin hoorden, renden zij door de zijdeur naar binnen om te zien wat haar overkomen was."
+                },
+                {
+                    "verse": 27,
+                    "text": "Toen de oudsten hun verhaal deden, schaamden de knechten zich diep, want zoiets was nooit eerder over Susanna gezegd.",
+                    "html": "Toen de oudsten hun verhaal deden, schaamden de knechten zich diep, want zoiets was nooit eerder over Susanna gezegd."
+                },
+                {
+                    "verse": 28,
+                    "text": "De volgende dag kwam het volk bijeen in het huis van haar man Jojakim, en ook de twee oudsten kwamen, vol kwade plannen tegen Susanna om haar te laten doden.",
+                    "html": "De volgende dag kwam het volk bijeen in het huis van haar man Jojakim, en ook de twee oudsten kwamen, vol kwade plannen tegen Susanna om haar te laten doden."
+                },
+                {
+                    "verse": 29,
+                    "text": "Zij zeiden tegen het volk: Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim. En zij lieten haar halen.",
+                    "html": "Zij zeiden tegen het volk: <span class=\"direct-speech\"><i>Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim.</i></span> En zij lieten haar halen."
+                },
+                {
+                    "verse": 30,
+                    "text": "Zij kwam met haar ouders, haar kinderen en heel haar familie.",
+                    "html": "Zij kwam met haar ouders, haar kinderen en heel haar familie."
+                },
+                {
+                    "verse": 31,
+                    "text": "Susanna was heel fijn en mooi van gezicht.",
+                    "html": "Susanna was heel fijn en mooi van gezicht."
+                },
+                {
+                    "verse": 32,
+                    "text": "Daarom gaven die schurken bevel dat zij haar gezicht moest ontbloten, want zij was gesluierd, zodat zij zich aan haar schoonheid konden verzadigen.",
+                    "html": "Daarom gaven die schurken bevel dat zij haar gezicht moest ontbloten, want zij was gesluierd, zodat zij zich aan haar schoonheid konden verzadigen."
+                },
+                {
+                    "verse": 33,
+                    "text": "Wie bij haar waren en allen die haar zagen, huilden.",
+                    "html": "Wie bij haar waren en allen die haar zagen, huilden."
+                },
+                {
+                    "verse": 34,
+                    "text": "De twee oudsten stonden op midden in het volk en legden hun handen op haar hoofd.",
+                    "html": "De twee oudsten stonden op midden in het volk en legden hun handen op haar hoofd."
+                },
+                {
+                    "verse": 35,
+                    "text": "Maar zij huilde en keek omhoog naar de hemel, want haar hart vertrouwde op de Heere.",
+                    "html": "Maar zij huilde en keek omhoog naar de hemel, want haar hart vertrouwde op de Heere."
+                },
+                {
+                    "verse": 36,
+                    "text": "De oudsten zeiden: Toen wij alleen in de tuin wandelden, kwam zij binnen met twee dienstmeisjes, deed de deuren van de tuin dicht en stuurde de meisjes weg.",
+                    "html": "De oudsten zeiden: <span class=\"direct-speech\"><i>Toen wij alleen in de tuin wandelden, kwam zij binnen met twee dienstmeisjes, deed de deuren van de tuin dicht en stuurde de meisjes weg.</i></span>"
+                },
+                {
+                    "verse": 37,
+                    "text": "Er kwam een jongeman naar haar toe, die zich verstopt had, en hij ging bij haar liggen.",
+                    "html": "<span class=\"direct-speech\"><i>Er kwam een jongeman naar haar toe, die zich verstopt had, en hij ging bij haar liggen.</i></span>"
+                },
+                {
+                    "verse": 38,
+                    "text": "Maar wij waren in de hoek van de tuin, en toen wij die schande zagen, renden wij naar haar toe.",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij waren in de hoek van de tuin, en toen wij die schande zagen, renden wij naar haar toe.</i></span>"
+                },
+                {
+                    "verse": 39,
+                    "text": "Wij zagen hen bij elkaar, maar wij konden die jongeman niet vastgrijpen, omdat hij sterker was dan wij. Hij deed de deuren open en sprong naar buiten.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zagen hen bij elkaar, maar wij konden die jongeman niet vastgrijpen, omdat hij sterker was dan wij. Hij deed de deuren open en sprong naar buiten.</i></span>"
+                },
+                {
+                    "verse": 40,
+                    "text": "Maar haar grepen wij vast en wij vroegen haar wie die jongeman was, en zij wilde het ons niet zeggen. Dit getuigen wij.",
+                    "html": "<span class=\"direct-speech\"><i>Maar haar grepen wij vast en wij vroegen haar wie die jongeman was, en zij wilde het ons niet zeggen. Dit getuigen wij.</i></span>"
+                },
+                {
+                    "verse": 41,
+                    "text": "De vergadering geloofde hen, omdat zij oudsten en rechters van het volk waren, en zij veroordeelden haar ter dood.",
+                    "html": "De vergadering geloofde hen, omdat zij oudsten en rechters van het volk waren, en zij veroordeelden haar ter dood."
+                },
+                {
+                    "verse": 42,
+                    "text": "Maar Susanna riep met luide stem: Eeuwige God, U die de verborgen dingen kent en alles weet voordat het gebeurt,",
+                    "html": "Maar Susanna riep met luide stem: <span class=\"direct-speech\"><i>Eeuwige God, U die de verborgen dingen kent en alles weet voordat het gebeurt,</i></span>"
+                },
+                {
+                    "verse": 43,
+                    "text": "U weet dat zij leugens tegen mij getuigen. En kijk, ik moet sterven, terwijl ik niets gedaan heb van wat zij vals tegen mij getuigen.",
+                    "html": "<span class=\"direct-speech\"><i>U weet dat zij leugens tegen mij getuigen. En kijk, ik moet sterven, terwijl ik niets gedaan heb van wat zij vals tegen mij getuigen.</i></span>"
+                },
+                {
+                    "verse": 44,
+                    "text": "En God hoorde haar stem.",
+                    "html": "En God hoorde haar stem."
+                },
+                {
+                    "verse": 45,
+                    "text": "Toen men haar wegvoerde om te sterven, wekte God de heilige geest op van een jongeman die Daniël heette.",
+                    "html": "Toen men haar wegvoerde om te sterven, wekte God de heilige geest op van een jongeman die Daniël heette."
+                },
+                {
+                    "verse": 46,
+                    "text": "Hij riep met luide stem: Ik ben vrij van dit bloed.",
+                    "html": "Hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben vrij van dit bloed.</i></span>"
+                },
+                {
+                    "verse": 47,
+                    "text": "Heel het volk draaide zich naar hem om en zei: Wat zijn dat voor woorden die jij gesproken hebt?",
+                    "html": "Heel het volk draaide zich naar hem om en zei: <span class=\"direct-speech\"><i>Wat zijn dat voor woorden die jij gesproken hebt?</i></span>"
+                },
+                {
+                    "verse": 48,
+                    "text": "Maar hij ging midden tussen hen staan en zei: Zijn jullie zo dwaas, Israëlieten, dat jullie een dochter van Israël veroordelen voordat jullie de zaak onderzocht hebben en de waarheid kennen?",
+                    "html": "Maar hij ging midden tussen hen staan en zei: <span class=\"direct-speech\"><i>Zijn jullie zo dwaas, Israëlieten, dat jullie een dochter van Israël veroordelen voordat jullie de zaak onderzocht hebben en de waarheid kennen?</i></span>"
+                },
+                {
+                    "verse": 49,
+                    "text": "Ga terug naar de rechtszitting, want zij hebben vals tegen haar getuigd.",
+                    "html": "<span class=\"direct-speech\"><i>Ga terug naar de rechtszitting, want zij hebben vals tegen haar getuigd.</i></span>"
+                },
+                {
+                    "verse": 50,
+                    "text": "Heel het volk keerde haastig terug, en de oudsten zeiden tegen hem: Kom hier en ga in ons midden zitten en leg het ons uit, want God heeft jou het rechtersambt gegeven.",
+                    "html": "Heel het volk keerde haastig terug, en de oudsten zeiden tegen hem: <span class=\"direct-speech\"><i>Kom hier en ga in ons midden zitten en leg het ons uit, want God heeft jou het rechtersambt gegeven.</i></span>"
+                },
+                {
+                    "verse": 51,
+                    "text": "Daniël zei tegen hen: Zet die twee ver uit elkaar, dan zal ik hen ondervragen.",
+                    "html": "Daniël zei tegen hen: <span class=\"direct-speech\"><i>Zet die twee ver uit elkaar, dan zal ik hen ondervragen.</i></span>"
+                },
+                {
+                    "verse": 52,
+                    "text": "Toen de een van de ander gescheiden was, riep hij er een bij zich en zei tegen hem: Jij bent oud geworden in slechte dagen. Nu komen je zonden over je die je vroeger gedaan hebt,",
+                    "html": "Toen de een van de ander gescheiden was, riep hij er een bij zich en zei tegen hem: <span class=\"direct-speech\"><i>Jij bent oud geworden in slechte dagen. Nu komen je zonden over je die je vroeger gedaan hebt,</i></span>"
+                },
+                {
+                    "verse": 53,
+                    "text": "toen je onrechtvaardige vonnissen velde, de onschuldige veroordeelde en de schuldige liet gaan, terwijl de Heere zegt: je zult de onschuldige en de rechtvaardige niet doden.",
+                    "html": "<span class=\"direct-speech\"><i>toen je onrechtvaardige vonnissen velde, de onschuldige veroordeelde en de schuldige liet gaan, terwijl de Heere zegt: je zult de onschuldige en de rechtvaardige niet doden.</i></span>"
+                },
+                {
+                    "verse": 54,
+                    "text": "Vooruit dan, als je hen gezien hebt, zeg dan onder welke boom je hen bij elkaar hebt zien zijn. En hij zei: Onder een mastiekboom.",
+                    "html": "<span class=\"direct-speech\"><i>Vooruit dan, als je hen gezien hebt, zeg dan onder welke boom je hen bij elkaar hebt zien zijn.</i></span> En hij zei: <span class=\"direct-speech\"><i>Onder een mastiekboom.</i></span>"
+                },
+                {
+                    "verse": 55,
+                    "text": "Toen zei Daniël: Heel goed. Je hebt tegen je eigen hoofd gelogen, want de engel van de Heere zal nu bevel van God krijgen en je middendoor klieven.",
+                    "html": "Toen zei Daniël: <span class=\"direct-speech\"><i>Heel goed. Je hebt tegen je eigen hoofd gelogen, want de engel van de Heere zal nu bevel van God krijgen en je middendoor klieven.</i></span>"
+                },
+                {
+                    "verse": 56,
+                    "text": "Toen hij hem had laten weggaan, gaf hij bevel de ander voor te brengen, en hij zei tegen hem: Jij nakomeling van Kanaän en niet van Juda, de schoonheid heeft je bedrogen en de begeerte heeft je hart verdraaid.",
+                    "html": "Toen hij hem had laten weggaan, gaf hij bevel de ander voor te brengen, en hij zei tegen hem: <span class=\"direct-speech\"><i>Jij nakomeling van Kanaän en niet van Juda, de schoonheid heeft je bedrogen en de begeerte heeft je hart verdraaid.</i></span>"
+                },
+                {
+                    "verse": 57,
+                    "text": "Zo hebben jullie het met de dochters van Israël gedaan, en die gingen uit angst met jullie mee. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.",
+                    "html": "<span class=\"direct-speech\"><i>Zo hebben jullie het met de dochters van Israël gedaan, en die gingen uit angst met jullie mee. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.</i></span>"
+                },
+                {
+                    "verse": 58,
+                    "text": "Zeg mij nu: onder welke boom heb je hen betrapt terwijl zij bij elkaar waren? En hij zei: Onder een eik.",
+                    "html": "<span class=\"direct-speech\"><i>Zeg mij nu: onder welke boom heb je hen betrapt terwijl zij bij elkaar waren?</i></span> En hij zei: <span class=\"direct-speech\"><i>Onder een eik.</i></span>"
+                },
+                {
+                    "verse": 59,
+                    "text": "Toen zei Daniël tegen hem: Heel goed. Ook jij hebt tegen je eigen hoofd gelogen, want de engel van God, die het zwaard heeft, staat klaar om je middendoor te houwen en jullie uit te roeien.",
+                    "html": "Toen zei Daniël tegen hem: <span class=\"direct-speech\"><i>Heel goed. Ook jij hebt tegen je eigen hoofd gelogen, want de engel van God, die het zwaard heeft, staat klaar om je middendoor te houwen en jullie uit te roeien.</i></span>"
+                },
+                {
+                    "verse": 60,
+                    "text": "En heel de vergadering riep met luide stem en zij prezen God, die een Redder is van wie op Hem hopen.",
+                    "html": "En heel de vergadering riep met luide stem en zij prezen God, die een Redder is van wie op Hem hopen."
+                },
+                {
+                    "verse": 61,
+                    "text": "Zij kwamen in opstand tegen de twee oudsten, omdat Daniël hen uit hun eigen mond van vals getuigenis had ontmaskerd.",
+                    "html": "Zij kwamen in opstand tegen de twee oudsten, omdat Daniël hen uit hun eigen mond van vals getuigenis had ontmaskerd."
+                },
+                {
+                    "verse": 62,
+                    "text": "Zij deden met hen naar de wet van Mozes, zoals zij hun naaste kwaad hadden willen doen, en zij doodden hen. Zo werd die dag onschuldig bloed gered.",
+                    "html": "Zij deden met hen naar de wet van Mozes, zoals zij hun naaste kwaad hadden willen doen, en zij doodden hen. Zo werd die dag onschuldig bloed gered."
+                },
+                {
+                    "verse": 63,
+                    "text": "Chelkias en zijn vrouw prezen God om hun dochter Susanna, samen met haar man Jojakim en heel haar familie, omdat er niets oneerlijks bij haar was gevonden.",
+                    "html": "Chelkias en zijn vrouw prezen God om hun dochter Susanna, samen met haar man Jojakim en heel haar familie, omdat er niets oneerlijks bij haar was gevonden."
+                },
+                {
+                    "verse": 64,
+                    "text": "En Daniël werd groot voor het volk, vanaf die dag en daarna.",
+                    "html": "En Daniël werd groot voor het volk, vanaf die dag en daarna."
+                }
+            ]
+        }
+    ]
+}

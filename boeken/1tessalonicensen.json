@@ -1,0 +1,531 @@
+{
+    "book": {
+        "slug": "1tessalonicensen",
+        "name": "1 Thessalonicenzen",
+        "testament": "NT",
+        "order": 68
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Een voorbeeld voor alle gelovigen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Dank voor jullie geloof"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Paulus, Silvanus en Timotheüs. Aan de gemeenschap van Tessalonicensen, die in God de Vader en de Heere Jezus Christus is. Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.",
+                    "html": "Van Paulus, Silvanus en Timotheüs. Aan de gemeenschap van Tessalonicensen, die in God de Vader en de Heere Jezus Christus is. Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus."
+                },
+                {
+                    "verse": 2,
+                    "text": "Wij danken God altijd voor jullie allemaal en denken aan jullie in onze gebeden.",
+                    "html": "Wij danken God altijd voor jullie allemaal en denken aan jullie in onze gebeden."
+                },
+                {
+                    "verse": 3,
+                    "text": "Steeds denken wij voor onze God en Vader aan jullie. Wij denken aan het werk van jullie geloof, de inzet van jullie liefde en jullie volharding in de hoop op onze Heere Jezus Christus.",
+                    "html": "Steeds denken wij voor onze God en Vader aan jullie. Wij denken aan het werk van jullie geloof, de inzet van jullie liefde en jullie volharding in de hoop op onze Heere Jezus Christus."
+                },
+                {
+                    "verse": 4,
+                    "text": "Broeders, jullie zijn geliefd en wij weten dat God jullie uitgekozen heeft.",
+                    "html": "Broeders, jullie zijn geliefd en wij weten dat God jullie uitgekozen heeft."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ons evangelie kwam namelijk niet alleen met woorden bij jullie, maar ook met kracht, met de Heilige Geest en met volle zekerheid. Jullie weten hoe wij onder jullie geleefd hebben, om jullie te helpen.",
+                    "html": "Ons evangelie kwam namelijk niet alleen met woorden bij jullie, maar ook met kracht, met de Heilige Geest en met volle zekerheid. Jullie weten hoe wij onder jullie geleefd hebben, om jullie te helpen."
+                },
+                {
+                    "verse": 6,
+                    "text": "En jullie zijn ons en de Heere gaan volgen. Jullie hebben het woord aangenomen in veel verdrukking, met blijdschap van de Heilige Geest.",
+                    "html": "En jullie zijn ons en de Heere gaan volgen. Jullie hebben het woord aangenomen in veel verdrukking, met blijdschap van de Heilige Geest."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zo zijn jullie een voorbeeld geworden voor alle gelovigen in Macedonië en Achaje.",
+                    "html": "Zo zijn jullie een voorbeeld geworden voor alle gelovigen in Macedonië en Achaje."
+                },
+                {
+                    "verse": 8,
+                    "text": "Van jullie uit heeft het woord van de Heere geklonken, niet alleen in Macedonië en Achaje. Overal is jullie geloof in God bekend geworden, zodat wij daar niets over hoeven te zeggen.",
+                    "html": "Van jullie uit heeft het woord van de Heere geklonken, niet alleen in Macedonië en Achaje. Overal is jullie geloof in God bekend geworden, zodat wij daar niets over hoeven te zeggen."
+                },
+                {
+                    "verse": 9,
+                    "text": "De mensen vertellen zelf hoe wij bij jullie ontvangen zijn. Zij vertellen hoe jullie je van de afgoden tot God bekeerd hebben, om de levende en echte God te dienen.",
+                    "html": "De mensen vertellen zelf hoe wij bij jullie ontvangen zijn. Zij vertellen hoe jullie je van de afgoden tot God bekeerd hebben, om de levende en echte God te dienen."
+                },
+                {
+                    "verse": 10,
+                    "text": "En om Zijn Zoon uit de hemel te verwachten, die God uit de doden heeft opgewekt: Jezus, die ons redt van de toorn die komt.",
+                    "html": "En om Zijn Zoon uit de hemel te verwachten, die God uit de doden heeft opgewekt: Jezus, die ons redt van de toorn die komt."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Hoe wij bij jullie waren",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Eerlijk en zorgzaam"
+                },
+                {
+                    "verse": 13,
+                    "title": "Jullie hebben het woord aangenomen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, jullie weten zelf dat ons bezoek bij jullie niet voor niets is geweest.",
+                    "html": "Broeders, jullie weten zelf dat ons bezoek bij jullie niet voor niets is geweest."
+                },
+                {
+                    "verse": 2,
+                    "text": "Wij hadden eerst geleden en waren mishandeld in Filippi, zoals jullie weten. Toch kregen wij vrijmoedigheid in onze God om het evangelie van God aan jullie te brengen, onder veel tegenstand.",
+                    "html": "Wij hadden eerst geleden en waren mishandeld in Filippi, zoals jullie weten. Toch kregen wij vrijmoedigheid in onze God om het evangelie van God aan jullie te brengen, onder veel tegenstand."
+                },
+                {
+                    "verse": 3,
+                    "text": "Onze oproep kwam niet uit dwaling, niet uit onreinheid en niet met bedrog.",
+                    "html": "Onze oproep kwam niet uit dwaling, niet uit onreinheid en niet met bedrog."
+                },
+                {
+                    "verse": 4,
+                    "text": "God heeft ons beproefd en ons het evangelie toevertrouwd. Zo spreken wij, niet om mensen te behagen maar God, die ons hart toetst.",
+                    "html": "God heeft ons beproefd en ons het evangelie toevertrouwd. Zo spreken wij, niet om mensen te behagen maar God, die ons hart toetst."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wij hebben nooit gevleid, zoals jullie weten, en nooit iets verborgen uit hebzucht. God is getuige.",
+                    "html": "Wij hebben nooit gevleid, zoals jullie weten, en nooit iets verborgen uit hebzucht. God is getuige."
+                },
+                {
+                    "verse": 6,
+                    "text": "Wij zochten geen eer bij mensen, niet bij jullie en niet bij anderen. Als apostelen van Christus hadden wij jullie tot last kunnen zijn.",
+                    "html": "Wij zochten geen eer bij mensen, niet bij jullie en niet bij anderen. Als apostelen van Christus hadden wij jullie tot last kunnen zijn."
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar wij waren vriendelijk onder jullie, zoals een moeder haar kinderen koestert.",
+                    "html": "Maar wij waren vriendelijk onder jullie, zoals een moeder haar kinderen koestert."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wij waren zo op jullie gesteld dat wij jullie graag niet alleen het evangelie van God gaven, maar ook onszelf. Jullie waren ons namelijk lief geworden.",
+                    "html": "Wij waren zo op jullie gesteld dat wij jullie graag niet alleen het evangelie van God gaven, maar ook onszelf. Jullie waren ons namelijk lief geworden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Broeders, jullie herinneren je ons harde werken. Wij werkten dag en nacht om niemand van jullie tot last te zijn, terwijl wij het evangelie van God verkondigden.",
+                    "html": "Broeders, jullie herinneren je ons harde werken. Wij werkten dag en nacht om niemand van jullie tot last te zijn, terwijl wij het evangelie van God verkondigden."
+                },
+                {
+                    "verse": 10,
+                    "text": "Jullie zijn getuigen, en God ook, hoe heilig, rechtvaardig en onberispelijk wij waren bij jullie die geloven.",
+                    "html": "Jullie zijn getuigen, en God ook, hoe heilig, rechtvaardig en onberispelijk wij waren bij jullie die geloven."
+                },
+                {
+                    "verse": 11,
+                    "text": "Jullie weten hoe wij ieder van jullie bemoedigden en troostten, zoals een vader zijn kinderen doet.",
+                    "html": "Jullie weten hoe wij ieder van jullie bemoedigden en troostten, zoals een vader zijn kinderen doet."
+                },
+                {
+                    "verse": 12,
+                    "text": "Wij drongen erop aan dat jullie zouden leven zoals het God past, die jullie roept tot Zijn Koninkrijk en heerlijkheid.",
+                    "html": "Wij drongen erop aan dat jullie zouden leven zoals het God past, die jullie roept tot Zijn Koninkrijk en heerlijkheid."
+                },
+                {
+                    "verse": 13,
+                    "text": "Daarom danken wij God ook steeds. Jullie hebben het woord van God dat jullie van ons hoorden, niet aangenomen als woord van mensen. Jullie namen het aan als wat het echt is: het woord van God, dat ook werkt in jullie die geloven.",
+                    "html": "Daarom danken wij God ook steeds. Jullie hebben het woord van God dat jullie van ons hoorden, niet aangenomen als woord van mensen. Jullie namen het aan als wat het echt is: het woord van God, dat ook werkt in jullie die geloven."
+                },
+                {
+                    "verse": 14,
+                    "text": "Broeders, jullie zijn gaan lijken op de gemeenschappen van God in Judea, die in Christus Jezus zijn. Jullie hebben namelijk hetzelfde geleden van je eigen volksgenoten als zij van de Joden.",
+                    "html": "Broeders, jullie zijn gaan lijken op de gemeenschappen van God in Judea, die in Christus Jezus zijn. Jullie hebben namelijk hetzelfde geleden van je eigen volksgenoten als zij van de Joden."
+                },
+                {
+                    "verse": 15,
+                    "text": "Die hebben de Heere Jezus gedood en hun eigen profeten, en ons vervolgd. Zij behagen God niet en staan tegenover alle mensen.",
+                    "html": "Die hebben de Heere Jezus gedood en hun eigen profeten, en ons vervolgd. Zij behagen God niet en staan tegenover alle mensen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Zij houden ons tegen om tot de volken te spreken over hun redding. Zo maken zij de maat van hun zonden vol. Maar de toorn is over hen gekomen, tot het einde toe.",
+                    "html": "Zij houden ons tegen om tot de volken te spreken over hun redding. Zo maken zij de maat van hun zonden vol. Maar de toorn is over hen gekomen, tot het einde toe."
+                },
+                {
+                    "verse": 17,
+                    "text": "Broeders, wij zijn korte tijd van jullie gescheiden geweest, uit het oog maar niet uit het hart. Daardoor hebben wij des te meer ons best gedaan om jullie te zien, met groot verlangen.",
+                    "html": "Broeders, wij zijn korte tijd van jullie gescheiden geweest, uit het oog maar niet uit het hart. Daardoor hebben wij des te meer ons best gedaan om jullie te zien, met groot verlangen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Daarom wilden wij naar jullie toe komen, ik, Paulus, zelfs meer dan eens. Maar de satan heeft ons tegengehouden.",
+                    "html": "Daarom wilden wij naar jullie toe komen, ik, Paulus, zelfs meer dan eens. Maar de satan heeft ons tegengehouden."
+                },
+                {
+                    "verse": 19,
+                    "text": "Wat is namelijk onze hoop, onze blijdschap, onze erekroon? Zijn jullie dat niet, voor onze Heere Jezus Christus bij Zijn komst?",
+                    "html": "Wat is namelijk onze hoop, onze blijdschap, onze erekroon? Zijn jullie dat niet, voor onze Heere Jezus Christus bij Zijn komst?"
+                },
+                {
+                    "verse": 20,
+                    "text": "Jullie zijn onze eer en blijdschap.",
+                    "html": "Jullie zijn onze eer en blijdschap."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Het bericht van Timotheüs",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Timotheüs gestuurd"
+                },
+                {
+                    "verse": 6,
+                    "title": "Goed nieuws en gebed"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wij konden het niet langer uithouden. Daarom besloten wij om alleen in Athene achter te blijven.",
+                    "html": "Wij konden het niet langer uithouden. Daarom besloten wij om alleen in Athene achter te blijven."
+                },
+                {
+                    "verse": 2,
+                    "text": "Wij stuurden Timotheüs, onze broeder en dienaar van God en onze medewerker in het evangelie van Christus. Hij moest jullie versterken en bemoedigen in jullie geloof.",
+                    "html": "Wij stuurden Timotheüs, onze broeder en dienaar van God en onze medewerker in het evangelie van Christus. Hij moest jullie versterken en bemoedigen in jullie geloof."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zo zou niemand wankelen door deze verdrukkingen. Jullie weten zelf dat wij daarvoor bestemd zijn.",
+                    "html": "Zo zou niemand wankelen door deze verdrukkingen. Jullie weten zelf dat wij daarvoor bestemd zijn."
+                },
+                {
+                    "verse": 4,
+                    "text": "Toen wij bij jullie waren, zeiden wij al dat wij verdrukt zouden worden. En zo is het ook gebeurd, zoals jullie weten.",
+                    "html": "Toen wij bij jullie waren, zeiden wij al dat wij verdrukt zouden worden. En zo is het ook gebeurd, zoals jullie weten."
+                },
+                {
+                    "verse": 5,
+                    "text": "Daarom kon ik het ook niet langer uithouden en stuurde ik hem, om te horen hoe jullie geloof erbij stond. Ik was bang dat de verleider jullie verleid had en dat ons werk voor niets was.",
+                    "html": "Daarom kon ik het ook niet langer uithouden en stuurde ik hem, om te horen hoe jullie geloof erbij stond. Ik was bang dat de verleider jullie verleid had en dat ons werk voor niets was."
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar nu is Timotheüs bij ons teruggekomen. Hij bracht goed nieuws over jullie geloof en liefde. Jullie denken altijd goed over ons en verlangen ernaar ons te zien, zoals wij naar jullie.",
+                    "html": "Maar nu is Timotheüs bij ons teruggekomen. Hij bracht goed nieuws over jullie geloof en liefde. Jullie denken altijd goed over ons en verlangen ernaar ons te zien, zoals wij naar jullie."
+                },
+                {
+                    "verse": 7,
+                    "text": "Broeders, daardoor zijn wij in al onze verdrukking en nood bemoedigd door jullie geloof.",
+                    "html": "Broeders, daardoor zijn wij in al onze verdrukking en nood bemoedigd door jullie geloof."
+                },
+                {
+                    "verse": 8,
+                    "text": "Nu leven wij weer op, als jullie vast staan in de Heere.",
+                    "html": "Nu leven wij weer op, als jullie vast staan in de Heere."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hoe kunnen wij God genoeg danken voor jullie, om alle blijdschap die wij om jullie hebben voor onze God?",
+                    "html": "Hoe kunnen wij God genoeg danken voor jullie, om alle blijdschap die wij om jullie hebben voor onze God?"
+                },
+                {
+                    "verse": 10,
+                    "text": "Dag en nacht bidden wij vurig of wij jullie mogen zien en mogen aanvullen wat aan jullie geloof ontbreekt.",
+                    "html": "Dag en nacht bidden wij vurig of wij jullie mogen zien en mogen aanvullen wat aan jullie geloof ontbreekt."
+                },
+                {
+                    "verse": 11,
+                    "text": "Laat onze God en Vader Zelf en onze Heere Jezus onze weg naar jullie banen.",
+                    "html": "Laat onze God en Vader Zelf en onze Heere Jezus onze weg naar jullie banen."
+                },
+                {
+                    "verse": 12,
+                    "text": "En laat de Heere jullie laten groeien en overvloeien in liefde voor elkaar en voor iedereen, zoals wij dat zijn voor jullie.",
+                    "html": "En laat de Heere jullie laten groeien en overvloeien in liefde voor elkaar en voor iedereen, zoals wij dat zijn voor jullie."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zo zal Hij jullie hart versterken. Dan zijn jullie onberispelijk en heilig voor onze God en Vader, bij de komst van onze Heere Jezus met al Zijn heiligen.",
+                    "html": "Zo zal Hij jullie hart versterken. Dan zijn jullie onberispelijk en heilig voor onze God en Vader, bij de komst van onze Heere Jezus met al Zijn heiligen."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Als Christus terugkomt",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Leven zoals God het wil"
+                },
+                {
+                    "verse": 13,
+                    "title": "Wie gestorven zijn"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, verder vragen wij jullie dringend in de Heere Jezus: jullie hebben van ons geleerd hoe jullie moeten leven en God behagen. Doe dat dan ook steeds meer.",
+                    "html": "Broeders, verder vragen wij jullie dringend in de Heere Jezus: jullie hebben van ons geleerd hoe jullie moeten leven en God behagen. Doe dat dan ook steeds meer."
+                },
+                {
+                    "verse": 2,
+                    "text": "Jullie weten welke opdrachten wij jullie gegeven hebben, namens de Heere Jezus.",
+                    "html": "Jullie weten welke opdrachten wij jullie gegeven hebben, namens de Heere Jezus."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dit is namelijk de wil van God: jullie heiliging. Blijf weg van de ontucht.",
+                    "html": "Dit is namelijk de wil van God: jullie heiliging. Blijf weg van de ontucht."
+                },
+                {
+                    "verse": 4,
+                    "text": "Laat ieder van jullie zijn eigen lichaam bezitten in heiliging en eer.",
+                    "html": "Laat ieder van jullie zijn eigen lichaam bezitten in heiliging en eer."
+                },
+                {
+                    "verse": 5,
+                    "text": "Niet met begeerte en hartstocht, zoals de volken die God niet kennen.",
+                    "html": "Niet met begeerte en hartstocht, zoals de volken die God niet kennen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Laat niemand zijn broeder te na komen of hem in zaken bedriegen. De Heere straft dat allemaal, zoals wij jullie eerder gezegd en verzekerd hebben.",
+                    "html": "Laat niemand zijn broeder te na komen of hem in zaken bedriegen. De Heere straft dat allemaal, zoals wij jullie eerder gezegd en verzekerd hebben."
+                },
+                {
+                    "verse": 7,
+                    "text": "God heeft ons namelijk niet geroepen tot onreinheid, maar tot heiliging.",
+                    "html": "God heeft ons namelijk niet geroepen tot onreinheid, maar tot heiliging."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wie dit verwerpt, verwerpt dus geen mens maar God, die ook Zijn Heilige Geest in ons gegeven heeft.",
+                    "html": "Wie dit verwerpt, verwerpt dus geen mens maar God, die ook Zijn Heilige Geest in ons gegeven heeft."
+                },
+                {
+                    "verse": 9,
+                    "text": "Over de onderlinge liefde hoef ik jullie niet te schrijven. Jullie zijn zelf door God geleerd om elkaar lief te hebben.",
+                    "html": "Over de onderlinge liefde hoef ik jullie niet te schrijven. Jullie zijn zelf door God geleerd om elkaar lief te hebben."
+                },
+                {
+                    "verse": 10,
+                    "text": "Jullie doen dat ook voor alle gelovigen in heel Macedonië. Broeders, wij vragen jullie dringend om daarin nog meer te groeien.",
+                    "html": "Jullie doen dat ook voor alle gelovigen in heel Macedonië. Broeders, wij vragen jullie dringend om daarin nog meer te groeien."
+                },
+                {
+                    "verse": 11,
+                    "text": "Doe je best om rustig te leven, je eigen zaken te doen en met je eigen handen te werken, zoals wij jullie opgedragen hebben.",
+                    "html": "Doe je best om rustig te leven, je eigen zaken te doen en met je eigen handen te werken, zoals wij jullie opgedragen hebben."
+                },
+                {
+                    "verse": 12,
+                    "text": "Dan leven jullie netjes tegenover wie buiten staan en komen jullie niets tekort.",
+                    "html": "Dan leven jullie netjes tegenover wie buiten staan en komen jullie niets tekort."
+                },
+                {
+                    "verse": 13,
+                    "text": "Broeders, wij willen dat jullie weten hoe het zit met wie gestorven zijn. Dan hoeven jullie geen verdriet te hebben zoals de anderen, die geen hoop hebben.",
+                    "html": "Broeders, wij willen dat jullie weten hoe het zit met wie gestorven zijn. Dan hoeven jullie geen verdriet te hebben zoals de anderen, die geen hoop hebben."
+                },
+                {
+                    "verse": 14,
+                    "text": "Wij geloven immers dat Jezus gestorven en opgestaan is. Zo zal God ook wie in Jezus gestorven zijn met Hem meebrengen.",
+                    "html": "Wij geloven immers dat Jezus gestorven en opgestaan is. Zo zal God ook wie in Jezus gestorven zijn met Hem meebrengen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Dit zeggen wij jullie met een woord van de Heere. Wij die in leven blijven tot Zijn komst, gaan hun die gestorven zijn niet voor.",
+                    "html": "Dit zeggen wij jullie met een woord van de Heere. Wij die in leven blijven tot Zijn komst, gaan hun die gestorven zijn niet voor."
+                },
+                {
+                    "verse": 16,
+                    "text": "De Heere Zelf zal namelijk neerdalen uit de hemel, met een bevel, met de stem van een aartsengel en met de bazuin van God. En wie in Christus gestorven zijn, zullen eerst opstaan.",
+                    "html": "De Heere Zelf zal namelijk neerdalen uit de hemel, met een bevel, met de stem van een aartsengel en met de bazuin van God. En wie in Christus gestorven zijn, zullen eerst opstaan."
+                },
+                {
+                    "verse": 17,
+                    "text": "Daarna zullen wij die in leven zijn samen met hen worden weggevoerd in de wolken, de Heere tegemoet in de lucht. En zo zullen wij altijd bij de Heere zijn.",
+                    "html": "Daarna zullen wij die in leven zijn samen met hen worden weggevoerd in de wolken, de Heere tegemoet in de lucht. En zo zullen wij altijd bij de Heere zijn."
+                },
+                {
+                    "verse": 18,
+                    "text": "Bemoedig elkaar dus met deze woorden.",
+                    "html": "Bemoedig elkaar dus met deze woorden."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Kinderen van het licht",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Die dag komt als een dief"
+                },
+                {
+                    "verse": 12,
+                    "title": "Laatste aanwijzingen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, over tijden en gelegenheden hoeft men jullie niet te schrijven.",
+                    "html": "Broeders, over tijden en gelegenheden hoeft men jullie niet te schrijven."
+                },
+                {
+                    "verse": 2,
+                    "text": "Jullie weten zelf heel goed dat de dag van de Heere komt als een dief in de nacht.",
+                    "html": "Jullie weten zelf heel goed dat de dag van de Heere komt als een dief in de nacht."
+                },
+                {
+                    "verse": 3,
+                    "text": "Als zij zeggen: Er is vrede en veiligheid, dan overvalt hen plotseling de ondergang, zoals weeën een zwangere vrouw. En zij zullen niet ontkomen.",
+                    "html": "Als zij zeggen: <span class=\"direct-speech\"><i>Er is vrede en veiligheid,</i></span> dan overvalt hen plotseling de ondergang, zoals weeën een zwangere vrouw. En zij zullen niet ontkomen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Broeders, jullie leven niet in het donker, zodat die dag jullie als een dief zou overvallen.",
+                    "html": "Broeders, jullie leven niet in het donker, zodat die dag jullie als een dief zou overvallen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Jullie zijn allemaal kinderen van het licht en kinderen van de dag. Wij horen niet bij de nacht of bij de duisternis.",
+                    "html": "Jullie zijn allemaal kinderen van het licht en kinderen van de dag. Wij horen niet bij de nacht of bij de duisternis."
+                },
+                {
+                    "verse": 6,
+                    "text": "Laten wij dus niet slapen zoals de anderen, maar waken en nuchter zijn.",
+                    "html": "Laten wij dus niet slapen zoals de anderen, maar waken en nuchter zijn."
+                },
+                {
+                    "verse": 7,
+                    "text": "Wie slapen, slapen namelijk 's nachts, en wie dronken zijn, zijn 's nachts dronken.",
+                    "html": "Wie slapen, slapen namelijk &apos;s nachts, en wie dronken zijn, zijn &apos;s nachts dronken."
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar wij horen bij de dag. Laten wij dan nuchter zijn, met het geloof en de liefde als borstplaat en de hoop op redding als helm.",
+                    "html": "Maar wij horen bij de dag. Laten wij dan nuchter zijn, met het geloof en de liefde als borstplaat en de hoop op redding als helm."
+                },
+                {
+                    "verse": 9,
+                    "text": "God heeft ons namelijk niet bestemd tot toorn, maar om redding te krijgen door onze Heere Jezus Christus.",
+                    "html": "God heeft ons namelijk niet bestemd tot toorn, maar om redding te krijgen door onze Heere Jezus Christus."
+                },
+                {
+                    "verse": 10,
+                    "text": "Hij is voor ons gestorven, zodat wij samen met Hem leven, of wij nu waken of slapen.",
+                    "html": "Hij is voor ons gestorven, zodat wij samen met Hem leven, of wij nu waken of slapen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Bemoedig elkaar dus en bouw elkaar op, zoals jullie ook doen.",
+                    "html": "Bemoedig elkaar dus en bouw elkaar op, zoals jullie ook doen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Broeders, wij vragen jullie: erken wie onder jullie hard werken, jullie leiden in de Heere en jullie terechtwijzen.",
+                    "html": "Broeders, wij vragen jullie: erken wie onder jullie hard werken, jullie leiden in de Heere en jullie terechtwijzen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Waardeer hen heel hoog in liefde om hun werk. Leef in vrede met elkaar.",
+                    "html": "Waardeer hen heel hoog in liefde om hun werk. Leef in vrede met elkaar."
+                },
+                {
+                    "verse": 14,
+                    "text": "Broeders, wij vragen jullie: wijs de ongeregelden terecht, bemoedig de moedelozen, steun de zwakken en heb geduld met iedereen.",
+                    "html": "Broeders, wij vragen jullie: wijs de ongeregelden terecht, bemoedig de moedelozen, steun de zwakken en heb geduld met iedereen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Zorg dat niemand kwaad met kwaad vergeldt. Jaag altijd het goede na, voor elkaar en voor iedereen.",
+                    "html": "Zorg dat niemand kwaad met kwaad vergeldt. Jaag altijd het goede na, voor elkaar en voor iedereen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Wees altijd blij.",
+                    "html": "Wees altijd blij."
+                },
+                {
+                    "verse": 17,
+                    "text": "Bid zonder ophouden.",
+                    "html": "Bid zonder ophouden."
+                },
+                {
+                    "verse": 18,
+                    "text": "Dank God in alles. Dat is namelijk de wil van God in Christus Jezus voor jullie.",
+                    "html": "Dank God in alles. Dat is namelijk de wil van God in Christus Jezus voor jullie."
+                },
+                {
+                    "verse": 19,
+                    "text": "Blus de Geest niet uit.",
+                    "html": "Blus de Geest niet uit."
+                },
+                {
+                    "verse": 20,
+                    "text": "Minacht de profetieën niet.",
+                    "html": "Minacht de profetieën niet."
+                },
+                {
+                    "verse": 21,
+                    "text": "Toets alles en houd vast aan het goede.",
+                    "html": "Toets alles en houd vast aan het goede."
+                },
+                {
+                    "verse": 22,
+                    "text": "Blijf weg van elke vorm van kwaad.",
+                    "html": "Blijf weg van elke vorm van kwaad."
+                },
+                {
+                    "verse": 23,
+                    "text": "Laat de God van de vrede Zelf jullie helemaal heiligen. En laat jullie geest, ziel en lichaam volledig onberispelijk bewaard worden bij de komst van onze Heere Jezus Christus.",
+                    "html": "Laat de God van de vrede Zelf jullie helemaal heiligen. En laat jullie geest, ziel en lichaam volledig onberispelijk bewaard worden bij de komst van onze Heere Jezus Christus."
+                },
+                {
+                    "verse": 24,
+                    "text": "Hij die jullie roept, is trouw. Hij zal het ook doen.",
+                    "html": "Hij die jullie roept, is trouw. Hij zal het ook doen."
+                },
+                {
+                    "verse": 25,
+                    "text": "Broeders, bid voor ons.",
+                    "html": "Broeders, bid voor ons."
+                },
+                {
+                    "verse": 26,
+                    "text": "Groet alle gelovigen met een heilige kus.",
+                    "html": "Groet alle gelovigen met een heilige kus."
+                },
+                {
+                    "verse": 27,
+                    "text": "Ik bezweer jullie bij de Heere dat deze brief aan alle heiligen wordt voorgelezen.",
+                    "html": "Ik bezweer jullie bij de Heere dat deze brief aan alle heiligen wordt voorgelezen."
+                },
+                {
+                    "verse": 28,
+                    "text": "De genade van onze Heere Jezus Christus zij met jullie. Amen.",
+                    "html": "De genade van onze Heere Jezus Christus zij met jullie. Amen."
+                }
+            ]
+        }
+    ]
+}

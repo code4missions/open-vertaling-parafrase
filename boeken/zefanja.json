@@ -1,0 +1,327 @@
+{
+    "book": {
+        "slug": "zefanja",
+        "name": "Zefanja",
+        "testament": "OT",
+        "order": 36
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "De grote dag van de HEERE",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ik zal alles wegvagen"
+                },
+                {
+                    "verse": 10,
+                    "title": "Een dag van woede"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het woord van de HEERE dat kwam tot Zefanja, de zoon van Cuschi, de zoon van Gedalja, de zoon van Amarja, de zoon van Hizkia. Dat was in de dagen van Josia, de zoon van Amon, de koning van Juda.",
+                    "html": "Het woord van de HEERE dat kwam tot Zefanja, de zoon van Cuschi, de zoon van Gedalja, de zoon van Amarja, de zoon van Hizkia. Dat was in de dagen van Josia, de zoon van Amon, de koning van Juda."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik zal alles volledig wegvagen uit dit land, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal alles volledig wegvagen uit dit land, zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik zal mens en dier wegvagen. Ik zal de vogels van de hemel en de vissen van de zee wegvagen, met de struikelblokken en de goddelozen. Ja, ik zal de mensen uit dit land uitroeien, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal mens en dier wegvagen. Ik zal de vogels van de hemel en de vissen van de zee wegvagen, met de struikelblokken en de goddelozen. Ja, ik zal de mensen uit dit land uitroeien, zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik zal mijn hand uitstrekken tegen Juda en tegen alle bewoners van Jeruzalem. Uit deze plaats zal ik uitroeien wat er van Baäl over is, met de namen van de afgodspriesters en de priesters.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal mijn hand uitstrekken tegen Juda en tegen alle bewoners van Jeruzalem. Uit deze plaats zal ik uitroeien wat er van Baäl over is, met de namen van de afgodspriesters en de priesters.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ook wie zich op de daken buigen voor het leger van de hemel. Ook wie zich buigen en zweren bij de HEERE en tegelijk zweren bij Malcham.",
+                    "html": "<span class=\"god-speaks\"><i>Ook wie zich op de daken buigen voor het leger van de hemel. Ook wie zich buigen en zweren bij de HEERE en tegelijk zweren bij Malcham.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Ook wie zich van de HEERE afkeren, wie de HEERE niet zoeken en niet naar Hem vragen.",
+                    "html": "<span class=\"god-speaks\"><i>Ook wie zich van de HEERE afkeren, wie de HEERE niet zoeken en niet naar Hem vragen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Wees stil voor het gezicht van de Heere HEERE. Want de dag van de HEERE is nabij. De HEERE heeft een offer klaargemaakt en Zijn genodigden geheiligd.",
+                    "html": "<span class=\"god-speaks\"><i>Wees stil voor het gezicht van de Heere HEERE. Want de dag van de HEERE is nabij. De HEERE heeft een offer klaargemaakt en Zijn genodigden geheiligd.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Op de dag van het offer van de HEERE zal ik de vorsten bezoeken en de zonen van de koning. Ook bezoek ik iedereen die zich kleedt in vreemde kleding.",
+                    "html": "<span class=\"god-speaks\"><i>Op de dag van het offer van de HEERE zal ik de vorsten bezoeken en de zonen van de koning. Ook bezoek ik iedereen die zich kleedt in vreemde kleding.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Op die dag zal ik ook iedereen bezoeken die over de drempel springt en die het huis van zijn heer vult met geweld en bedrog.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag zal ik ook iedereen bezoeken die over de drempel springt en die het huis van zijn heer vult met geweld en bedrog.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit de Nieuwe Stad en groot gekraak van de heuvels.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit de Nieuwe Stad en groot gekraak van de heuvels.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Jammer, bewoners van de benedenstad! Want heel het koopmansvolk is weggevaagd. Alle geldwegers zijn uitgeroeid.",
+                    "html": "<span class=\"god-speaks\"><i>Jammer, bewoners van de benedenstad! Want heel het koopmansvolk is weggevaagd. Alle geldwegers zijn uitgeroeid.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "In die tijd zal ik Jeruzalem met lantaarns doorzoeken. Ik zal de mannen bezoeken die stijf geworden zijn op hun droesem. Zij zeggen in hun hart: de HEERE doet geen goed en Hij doet geen kwaad.",
+                    "html": "<span class=\"god-speaks\"><i>In die tijd zal ik Jeruzalem met lantaarns doorzoeken. Ik zal de mannen bezoeken die stijf geworden zijn op hun droesem. Zij zeggen in hun hart: <span class=\"direct-speech\"><i>de HEERE doet geen goed en Hij doet geen kwaad.</i></span></i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Daarom zal hun bezit geplunderd worden en hun huizen verwoest. Zij bouwen huizen, maar zij zullen er niet in wonen. Zij planten wijngaarden, maar zij zullen de wijn ervan niet drinken.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zal hun bezit geplunderd worden en hun huizen verwoest. Zij bouwen huizen, maar zij zullen er niet in wonen. Zij planten wijngaarden, maar zij zullen de wijn ervan niet drinken.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "De grote dag van de HEERE is nabij. Hij is nabij en komt heel snel. Hoor, de dag van de HEERE! Dan zal zelfs de held bitter schreeuwen.",
+                    "html": "<span class=\"god-speaks\"><i>De grote dag van de HEERE is nabij. Hij is nabij en komt heel snel. Hoor, de dag van de HEERE! Dan zal zelfs de held bitter schreeuwen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Die dag zal een dag van woede zijn, een dag van benauwdheid en angst. Het wordt een dag van verwoesting en vernietiging, een dag van duisternis en donkerheid, een dag van wolken en diepe schaduw.",
+                    "html": "<span class=\"god-speaks\"><i>Die dag zal een dag van woede zijn, een dag van benauwdheid en angst. Het wordt een dag van verwoesting en vernietiging, een dag van duisternis en donkerheid, een dag van wolken en diepe schaduw.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Het wordt een dag van ramshoorn en strijdgeschreeuw tegen de versterkte steden en tegen de hoge hoektorens.",
+                    "html": "<span class=\"god-speaks\"><i>Het wordt een dag van ramshoorn en strijdgeschreeuw tegen de versterkte steden en tegen de hoge hoektorens.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Ik zal de mensen bang maken, zodat zij rondlopen als blinden. Want zij hebben tegen de HEERE gezondigd. Hun bloed zal uitgestort worden als stof en hun vlees als vuil.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal de mensen bang maken, zodat zij rondlopen als blinden. Want zij hebben tegen de HEERE gezondigd. Hun bloed zal uitgestort worden als stof en hun vlees als vuil.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Hun zilver en hun goud kunnen hen niet redden op de dag van de woede van de HEERE. Door het vuur van Zijn hartstocht zal heel het land verteerd worden. Want Hij zal een einde maken, een plotseling einde, aan alle bewoners van het land.",
+                    "html": "<span class=\"god-speaks\"><i>Hun zilver en hun goud kunnen hen niet redden op de dag van de woede van de HEERE. Door het vuur van Zijn hartstocht zal heel het land verteerd worden. Want Hij zal een einde maken, een plotseling einde, aan alle bewoners van het land.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Zoek de HEERE",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Misschien worden jullie verborgen"
+                },
+                {
+                    "verse": 8,
+                    "title": "Moab, Ammon en Assur"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Kom bij elkaar, ja verzamel je, volk zonder schaamte.",
+                    "html": "<span class=\"god-speaks\"><i>Kom bij elkaar, ja verzamel je, volk zonder schaamte.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Doe dat voordat het besluit uitkomt en de dag voorbijgaat als kaf. Doe dat voordat de gloed van de toorn van de HEERE over jullie komt. Doe dat voordat de dag van Zijn toorn over jullie komt.",
+                    "html": "<span class=\"god-speaks\"><i>Doe dat voordat het besluit uitkomt en de dag voorbijgaat als kaf. Doe dat voordat de gloed van de toorn van de HEERE over jullie komt. Doe dat voordat de dag van Zijn toorn over jullie komt.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Zoek de HEERE, alle zachtmoedigen van het land, die Zijn recht doen. Zoek gerechtigheid en zoek zachtmoedigheid. Misschien worden jullie verborgen op de dag van de toorn van de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Zoek de HEERE, alle zachtmoedigen van het land, die Zijn recht doen. Zoek gerechtigheid en zoek zachtmoedigheid. Misschien worden jullie verborgen op de dag van de toorn van de HEERE.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Want Gaza zal verlaten zijn en Askelon zal verwoest worden. Asdod zal men op klaarlichte dag verdrijven en Ekron zal ontworteld worden.",
+                    "html": "<span class=\"god-speaks\"><i>Want Gaza zal verlaten zijn en Askelon zal verwoest worden. Asdod zal men op klaarlichte dag verdrijven en Ekron zal ontworteld worden.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Wee de bewoners van het kustland, het volk van de Kretenzers! Het woord van de HEERE is tegen jullie, Kanaän, land van de Filistijnen. Ik zal je vernietigen, zodat er geen bewoner meer is.",
+                    "html": "<span class=\"god-speaks\"><i>Wee de bewoners van het kustland, het volk van de Kretenzers! Het woord van de HEERE is tegen jullie, Kanaän, land van de Filistijnen. Ik zal je vernietigen, zodat er geen bewoner meer is.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Het kustland zal een weide worden, met putten voor de herders en kooien voor de kudden.",
+                    "html": "<span class=\"god-speaks\"><i>Het kustland zal een weide worden, met putten voor de herders en kooien voor de kudden.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Het land zal zijn voor wie er van het volk van Juda over is. Daar zullen zij weiden. 's Avonds zullen zij rusten in de huizen van Askelon. Want de HEERE, hun God, zal naar hen omzien en hun lot keren.",
+                    "html": "<span class=\"god-speaks\"><i>Het land zal zijn voor wie er van het volk van Juda over is. Daar zullen zij weiden. 's Avonds zullen zij rusten in de huizen van Askelon. Want de HEERE, hun God, zal naar hen omzien en hun lot keren.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik heb de spot van Moab gehoord en de scheldwoorden van de Ammonieten. Zij bespotten mijn volk en maakten zich groot tegen hun gebied.",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb de spot van Moab gehoord en de scheldwoorden van de Ammonieten. Zij bespotten mijn volk en maakten zich groot tegen hun gebied.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Daarom, zo waar ik leef, zegt de God van Israël: Moab zal zeker worden als Sodom en de Ammonieten als Gomorra. Het wordt een veld vol netels, een zoutgroeve, een woestenij voor altijd. Wie er van mijn volk over zijn, zullen hen plunderen. De rest van mijn volk zal hun land in bezit nemen.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom, zo waar ik leef, zegt de God van Israël: Moab zal zeker worden als Sodom en de Ammonieten als Gomorra. Het wordt een veld vol netels, een zoutgroeve, een woestenij voor altijd. Wie er van mijn volk over zijn, zullen hen plunderen. De rest van mijn volk zal hun land in bezit nemen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Dat krijgen zij voor hun hoogmoed. Want zij hebben gespot en zich groot gemaakt tegen het volk van de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Dat krijgen zij voor hun hoogmoed. Want zij hebben gespot en zich groot gemaakt tegen het volk van de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "De HEERE zal ontzagwekkend voor hen zijn. Want Hij zal alle goden van de aarde laten wegkwijnen. Iedereen zal Hem aanbidden vanaf zijn eigen plaats, alle kustlanden van de volken.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE zal ontzagwekkend voor hen zijn. Want Hij zal alle goden van de aarde laten wegkwijnen. Iedereen zal Hem aanbidden vanaf zijn eigen plaats, alle kustlanden van de volken.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Ook jullie, Ethiopiërs, zullen door mijn zwaard gedood worden.",
+                    "html": "<span class=\"god-speaks\"><i>Ook jullie, Ethiopiërs, zullen door mijn zwaard gedood worden.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Hij zal ook Zijn hand uitstrekken naar het noorden en Assur vernietigen. Hij zal Ninevé tot een woestenij maken, dor als de woestijn.",
+                    "html": "<span class=\"god-speaks\"><i>Hij zal ook Zijn hand uitstrekken naar het noorden en Assur vernietigen. Hij zal Ninevé tot een woestenij maken, dor als de woestijn.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Midden in haar zullen kudden rusten, allerlei dieren. De pelikaan en de uil zullen overnachten op haar zuilen. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.",
+                    "html": "<span class=\"god-speaks\"><i>Midden in haar zullen kudden rusten, allerlei dieren. De pelikaan en de uil zullen overnachten op haar zuilen. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Dit is de uitgelaten stad die zich veilig waande. Zij zei in haar hart: ik ben het, en niemand anders. Hoe is zij een woestenij geworden, een leger voor de dieren! Iedereen die langsloopt, zal sissen en zijn hand schudden.",
+                    "html": "<span class=\"god-speaks\"><i>Dit is de uitgelaten stad die zich veilig waande. Zij zei in haar hart: <span class=\"direct-speech\"><i>ik ben het, en niemand anders. Hoe is zij een woestenij geworden, een leger voor de dieren! Iedereen die langsloopt, zal sissen en zijn hand schudden.</i></span></i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "De HEERE zal juichen over jou",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wee de opstandige stad"
+                },
+                {
+                    "verse": 9,
+                    "title": "Ik zal een arm volk laten overblijven"
+                },
+                {
+                    "verse": 14,
+                    "title": "Zing van vreugde, dochter van Sion"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wee de opstandige en onreine stad, de stad die onderdrukt.",
+                    "html": "<span class=\"god-speaks\"><i>Wee de opstandige en onreine stad, de stad die onderdrukt.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij luistert niet naar de stem en neemt geen terechtwijzing aan. Zij vertrouwt niet op de HEERE en komt niet dicht bij haar God.",
+                    "html": "<span class=\"god-speaks\"><i>Zij luistert niet naar de stem en neemt geen terechtwijzing aan. Zij vertrouwt niet op de HEERE en komt niet dicht bij haar God.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Haar vorsten in haar midden zijn brullende leeuwen. Haar rechters zijn wolven in de avond, die tot de morgen niets overlaten.",
+                    "html": "<span class=\"god-speaks\"><i>Haar vorsten in haar midden zijn brullende leeuwen. Haar rechters zijn wolven in de avond, die tot de morgen niets overlaten.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Haar profeten zijn overmoedig en volstrekt onbetrouwbaar. Haar priesters ontwijden het heilige en doen de wet geweld aan.",
+                    "html": "<span class=\"god-speaks\"><i>Haar profeten zijn overmoedig en volstrekt onbetrouwbaar. Haar priesters ontwijden het heilige en doen de wet geweld aan.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "De rechtvaardige HEERE is in haar midden; Hij doet geen onrecht. Elke morgen brengt Hij Zijn recht aan het licht; het ontbreekt nooit. Maar wie onrecht doet, kent geen schaamte.",
+                    "html": "<span class=\"god-speaks\"><i>De rechtvaardige HEERE is in haar midden; Hij doet geen onrecht. Elke morgen brengt Hij Zijn recht aan het licht; het ontbreekt nooit. Maar wie onrecht doet, kent geen schaamte.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik heb volken uitgeroeid. Hun hoektorens zijn verwoest. Ik heb hun straten leeggemaakt, zodat niemand er nog doorheen gaat. Hun steden zijn vernield, zonder mens en zonder bewoner.",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb volken uitgeroeid. Hun hoektorens zijn verwoest. Ik heb hun straten leeggemaakt, zodat niemand er nog doorheen gaat. Hun steden zijn vernield, zonder mens en zonder bewoner.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik zei: je zult toch ontzag voor mij hebben en terechtwijzing aannemen. Dan zou haar woning niet vernietigd worden, ondanks alles waarmee ik haar bezocht. Maar zij stonden vroeg op om alles wat zij deden te bederven.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zei: <span class=\"god-speaks\"><i>je zult toch ontzag voor mij hebben en terechtwijzing aannemen. Dan zou haar woning niet vernietigd worden, ondanks alles waarmee ik haar bezocht. Maar zij stonden vroeg op om alles wat zij deden te bederven.</i></span></i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Wacht daarom op mij, zegt de HEERE, op de dag dat ik opsta als getuige. Want mijn besluit is om volken te verzamelen en koninkrijken bijeen te brengen. Dan zal ik mijn woede over hen uitgieten, heel de gloed van mijn toorn. Want heel de aarde zal door het vuur van mijn hartstocht verteerd worden.",
+                    "html": "<span class=\"god-speaks\"><i>Wacht daarom op mij, zegt de HEERE, op de dag dat ik opsta als getuige. Want mijn besluit is om volken te verzamelen en koninkrijken bijeen te brengen. Dan zal ik mijn woede over hen uitgieten, heel de gloed van mijn toorn. Want heel de aarde zal door het vuur van mijn hartstocht verteerd worden.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Dan zal ik de volken andere, reine lippen geven. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal ik de volken andere, reine lippen geven. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Van over de rivieren van Ethiopië zullen zij die mij aanbidden, mijn verstrooide volk, mijn offers brengen.",
+                    "html": "<span class=\"god-speaks\"><i>Van over de rivieren van Ethiopië zullen zij die mij aanbidden, mijn verstrooide volk, mijn offers brengen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen op mijn heilige berg.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen op mijn heilige berg.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Maar ik zal in je midden een arm en klein volk laten overblijven. Zij zullen op de naam van de HEERE vertrouwen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar ik zal in je midden een arm en klein volk laten overblijven. Zij zullen op de naam van de HEERE vertrouwen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Wie er van Israël overblijven, zullen geen onrecht doen en geen leugen spreken. In hun mond zal geen bedrieglijke tong gevonden worden. Zij zullen weiden en rusten en niemand zal hen opschrikken.",
+                    "html": "<span class=\"god-speaks\"><i>Wie er van Israël overblijven, zullen geen onrecht doen en geen leugen spreken. In hun mond zal geen bedrieglijke tong gevonden worden. Zij zullen weiden en rusten en niemand zal hen opschrikken.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Zing van vreugde, dochter van Sion. Juich, Israël. Wees blij en juich met heel je hart, dochter van Jeruzalem.",
+                    "html": "<span class=\"god-speaks\"><i>Zing van vreugde, dochter van Sion. Juich, Israël. Wees blij en juich met heel je hart, dochter van Jeruzalem.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "De HEERE heeft het oordeel over je weggenomen. Hij heeft je vijand weggevaagd. De Koning van Israël, de HEERE, is in je midden. Je zult geen kwaad meer zien.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE heeft het oordeel over je weggenomen. Hij heeft je vijand weggevaagd. De Koning van Israël, de HEERE, is in je midden. Je zult geen kwaad meer zien.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Op die dag zal tegen Jeruzalem gezegd worden: Wees niet bang, Sion. Laat je handen niet slap worden.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag zal tegen Jeruzalem gezegd worden: <span class=\"god-speaks\"><i>Wees niet bang, Sion. Laat je handen niet slap worden.</i></span></i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "De HEERE, jouw God, is in je midden, een held die redt. Hij zal blij over je zijn met vreugde. Hij zal zwijgen in Zijn liefde. Hij zal over je juichen met gejuich.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE, jouw God, is in je midden, een held die redt. Hij zal blij over je zijn met vreugde. Hij zal zwijgen in Zijn liefde. Hij zal over je juichen met gejuich.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Wie treuren omdat zij de feesten missen, zal ik verzamelen; zij horen bij jou. De schande drukt zwaar op hen.",
+                    "html": "<span class=\"god-speaks\"><i>Wie treuren omdat zij de feesten missen, zal ik verzamelen; zij horen bij jou. De schande drukt zwaar op hen.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Kijk, in die tijd zal ik afrekenen met al je onderdrukkers. Ik zal wie kreupel is beschermen en wie verstoten is bijeenbrengen. Ik zal hen tot lof en tot een naam maken in elk land waar zij beschaamd zijn geweest.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, in die tijd zal ik afrekenen met al je onderdrukkers. Ik zal wie kreupel is beschermen en wie verstoten is bijeenbrengen. Ik zal hen tot lof en tot een naam maken in elk land waar zij beschaamd zijn geweest.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "In die tijd zal ik jullie thuisbrengen, in de tijd dat ik jullie verzamel. Ik zal jullie zeker tot een naam en tot lof maken onder alle volken van de aarde. Dat gebeurt als ik jullie lot voor jullie ogen keer, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>In die tijd zal ik jullie thuisbrengen, in de tijd dat ik jullie verzamel. Ik zal jullie zeker tot een naam en tot lof maken onder alle volken van de aarde. Dat gebeurt als ik jullie lot voor jullie ogen keer, zegt de HEERE.</i></span>"
+                }
+            ]
+        }
+    ]
+}

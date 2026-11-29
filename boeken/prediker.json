@@ -1,0 +1,1332 @@
+{
+    "book": {
+        "slug": "prediker",
+        "name": "Prediker",
+        "testament": "OT",
+        "order": 21
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Er is niets nieuws onder de zon",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Alles gaat zijn gang"
+                },
+                {
+                    "verse": 12,
+                    "title": "Wat de Prediker onderzocht"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De woorden van de Prediker, de zoon van David, koning in Jeruzalem.",
+                    "html": "De woorden van de Prediker, de zoon van David, koning in Jeruzalem."
+                },
+                {
+                    "verse": 2,
+                    "text": "Lucht en leegte, zegt de Prediker. Lucht en leegte, alles is leeg.",
+                    "html": "Lucht en leegte, zegt de Prediker. Lucht en leegte, alles is leeg."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wat levert het een mens op dat hij zwoegt onder de zon?",
+                    "html": "Wat levert het een mens op dat hij zwoegt onder de zon?"
+                },
+                {
+                    "verse": 4,
+                    "text": "Het ene geslacht gaat, het volgende komt, maar de aarde blijft altijd bestaan.",
+                    "html": "Het ene geslacht gaat, het volgende komt, maar de aarde blijft altijd bestaan."
+                },
+                {
+                    "verse": 5,
+                    "text": "De zon komt op en de zon gaat onder. Zij hijgt terug naar de plaats waar zij opkomt.",
+                    "html": "De zon komt op en de zon gaat onder. Zij hijgt terug naar de plaats waar zij opkomt."
+                },
+                {
+                    "verse": 6,
+                    "text": "De wind gaat naar het zuiden en draait naar het noorden. Rond en rond gaat hij, en steeds keert de wind op zijn baan terug.",
+                    "html": "De wind gaat naar het zuiden en draait naar het noorden. Rond en rond gaat hij, en steeds keert de wind op zijn baan terug."
+                },
+                {
+                    "verse": 7,
+                    "text": "Alle beken lopen naar de zee, maar de zee raakt niet vol. Naar de plaats waar de beken heen gaan, gaan zij telkens weer.",
+                    "html": "Alle beken lopen naar de zee, maar de zee raakt niet vol. Naar de plaats waar de beken heen gaan, gaan zij telkens weer."
+                },
+                {
+                    "verse": 8,
+                    "text": "Alle dingen zijn zo vermoeiend dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol.",
+                    "html": "Alle dingen zijn zo vermoeiend dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wat geweest is, zal er weer zijn. Wat gedaan is, zal weer gedaan worden. Er is niets nieuws onder de zon.",
+                    "html": "Wat geweest is, zal er weer zijn. Wat gedaan is, zal weer gedaan worden. Er is niets nieuws onder de zon."
+                },
+                {
+                    "verse": 10,
+                    "text": "Is er iets waarvan men kan zeggen: Kijk, dit is nieuw? Het was er al in de eeuwen voor ons.",
+                    "html": "Is er iets waarvan men kan zeggen: <span class=\"direct-speech\"><i>Kijk, dit is nieuw?</i></span> Het was er al in de eeuwen voor ons."
+                },
+                {
+                    "verse": 11,
+                    "text": "Aan wat vroeger was, denkt niemand meer. En aan wat later komt, zal ook niemand meer denken bij wie daarna leven.",
+                    "html": "Aan wat vroeger was, denkt niemand meer. En aan wat later komt, zal ook niemand meer denken bij wie daarna leven."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik, de Prediker, was koning over Israël in Jeruzalem.",
+                    "html": "Ik, de Prediker, was koning over Israël in Jeruzalem."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik zette mij erop om met wijsheid alles te onderzoeken wat er onder de hemel gebeurt. Dat is een zware bezigheid die God de mensen gegeven heeft om zich mee bezig te houden.",
+                    "html": "Ik zette mij erop om met wijsheid alles te onderzoeken wat er onder de hemel gebeurt. Dat is een zware bezigheid die God de mensen gegeven heeft om zich mee bezig te houden."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik zag alles wat er onder de zon gebeurt. En kijk, het was allemaal lucht en najagen van wind.",
+                    "html": "Ik zag alles wat er onder de zon gebeurt. En kijk, het was allemaal lucht en najagen van wind."
+                },
+                {
+                    "verse": 15,
+                    "text": "Wat krom is, kun je niet recht maken, en wat ontbreekt, kun je niet meetellen.",
+                    "html": "Wat krom is, kun je niet recht maken, en wat ontbreekt, kun je niet meetellen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Ik zei bij mijzelf: Kijk, ik heb meer wijsheid verzameld dan iedereen die voor mij in Jeruzalem was. Mijn hart heeft veel wijsheid en kennis gezien.",
+                    "html": "Ik zei bij mijzelf: <span class=\"direct-speech\"><i>Kijk, ik heb meer wijsheid verzameld dan iedereen die voor mij in Jeruzalem was. Mijn hart heeft veel wijsheid en kennis gezien.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Ik zette mij erop om wijsheid en kennis te leren kennen, en ook onzin en dwaasheid. Ik merkte dat ook dat najagen van wind is.",
+                    "html": "Ik zette mij erop om wijsheid en kennis te leren kennen, en ook onzin en dwaasheid. Ik merkte dat ook dat najagen van wind is."
+                },
+                {
+                    "verse": 18,
+                    "text": "Want bij veel wijsheid is veel verdriet, en wie kennis vermeerdert, vermeerdert pijn.",
+                    "html": "Want bij veel wijsheid is veel verdriet, en wie kennis vermeerdert, vermeerdert pijn."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "De Prediker probeert alles uit",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Genot en grote werken"
+                },
+                {
+                    "verse": 12,
+                    "title": "De wijze en de dwaas sterven allebei"
+                },
+                {
+                    "verse": 24,
+                    "title": "Eten, drinken en genieten"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik zei bij mijzelf: Kom, ik zal je op de proef stellen met plezier. Geniet van het goede. Maar kijk, ook dat was leegte.",
+                    "html": "Ik zei bij mijzelf: <span class=\"direct-speech\"><i>Kom, ik zal je op de proef stellen met plezier. Geniet van het goede.</i></span> Maar kijk, ook dat was leegte."
+                },
+                {
+                    "verse": 2,
+                    "text": "Over het lachen zei ik: Onzin. En over de vreugde: Wat schiet je ermee op?",
+                    "html": "Over het lachen zei ik: <span class=\"direct-speech\"><i>Onzin.</i></span> En over de vreugde: <span class=\"direct-speech\"><i>Wat schiet je ermee op?</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik probeerde mijn lichaam met wijn op te vrolijken, terwijl mijn hart zich toch door wijsheid liet leiden. Ik hield vast aan de dwaasheid tot ik zou zien wat goed is voor mensen onder de hemel, al de dagen van hun leven.",
+                    "html": "Ik probeerde mijn lichaam met wijn op te vrolijken, terwijl mijn hart zich toch door wijsheid liet leiden. Ik hield vast aan de dwaasheid tot ik zou zien wat goed is voor mensen onder de hemel, al de dagen van hun leven."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik pakte grote dingen aan. Ik bouwde huizen voor mijzelf en plantte wijngaarden.",
+                    "html": "Ik pakte grote dingen aan. Ik bouwde huizen voor mijzelf en plantte wijngaarden."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik legde tuinen en parken aan en plantte er allerlei vruchtbomen in.",
+                    "html": "Ik legde tuinen en parken aan en plantte er allerlei vruchtbomen in."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik maakte waterbekkens om er een bos met jonge bomen mee te besproeien.",
+                    "html": "Ik maakte waterbekkens om er een bos met jonge bomen mee te besproeien."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik kocht slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was.",
+                    "html": "Ik kocht slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik verzamelde zilver en goud, en de schatten van koningen en gewesten. Ik nam zangers en zangeressen in dienst, en alles waar mensen van genieten: vrouwen in overvloed.",
+                    "html": "Ik verzamelde zilver en goud, en de schatten van koningen en gewesten. Ik nam zangers en zangeressen in dienst, en alles waar mensen van genieten: vrouwen in overvloed."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zo werd ik groot, groter dan iedereen die voor mij in Jeruzalem was. Ook bleef mijn wijsheid bij mij.",
+                    "html": "Zo werd ik groot, groter dan iedereen die voor mij in Jeruzalem was. Ook bleef mijn wijsheid bij mij."
+                },
+                {
+                    "verse": 10,
+                    "text": "Alles wat mijn ogen verlangden, heb ik mij gegeven. Ik hield mijn hart van geen enkel plezier af. Mijn hart genoot van al mijn werk, en dat was mijn deel van al mijn zwoegen.",
+                    "html": "Alles wat mijn ogen verlangden, heb ik mij gegeven. Ik hield mijn hart van geen enkel plezier af. Mijn hart genoot van al mijn werk, en dat was mijn deel van al mijn zwoegen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Toen keek ik naar alles wat mijn handen gemaakt hadden en naar het werk waaraan ik gezwoegd had. Kijk, het was allemaal lucht en najagen van wind, en er is geen winst onder de zon.",
+                    "html": "Toen keek ik naar alles wat mijn handen gemaakt hadden en naar het werk waaraan ik gezwoegd had. Kijk, het was allemaal lucht en najagen van wind, en er is geen winst onder de zon."
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarna keek ik naar wijsheid en naar onzin en dwaasheid. Wat kan de man doen die na de koning komt? Hij doet wat al lang gedaan is.",
+                    "html": "Daarna keek ik naar wijsheid en naar onzin en dwaasheid. Wat kan de man doen die na de koning komt? Hij doet wat al lang gedaan is."
+                },
+                {
+                    "verse": 13,
+                    "text": "Toen zag ik dat wijsheid meer oplevert dan dwaasheid, zoals licht meer oplevert dan duisternis.",
+                    "html": "Toen zag ik dat wijsheid meer oplevert dan dwaasheid, zoals licht meer oplevert dan duisternis."
+                },
+                {
+                    "verse": 14,
+                    "text": "De wijze heeft zijn ogen in zijn hoofd, maar de dwaas loopt in het donker. Toch merkte ik dat hun beiden hetzelfde overkomt.",
+                    "html": "De wijze heeft zijn ogen in zijn hoofd, maar de dwaas loopt in het donker. Toch merkte ik dat hun beiden hetzelfde overkomt."
+                },
+                {
+                    "verse": 15,
+                    "text": "Daarom zei ik bij mijzelf: Wat de dwaas overkomt, overkomt ook mij. Waarom ben ik dan zo wijs geweest? En ik dacht dat ook dat leegte was.",
+                    "html": "Daarom zei ik bij mijzelf: <span class=\"direct-speech\"><i>Wat de dwaas overkomt, overkomt ook mij. Waarom ben ik dan zo wijs geweest?</i></span> En ik dacht dat ook dat leegte was."
+                },
+                {
+                    "verse": 16,
+                    "text": "Want aan de wijze wordt niet langer gedacht dan aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?",
+                    "html": "Want aan de wijze wordt niet langer gedacht dan aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?"
+                },
+                {
+                    "verse": 17,
+                    "text": "Daarom kreeg ik een hekel aan het leven, want het werk dat onder de zon gedaan wordt, vond ik slecht. Het is allemaal lucht en najagen van wind.",
+                    "html": "Daarom kreeg ik een hekel aan het leven, want het werk dat onder de zon gedaan wordt, vond ik slecht. Het is allemaal lucht en najagen van wind."
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik kreeg ook een hekel aan al mijn gezwoeg onder de zon, omdat ik het moet achterlaten aan de mens die na mij komt.",
+                    "html": "Ik kreeg ook een hekel aan al mijn gezwoeg onder de zon, omdat ik het moet achterlaten aan de mens die na mij komt."
+                },
+                {
+                    "verse": 19,
+                    "text": "En wie weet of die wijs zal zijn of dwaas? Toch krijgt hij de macht over alles waarvoor ik gezwoegd en wijs gehandeld heb onder de zon. Ook dat is leegte.",
+                    "html": "En wie weet of die wijs zal zijn of dwaas? Toch krijgt hij de macht over alles waarvoor ik gezwoegd en wijs gehandeld heb onder de zon. Ook dat is leegte."
+                },
+                {
+                    "verse": 20,
+                    "text": "Daarom liet ik mijn hart wanhopen over al het werk waarvoor ik gezwoegd had onder de zon.",
+                    "html": "Daarom liet ik mijn hart wanhopen over al het werk waarvoor ik gezwoegd had onder de zon."
+                },
+                {
+                    "verse": 21,
+                    "text": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij zijn deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad.",
+                    "html": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij zijn deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad."
+                },
+                {
+                    "verse": 22,
+                    "text": "Wat houdt een mens over van al zijn gezwoeg en van de onrust in zijn hart waarmee hij zwoegt onder de zon?",
+                    "html": "Wat houdt een mens over van al zijn gezwoeg en van de onrust in zijn hart waarmee hij zwoegt onder de zon?"
+                },
+                {
+                    "verse": 23,
+                    "text": "Al zijn dagen zijn vol pijn en zijn bezigheid is verdriet. Zelfs 's nachts komt zijn hart niet tot rust. Ook dat is leegte.",
+                    "html": "Al zijn dagen zijn vol pijn en zijn bezigheid is verdriet. Zelfs &apos;s nachts komt zijn hart niet tot rust. Ook dat is leegte."
+                },
+                {
+                    "verse": 24,
+                    "text": "Er is voor een mens niets beters dan eten en drinken en van het goede genieten bij zijn werk. Ook dat, zag ik, komt uit de hand van God.",
+                    "html": "Er is voor een mens niets beters dan eten en drinken en van het goede genieten bij zijn werk. Ook dat, zag ik, komt uit de hand van God."
+                },
+                {
+                    "verse": 25,
+                    "text": "Want wie kan eten en wie kan genieten zonder Hem?",
+                    "html": "Want wie kan eten en wie kan genieten zonder Hem?"
+                },
+                {
+                    "verse": 26,
+                    "text": "Aan de mens die Hem bevalt, geeft Hij wijsheid, kennis en vreugde. Maar de zondaar geeft Hij de taak om te verzamelen en op te stapelen, en dat gaat naar wie God bevalt. Ook dat is leegte en najagen van wind.",
+                    "html": "Aan de mens die Hem bevalt, geeft Hij wijsheid, kennis en vreugde. Maar de zondaar geeft Hij de taak om te verzamelen en op te stapelen, en dat gaat naar wie God bevalt. Ook dat is leegte en najagen van wind."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Alles heeft zijn tijd",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Voor alles is er een tijd"
+                },
+                {
+                    "verse": 9,
+                    "title": "God heeft alles mooi gemaakt op zijn tijd"
+                },
+                {
+                    "verse": 16,
+                    "title": "Mens en dier"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Alles heeft zijn tijd, en elk voornemen onder de hemel heeft zijn uur.",
+                    "html": "Alles heeft zijn tijd, en elk voornemen onder de hemel heeft zijn uur."
+                },
+                {
+                    "verse": 2,
+                    "text": "Er is een tijd om geboren te worden en een tijd om te sterven, een tijd om te planten en een tijd om te oogsten.",
+                    "html": "Er is een tijd om geboren te worden en een tijd om te sterven, een tijd om te planten en een tijd om te oogsten."
+                },
+                {
+                    "verse": 3,
+                    "text": "Een tijd om te doden en een tijd om te genezen, een tijd om af te breken en een tijd om op te bouwen.",
+                    "html": "Een tijd om te doden en een tijd om te genezen, een tijd om af te breken en een tijd om op te bouwen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Een tijd om te huilen en een tijd om te lachen, een tijd om te rouwen en een tijd om te dansen.",
+                    "html": "Een tijd om te huilen en een tijd om te lachen, een tijd om te rouwen en een tijd om te dansen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Een tijd om stenen weg te gooien en een tijd om stenen te verzamelen. Een tijd om te omhelzen en een tijd om dat niet te doen.",
+                    "html": "Een tijd om stenen weg te gooien en een tijd om stenen te verzamelen. Een tijd om te omhelzen en een tijd om dat niet te doen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Een tijd om te zoeken en een tijd om te verliezen, een tijd om te bewaren en een tijd om weg te gooien.",
+                    "html": "Een tijd om te zoeken en een tijd om te verliezen, een tijd om te bewaren en een tijd om weg te gooien."
+                },
+                {
+                    "verse": 7,
+                    "text": "Een tijd om te scheuren en een tijd om te naaien, een tijd om te zwijgen en een tijd om te spreken.",
+                    "html": "Een tijd om te scheuren en een tijd om te naaien, een tijd om te zwijgen en een tijd om te spreken."
+                },
+                {
+                    "verse": 8,
+                    "text": "Een tijd om lief te hebben en een tijd om te haten, een tijd van oorlog en een tijd van vrede.",
+                    "html": "Een tijd om lief te hebben en een tijd om te haten, een tijd van oorlog en een tijd van vrede."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wat levert het een werker op waarvoor hij zwoegt?",
+                    "html": "Wat levert het een werker op waarvoor hij zwoegt?"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik heb de bezigheid gezien die God de mensen gegeven heeft om zich mee bezig te houden.",
+                    "html": "Ik heb de bezigheid gezien die God de mensen gegeven heeft om zich mee bezig te houden."
+                },
+                {
+                    "verse": 11,
+                    "text": "Hij heeft alles mooi gemaakt op zijn tijd. Ook heeft Hij de eeuwigheid in hun hart gelegd, maar zonder dat een mens het werk van God kan doorgronden, van begin tot eind.",
+                    "html": "Hij heeft alles mooi gemaakt op zijn tijd. Ook heeft Hij de eeuwigheid in hun hart gelegd, maar zonder dat een mens het werk van God kan doorgronden, van begin tot eind."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik heb gemerkt dat er voor hen niets beters is dan blij te zijn en goed te doen in hun leven.",
+                    "html": "Ik heb gemerkt dat er voor hen niets beters is dan blij te zijn en goed te doen in hun leven."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ook dat ieder mens eet en drinkt en geniet van al zijn werk. Dat is een gave van God.",
+                    "html": "Ook dat ieder mens eet en drinkt en geniet van al zijn werk. Dat is een gave van God."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik weet dat alles wat God doet, voor altijd blijft. Er valt niets aan toe te voegen en niets van af te doen. God doet dat, zodat de mensen ontzag voor Hem hebben.",
+                    "html": "Ik weet dat alles wat God doet, voor altijd blijft. Er valt niets aan toe te voegen en niets van af te doen. God doet dat, zodat de mensen ontzag voor Hem hebben."
+                },
+                {
+                    "verse": 15,
+                    "text": "Wat er is, was er al. Wat komen zal, is er allang geweest. En God zoekt weer op wat voorbij is.",
+                    "html": "Wat er is, was er al. Wat komen zal, is er allang geweest. En God zoekt weer op wat voorbij is."
+                },
+                {
+                    "verse": 16,
+                    "text": "Verder zag ik onder de zon: op de plaats van het recht was onrecht, en op de plaats van de gerechtigheid was onrecht.",
+                    "html": "Verder zag ik onder de zon: op de plaats van het recht was onrecht, en op de plaats van de gerechtigheid was onrecht."
+                },
+                {
+                    "verse": 17,
+                    "text": "Ik zei bij mijzelf: God zal de rechtvaardige en de goddeloze oordelen, want er is een tijd voor elk voornemen en voor elk werk.",
+                    "html": "Ik zei bij mijzelf: <span class=\"direct-speech\"><i>God zal de rechtvaardige en de goddeloze oordelen, want er is een tijd voor elk voornemen en voor elk werk.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik zei bij mijzelf over de mensen: God stelt hen op de proef, zodat zij zien dat zij op zichzelf niet meer zijn dan dieren.",
+                    "html": "Ik zei bij mijzelf over de mensen: God stelt hen op de proef, zodat zij zien dat zij op zichzelf niet meer zijn dan dieren."
+                },
+                {
+                    "verse": 19,
+                    "text": "Want wat de mensen overkomt, overkomt ook de dieren. Hun overkomt hetzelfde. Zoals de een sterft, zo sterft de ander. Zij hebben allemaal dezelfde adem, en de mens is niet meer dan het dier. Alles is leegte.",
+                    "html": "Want wat de mensen overkomt, overkomt ook de dieren. Hun overkomt hetzelfde. Zoals de een sterft, zo sterft de ander. Zij hebben allemaal dezelfde adem, en de mens is niet meer dan het dier. Alles is leegte."
+                },
+                {
+                    "verse": 20,
+                    "text": "Zij gaan allemaal naar één plaats. Zij komen allemaal uit het stof en keren allemaal terug tot stof.",
+                    "html": "Zij gaan allemaal naar één plaats. Zij komen allemaal uit het stof en keren allemaal terug tot stof."
+                },
+                {
+                    "verse": 21,
+                    "text": "Wie weet of de adem van de mensen omhoog gaat en de adem van de dieren omlaag, de aarde in?",
+                    "html": "Wie weet of de adem van de mensen omhoog gaat en de adem van de dieren omlaag, de aarde in?"
+                },
+                {
+                    "verse": 22,
+                    "text": "Zo zag ik dat er niets beters is dan dat een mens geniet van zijn werk, want dat is zijn deel. Wie zal hem laten zien wat er na hem gebeurt?",
+                    "html": "Zo zag ik dat er niets beters is dan dat een mens geniet van zijn werk, want dat is zijn deel. Wie zal hem laten zien wat er na hem gebeurt?"
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Twee zijn beter dan één",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Onderdrukking en afgunst"
+                },
+                {
+                    "verse": 9,
+                    "title": "Twee zijn beter dan één"
+                },
+                {
+                    "verse": 13,
+                    "title": "Een arme wijze jongen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Daarna keek ik naar alle onderdrukking die er onder de zon gebeurt. Kijk, daar waren de tranen van wie onderdrukt worden, en niemand troostte hen. Hun onderdrukkers hadden de macht, en zij hadden geen trooster.",
+                    "html": "Daarna keek ik naar alle onderdrukking die er onder de zon gebeurt. Kijk, daar waren de tranen van wie onderdrukt worden, en niemand troostte hen. Hun onderdrukkers hadden de macht, en zij hadden geen trooster."
+                },
+                {
+                    "verse": 2,
+                    "text": "Daarom prees ik de doden, die al gestorven zijn, gelukkiger dan de levenden, die nu nog leven.",
+                    "html": "Daarom prees ik de doden, die al gestorven zijn, gelukkiger dan de levenden, die nu nog leven."
+                },
+                {
+                    "verse": 3,
+                    "text": "Maar beter dan die beiden is wie er nog niet is en het slechte werk niet gezien heeft dat onder de zon gebeurt.",
+                    "html": "Maar beter dan die beiden is wie er nog niet is en het slechte werk niet gezien heeft dat onder de zon gebeurt."
+                },
+                {
+                    "verse": 4,
+                    "text": "Verder zag ik dat al het zwoegen en alle bekwaamheid in het werk voortkomen uit afgunst tussen mensen. Ook dat is leegte en najagen van wind.",
+                    "html": "Verder zag ik dat al het zwoegen en alle bekwaamheid in het werk voortkomen uit afgunst tussen mensen. Ook dat is leegte en najagen van wind."
+                },
+                {
+                    "verse": 5,
+                    "text": "De dwaas vouwt zijn handen en eet zijn eigen vlees op.",
+                    "html": "De dwaas vouwt zijn handen en eet zijn eigen vlees op."
+                },
+                {
+                    "verse": 6,
+                    "text": "Beter een hand vol rust, dan twee vuisten vol gezwoeg en najagen van wind.",
+                    "html": "Beter een hand vol rust, dan twee vuisten vol gezwoeg en najagen van wind."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik keek opnieuw en zag leegte onder de zon.",
+                    "html": "Ik keek opnieuw en zag leegte onder de zon."
+                },
+                {
+                    "verse": 8,
+                    "text": "Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Voor wie zwoeg ik dan, en onthoud ik mijzelf het goede? Ook dat is leegte en een zware bezigheid.",
+                    "html": "Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Voor wie zwoeg ik dan, en onthoud ik mijzelf het goede? Ook dat is leegte en een zware bezigheid."
+                },
+                {
+                    "verse": 9,
+                    "text": "Twee zijn beter dan één, want samen krijgen zij een goede beloning voor hun werk.",
+                    "html": "Twee zijn beter dan één, want samen krijgen zij een goede beloning voor hun werk."
+                },
+                {
+                    "verse": 10,
+                    "text": "Als zij vallen, helpt de een de ander overeind. Maar wee de een die valt zonder een tweede om hem op te helpen.",
+                    "html": "Als zij vallen, helpt de een de ander overeind. Maar wee de een die valt zonder een tweede om hem op te helpen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ook als er twee bij elkaar liggen, hebben zij het warm. Maar hoe wordt iemand alleen warm?",
+                    "html": "Ook als er twee bij elkaar liggen, hebben zij het warm. Maar hoe wordt iemand alleen warm?"
+                },
+                {
+                    "verse": 12,
+                    "text": "Als iemand de een overweldigt, houden de twee samen stand. Een driedubbel snoer breekt niet zo snel.",
+                    "html": "Als iemand de een overweldigt, houden de twee samen stand. Een driedubbel snoer breekt niet zo snel."
+                },
+                {
+                    "verse": 13,
+                    "text": "Beter een arme en wijze jongen, dan een oude en dwaze koning die zich niet meer laat waarschuwen.",
+                    "html": "Beter een arme en wijze jongen, dan een oude en dwaze koning die zich niet meer laat waarschuwen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Want de een komt uit de gevangenis en wordt koning, terwijl de ander in zijn koninkrijk geboren werd en arm wordt.",
+                    "html": "Want de een komt uit de gevangenis en wordt koning, terwijl de ander in zijn koninkrijk geboren werd en arm wordt."
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik zag iedereen die onder de zon leeft, meelopen met die jongen, de tweede, die zijn plaats zou innemen.",
+                    "html": "Ik zag iedereen die onder de zon leeft, meelopen met die jongen, de tweede, die zijn plaats zou innemen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en najagen van wind.",
+                    "html": "Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en najagen van wind."
+                },
+                {
+                    "verse": 17,
+                    "text": "Let op je voeten als je naar het huis van God gaat. Kom liever dichtbij om te luisteren dan om als dwazen een offer te brengen. Zij weten niet eens dat zij kwaad doen.",
+                    "html": "Let op je voeten als je naar het huis van God gaat. Kom liever dichtbij om te luisteren dan om als dwazen een offer te brengen. Zij weten niet eens dat zij kwaad doen."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Beloften en bezit",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Laat je woorden weinig zijn"
+                },
+                {
+                    "verse": 9,
+                    "title": "Wie van geld houdt"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wees niet te snel met je mond en laat je hart geen woord haasten voor God. Want God is in de hemel en jij bent op de aarde. Laat je woorden daarom weinig zijn.",
+                    "html": "Wees niet te snel met je mond en laat je hart geen woord haasten voor God. Want God is in de hemel en jij bent op de aarde. Laat je woorden daarom weinig zijn."
+                },
+                {
+                    "verse": 2,
+                    "text": "Want zoals een droom komt door veel bezigheid, zo komen dwaze woorden door veel praten.",
+                    "html": "Want zoals een droom komt door veel bezigheid, zo komen dwaze woorden door veel praten."
+                },
+                {
+                    "verse": 3,
+                    "text": "Als je God iets belooft, stel het dan niet uit om het te betalen. Hij houdt niet van dwazen. Betaal wat je belooft.",
+                    "html": "Als je God iets belooft, stel het dan niet uit om het te betalen. Hij houdt niet van dwazen. Betaal wat je belooft."
+                },
+                {
+                    "verse": 4,
+                    "text": "Het is beter niets te beloven dan iets te beloven en het niet te betalen.",
+                    "html": "Het is beter niets te beloven dan iets te beloven en het niet te betalen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Laat je mond je niet tot zonde brengen. Zeg niet tegen de bode: Het was een vergissing. Waarom zou God boos worden om jouw woorden en het werk van je handen vernietigen?",
+                    "html": "Laat je mond je niet tot zonde brengen. Zeg niet tegen de bode: <span class=\"direct-speech\"><i>Het was een vergissing.</i></span> Waarom zou God boos worden om jouw woorden en het werk van je handen vernietigen?"
+                },
+                {
+                    "verse": 6,
+                    "text": "Want bij veel dromen en veel woorden is veel leegte. Heb daarom ontzag voor God.",
+                    "html": "Want bij veel dromen en veel woorden is veel leegte. Heb daarom ontzag voor God."
+                },
+                {
+                    "verse": 7,
+                    "text": "Als je in een gewest ziet dat armen onderdrukt worden en dat recht en gerechtigheid geroofd worden, verbaas je dan niet. Want boven de hoge staat een hogere, en boven hen staan er nog hogeren.",
+                    "html": "Als je in een gewest ziet dat armen onderdrukt worden en dat recht en gerechtigheid geroofd worden, verbaas je dan niet. Want boven de hoge staat een hogere, en boven hen staan er nog hogeren."
+                },
+                {
+                    "verse": 8,
+                    "text": "Voor iedereen geldt de opbrengst van het land. Zelfs een koning wordt door de akker gediend.",
+                    "html": "Voor iedereen geldt de opbrengst van het land. Zelfs een koning wordt door de akker gediend."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie van geld houdt, krijgt nooit genoeg geld. Wie van rijkdom houdt, krijgt nooit genoeg opbrengst. Ook dat is leegte.",
+                    "html": "Wie van geld houdt, krijgt nooit genoeg geld. Wie van rijkdom houdt, krijgt nooit genoeg opbrengst. Ook dat is leegte."
+                },
+                {
+                    "verse": 10,
+                    "text": "Als het bezit toeneemt, nemen ook de eters toe. Wat heeft de eigenaar er dan aan, behalve dat zijn ogen ernaar kijken?",
+                    "html": "Als het bezit toeneemt, nemen ook de eters toe. Wat heeft de eigenaar er dan aan, behalve dat zijn ogen ernaar kijken?"
+                },
+                {
+                    "verse": 11,
+                    "text": "De slaap van een arbeider is zoet, of hij nu weinig of veel gegeten heeft. Maar de overvloed van een rijke laat hem niet slapen.",
+                    "html": "De slaap van een arbeider is zoet, of hij nu weinig of veel gegeten heeft. Maar de overvloed van een rijke laat hem niet slapen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Er is een pijnlijk kwaad dat ik zag onder de zon: rijkdom die de eigenaar bewaart tot zijn eigen schade.",
+                    "html": "Er is een pijnlijk kwaad dat ik zag onder de zon: rijkdom die de eigenaar bewaart tot zijn eigen schade."
+                },
+                {
+                    "verse": 13,
+                    "text": "Of die rijkdom gaat verloren door een tegenslag, en als hij een zoon krijgt, heeft hij niets meer in zijn hand.",
+                    "html": "Of die rijkdom gaat verloren door een tegenslag, en als hij een zoon krijgt, heeft hij niets meer in zijn hand."
+                },
+                {
+                    "verse": 14,
+                    "text": "Zoals hij uit de buik van zijn moeder kwam, zo gaat hij naakt weer terug. Van zijn gezwoeg neemt hij niets mee in zijn hand.",
+                    "html": "Zoals hij uit de buik van zijn moeder kwam, zo gaat hij naakt weer terug. Van zijn gezwoeg neemt hij niets mee in zijn hand."
+                },
+                {
+                    "verse": 15,
+                    "text": "Ook dat is een pijnlijk kwaad: precies zoals hij kwam, gaat hij weg. Wat levert het hem op dat hij voor de wind gezwoegd heeft?",
+                    "html": "Ook dat is een pijnlijk kwaad: precies zoals hij kwam, gaat hij weg. Wat levert het hem op dat hij voor de wind gezwoegd heeft?"
+                },
+                {
+                    "verse": 16,
+                    "text": "Al zijn dagen at hij in het donker, met veel verdriet, ziekte en woede.",
+                    "html": "Al zijn dagen at hij in het donker, met veel verdriet, ziekte en woede."
+                },
+                {
+                    "verse": 17,
+                    "text": "Kijk, dit is wat ik goed en mooi vond: eten en drinken en genieten van al het werk waaraan je zwoegt onder de zon. Doe dat al de dagen van je leven die God je geeft. Dat is je deel.",
+                    "html": "Kijk, dit is wat ik goed en mooi vond: eten en drinken en genieten van al het werk waaraan je zwoegt onder de zon. Doe dat al de dagen van je leven die God je geeft. Dat is je deel."
+                },
+                {
+                    "verse": 18,
+                    "text": "God geeft een mens soms rijkdom en bezit. Geeft Hij hem ook de macht om ervan te eten en zijn deel te nemen, dan is dat een gave van God.",
+                    "html": "God geeft een mens soms rijkdom en bezit. Geeft Hij hem ook de macht om ervan te eten en zijn deel te nemen, dan is dat een gave van God."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zo iemand denkt niet veel aan de dagen van zijn leven, want God antwoordt hem met vreugde in zijn hart.",
+                    "html": "Zo iemand denkt niet veel aan de dagen van zijn leven, want God antwoordt hem met vreugde in zijn hart."
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "Rijkdom zonder genot",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie niet van zijn bezit kan genieten"
+                },
+                {
+                    "verse": 7,
+                    "title": "Wie weet wat goed is?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Er is een kwaad dat ik zag onder de zon, en het komt veel voor bij de mensen.",
+                    "html": "Er is een kwaad dat ik zag onder de zon, en het komt veel voor bij de mensen."
+                },
+                {
+                    "verse": 2,
+                    "text": "God geeft een man rijkdom, bezit en eer, zodat hem niets ontbreekt van alles wat hij verlangt. Maar God geeft hem niet de macht om ervan te eten, en een vreemde eet het op. Dat is leegte en een pijnlijk kwaad.",
+                    "html": "God geeft een man rijkdom, bezit en eer, zodat hem niets ontbreekt van alles wat hij verlangt. Maar God geeft hem niet de macht om ervan te eten, en een vreemde eet het op. Dat is leegte en een pijnlijk kwaad."
+                },
+                {
+                    "verse": 3,
+                    "text": "Stel dat een man honderd kinderen krijgt en vele jaren leeft, zodat zijn dagen talrijk worden. Maar hij geniet niet van het goede en krijgt geen begrafenis. Dan zeg ik dat een doodgeboren kind beter af is.",
+                    "html": "Stel dat een man honderd kinderen krijgt en vele jaren leeft, zodat zijn dagen talrijk worden. Maar hij geniet niet van het goede en krijgt geen begrafenis. Dan zeg ik dat een doodgeboren kind beter af is."
+                },
+                {
+                    "verse": 4,
+                    "text": "Want dat kind komt in leegte en gaat in duisternis weg, en in duisternis blijft zijn naam bedekt.",
+                    "html": "Want dat kind komt in leegte en gaat in duisternis weg, en in duisternis blijft zijn naam bedekt."
+                },
+                {
+                    "verse": 5,
+                    "text": "Het heeft de zon niet gezien en niets geweten. Het heeft meer rust dan die man.",
+                    "html": "Het heeft de zon niet gezien en niets geweten. Het heeft meer rust dan die man."
+                },
+                {
+                    "verse": 6,
+                    "text": "Al leefde die man tweeduizend jaar zonder het goede te zien, gaan zij niet allebei naar één plaats?",
+                    "html": "Al leefde die man tweeduizend jaar zonder het goede te zien, gaan zij niet allebei naar één plaats?"
+                },
+                {
+                    "verse": 7,
+                    "text": "Al het zwoegen van een mens is voor zijn mond, en toch raakt zijn verlangen niet vervuld.",
+                    "html": "Al het zwoegen van een mens is voor zijn mond, en toch raakt zijn verlangen niet vervuld."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme eraan die weet hoe je onder de levenden moet leven?",
+                    "html": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme eraan die weet hoe je onder de levenden moet leven?"
+                },
+                {
+                    "verse": 9,
+                    "text": "Beter is wat je ogen zien dan wat je verlangen najaagt. Ook dat is leegte en najagen van wind.",
+                    "html": "Beter is wat je ogen zien dan wat je verlangen najaagt. Ook dat is leegte en najagen van wind."
+                },
+                {
+                    "verse": 10,
+                    "text": "Wat er is, is allang bij name genoemd. Het is bekend wat een mens is: hij kan niet procederen met wie sterker is dan hij.",
+                    "html": "Wat er is, is allang bij name genoemd. Het is bekend wat een mens is: hij kan niet procederen met wie sterker is dan hij."
+                },
+                {
+                    "verse": 11,
+                    "text": "Hoe meer woorden, hoe meer leegte. Wat heeft een mens daaraan?",
+                    "html": "Hoe meer woorden, hoe meer leegte. Wat heeft een mens daaraan?"
+                },
+                {
+                    "verse": 12,
+                    "text": "Want wie weet wat goed is voor een mens in dit leven, in de weinige dagen van zijn leegte, die hij doorbrengt als een schaduw? Wie vertelt een mens wat er na hem komt onder de zon?",
+                    "html": "Want wie weet wat goed is voor een mens in dit leven, in de weinige dagen van zijn leegte, die hij doorbrengt als een schaduw? Wie vertelt een mens wat er na hem komt onder de zon?"
+                }
+            ]
+        },
+        {
+            "chapter": 7,
+            "title": "Beter een goede naam",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Beter dan het huis van de vreugde"
+                },
+                {
+                    "verse": 15,
+                    "title": "Er is geen mens die niet zondigt"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Beter een goede naam dan goede olie, en de dag van je sterven beter dan de dag van je geboorte.",
+                    "html": "Beter een goede naam dan goede olie, en de dag van je sterven beter dan de dag van je geboorte."
+                },
+                {
+                    "verse": 2,
+                    "text": "Beter naar een rouwhuis gaan dan naar een feesthuis. Daar zie je het einde van ieder mens, en wie leeft, neemt dat ter harte.",
+                    "html": "Beter naar een rouwhuis gaan dan naar een feesthuis. Daar zie je het einde van ieder mens, en wie leeft, neemt dat ter harte."
+                },
+                {
+                    "verse": 3,
+                    "text": "Verdriet is beter dan lachen, want door een bedroefd gezicht wordt het hart beter.",
+                    "html": "Verdriet is beter dan lachen, want door een bedroefd gezicht wordt het hart beter."
+                },
+                {
+                    "verse": 4,
+                    "text": "Het hart van wijzen is in het rouwhuis, maar het hart van dwazen in het huis van de vreugde.",
+                    "html": "Het hart van wijzen is in het rouwhuis, maar het hart van dwazen in het huis van de vreugde."
+                },
+                {
+                    "verse": 5,
+                    "text": "Het is beter naar de terechtwijzing van een wijze te luisteren dan naar het lied van dwazen.",
+                    "html": "Het is beter naar de terechtwijzing van een wijze te luisteren dan naar het lied van dwazen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Want zoals doorns knetteren onder een pot, zo is het lachen van een dwaas. Ook dat is leegte.",
+                    "html": "Want zoals doorns knetteren onder een pot, zo is het lachen van een dwaas. Ook dat is leegte."
+                },
+                {
+                    "verse": 7,
+                    "text": "Afpersing maakt zelfs een wijze dol, en omkoping bederft het hart.",
+                    "html": "Afpersing maakt zelfs een wijze dol, en omkoping bederft het hart."
+                },
+                {
+                    "verse": 8,
+                    "text": "Het einde van een zaak is beter dan het begin. Geduldig zijn is beter dan hoogmoedig zijn.",
+                    "html": "Het einde van een zaak is beter dan het begin. Geduldig zijn is beter dan hoogmoedig zijn."
+                },
+                {
+                    "verse": 9,
+                    "text": "Word niet snel kwaad van geest, want woede rust in de boezem van dwazen.",
+                    "html": "Word niet snel kwaad van geest, want woede rust in de boezem van dwazen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zeg niet: Hoe komt het dat vroeger alles beter was? Die vraag stel je niet uit wijsheid.",
+                    "html": "Zeg niet: <span class=\"direct-speech\"><i>Hoe komt het dat vroeger alles beter was?</i></span> Die vraag stel je niet uit wijsheid."
+                },
+                {
+                    "verse": 11,
+                    "text": "Wijsheid is goed, net als een erfdeel, en zij geeft voordeel aan wie de zon zien.",
+                    "html": "Wijsheid is goed, net als een erfdeel, en zij geeft voordeel aan wie de zon zien."
+                },
+                {
+                    "verse": 12,
+                    "text": "Want wijsheid geeft schaduw en geld geeft schaduw, maar het voordeel van kennis is dat wijsheid haar bezitter in leven houdt.",
+                    "html": "Want wijsheid geeft schaduw en geld geeft schaduw, maar het voordeel van kennis is dat wijsheid haar bezitter in leven houdt."
+                },
+                {
+                    "verse": 13,
+                    "text": "Kijk naar het werk van God. Wie kan recht maken wat Hij krom gemaakt heeft?",
+                    "html": "Kijk naar het werk van God. Wie kan recht maken wat Hij krom gemaakt heeft?"
+                },
+                {
+                    "verse": 14,
+                    "text": "Geniet van het goede op de goede dag, en kijk goed op de dag van tegenspoed. God heeft de een naast de ander gemaakt, zodat een mens niet ontdekt wat er na hem komt.",
+                    "html": "Geniet van het goede op de goede dag, en kijk goed op de dag van tegenspoed. God heeft de een naast de ander gemaakt, zodat een mens niet ontdekt wat er na hem komt."
+                },
+                {
+                    "verse": 15,
+                    "text": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt ondanks zijn rechtvaardigheid, en een goddeloze die lang leeft ondanks zijn slechtheid.",
+                    "html": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt ondanks zijn rechtvaardigheid, en een goddeloze die lang leeft ondanks zijn slechtheid."
+                },
+                {
+                    "verse": 16,
+                    "text": "Wees niet al te rechtvaardig en houd jezelf niet al te wijs. Waarom zou je jezelf verwoesten?",
+                    "html": "Wees niet al te rechtvaardig en houd jezelf niet al te wijs. Waarom zou je jezelf verwoesten?"
+                },
+                {
+                    "verse": 17,
+                    "text": "Wees ook niet al te goddeloos en wees geen dwaas. Waarom zou je sterven voor je tijd?",
+                    "html": "Wees ook niet al te goddeloos en wees geen dwaas. Waarom zou je sterven voor je tijd?"
+                },
+                {
+                    "verse": 18,
+                    "text": "Het is goed dat je aan het ene vasthoudt en het andere niet loslaat. Wie ontzag heeft voor God, ontkomt aan allebei.",
+                    "html": "Het is goed dat je aan het ene vasthoudt en het andere niet loslaat. Wie ontzag heeft voor God, ontkomt aan allebei."
+                },
+                {
+                    "verse": 19,
+                    "text": "Wijsheid maakt een wijze sterker dan tien machthebbers in een stad.",
+                    "html": "Wijsheid maakt een wijze sterker dan tien machthebbers in een stad."
+                },
+                {
+                    "verse": 20,
+                    "text": "Er is werkelijk geen mens op aarde die alleen maar goed doet en nooit zondigt.",
+                    "html": "Er is werkelijk geen mens op aarde die alleen maar goed doet en nooit zondigt."
+                },
+                {
+                    "verse": 21,
+                    "text": "Let ook niet op alles wat men zegt, anders hoor je nog dat je knecht je vervloekt.",
+                    "html": "Let ook niet op alles wat men zegt, anders hoor je nog dat je knecht je vervloekt."
+                },
+                {
+                    "verse": 22,
+                    "text": "Want je hart weet zelf hoe vaak jij anderen vervloekt hebt.",
+                    "html": "Want je hart weet zelf hoe vaak jij anderen vervloekt hebt."
+                },
+                {
+                    "verse": 23,
+                    "text": "Dit alles heb ik met wijsheid onderzocht. Ik zei: Ik zal wijs worden, maar zij bleef ver van mij.",
+                    "html": "Dit alles heb ik met wijsheid onderzocht. Ik zei: <span class=\"direct-speech\"><i>Ik zal wijs worden,</i></span> maar zij bleef ver van mij."
+                },
+                {
+                    "verse": 24,
+                    "text": "Wat ver weg is en heel diep, wie zal dat vinden?",
+                    "html": "Wat ver weg is en heel diep, wie zal dat vinden?"
+                },
+                {
+                    "verse": 25,
+                    "text": "Ik zette mij ertoe om wijsheid en samenhang te zoeken en te onderzoeken. Ook wilde ik leren hoe dom de goddeloosheid is en hoe dwaas de onzin.",
+                    "html": "Ik zette mij ertoe om wijsheid en samenhang te zoeken en te onderzoeken. Ook wilde ik leren hoe dom de goddeloosheid is en hoe dwaas de onzin."
+                },
+                {
+                    "verse": 26,
+                    "text": "Ik vond iets bitterder dan de dood: de vrouw wier hart een net en een fuik is en wier handen boeien zijn. Wie God bevalt, ontkomt aan haar, maar de zondaar wordt door haar gevangen.",
+                    "html": "Ik vond iets bitterder dan de dood: de vrouw wier hart een net en een fuik is en wier handen boeien zijn. Wie God bevalt, ontkomt aan haar, maar de zondaar wordt door haar gevangen."
+                },
+                {
+                    "verse": 27,
+                    "text": "Kijk, dit heb ik gevonden, zegt de Prediker: het ene bij het andere gelegd om de samenhang te vinden.",
+                    "html": "Kijk, dit heb ik gevonden, zegt de Prediker: het ene bij het andere gelegd om de samenhang te vinden."
+                },
+                {
+                    "verse": 28,
+                    "text": "Wat mijn ziel nog zoekt, heb ik niet gevonden. Eén man uit duizend heb ik gevonden, maar onder al die vrouwen niet één.",
+                    "html": "Wat mijn ziel nog zoekt, heb ik niet gevonden. Eén man uit duizend heb ik gevonden, maar onder al die vrouwen niet één."
+                },
+                {
+                    "verse": 29,
+                    "text": "Kijk, alleen dit heb ik gevonden: God heeft de mens recht gemaakt, maar zij hebben allerlei streken bedacht.",
+                    "html": "Kijk, alleen dit heb ik gevonden: God heeft de mens recht gemaakt, maar zij hebben allerlei streken bedacht."
+                }
+            ]
+        },
+        {
+            "chapter": 8,
+            "title": "Wie is als de wijze?",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het bevel van de koning"
+                },
+                {
+                    "verse": 10,
+                    "title": "Het oordeel laat op zich wachten"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wie is als de wijze? Wie kent de uitleg van de dingen? De wijsheid van een mens laat zijn gezicht stralen en verzacht zijn strenge blik.",
+                    "html": "Wie is als de wijze? Wie kent de uitleg van de dingen? De wijsheid van een mens laat zijn gezicht stralen en verzacht zijn strenge blik."
+                },
+                {
+                    "verse": 2,
+                    "text": "Houd je aan het bevel van de koning, vanwege de eed die je bij God gezworen hebt.",
+                    "html": "Houd je aan het bevel van de koning, vanwege de eed die je bij God gezworen hebt."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ga niet overhaast bij hem weg en blijf niet bij een slechte zaak staan. Hij doet immers alles wat hij wil.",
+                    "html": "Ga niet overhaast bij hem weg en blijf niet bij een slechte zaak staan. Hij doet immers alles wat hij wil."
+                },
+                {
+                    "verse": 4,
+                    "text": "Waar het woord van de koning is, is macht. Wie zegt er tegen hem: Wat doet u daar?",
+                    "html": "Waar het woord van de koning is, is macht. Wie zegt er tegen hem: <span class=\"direct-speech\"><i>Wat doet u daar?</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie het gebod bewaart, krijgt geen kwaad te zien. Het hart van een wijze kent tijd en manier.",
+                    "html": "Wie het gebod bewaart, krijgt geen kwaad te zien. Het hart van een wijze kent tijd en manier."
+                },
+                {
+                    "verse": 6,
+                    "text": "Want voor elk voornemen is er een tijd en een manier, en het kwaad van een mens drukt zwaar op hem.",
+                    "html": "Want voor elk voornemen is er een tijd en een manier, en het kwaad van een mens drukt zwaar op hem."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij weet immers niet wat er komen gaat. Wie kan hem vertellen wanneer het gebeurt?",
+                    "html": "Hij weet immers niet wat er komen gaat. Wie kan hem vertellen wanneer het gebeurt?"
+                },
+                {
+                    "verse": 8,
+                    "text": "Geen mens heeft macht over de adem om die vast te houden, en niemand heeft macht over de dag van zijn dood. In die strijd is geen verlof, en goddeloosheid redt haar meester niet.",
+                    "html": "Geen mens heeft macht over de adem om die vast te houden, en niemand heeft macht over de dag van zijn dood. In die strijd is geen verlof, en goddeloosheid redt haar meester niet."
+                },
+                {
+                    "verse": 9,
+                    "text": "Dit alles heb ik gezien toen ik mijn hart richtte op alles wat er onder de zon gebeurt. Soms heeft de ene mens macht over de andere, tot diens schade.",
+                    "html": "Dit alles heb ik gezien toen ik mijn hart richtte op alles wat er onder de zon gebeurt. Soms heeft de ene mens macht over de andere, tot diens schade."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ook zag ik goddelozen begraven worden en tot rust komen. Maar wie goed deden, moesten weg uit de heilige plaats en werden vergeten in de stad. Ook dat is leegte.",
+                    "html": "Ook zag ik goddelozen begraven worden en tot rust komen. Maar wie goed deden, moesten weg uit de heilige plaats en werden vergeten in de stad. Ook dat is leegte."
+                },
+                {
+                    "verse": 11,
+                    "text": "Omdat het vonnis over een slechte daad niet snel wordt uitgevoerd, is het hart van de mensen vol plannen om kwaad te doen.",
+                    "html": "Omdat het vonnis over een slechte daad niet snel wordt uitgevoerd, is het hart van de mensen vol plannen om kwaad te doen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Een zondaar doet soms honderd keer kwaad en leeft toch lang. Toch weet ik dat het goed zal gaan met wie ontzag voor God hebben.",
+                    "html": "Een zondaar doet soms honderd keer kwaad en leeft toch lang. Toch weet ik dat het goed zal gaan met wie ontzag voor God hebben."
+                },
+                {
+                    "verse": 13,
+                    "text": "Maar het zal de goddeloze niet goed gaan. Hij zal zijn dagen niet verlengen, maar zijn als een schaduw, omdat hij geen ontzag heeft voor God.",
+                    "html": "Maar het zal de goddeloze niet goed gaan. Hij zal zijn dagen niet verlengen, maar zijn als een schaduw, omdat hij geen ontzag heeft voor God."
+                },
+                {
+                    "verse": 14,
+                    "text": "Er is nog een leegte die op aarde gebeurt: er zijn rechtvaardigen die krijgen wat goddelozen verdienen, en goddelozen die krijgen wat rechtvaardigen verdienen. Ik zeg dat ook dat leegte is.",
+                    "html": "Er is nog een leegte die op aarde gebeurt: er zijn rechtvaardigen die krijgen wat goddelozen verdienen, en goddelozen die krijgen wat rechtvaardigen verdienen. Ik zeg dat ook dat leegte is."
+                },
+                {
+                    "verse": 15,
+                    "text": "Daarom prees ik de vreugde, want een mens heeft onder de zon niets beters dan eten, drinken en blij zijn. Dat gaat met hem mee bij zijn werk, de dagen van zijn leven die God hem geeft onder de zon.",
+                    "html": "Daarom prees ik de vreugde, want een mens heeft onder de zon niets beters dan eten, drinken en blij zijn. Dat gaat met hem mee bij zijn werk, de dagen van zijn leven die God hem geeft onder de zon."
+                },
+                {
+                    "verse": 16,
+                    "text": "Ik zette mijn hart erop om wijsheid te leren kennen. Ik keek naar de bezigheid die op aarde gebeurt, waarbij mensen dag en nacht de slaap niet in hun ogen krijgen.",
+                    "html": "Ik zette mijn hart erop om wijsheid te leren kennen. Ik keek naar de bezigheid die op aarde gebeurt, waarbij mensen dag en nacht de slaap niet in hun ogen krijgen."
+                },
+                {
+                    "verse": 17,
+                    "text": "Toen zag ik heel het werk van God. Een mens kan niet doorgronden wat er onder de zon gebeurt. Hoe hij ook zwoegt om het te zoeken, hij vindt het niet. En al zegt een wijze dat hij het weet, hij kan het toch niet doorgronden.",
+                    "html": "Toen zag ik heel het werk van God. Een mens kan niet doorgronden wat er onder de zon gebeurt. Hoe hij ook zwoegt om het te zoeken, hij vindt het niet. En al zegt een wijze dat hij het weet, hij kan het toch niet doorgronden."
+                }
+            ]
+        },
+        {
+            "chapter": 9,
+            "title": "Hetzelfde lot voor iedereen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Iedereen overkomt hetzelfde"
+                },
+                {
+                    "verse": 7,
+                    "title": "Geniet van het leven"
+                },
+                {
+                    "verse": 13,
+                    "title": "Wijsheid is beter dan kracht"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Ook liefde en haat kent de mens niet van wat voor hem ligt.",
+                    "html": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Ook liefde en haat kent de mens niet van wat voor hem ligt."
+                },
+                {
+                    "verse": 2,
+                    "text": "Iedereen overkomt hetzelfde: de rechtvaardige en de goddeloze, de goede en de reine en de onreine. Wie offert en wie niet offert, de goede en de zondaar, wie zweert en wie bang is voor een eed.",
+                    "html": "Iedereen overkomt hetzelfde: de rechtvaardige en de goddeloze, de goede en de reine en de onreine. Wie offert en wie niet offert, de goede en de zondaar, wie zweert en wie bang is voor een eed."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dit is een kwaad bij alles wat onder de zon gebeurt: iedereen overkomt hetzelfde. Het hart van de mensen is vol boosheid, en hun leven zit vol onzinnigheid. Daarna gaan zij naar de doden.",
+                    "html": "Dit is een kwaad bij alles wat onder de zon gebeurt: iedereen overkomt hetzelfde. Het hart van de mensen is vol boosheid, en hun leven zit vol onzinnigheid. Daarna gaan zij naar de doden."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wie nog bij de levenden hoort, heeft hoop. Want een levende hond is beter dan een dode leeuw.",
+                    "html": "Wie nog bij de levenden hoort, heeft hoop. Want een levende hond is beter dan een dode leeuw."
+                },
+                {
+                    "verse": 5,
+                    "text": "De levenden weten dat zij zullen sterven, maar de doden weten helemaal niets. Zij krijgen geen loon meer, en hun naam raakt vergeten.",
+                    "html": "De levenden weten dat zij zullen sterven, maar de doden weten helemaal niets. Zij krijgen geen loon meer, en hun naam raakt vergeten."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hun liefde, hun haat en hun jaloezie zijn al verdwenen. Zij hebben geen deel meer aan alles wat onder de zon gebeurt.",
+                    "html": "Hun liefde, hun haat en hun jaloezie zijn al verdwenen. Zij hebben geen deel meer aan alles wat onder de zon gebeurt."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ga dan, eet je brood met vreugde en drink je wijn met een blij hart. Want God heeft al een behagen in je werk.",
+                    "html": "Ga dan, eet je brood met vreugde en drink je wijn met een blij hart. Want God heeft al een behagen in je werk."
+                },
+                {
+                    "verse": 8,
+                    "text": "Laat je kleren altijd wit zijn en laat op je hoofd de olie niet ontbreken.",
+                    "html": "Laat je kleren altijd wit zijn en laat op je hoofd de olie niet ontbreken."
+                },
+                {
+                    "verse": 9,
+                    "text": "Geniet van het leven met de vrouw van wie je houdt. Doe dat al de dagen van je lege leven die God je onder de zon geeft. Dat is je deel in dit leven en in je werk.",
+                    "html": "Geniet van het leven met de vrouw van wie je houdt. Doe dat al de dagen van je lege leven die God je onder de zon geeft. Dat is je deel in dit leven en in je werk."
+                },
+                {
+                    "verse": 10,
+                    "text": "Alles wat je hand vindt om te doen, doe dat met je kracht. Want in het graf waar je heen gaat, is geen werk, geen plan, geen kennis en geen wijsheid.",
+                    "html": "Alles wat je hand vindt om te doen, doe dat met je kracht. Want in het graf waar je heen gaat, is geen werk, geen plan, geen kennis en geen wijsheid."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik keek opnieuw onder de zon. De snelste wint de wedloop niet en de held wint de strijd niet. De wijze heeft niet altijd eten, de verstandige niet altijd rijkdom en de kundige niet altijd gunst. Tijd en toeval overkomen hen allemaal.",
+                    "html": "Ik keek opnieuw onder de zon. De snelste wint de wedloop niet en de held wint de strijd niet. De wijze heeft niet altijd eten, de verstandige niet altijd rijkdom en de kundige niet altijd gunst. Tijd en toeval overkomen hen allemaal."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ook weet de mens zijn tijd niet. Zoals vissen gevangen worden in een dodelijk net en vogels in een strik, zo worden ook mensen verstrikt. Dat gebeurt op een kwade tijd die plotseling over hen komt.",
+                    "html": "Ook weet de mens zijn tijd niet. Zoals vissen gevangen worden in een dodelijk net en vogels in een strik, zo worden ook mensen verstrikt. Dat gebeurt op een kwade tijd die plotseling over hen komt."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ook dit heb ik onder de zon aan wijsheid gezien, en het maakte diepe indruk op mij.",
+                    "html": "Ook dit heb ik onder de zon aan wijsheid gezien, en het maakte diepe indruk op mij."
+                },
+                {
+                    "verse": 14,
+                    "text": "Er was een kleine stad met weinig inwoners. Een grote koning trok ertegen op, omsingelde haar en bouwde grote belegeringswerken.",
+                    "html": "Er was een kleine stad met weinig inwoners. Een grote koning trok ertegen op, omsingelde haar en bouwde grote belegeringswerken."
+                },
+                {
+                    "verse": 15,
+                    "text": "In die stad woonde een arme wijze man. Hij redde de stad door zijn wijsheid, maar niemand dacht meer aan die arme man.",
+                    "html": "In die stad woonde een arme wijze man. Hij redde de stad door zijn wijsheid, maar niemand dacht meer aan die arme man."
+                },
+                {
+                    "verse": 16,
+                    "text": "Toen zei ik: Wijsheid is beter dan kracht. Toch veracht men de wijsheid van een arme en luistert men niet naar zijn woorden.",
+                    "html": "Toen zei ik: <span class=\"direct-speech\"><i>Wijsheid is beter dan kracht.</i></span> Toch veracht men de wijsheid van een arme en luistert men niet naar zijn woorden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Rustig gesproken woorden van wijzen kun je beter horen dan het geschreeuw van een heerser over dwazen.",
+                    "html": "Rustig gesproken woorden van wijzen kun je beter horen dan het geschreeuw van een heerser over dwazen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Wijsheid is beter dan wapens, maar één zondaar bederft veel goeds.",
+                    "html": "Wijsheid is beter dan wapens, maar één zondaar bederft veel goeds."
+                }
+            ]
+        },
+        {
+            "chapter": 10,
+            "title": "Een beetje dwaasheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een dode vlieg in de zalf"
+                },
+                {
+                    "verse": 8,
+                    "title": "Wie een kuil graaft"
+                },
+                {
+                    "verse": 16,
+                    "title": "Wee jou, land"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Een dode vlieg laat de zalf van de zalfmaker stinken en gisten. Zo doet een beetje dwaasheid met iemand die kostbaar is door wijsheid en eer.",
+                    "html": "Een dode vlieg laat de zalf van de zalfmaker stinken en gisten. Zo doet een beetje dwaasheid met iemand die kostbaar is door wijsheid en eer."
+                },
+                {
+                    "verse": 2,
+                    "text": "Het hart van een wijze wijst hem naar rechts, maar het hart van een dwaas naar links.",
+                    "html": "Het hart van een wijze wijst hem naar rechts, maar het hart van een dwaas naar links."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zelfs als een dwaas over de weg loopt, ontbreekt hem verstand. Tegen iedereen laat hij merken dat hij dwaas is.",
+                    "html": "Zelfs als een dwaas over de weg loopt, ontbreekt hem verstand. Tegen iedereen laat hij merken dat hij dwaas is."
+                },
+                {
+                    "verse": 4,
+                    "text": "Als de woede van een heerser tegen je opkomt, verlaat dan je plaats niet. Kalmte voorkomt grote fouten.",
+                    "html": "Als de woede van een heerser tegen je opkomt, verlaat dan je plaats niet. Kalmte voorkomt grote fouten."
+                },
+                {
+                    "verse": 5,
+                    "text": "Er is nog een kwaad dat ik onder de zon zag, een misgreep die van een machthebber uitgaat.",
+                    "html": "Er is nog een kwaad dat ik onder de zon zag, een misgreep die van een machthebber uitgaat."
+                },
+                {
+                    "verse": 6,
+                    "text": "Een dwaas krijgt een hoge plaats, maar rijken zitten in de laagte.",
+                    "html": "Een dwaas krijgt een hoge plaats, maar rijken zitten in de laagte."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik heb knechten te paard gezien en vorsten die als knechten te voet gingen.",
+                    "html": "Ik heb knechten te paard gezien en vorsten die als knechten te voet gingen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wie een kuil graaft, valt erin. Wie een muur doorbreekt, wordt door een slang gebeten.",
+                    "html": "Wie een kuil graaft, valt erin. Wie een muur doorbreekt, wordt door een slang gebeten."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie stenen wegdraagt, doet zichzelf pijn. Wie hout klooft, loopt gevaar.",
+                    "html": "Wie stenen wegdraagt, doet zichzelf pijn. Wie hout klooft, loopt gevaar."
+                },
+                {
+                    "verse": 10,
+                    "text": "Wordt het ijzer stomp en slijpt hij de snede niet, dan moet hij meer kracht gebruiken. Wijsheid heeft het voordeel dat zij iets goed maakt.",
+                    "html": "Wordt het ijzer stomp en slijpt hij de snede niet, dan moet hij meer kracht gebruiken. Wijsheid heeft het voordeel dat zij iets goed maakt."
+                },
+                {
+                    "verse": 11,
+                    "text": "Als de slang al gebeten heeft voordat er bezworen is, heeft de beste slangenbezweerder er niets meer aan.",
+                    "html": "Als de slang al gebeten heeft voordat er bezworen is, heeft de beste slangenbezweerder er niets meer aan."
+                },
+                {
+                    "verse": 12,
+                    "text": "De woorden uit de mond van een wijze zijn aangenaam, maar de lippen van een dwaas verslinden hemzelf.",
+                    "html": "De woorden uit de mond van een wijze zijn aangenaam, maar de lippen van een dwaas verslinden hemzelf."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zijn eerste woorden zijn dwaasheid, en zijn laatste woorden zijn kwaadaardige waanzin.",
+                    "html": "Zijn eerste woorden zijn dwaasheid, en zijn laatste woorden zijn kwaadaardige waanzin."
+                },
+                {
+                    "verse": 14,
+                    "text": "Een dwaas maakt veel woorden. Toch weet geen mens wat er gebeuren zal. Wie vertelt hem wat er na hem komt?",
+                    "html": "Een dwaas maakt veel woorden. Toch weet geen mens wat er gebeuren zal. Wie vertelt hem wat er na hem komt?"
+                },
+                {
+                    "verse": 15,
+                    "text": "Het gezwoeg van dwazen maakt hen moe, want zij weten niet eens de weg naar de stad.",
+                    "html": "Het gezwoeg van dwazen maakt hen moe, want zij weten niet eens de weg naar de stad."
+                },
+                {
+                    "verse": 16,
+                    "text": "Wee jou, land, waarvan de koning een kind is en de vorsten al in de ochtend eten!",
+                    "html": "Wee jou, land, waarvan de koning een kind is en de vorsten al in de ochtend eten!"
+                },
+                {
+                    "verse": 17,
+                    "text": "Gelukkig ben jij, land, waarvan de koning een zoon van edelen is. Daar eten de vorsten op tijd, om sterk te zijn en niet om te drinken.",
+                    "html": "Gelukkig ben jij, land, waarvan de koning een zoon van edelen is. Daar eten de vorsten op tijd, om sterk te zijn en niet om te drinken."
+                },
+                {
+                    "verse": 18,
+                    "text": "Door grote luiheid zakt het dak in, en door slappe handen gaat het huis lekken.",
+                    "html": "Door grote luiheid zakt het dak in, en door slappe handen gaat het huis lekken."
+                },
+                {
+                    "verse": 19,
+                    "text": "Men houdt maaltijden om te lachen, en wijn maakt het leven blij. Geld geeft antwoord op alles.",
+                    "html": "Men houdt maaltijden om te lachen, en wijn maakt het leven blij. Geld geeft antwoord op alles."
+                },
+                {
+                    "verse": 20,
+                    "text": "Vervloek de koning niet, zelfs niet in je gedachten. Vervloek een rijke niet in je slaapkamer. Want een vogel van de hemel zou het geluid meenemen en een gevleugelde zou het woord doorvertellen.",
+                    "html": "Vervloek de koning niet, zelfs niet in je gedachten. Vervloek een rijke niet in je slaapkamer. Want een vogel van de hemel zou het geluid meenemen en een gevleugelde zou het woord doorvertellen."
+                }
+            ]
+        },
+        {
+            "chapter": 11,
+            "title": "Werp je brood uit op het water",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zaai je zaad"
+                },
+                {
+                    "verse": 7,
+                    "title": "Wees blij in je jeugd"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Werp je brood uit op het water, want na vele dagen zul je het terugvinden.",
+                    "html": "Werp je brood uit op het water, want na vele dagen zul je het terugvinden."
+                },
+                {
+                    "verse": 2,
+                    "text": "Geef een deel aan zeven, ja, ook aan acht. Want je weet niet welk kwaad er op de aarde komt.",
+                    "html": "Geef een deel aan zeven, ja, ook aan acht. Want je weet niet welk kwaad er op de aarde komt."
+                },
+                {
+                    "verse": 3,
+                    "text": "Als de wolken vol zijn, storten zij regen uit op de aarde. En valt een boom naar het zuiden of naar het noorden, dan blijft hij liggen waar hij valt.",
+                    "html": "Als de wolken vol zijn, storten zij regen uit op de aarde. En valt een boom naar het zuiden of naar het noorden, dan blijft hij liggen waar hij valt."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wie op de wind let, zal niet zaaien. Wie naar de wolken kijkt, zal niet maaien.",
+                    "html": "Wie op de wind let, zal niet zaaien. Wie naar de wolken kijkt, zal niet maaien."
+                },
+                {
+                    "verse": 5,
+                    "text": "Je weet niet welke weg de wind gaat, en niet hoe de botjes groeien in de buik van een zwangere vrouw. Zo ken je ook het werk van God niet, die alles maakt.",
+                    "html": "Je weet niet welke weg de wind gaat, en niet hoe de botjes groeien in de buik van een zwangere vrouw. Zo ken je ook het werk van God niet, die alles maakt."
+                },
+                {
+                    "verse": 6,
+                    "text": "Zaai je zaad in de ochtend en laat je hand tegen de avond niet rusten. Want je weet niet wat lukt, dit of dat, of dat het allebei goed is.",
+                    "html": "Zaai je zaad in de ochtend en laat je hand tegen de avond niet rusten. Want je weet niet wat lukt, dit of dat, of dat het allebei goed is."
+                },
+                {
+                    "verse": 7,
+                    "text": "Het licht is zoet, en het is goed voor de ogen om de zon te zien.",
+                    "html": "Het licht is zoet, en het is goed voor de ogen om de zon te zien."
+                },
+                {
+                    "verse": 8,
+                    "text": "Leeft een mens veel jaren, laat hij dan in die alle blij zijn. Maar laat hij ook denken aan de dagen van de duisternis, want die zullen talrijk zijn. Alles wat komt, is leegte.",
+                    "html": "Leeft een mens veel jaren, laat hij dan in die alle blij zijn. Maar laat hij ook denken aan de dagen van de duisternis, want die zullen talrijk zijn. Alles wat komt, is leegte."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wees blij, jongeman, in je jeugd, en laat je hart plezier hebben in je jonge dagen. Ga de wegen van je hart en volg wat je ogen zien. Maar weet dat God je over dit alles zal oordelen.",
+                    "html": "Wees blij, jongeman, in je jeugd, en laat je hart plezier hebben in je jonge dagen. Ga de wegen van je hart en volg wat je ogen zien. Maar weet dat God je over dit alles zal oordelen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Doe daarom de ergernis weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte.",
+                    "html": "Doe daarom de ergernis weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte."
+                }
+            ]
+        },
+        {
+            "chapter": 12,
+            "title": "Denk aan je Schepper",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Voordat de slechte dagen komen"
+                },
+                {
+                    "verse": 9,
+                    "title": "Het slot van de zaak"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Denk aan je Schepper in de dagen van je jeugd. Doe dat voordat de slechte dagen komen en de jaren waarvan je zegt: Ik vind er niets meer aan.",
+                    "html": "Denk aan je Schepper in de dagen van je jeugd. Doe dat voordat de slechte dagen komen en de jaren waarvan je zegt: <span class=\"direct-speech\"><i>Ik vind er niets meer aan.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Doe dat voordat de zon, het licht, de maan en de sterren donker worden en de wolken terugkomen na de regen.",
+                    "html": "Doe dat voordat de zon, het licht, de maan en de sterren donker worden en de wolken terugkomen na de regen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dan beven de wachters van het huis en krommen de sterke mannen zich. De maalsters houden op, want zij zijn te weinig geworden. Wie door de vensters kijken, zien niets meer.",
+                    "html": "Dan beven de wachters van het huis en krommen de sterke mannen zich. De maalsters houden op, want zij zijn te weinig geworden. Wie door de vensters kijken, zien niets meer."
+                },
+                {
+                    "verse": 4,
+                    "text": "De deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen klinken gedempt.",
+                    "html": "De deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen klinken gedempt."
+                },
+                {
+                    "verse": 5,
+                    "text": "Men wordt bang voor de hoogte en ziet gevaren op de weg. De amandelboom bloeit, de sprinkhaan sleept zich voort en de lust vergaat. Want de mens gaat naar zijn eeuwige huis, en op straat lopen de rouwklagers.",
+                    "html": "Men wordt bang voor de hoogte en ziet gevaren op de weg. De amandelboom bloeit, de sprinkhaan sleept zich voort en de lust vergaat. Want de mens gaat naar zijn eeuwige huis, en op straat lopen de rouwklagers."
+                },
+                {
+                    "verse": 6,
+                    "text": "Denk aan Hem voordat het zilveren koord losraakt en de gouden schaal breekt. Denk aan Hem voordat de kruik bij de bron stukvalt en het rad bij de put in stukken breekt.",
+                    "html": "Denk aan Hem voordat het zilveren koord losraakt en de gouden schaal breekt. Denk aan Hem voordat de kruik bij de bron stukvalt en het rad bij de put in stukken breekt."
+                },
+                {
+                    "verse": 7,
+                    "text": "Dan keert het stof terug naar de aarde, zoals het was, en keert de geest terug naar God, die hem gegeven heeft.",
+                    "html": "Dan keert het stof terug naar de aarde, zoals het was, en keert de geest terug naar God, die hem gegeven heeft."
+                },
+                {
+                    "verse": 8,
+                    "text": "De Prediker zegt: Leegte van de leegtes, alles is leegte!",
+                    "html": "De Prediker zegt: <span class=\"direct-speech\"><i>Leegte van de leegtes, alles is leegte!</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "De Prediker was wijs. Daarom leerde hij het volk ook kennis. Hij lette op, deed onderzoek en zette veel spreuken op orde.",
+                    "html": "De Prediker was wijs. Daarom leerde hij het volk ook kennis. Hij lette op, deed onderzoek en zette veel spreuken op orde."
+                },
+                {
+                    "verse": 10,
+                    "text": "De Prediker zocht naar mooie woorden, en wat hij opschreef is eerlijk: woorden van waarheid.",
+                    "html": "De Prediker zocht naar mooie woorden, en wat hij opschreef is eerlijk: woorden van waarheid."
+                },
+                {
+                    "verse": 11,
+                    "text": "De woorden van wijzen zijn als prikkels, als spijkers die diep zijn ingeslagen. Zij komen van de verzamelaars en zijn gegeven door de ene Herder.",
+                    "html": "De woorden van wijzen zijn als prikkels, als spijkers die diep zijn ingeslagen. Zij komen van de verzamelaars en zijn gegeven door de ene Herder."
+                },
+                {
+                    "verse": 12,
+                    "text": "En verder, mijn zoon, wees gewaarschuwd. Aan het maken van veel boeken komt geen einde, en veel lezen maakt je lichaam moe.",
+                    "html": "En verder, mijn zoon, wees gewaarschuwd. Aan het maken van veel boeken komt geen einde, en veel lezen maakt je lichaam moe."
+                },
+                {
+                    "verse": 13,
+                    "text": "Het slot van alles wat gehoord is: heb ontzag voor God en houd je aan Zijn geboden. Dat geldt voor ieder mens.",
+                    "html": "Het slot van alles wat gehoord is: heb ontzag voor God en houd je aan Zijn geboden. Dat geldt voor ieder mens."
+                },
+                {
+                    "verse": 14,
+                    "text": "Want God zal elk werk beoordelen, ook alles wat verborgen is, goed of kwaad.",
+                    "html": "Want God zal elk werk beoordelen, ook alles wat verborgen is, goed of kwaad."
+                }
+            ]
+        }
+    ]
+}

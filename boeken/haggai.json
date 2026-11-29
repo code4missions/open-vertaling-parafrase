@@ -1,0 +1,236 @@
+{
+    "book": {
+        "slug": "haggai",
+        "name": "Haggaï",
+        "testament": "OT",
+        "order": 37
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Bouw het huis van de HEERE",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Let goed op jullie wegen"
+                },
+                {
+                    "verse": 12,
+                    "title": "Het volk gaat aan het werk"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het was in het tweede jaar van koning Darius, in de zesde maand, op de eerste dag van de maand. Toen kwam het woord van de HEERE door de profeet Haggai. Het kwam tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda, en tot Jozua, de hogepriester, de zoon van Jozadak.",
+                    "html": "Het was in het tweede jaar van koning Darius, in de zesde maand, op de eerste dag van de maand. Toen kwam het woord van de HEERE door de profeet Haggai. Het kwam tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda, en tot Jozua, de hogepriester, de zoon van Jozadak."
+                },
+                {
+                    "verse": 2,
+                    "text": "Dit zegt de HEERE van de legermachten: Dit volk zegt: de tijd is nog niet gekomen om het huis van de HEERE te bouwen.",
+                    "html": "Dit zegt de HEERE van de legermachten: <span class=\"god-speaks\"><i>Dit volk zegt: <span class=\"direct-speech\"><i>de tijd is nog niet gekomen om het huis van de HEERE te bouwen.</i></span></i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen kwam het woord van de HEERE door de profeet Haggai.",
+                    "html": "Toen kwam het woord van de HEERE door de profeet Haggai."
+                },
+                {
+                    "verse": 4,
+                    "text": "Is het voor jullie wel de tijd om zelf in betimmerde huizen te wonen, terwijl dit huis in puin ligt?",
+                    "html": "<span class=\"god-speaks\"><i>Is het voor jullie wel de tijd om zelf in betimmerde huizen te wonen, terwijl dit huis in puin ligt?</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Welnu, dit zegt de HEERE van de legermachten: let goed op jullie wegen.",
+                    "html": "<span class=\"god-speaks\"><i>Welnu, dit zegt de HEERE van de legermachten: let goed op jullie wegen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Jullie zaaien veel, maar oogsten weinig. Jullie eten, maar worden niet verzadigd. Jullie drinken, maar krijgen niet genoeg. Jullie kleden je, maar het geeft geen warmte. Wie loon verdient, doet het in een buidel met gaten.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie zaaien veel, maar oogsten weinig. Jullie eten, maar worden niet verzadigd. Jullie drinken, maar krijgen niet genoeg. Jullie kleden je, maar het geeft geen warmte. Wie loon verdient, doet het in een buidel met gaten.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Dit zegt de HEERE van de legermachten: let goed op jullie wegen.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten: let goed op jullie wegen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ga het bergland in, haal hout en bouw dit huis. Dan zal ik er blij mee zijn en geëerd worden, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ga het bergland in, haal hout en bouw dit huis. Dan zal ik er blij mee zijn en geëerd worden, zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Jullie verwachtten veel, maar kijk, het werd weinig. En als jullie het binnenhaalden, blies ik het weg. Waarom? zegt de HEERE van de legermachten. Omdat mijn huis in puin ligt, terwijl ieder van jullie druk is met zijn eigen huis.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie verwachtten veel, maar kijk, het werd weinig. En als jullie het binnenhaalden, blies ik het weg. Waarom? zegt de HEERE van de legermachten. Omdat mijn huis in puin ligt, terwijl ieder van jullie druk is met zijn eigen huis.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Daarom houdt de hemel de dauw boven jullie in en houdt het land zijn opbrengst in.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom houdt de hemel de dauw boven jullie in en houdt het land zijn opbrengst in.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Want ik heb droogte geroepen over het land en over de bergen. Die kwam over het koren, de wijn en de olie, over alles wat de grond voortbrengt. Ook over mensen en dieren en over al het werk van hun handen.",
+                    "html": "<span class=\"god-speaks\"><i>Want ik heb droogte geroepen over het land en over de bergen. Die kwam over het koren, de wijn en de olie, over alles wat de grond voortbrengt. Ook over mensen en dieren en over al het werk van hun handen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen luisterden Zerubbabel en Jozua de hogepriester naar de stem van de HEERE, hun God. Heel de rest van het volk luisterde ook. Zij luisterden naar de woorden van de profeet Haggai, die de HEERE, hun God, gestuurd had. En het volk kreeg ontzag voor de HEERE.",
+                    "html": "Toen luisterden Zerubbabel en Jozua de hogepriester naar de stem van de HEERE, hun God. Heel de rest van het volk luisterde ook. Zij luisterden naar de woorden van de profeet Haggai, die de HEERE, hun God, gestuurd had. En het volk kreeg ontzag voor de HEERE."
+                },
+                {
+                    "verse": 13,
+                    "text": "Toen sprak Haggai, de bode van de HEERE, de boodschap van de HEERE tot het volk: Ik ben met jullie, zegt de HEERE.",
+                    "html": "Toen sprak Haggai, de bode van de HEERE, de boodschap van de HEERE tot het volk: <span class=\"direct-speech\"><i>Ik ben met jullie, zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "De HEERE wekte de geest van Zerubbabel, de gouverneur van Juda, en de geest van Jozua, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God.",
+                    "html": "De HEERE wekte de geest van Zerubbabel, de gouverneur van Juda, en de geest van Jozua, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "De heerlijkheid van dit huis",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wees sterk en werk door"
+                },
+                {
+                    "verse": 11,
+                    "title": "Wat rein is en wat onrein is"
+                },
+                {
+                    "verse": 21,
+                    "title": "Ik maak je tot een zegelring"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het was op de vierentwintigste dag van de zesde maand, in het tweede jaar van koning Darius.",
+                    "html": "Het was op de vierentwintigste dag van de zesde maand, in het tweede jaar van koning Darius."
+                },
+                {
+                    "verse": 2,
+                    "text": "In de zevende maand, op de eenentwintigste dag van de maand, kwam het woord van de HEERE door de profeet Haggai.",
+                    "html": "In de zevende maand, op de eenentwintigste dag van de maand, kwam het woord van de HEERE door de profeet Haggai."
+                },
+                {
+                    "verse": 3,
+                    "text": "Spreek nu tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda. Spreek ook tot Jozua, de hogepriester, en tot de rest van het volk.",
+                    "html": "<span class=\"god-speaks\"><i>Spreek nu tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda. Spreek ook tot Jozua, de hogepriester, en tot de rest van het volk.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Wie is er onder jullie nog over die dit huis in zijn eerste pracht gezien heeft? En hoe ziet het er nu voor jullie uit? Is het in jullie ogen niet als niets?",
+                    "html": "<span class=\"god-speaks\"><i>Wie is er onder jullie nog over die dit huis in zijn eerste pracht gezien heeft? En hoe ziet het er nu voor jullie uit? Is het in jullie ogen niet als niets?</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Maar wees nu sterk, Zerubbabel, zegt de HEERE. Wees sterk, Jozua, zoon van Jozadak, hogepriester. Wees sterk, heel het volk van het land, zegt de HEERE. Ga aan het werk, want ik ben met jullie, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Maar wees nu sterk, Zerubbabel, zegt de HEERE. Wees sterk, Jozua, zoon van Jozadak, hogepriester. Wees sterk, heel het volk van het land, zegt de HEERE. Ga aan het werk, want ik ben met jullie, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Dat is het woord waarmee ik een verbond met jullie sloot toen jullie uit Egypte trokken. Mijn Geest blijft in jullie midden. Wees niet bang.",
+                    "html": "<span class=\"god-speaks\"><i>Dat is het woord waarmee ik een verbond met jullie sloot toen jullie uit Egypte trokken. Mijn Geest blijft in jullie midden. Wees niet bang.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Want dit zegt de HEERE van de legermachten. Nog even, en ik zal de hemel en de aarde, de zee en het droge land laten beven.",
+                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE van de legermachten. Nog even, en ik zal de hemel en de aarde, de zee en het droge land laten beven.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ja, ik zal alle volken laten beven. Zij zullen komen met hun kostbaarheden en ik zal dit huis met heerlijkheid vullen, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Ja, ik zal alle volken laten beven. Zij zullen komen met hun kostbaarheden en ik zal dit huis met heerlijkheid vullen, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Van mij is het zilver en van mij is het goud, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Van mij is het zilver en van mij is het goud, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "De heerlijkheid van dit laatste huis zal groter zijn dan die van het eerste, zegt de HEERE van de legermachten. Op deze plaats zal ik vrede geven, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>De heerlijkheid van dit laatste huis zal groter zijn dan die van het eerste, zegt de HEERE van de legermachten. Op deze plaats zal ik vrede geven, zegt de HEERE van de legermachten.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de HEERE door de profeet Haggai.",
+                    "html": "<span class=\"god-speaks\"><i>Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de HEERE door de profeet Haggai.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Dit zegt de HEERE van de legermachten: vraag de priesters om onderwijs.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten: vraag de priesters om onderwijs.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig? De priesters antwoordden: Nee.",
+                    "html": "<span class=\"god-speaks\"><i>Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig? De priesters antwoordden: <span class=\"direct-speech\"><i>Nee.</i></span></i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Haggai zei: Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein? De priesters antwoordden: Het wordt onrein.",
+                    "html": "<span class=\"god-speaks\"><i>Haggai zei: <span class=\"direct-speech\"><i>Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein? De priesters antwoordden:</i></span> <span class=\"direct-speech\"><i>Het wordt onrein.</i></span></i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen zei Haggai: Zo is dit volk en zo is deze natie voor mij, zegt de HEERE. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.",
+                    "html": "<span class=\"god-speaks\"><i>Toen zei Haggai: <span class=\"direct-speech\"><i>Zo is dit volk en zo is deze natie voor mij, zegt de HEERE. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.</i></span></i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Let nu goed op, vanaf deze dag en verder. Denk terug aan de tijd voordat er steen op steen gelegd werd aan de tempel van de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Let nu goed op, vanaf deze dag en verder. Denk terug aan de tijd voordat er steen op steen gelegd werd aan de tempel van de HEERE.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Voordat dit gebeurde, kwam men bij een korenhoop van twintig maten en er waren er maar tien. Men kwam bij de wijnbak om vijftig maten te scheppen en er waren er maar twintig.",
+                    "html": "<span class=\"god-speaks\"><i>Voordat dit gebeurde, kwam men bij een korenhoop van twintig maten en er waren er maar tien. Men kwam bij de wijnbak om vijftig maten te scheppen en er waren er maar twintig.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik sloeg jullie met graanbrand, meeldauw en hagel, al het werk van jullie handen. Toch keerden jullie je niet naar mij, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ik sloeg jullie met graanbrand, meeldauw en hagel, al het werk van jullie handen. Toch keerden jullie je niet naar mij, zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Let toch goed op, vanaf deze dag en verder. Let goed op vanaf de vierentwintigste dag van de negende maand. Dat is de dag dat het fundament van de tempel van de HEERE gelegd is.",
+                    "html": "<span class=\"god-speaks\"><i>Let toch goed op, vanaf deze dag en verder. Let goed op vanaf de vierentwintigste dag van de negende maand. Dat is de dag dat het fundament van de tempel van de HEERE gelegd is.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Is er nog zaad in de schuur? Ook de wijnstok, de vijgenboom, de granaatappelboom en de olijfboom hebben nog niets gedragen. Vanaf deze dag zal ik zegenen.",
+                    "html": "<span class=\"god-speaks\"><i>Is er nog zaad in de schuur? Ook de wijnstok, de vijgenboom, de granaatappelboom en de olijfboom hebben nog niets gedragen. Vanaf deze dag zal ik zegenen.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Het woord van de HEERE kwam voor de tweede keer tot Haggai, op de vierentwintigste dag van de maand.",
+                    "html": "Het woord van de HEERE kwam voor de tweede keer tot Haggai, op de vierentwintigste dag van de maand."
+                },
+                {
+                    "verse": 22,
+                    "text": "Spreek tot Zerubbabel, de gouverneur van Juda: Ik zal de hemel en de aarde laten beven.",
+                    "html": "<span class=\"god-speaks\"><i>Spreek tot Zerubbabel, de gouverneur van Juda: <span class=\"god-speaks\"><i>Ik zal de hemel en de aarde laten beven.</i></span></i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "Ik zal de troon van de koninkrijken omkeren. Ik zal de kracht van de koninkrijken van de volken vernietigen. Ik zal de wagens omkeren en wie erop rijden. De paarden en hun ruiters zullen vallen, ieder door het zwaard van de ander.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal de troon van de koninkrijken omkeren. Ik zal de kracht van de koninkrijken van de volken vernietigen. Ik zal de wagens omkeren en wie erop rijden. De paarden en hun ruiters zullen vallen, ieder door het zwaard van de ander.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "Op die dag, zegt de HEERE van de legermachten, zal ik je nemen, Zerubbabel, zoon van Sealthiël, mijn knecht, zegt de HEERE. Ik zal je maken tot een zegelring, want ik heb je uitgekozen, zegt de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag, zegt de HEERE van de legermachten, zal ik je nemen, Zerubbabel, zoon van Sealthiël, mijn knecht, zegt de HEERE. Ik zal je maken tot een zegelring, want ik heb je uitgekozen, zegt de HEERE van de legermachten.</i></span>"
+                }
+            ]
+        }
+    ]
+}

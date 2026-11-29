@@ -1,0 +1,619 @@
+{
+    "book": {
+        "slug": "1johannes",
+        "name": "1 Johannes",
+        "testament": "NT",
+        "order": 78
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "God is licht",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wat wij gezien en gehoord hebben"
+                },
+                {
+                    "verse": 5,
+                    "title": "Leven in het licht"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wij schrijven over wat er vanaf het begin was. Wij hebben het gehoord en met onze eigen ogen gezien. Wij hebben het bekeken en met onze handen aangeraakt: het Woord van het leven.",
+                    "html": "Wij schrijven over wat er vanaf het begin was. Wij hebben het gehoord en met onze eigen ogen gezien. Wij hebben het bekeken en met onze handen aangeraakt: het Woord van het leven."
+                },
+                {
+                    "verse": 2,
+                    "text": "Het leven is verschenen. Wij hebben het gezien en wij getuigen ervan. Wij verkondigen jullie dat eeuwige leven, dat bij de Vader was en aan ons verschenen is.",
+                    "html": "Het leven is verschenen. Wij hebben het gezien en wij getuigen ervan. Wij verkondigen jullie dat eeuwige leven, dat bij de Vader was en aan ons verschenen is."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wat wij gezien en gehoord hebben, verkondigen wij aan jullie. Dan hebben jullie ook gemeenschap met ons. En onze gemeenschap is met de Vader en met Zijn Zoon Jezus Christus.",
+                    "html": "Wat wij gezien en gehoord hebben, verkondigen wij aan jullie. Dan hebben jullie ook gemeenschap met ons. En onze gemeenschap is met de Vader en met Zijn Zoon Jezus Christus."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wij schrijven dit, zodat onze blijdschap volkomen is.",
+                    "html": "Wij schrijven dit, zodat onze blijdschap volkomen is."
+                },
+                {
+                    "verse": 5,
+                    "text": "Dit is de boodschap die wij van Hem gehoord hebben en aan jullie verkondigen: God is licht en in Hem is helemaal geen duisternis.",
+                    "html": "Dit is de boodschap die wij van Hem gehoord hebben en aan jullie verkondigen: God is licht en in Hem is helemaal geen duisternis."
+                },
+                {
+                    "verse": 6,
+                    "text": "Zeggen wij dat wij gemeenschap met Hem hebben en leven wij toch in de duisternis, dan liegen wij en doen wij de waarheid niet.",
+                    "html": "Zeggen wij dat wij gemeenschap met Hem hebben en leven wij toch in de duisternis, dan liegen wij en doen wij de waarheid niet."
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar leven wij in het licht, zoals Hij in het licht is, dan hebben wij gemeenschap met elkaar. En het bloed van Jezus, Zijn Zoon, reinigt ons van alle zonde.",
+                    "html": "Maar leven wij in het licht, zoals Hij in het licht is, dan hebben wij gemeenschap met elkaar. En het bloed van Jezus, Zijn Zoon, reinigt ons van alle zonde."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zeggen wij dat wij geen zonde hebben, dan misleiden wij onszelf en is de waarheid niet in ons.",
+                    "html": "Zeggen wij dat wij geen zonde hebben, dan misleiden wij onszelf en is de waarheid niet in ons."
+                },
+                {
+                    "verse": 9,
+                    "text": "Belijden wij onze zonden, dan is Hij trouw en rechtvaardig. Hij vergeeft ons de zonden en reinigt ons van al het onrecht.",
+                    "html": "Belijden wij onze zonden, dan is Hij trouw en rechtvaardig. Hij vergeeft ons de zonden en reinigt ons van al het onrecht."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zeggen wij dat wij niet gezondigd hebben, dan maken wij Hem tot leugenaar en is Zijn woord niet in ons.",
+                    "html": "Zeggen wij dat wij niet gezondigd hebben, dan maken wij Hem tot leugenaar en is Zijn woord niet in ons."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Een oud en nieuw gebod",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie Hem kent, houdt Zijn geboden"
+                },
+                {
+                    "verse": 12,
+                    "title": "Heb de wereld niet lief"
+                },
+                {
+                    "verse": 18,
+                    "title": "De antichristen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Mijn kinderen, ik schrijf jullie dit zodat jullie niet zondigen. En als iemand zondigt: wij hebben een Voorspraak bij de Vader, Jezus Christus, de Rechtvaardige.",
+                    "html": "Mijn kinderen, ik schrijf jullie dit zodat jullie niet zondigen. En als iemand zondigt: wij hebben een Voorspraak bij de Vader, Jezus Christus, de Rechtvaardige."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij is de verzoening voor onze zonden, en niet alleen voor de onze, maar ook voor die van de hele wereld.",
+                    "html": "Hij is de verzoening voor onze zonden, en niet alleen voor de onze, maar ook voor die van de hele wereld."
+                },
+                {
+                    "verse": 3,
+                    "text": "Hieraan weten wij dat wij Hem kennen: als wij Zijn geboden bewaren.",
+                    "html": "Hieraan weten wij dat wij Hem kennen: als wij Zijn geboden bewaren."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wie zegt: Ik ken Hem, maar Zijn geboden niet bewaart, is een leugenaar. In hem is de waarheid niet.",
+                    "html": "Wie zegt: <span class=\"direct-speech\"><i>Ik ken Hem,</i></span> maar Zijn geboden niet bewaart, is een leugenaar. In hem is de waarheid niet."
+                },
+                {
+                    "verse": 5,
+                    "text": "Maar in wie Zijn woord bewaart, is de liefde van God echt volmaakt geworden. Hieraan weten wij dat wij in Hem zijn.",
+                    "html": "Maar in wie Zijn woord bewaart, is de liefde van God echt volmaakt geworden. Hieraan weten wij dat wij in Hem zijn."
+                },
+                {
+                    "verse": 6,
+                    "text": "Wie zegt dat hij in Hem blijft, moet ook zelf zo leven als Hij geleefd heeft.",
+                    "html": "Wie zegt dat hij in Hem blijft, moet ook zelf zo leven als Hij geleefd heeft."
+                },
+                {
+                    "verse": 7,
+                    "text": "Broeders, ik schrijf jullie geen nieuw gebod, maar een oud gebod dat jullie vanaf het begin hadden. Dat oude gebod is het woord dat jullie vanaf het begin gehoord hebben.",
+                    "html": "Broeders, ik schrijf jullie geen nieuw gebod, maar een oud gebod dat jullie vanaf het begin hadden. Dat oude gebod is het woord dat jullie vanaf het begin gehoord hebben."
+                },
+                {
+                    "verse": 8,
+                    "text": "En toch schrijf ik jullie een nieuw gebod. Wat waar is in Hem, is ook waar in jullie. De duisternis gaat namelijk voorbij en het echte licht schijnt al.",
+                    "html": "En toch schrijf ik jullie een nieuw gebod. Wat waar is in Hem, is ook waar in jullie. De duisternis gaat namelijk voorbij en het echte licht schijnt al."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie zegt dat hij in het licht is en zijn broeder haat, is tot nu toe in de duisternis.",
+                    "html": "Wie zegt dat hij in het licht is en zijn broeder haat, is tot nu toe in de duisternis."
+                },
+                {
+                    "verse": 10,
+                    "text": "Wie zijn broeder liefheeft, blijft in het licht en laat niemand struikelen.",
+                    "html": "Wie zijn broeder liefheeft, blijft in het licht en laat niemand struikelen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar wie zijn broeder haat, is in de duisternis. Hij leeft in de duisternis en weet niet waar hij heen gaat, want de duisternis heeft zijn ogen blind gemaakt.",
+                    "html": "Maar wie zijn broeder haat, is in de duisternis. Hij leeft in de duisternis en weet niet waar hij heen gaat, want de duisternis heeft zijn ogen blind gemaakt."
+                },
+                {
+                    "verse": 12,
+                    "text": "Kinderen, ik schrijf jullie omdat jullie zonden vergeven zijn om Zijn Naam.",
+                    "html": "Kinderen, ik schrijf jullie omdat jullie zonden vergeven zijn om Zijn Naam."
+                },
+                {
+                    "verse": 13,
+                    "text": "Vaders, ik schrijf jullie omdat jullie Hem kennen die er vanaf het begin is. Jonge mannen, ik schrijf jullie omdat jullie de boze overwonnen hebben. Kinderen, ik schrijf jullie omdat jullie de Vader kennen.",
+                    "html": "Vaders, ik schrijf jullie omdat jullie Hem kennen die er vanaf het begin is. Jonge mannen, ik schrijf jullie omdat jullie de boze overwonnen hebben. Kinderen, ik schrijf jullie omdat jullie de Vader kennen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Vaders, ik heb jullie geschreven omdat jullie Hem kennen die er vanaf het begin is. Jonge mannen, ik heb jullie geschreven omdat jullie sterk zijn, het woord van God in jullie blijft en jullie de boze overwonnen hebben.",
+                    "html": "Vaders, ik heb jullie geschreven omdat jullie Hem kennen die er vanaf het begin is. Jonge mannen, ik heb jullie geschreven omdat jullie sterk zijn, het woord van God in jullie blijft en jullie de boze overwonnen hebben."
+                },
+                {
+                    "verse": 15,
+                    "text": "Heb de wereld niet lief en ook niet wat in de wereld is. Heeft iemand de wereld lief, dan is de liefde van de Vader niet in hem.",
+                    "html": "Heb de wereld niet lief en ook niet wat in de wereld is. Heeft iemand de wereld lief, dan is de liefde van de Vader niet in hem."
+                },
+                {
+                    "verse": 16,
+                    "text": "In de wereld zijn de begeerte van het vlees, de begeerte van de ogen en de hoogmoed van het leven. Dat komt niet uit de Vader, maar uit de wereld.",
+                    "html": "In de wereld zijn de begeerte van het vlees, de begeerte van de ogen en de hoogmoed van het leven. Dat komt niet uit de Vader, maar uit de wereld."
+                },
+                {
+                    "verse": 17,
+                    "text": "De wereld gaat voorbij met haar begeerte. Maar wie de wil van God doet, blijft tot in eeuwigheid.",
+                    "html": "De wereld gaat voorbij met haar begeerte. Maar wie de wil van God doet, blijft tot in eeuwigheid."
+                },
+                {
+                    "verse": 18,
+                    "text": "Kinderen, het is het laatste uur. Jullie hebben gehoord dat de antichrist komt. Nu zijn er al veel antichristen gekomen. Daaraan weten wij dat het het laatste uur is.",
+                    "html": "Kinderen, het is het laatste uur. Jullie hebben gehoord dat de antichrist komt. Nu zijn er al veel antichristen gekomen. Daaraan weten wij dat het het laatste uur is."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zij zijn uit ons midden weggegaan, maar zij hoorden niet bij ons. Hoorden zij bij ons, dan waren zij bij ons gebleven. Zo werd duidelijk dat zij niet allemaal bij ons horen.",
+                    "html": "Zij zijn uit ons midden weggegaan, maar zij hoorden niet bij ons. Hoorden zij bij ons, dan waren zij bij ons gebleven. Zo werd duidelijk dat zij niet allemaal bij ons horen."
+                },
+                {
+                    "verse": 20,
+                    "text": "Maar jullie hebben de zalving van de Heilige en jullie weten alles.",
+                    "html": "Maar jullie hebben de zalving van de Heilige en jullie weten alles."
+                },
+                {
+                    "verse": 21,
+                    "text": "Ik heb jullie niet geschreven omdat jullie de waarheid niet weten, maar juist omdat jullie die weten, en omdat geen leugen uit de waarheid komt.",
+                    "html": "Ik heb jullie niet geschreven omdat jullie de waarheid niet weten, maar juist omdat jullie die weten, en omdat geen leugen uit de waarheid komt."
+                },
+                {
+                    "verse": 22,
+                    "text": "Wie is de leugenaar? Toch wie ontkent dat Jezus de Christus is. Dat is de antichrist, die de Vader en de Zoon ontkent.",
+                    "html": "Wie is de leugenaar? Toch wie ontkent dat Jezus de Christus is. Dat is de antichrist, die de Vader en de Zoon ontkent."
+                },
+                {
+                    "verse": 23,
+                    "text": "Wie de Zoon ontkent, heeft ook de Vader niet. Wie de Zoon belijdt, heeft ook de Vader.",
+                    "html": "Wie de Zoon ontkent, heeft ook de Vader niet. Wie de Zoon belijdt, heeft ook de Vader."
+                },
+                {
+                    "verse": 24,
+                    "text": "Laat in jullie blijven wat jullie vanaf het begin gehoord hebben. Blijft dat in jullie, dan blijven jullie ook in de Zoon en in de Vader.",
+                    "html": "Laat in jullie blijven wat jullie vanaf het begin gehoord hebben. Blijft dat in jullie, dan blijven jullie ook in de Zoon en in de Vader."
+                },
+                {
+                    "verse": 25,
+                    "text": "En dit is de belofte die Hij ons gedaan heeft: het eeuwige leven.",
+                    "html": "En dit is de belofte die Hij ons gedaan heeft: het eeuwige leven."
+                },
+                {
+                    "verse": 26,
+                    "text": "Dit heb ik jullie geschreven over wie jullie misleiden.",
+                    "html": "Dit heb ik jullie geschreven over wie jullie misleiden."
+                },
+                {
+                    "verse": 27,
+                    "text": "De zalving die jullie van Hem gekregen hebben, blijft in jullie. Jullie hebben niet nodig dat iemand jullie onderwijst. Zijn zalving onderwijst jullie over alles, en zij is waar en geen leugen. Blijf dus in Hem, zoals zij jullie geleerd heeft.",
+                    "html": "De zalving die jullie van Hem gekregen hebben, blijft in jullie. Jullie hebben niet nodig dat iemand jullie onderwijst. Zijn zalving onderwijst jullie over alles, en zij is waar en geen leugen. Blijf dus in Hem, zoals zij jullie geleerd heeft."
+                },
+                {
+                    "verse": 28,
+                    "text": "En nu, kinderen, blijf in Hem. Dan hebben wij vrijmoedigheid als Hij verschijnt en staan wij bij Zijn komst niet beschaamd.",
+                    "html": "En nu, kinderen, blijf in Hem. Dan hebben wij vrijmoedigheid als Hij verschijnt en staan wij bij Zijn komst niet beschaamd."
+                },
+                {
+                    "verse": 29,
+                    "text": "Weten jullie dat Hij rechtvaardig is, dan weten jullie ook dat ieder die de gerechtigheid doet, uit Hem geboren is.",
+                    "html": "Weten jullie dat Hij rechtvaardig is, dan weten jullie ook dat ieder die de gerechtigheid doet, uit Hem geboren is."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Kinderen van God",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wat wij zullen zijn"
+                },
+                {
+                    "verse": 11,
+                    "title": "Heb elkaar lief"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Kijk eens hoe groot de liefde is die de Vader ons gegeven heeft: wij mogen kinderen van God heten. Daarom kent de wereld ons niet, want zij kent Hem niet.",
+                    "html": "Kijk eens hoe groot de liefde is die de Vader ons gegeven heeft: wij mogen kinderen van God heten. Daarom kent de wereld ons niet, want zij kent Hem niet."
+                },
+                {
+                    "verse": 2,
+                    "text": "Geliefden, nu zijn wij kinderen van God. Het is nog niet zichtbaar wat wij zullen zijn. Maar wij weten dat wij op Hem zullen lijken als Hij verschijnt, want dan zullen wij Hem zien zoals Hij is.",
+                    "html": "Geliefden, nu zijn wij kinderen van God. Het is nog niet zichtbaar wat wij zullen zijn. Maar wij weten dat wij op Hem zullen lijken als Hij verschijnt, want dan zullen wij Hem zien zoals Hij is."
+                },
+                {
+                    "verse": 3,
+                    "text": "En ieder die deze hoop op Hem heeft, maakt zichzelf rein, zoals Hij rein is.",
+                    "html": "En ieder die deze hoop op Hem heeft, maakt zichzelf rein, zoals Hij rein is."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ieder die de zonde doet, doet ook de wetteloosheid. De zonde is namelijk wetteloosheid.",
+                    "html": "Ieder die de zonde doet, doet ook de wetteloosheid. De zonde is namelijk wetteloosheid."
+                },
+                {
+                    "verse": 5,
+                    "text": "Jullie weten dat Hij verschenen is om onze zonden weg te nemen. In Hem is geen zonde.",
+                    "html": "Jullie weten dat Hij verschenen is om onze zonden weg te nemen. In Hem is geen zonde."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ieder die in Hem blijft, zondigt niet. Ieder die zondigt, heeft Hem niet gezien en niet gekend.",
+                    "html": "Ieder die in Hem blijft, zondigt niet. Ieder die zondigt, heeft Hem niet gezien en niet gekend."
+                },
+                {
+                    "verse": 7,
+                    "text": "Kinderen, laat niemand jullie misleiden. Wie de gerechtigheid doet, is rechtvaardig, zoals Hij rechtvaardig is.",
+                    "html": "Kinderen, laat niemand jullie misleiden. Wie de gerechtigheid doet, is rechtvaardig, zoals Hij rechtvaardig is."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wie de zonde doet, is uit de duivel, want de duivel zondigt vanaf het begin. Daarvoor is de Zoon van God verschenen: om de werken van de duivel te verbreken.",
+                    "html": "Wie de zonde doet, is uit de duivel, want de duivel zondigt vanaf het begin. Daarvoor is de Zoon van God verschenen: om de werken van de duivel te verbreken."
+                },
+                {
+                    "verse": 9,
+                    "text": "Ieder die uit God geboren is, doet de zonde niet. Zijn zaad blijft namelijk in hem, en hij kan niet zondigen, want hij is uit God geboren.",
+                    "html": "Ieder die uit God geboren is, doet de zonde niet. Zijn zaad blijft namelijk in hem, en hij kan niet zondigen, want hij is uit God geboren."
+                },
+                {
+                    "verse": 10,
+                    "text": "Hieraan zijn de kinderen van God en de kinderen van de duivel te herkennen. Wie de gerechtigheid niet doet, is niet uit God, en ook wie zijn broeder niet liefheeft.",
+                    "html": "Hieraan zijn de kinderen van God en de kinderen van de duivel te herkennen. Wie de gerechtigheid niet doet, is niet uit God, en ook wie zijn broeder niet liefheeft."
+                },
+                {
+                    "verse": 11,
+                    "text": "Dit is namelijk de boodschap die jullie vanaf het begin gehoord hebben: dat wij elkaar moeten liefhebben.",
+                    "html": "Dit is namelijk de boodschap die jullie vanaf het begin gehoord hebben: dat wij elkaar moeten liefhebben."
+                },
+                {
+                    "verse": 12,
+                    "text": "Niet zoals Kaïn, die uit de boze was en zijn broer doodsloeg. Waarom sloeg hij hem dood? Omdat zijn eigen werken slecht waren en die van zijn broer rechtvaardig.",
+                    "html": "Niet zoals Kaïn, die uit de boze was en zijn broer doodsloeg. Waarom sloeg hij hem dood? Omdat zijn eigen werken slecht waren en die van zijn broer rechtvaardig."
+                },
+                {
+                    "verse": 13,
+                    "text": "Broeders, wees niet verbaasd als de wereld jullie haat.",
+                    "html": "Broeders, wees niet verbaasd als de wereld jullie haat."
+                },
+                {
+                    "verse": 14,
+                    "text": "Wij weten dat wij uit de dood in het leven zijn overgegaan, omdat wij elkaar liefhebben. Wie niet liefheeft, blijft in de dood.",
+                    "html": "Wij weten dat wij uit de dood in het leven zijn overgegaan, omdat wij elkaar liefhebben. Wie niet liefheeft, blijft in de dood."
+                },
+                {
+                    "verse": 15,
+                    "text": "Ieder die zijn broeder haat, is een moordenaar. En jullie weten dat geen moordenaar het eeuwige leven blijvend in zich heeft.",
+                    "html": "Ieder die zijn broeder haat, is een moordenaar. En jullie weten dat geen moordenaar het eeuwige leven blijvend in zich heeft."
+                },
+                {
+                    "verse": 16,
+                    "text": "Hieraan hebben wij de liefde leren kennen: Hij heeft Zijn leven voor ons gegeven. Zo horen ook wij ons leven te geven voor elkaar.",
+                    "html": "Hieraan hebben wij de liefde leren kennen: Hij heeft Zijn leven voor ons gegeven. Zo horen ook wij ons leven te geven voor elkaar."
+                },
+                {
+                    "verse": 17,
+                    "text": "Heeft iemand genoeg van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?",
+                    "html": "Heeft iemand genoeg van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?"
+                },
+                {
+                    "verse": 18,
+                    "text": "Mijn kinderen, laten wij niet liefhebben met woorden of met de tong, maar met de daad en in waarheid.",
+                    "html": "Mijn kinderen, laten wij niet liefhebben met woorden of met de tong, maar met de daad en in waarheid."
+                },
+                {
+                    "verse": 19,
+                    "text": "Hieraan weten wij dat wij uit de waarheid zijn. Zo maken wij ons hart gerust voor Hem.",
+                    "html": "Hieraan weten wij dat wij uit de waarheid zijn. Zo maken wij ons hart gerust voor Hem."
+                },
+                {
+                    "verse": 20,
+                    "text": "Veroordeelt ons hart ons, dan is God groter dan ons hart en Hij weet alles.",
+                    "html": "Veroordeelt ons hart ons, dan is God groter dan ons hart en Hij weet alles."
+                },
+                {
+                    "verse": 21,
+                    "text": "Geliefden, veroordeelt ons hart ons niet, dan hebben wij vrijmoedigheid bij God.",
+                    "html": "Geliefden, veroordeelt ons hart ons niet, dan hebben wij vrijmoedigheid bij God."
+                },
+                {
+                    "verse": 22,
+                    "text": "En wat wij ook bidden, krijgen wij van Hem, omdat wij Zijn geboden bewaren en doen wat Hem behaagt.",
+                    "html": "En wat wij ook bidden, krijgen wij van Hem, omdat wij Zijn geboden bewaren en doen wat Hem behaagt."
+                },
+                {
+                    "verse": 23,
+                    "text": "Dit is Zijn gebod: dat wij geloven in de Naam van Zijn Zoon Jezus Christus en elkaar liefhebben, zoals Hij ons geboden heeft.",
+                    "html": "Dit is Zijn gebod: dat wij geloven in de Naam van Zijn Zoon Jezus Christus en elkaar liefhebben, zoals Hij ons geboden heeft."
+                },
+                {
+                    "verse": 24,
+                    "text": "Wie Zijn geboden bewaart, blijft in Hem en Hij in hem. Hieraan weten wij dat Hij in ons blijft: door de Geest die Hij ons gegeven heeft.",
+                    "html": "Wie Zijn geboden bewaart, blijft in Hem en Hij in hem. Hieraan weten wij dat Hij in ons blijft: door de Geest die Hij ons gegeven heeft."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "God is liefde",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Toets de geesten"
+                },
+                {
+                    "verse": 7,
+                    "title": "Liefde uit God"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Geliefden, geloof niet elke geest. Toets de geesten of zij uit God zijn. Er zijn namelijk veel valse profeten de wereld in gegaan.",
+                    "html": "Geliefden, geloof niet elke geest. Toets de geesten of zij uit God zijn. Er zijn namelijk veel valse profeten de wereld in gegaan."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hieraan herkennen jullie de Geest van God: elke geest die belijdt dat Jezus Christus in het vlees gekomen is, is uit God.",
+                    "html": "Hieraan herkennen jullie de Geest van God: elke geest die belijdt dat Jezus Christus in het vlees gekomen is, is uit God."
+                },
+                {
+                    "verse": 3,
+                    "text": "En elke geest die dat niet belijdt, is niet uit God. Dat is de geest van de antichrist. Jullie hebben gehoord dat die komt, en hij is nu al in de wereld.",
+                    "html": "En elke geest die dat niet belijdt, is niet uit God. Dat is de geest van de antichrist. Jullie hebben gehoord dat die komt, en hij is nu al in de wereld."
+                },
+                {
+                    "verse": 4,
+                    "text": "Kinderen, jullie zijn uit God en jullie hebben hen overwonnen. Hij die in jullie is, is namelijk groter dan hij die in de wereld is.",
+                    "html": "Kinderen, jullie zijn uit God en jullie hebben hen overwonnen. Hij die in jullie is, is namelijk groter dan hij die in de wereld is."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zijn uit de wereld. Daarom spreken zij uit de wereld en de wereld luistert naar hen.",
+                    "html": "Zij zijn uit de wereld. Daarom spreken zij uit de wereld en de wereld luistert naar hen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Wij zijn uit God. Wie God kent, luistert naar ons. Wie niet uit God is, luistert niet naar ons. Hieraan herkennen wij de geest van de waarheid en de geest van de dwaling.",
+                    "html": "Wij zijn uit God. Wie God kent, luistert naar ons. Wie niet uit God is, luistert niet naar ons. Hieraan herkennen wij de geest van de waarheid en de geest van de dwaling."
+                },
+                {
+                    "verse": 7,
+                    "text": "Geliefden, laten wij elkaar liefhebben, want de liefde is uit God. Ieder die liefheeft, is uit God geboren en kent God.",
+                    "html": "Geliefden, laten wij elkaar liefhebben, want de liefde is uit God. Ieder die liefheeft, is uit God geboren en kent God."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wie niet liefheeft, heeft God niet leren kennen, want God is liefde.",
+                    "html": "Wie niet liefheeft, heeft God niet leren kennen, want God is liefde."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hierin is de liefde van God aan ons zichtbaar geworden: God heeft Zijn enige Zoon in de wereld gestuurd, zodat wij door Hem zouden leven.",
+                    "html": "Hierin is de liefde van God aan ons zichtbaar geworden: God heeft Zijn enige Zoon in de wereld gestuurd, zodat wij door Hem zouden leven."
+                },
+                {
+                    "verse": 10,
+                    "text": "Hierin is de liefde: niet dat wij God liefgehad hebben, maar dat Hij ons heeft liefgehad. Hij heeft Zijn Zoon gestuurd als verzoening voor onze zonden.",
+                    "html": "Hierin is de liefde: niet dat wij God liefgehad hebben, maar dat Hij ons heeft liefgehad. Hij heeft Zijn Zoon gestuurd als verzoening voor onze zonden."
+                },
+                {
+                    "verse": 11,
+                    "text": "Geliefden, als God ons zo heeft liefgehad, dan horen ook wij elkaar lief te hebben.",
+                    "html": "Geliefden, als God ons zo heeft liefgehad, dan horen ook wij elkaar lief te hebben."
+                },
+                {
+                    "verse": 12,
+                    "text": "Niemand heeft ooit God gezien. Hebben wij elkaar lief, dan blijft God in ons en is Zijn liefde in ons volmaakt.",
+                    "html": "Niemand heeft ooit God gezien. Hebben wij elkaar lief, dan blijft God in ons en is Zijn liefde in ons volmaakt."
+                },
+                {
+                    "verse": 13,
+                    "text": "Hieraan weten wij dat wij in Hem blijven en Hij in ons: Hij heeft ons van Zijn Geest gegeven.",
+                    "html": "Hieraan weten wij dat wij in Hem blijven en Hij in ons: Hij heeft ons van Zijn Geest gegeven."
+                },
+                {
+                    "verse": 14,
+                    "text": "En wij hebben gezien en getuigen dat de Vader Zijn Zoon gestuurd heeft als Redder van de wereld.",
+                    "html": "En wij hebben gezien en getuigen dat de Vader Zijn Zoon gestuurd heeft als Redder van de wereld."
+                },
+                {
+                    "verse": 15,
+                    "text": "Wie belijdt dat Jezus de Zoon van God is, in hem blijft God, en hij blijft in God.",
+                    "html": "Wie belijdt dat Jezus de Zoon van God is, in hem blijft God, en hij blijft in God."
+                },
+                {
+                    "verse": 16,
+                    "text": "Wij hebben de liefde leren kennen die God voor ons heeft, en wij geloven erin. God is liefde. Wie in de liefde blijft, blijft in God, en God in hem.",
+                    "html": "Wij hebben de liefde leren kennen die God voor ons heeft, en wij geloven erin. God is liefde. Wie in de liefde blijft, blijft in God, en God in hem."
+                },
+                {
+                    "verse": 17,
+                    "text": "Hierin is de liefde bij ons volmaakt geworden, zodat wij vrijmoedigheid hebben op de dag van het oordeel. Zoals Hij is, zijn wij namelijk ook in deze wereld.",
+                    "html": "Hierin is de liefde bij ons volmaakt geworden, zodat wij vrijmoedigheid hebben op de dag van het oordeel. Zoals Hij is, zijn wij namelijk ook in deze wereld."
+                },
+                {
+                    "verse": 18,
+                    "text": "In de liefde is geen angst. De volmaakte liefde drijft de angst uit. Angst heeft namelijk met straf te maken, en wie bang is, is niet volmaakt in de liefde.",
+                    "html": "In de liefde is geen angst. De volmaakte liefde drijft de angst uit. Angst heeft namelijk met straf te maken, en wie bang is, is niet volmaakt in de liefde."
+                },
+                {
+                    "verse": 19,
+                    "text": "Wij hebben Hem lief, omdat Hij ons eerst heeft liefgehad.",
+                    "html": "Wij hebben Hem lief, omdat Hij ons eerst heeft liefgehad."
+                },
+                {
+                    "verse": 20,
+                    "text": "Zegt iemand: Ik heb God lief, en haat hij zijn broeder, dan is hij een leugenaar. Wie zijn broeder niet liefheeft die hij ziet, kan God niet liefhebben die hij niet ziet.",
+                    "html": "Zegt iemand: <span class=\"direct-speech\"><i>Ik heb God lief,</i></span> en haat hij zijn broeder, dan is hij een leugenaar. Wie zijn broeder niet liefheeft die hij ziet, kan God niet liefhebben die hij niet ziet."
+                },
+                {
+                    "verse": 21,
+                    "text": "Dit gebod hebben wij van Hem: wie God liefheeft, moet ook zijn broeder liefhebben.",
+                    "html": "Dit gebod hebben wij van Hem: wie God liefheeft, moet ook zijn broeder liefhebben."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Het geloof overwint de wereld",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Uit God geboren"
+                },
+                {
+                    "verse": 13,
+                    "title": "Zekerheid van het eeuwige leven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ieder die gelooft dat Jezus de Christus is, is uit God geboren. En wie de Vader liefheeft, heeft ook lief wie uit Hem geboren is.",
+                    "html": "Ieder die gelooft dat Jezus de Christus is, is uit God geboren. En wie de Vader liefheeft, heeft ook lief wie uit Hem geboren is."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hieraan weten wij dat wij de kinderen van God liefhebben: als wij God liefhebben en Zijn geboden doen.",
+                    "html": "Hieraan weten wij dat wij de kinderen van God liefhebben: als wij God liefhebben en Zijn geboden doen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dit is namelijk de liefde tot God: dat wij Zijn geboden bewaren. En Zijn geboden zijn niet zwaar.",
+                    "html": "Dit is namelijk de liefde tot God: dat wij Zijn geboden bewaren. En Zijn geboden zijn niet zwaar."
+                },
+                {
+                    "verse": 4,
+                    "text": "Alles wat uit God geboren is, overwint de wereld. En dit is de overwinning die de wereld overwint: ons geloof.",
+                    "html": "Alles wat uit God geboren is, overwint de wereld. En dit is de overwinning die de wereld overwint: ons geloof."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie overwint de wereld? Toch alleen wie gelooft dat Jezus de Zoon van God is.",
+                    "html": "Wie overwint de wereld? Toch alleen wie gelooft dat Jezus de Zoon van God is."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij is het die gekomen is door water en bloed: Jezus Christus. Niet door het water alleen, maar door het water en het bloed. En de Geest getuigt ervan, want de Geest is de waarheid.",
+                    "html": "Hij is het die gekomen is door water en bloed: Jezus Christus. Niet door het water alleen, maar door het water en het bloed. En de Geest getuigt ervan, want de Geest is de waarheid."
+                },
+                {
+                    "verse": 7,
+                    "text": "Er zijn er drie die getuigen in de hemel: de Vader, het Woord en de Heilige Geest. En deze drie zijn één.",
+                    "html": "Er zijn er drie die getuigen in de hemel: de Vader, het Woord en de Heilige Geest. En deze drie zijn één."
+                },
+                {
+                    "verse": 8,
+                    "text": "En er zijn er drie die getuigen op de aarde: de Geest, het water en het bloed. En die drie zijn tot één.",
+                    "html": "En er zijn er drie die getuigen op de aarde: de Geest, het water en het bloed. En die drie zijn tot één."
+                },
+                {
+                    "verse": 9,
+                    "text": "Nemen wij het getuigenis van mensen aan, dan is het getuigenis van God groter. Dit is namelijk het getuigenis van God, dat Hij over Zijn Zoon gegeven heeft.",
+                    "html": "Nemen wij het getuigenis van mensen aan, dan is het getuigenis van God groter. Dit is namelijk het getuigenis van God, dat Hij over Zijn Zoon gegeven heeft."
+                },
+                {
+                    "verse": 10,
+                    "text": "Wie in de Zoon van God gelooft, heeft dit getuigenis in zichzelf. Wie God niet gelooft, heeft Hem tot leugenaar gemaakt, want hij heeft het getuigenis over Zijn Zoon niet geloofd.",
+                    "html": "Wie in de Zoon van God gelooft, heeft dit getuigenis in zichzelf. Wie God niet gelooft, heeft Hem tot leugenaar gemaakt, want hij heeft het getuigenis over Zijn Zoon niet geloofd."
+                },
+                {
+                    "verse": 11,
+                    "text": "En dit is het getuigenis: God heeft ons het eeuwige leven gegeven, en dat leven is in Zijn Zoon.",
+                    "html": "En dit is het getuigenis: God heeft ons het eeuwige leven gegeven, en dat leven is in Zijn Zoon."
+                },
+                {
+                    "verse": 12,
+                    "text": "Wie de Zoon heeft, heeft het leven. Wie de Zoon van God niet heeft, heeft het leven niet.",
+                    "html": "Wie de Zoon heeft, heeft het leven. Wie de Zoon van God niet heeft, heeft het leven niet."
+                },
+                {
+                    "verse": 13,
+                    "text": "Dit heb ik geschreven aan jullie die geloven in de Naam van de Zoon van God. Dan weten jullie dat jullie het eeuwige leven hebben.",
+                    "html": "Dit heb ik geschreven aan jullie die geloven in de Naam van de Zoon van God. Dan weten jullie dat jullie het eeuwige leven hebben."
+                },
+                {
+                    "verse": 14,
+                    "text": "En dit is de vrijmoedigheid die wij bij Hem hebben: als wij iets bidden naar Zijn wil, hoort Hij ons.",
+                    "html": "En dit is de vrijmoedigheid die wij bij Hem hebben: als wij iets bidden naar Zijn wil, hoort Hij ons."
+                },
+                {
+                    "verse": 15,
+                    "text": "En weten wij dat Hij ons hoort bij alles wat wij bidden, dan weten wij dat wij krijgen wat wij van Hem gevraagd hebben.",
+                    "html": "En weten wij dat Hij ons hoort bij alles wat wij bidden, dan weten wij dat wij krijgen wat wij van Hem gevraagd hebben."
+                },
+                {
+                    "verse": 16,
+                    "text": "Ziet iemand zijn broeder zondigen met een zonde die niet tot de dood leidt, laat hij dan bidden. God zal hem leven geven, tenminste voor wie niet zondigen tot de dood. Er is een zonde die tot de dood leidt. Daarvoor zeg ik niet dat hij moet bidden.",
+                    "html": "Ziet iemand zijn broeder zondigen met een zonde die niet tot de dood leidt, laat hij dan bidden. God zal hem leven geven, tenminste voor wie niet zondigen tot de dood. Er is een zonde die tot de dood leidt. Daarvoor zeg ik niet dat hij moet bidden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Alle onrecht is zonde, en er is zonde die niet tot de dood leidt.",
+                    "html": "Alle onrecht is zonde, en er is zonde die niet tot de dood leidt."
+                },
+                {
+                    "verse": 18,
+                    "text": "Wij weten dat ieder die uit God geboren is, niet zondigt. Wie uit God geboren is, bewaart zichzelf en de boze pakt hem niet.",
+                    "html": "Wij weten dat ieder die uit God geboren is, niet zondigt. Wie uit God geboren is, bewaart zichzelf en de boze pakt hem niet."
+                },
+                {
+                    "verse": 19,
+                    "text": "Wij weten dat wij uit God zijn en dat de hele wereld in het boze ligt.",
+                    "html": "Wij weten dat wij uit God zijn en dat de hele wereld in het boze ligt."
+                },
+                {
+                    "verse": 20,
+                    "text": "Wij weten ook dat de Zoon van God gekomen is en ons inzicht gegeven heeft, zodat wij de Waarachtige kennen. En wij zijn in de Waarachtige, in Zijn Zoon Jezus Christus. Hij is de waarachtige God en het eeuwige leven.",
+                    "html": "Wij weten ook dat de Zoon van God gekomen is en ons inzicht gegeven heeft, zodat wij de Waarachtige kennen. En wij zijn in de Waarachtige, in Zijn Zoon Jezus Christus. Hij is de waarachtige God en het eeuwige leven."
+                },
+                {
+                    "verse": 21,
+                    "text": "Kinderen, houd jezelf ver van de afgoden. Amen.",
+                    "html": "Kinderen, houd jezelf ver van de afgoden. Amen."
+                }
+            ]
+        }
+    ]
+}

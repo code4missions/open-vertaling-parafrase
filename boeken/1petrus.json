@@ -1,0 +1,623 @@
+{
+    "book": {
+        "slug": "1petrus",
+        "name": "1 Petrus",
+        "testament": "NT",
+        "order": 76
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Een levende hoop",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Opnieuw geboren"
+                },
+                {
+                    "verse": 13,
+                    "title": "Wees heilig"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Petrus, apostel van Jezus Christus. Aan de vreemdelingen in de verstrooiing, in Pontus, Galatië, Kappadocië, Asia en Bithynië.",
+                    "html": "Van Petrus, apostel van Jezus Christus. Aan de vreemdelingen in de verstrooiing, in Pontus, Galatië, Kappadocië, Asia en Bithynië."
+                },
+                {
+                    "verse": 2,
+                    "text": "Jullie zijn uitgekozen naar wat God de Vader van tevoren wist. De Geest heeft jullie geheiligd om gehoorzaam te zijn en besprenkeld te worden met het bloed van Jezus Christus. Genade en vrede voor jullie in overvloed.",
+                    "html": "Jullie zijn uitgekozen naar wat God de Vader van tevoren wist. De Geest heeft jullie geheiligd om gehoorzaam te zijn en besprenkeld te worden met het bloed van Jezus Christus. Genade en vrede voor jullie in overvloed."
+                },
+                {
+                    "verse": 3,
+                    "text": "Geprezen zij de God en Vader van onze Heere Jezus Christus. Naar Zijn grote barmhartigheid heeft Hij ons opnieuw geboren laten worden tot een levende hoop, door de opstanding van Jezus Christus uit de doden.",
+                    "html": "Geprezen zij de God en Vader van onze Heere Jezus Christus. Naar Zijn grote barmhartigheid heeft Hij ons opnieuw geboren laten worden tot een levende hoop, door de opstanding van Jezus Christus uit de doden."
+                },
+                {
+                    "verse": 4,
+                    "text": "Zo krijgen wij een erfenis die onvergankelijk, onbevlekt en onverwelkelijk is. Die wordt in de hemel voor jullie bewaard.",
+                    "html": "Zo krijgen wij een erfenis die onvergankelijk, onbevlekt en onverwelkelijk is. Die wordt in de hemel voor jullie bewaard."
+                },
+                {
+                    "verse": 5,
+                    "text": "Jullie worden door de kracht van God bewaard door het geloof, tot de redding die klaarligt om in de laatste tijd bekend te worden.",
+                    "html": "Jullie worden door de kracht van God bewaard door het geloof, tot de redding die klaarligt om in de laatste tijd bekend te worden."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarover zijn jullie blij, ook al hebben jullie nu even verdriet door allerlei beproevingen, als dat nodig is.",
+                    "html": "Daarover zijn jullie blij, ook al hebben jullie nu even verdriet door allerlei beproevingen, als dat nodig is."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zo wordt de echtheid van jullie geloof bewezen. Dat is veel kostbaarder dan goud, dat vergaat en toch door vuur beproefd wordt. Het loopt uit op lof, eer en heerlijkheid bij de verschijning van Jezus Christus.",
+                    "html": "Zo wordt de echtheid van jullie geloof bewezen. Dat is veel kostbaarder dan goud, dat vergaat en toch door vuur beproefd wordt. Het loopt uit op lof, eer en heerlijkheid bij de verschijning van Jezus Christus."
+                },
+                {
+                    "verse": 8,
+                    "text": "Jullie hebben Hem niet gezien en toch hebben jullie Hem lief. Jullie zien Hem nu niet, maar geloven in Hem en zijn blij met een onuitsprekelijke en heerlijke vreugde.",
+                    "html": "Jullie hebben Hem niet gezien en toch hebben jullie Hem lief. Jullie zien Hem nu niet, maar geloven in Hem en zijn blij met een onuitsprekelijke en heerlijke vreugde."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zo krijgen jullie het doel van jullie geloof: de redding van je ziel.",
+                    "html": "Zo krijgen jullie het doel van jullie geloof: de redding van je ziel."
+                },
+                {
+                    "verse": 10,
+                    "text": "Over die redding hebben de profeten gevraagd en onderzoek gedaan. Zij profeteerden over de genade die voor jullie bestemd was.",
+                    "html": "Over die redding hebben de profeten gevraagd en onderzoek gedaan. Zij profeteerden over de genade die voor jullie bestemd was."
+                },
+                {
+                    "verse": 11,
+                    "text": "Zij zochten uit op welke tijd de Geest van Christus in hen doelde. Die Geest getuigde vooraf van het lijden dat over Christus zou komen en van de heerlijkheid daarna.",
+                    "html": "Zij zochten uit op welke tijd de Geest van Christus in hen doelde. Die Geest getuigde vooraf van het lijden dat over Christus zou komen en van de heerlijkheid daarna."
+                },
+                {
+                    "verse": 12,
+                    "text": "Hun werd bekendgemaakt dat zij niet zichzelf dienden, maar ons. Dit is jullie nu verkondigd door wie het evangelie brachten in de Heilige Geest, die uit de hemel gestuurd is. Zelfs engelen verlangen ernaar hierin te kijken.",
+                    "html": "Hun werd bekendgemaakt dat zij niet zichzelf dienden, maar ons. Dit is jullie nu verkondigd door wie het evangelie brachten in de Heilige Geest, die uit de hemel gestuurd is. Zelfs engelen verlangen ernaar hierin te kijken."
+                },
+                {
+                    "verse": 13,
+                    "text": "Maak daarom je denken klaar voor de reis en wees nuchter. Hoop helemaal op de genade die jullie krijgen bij de verschijning van Jezus Christus.",
+                    "html": "Maak daarom je denken klaar voor de reis en wees nuchter. Hoop helemaal op de genade die jullie krijgen bij de verschijning van Jezus Christus."
+                },
+                {
+                    "verse": 14,
+                    "text": "Wees gehoorzame kinderen. Pas je niet aan bij de verlangens van vroeger, toen jullie onwetend waren.",
+                    "html": "Wees gehoorzame kinderen. Pas je niet aan bij de verlangens van vroeger, toen jullie onwetend waren."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij die jullie geroepen heeft, is heilig. Wees daarom zelf ook heilig in heel je leven.",
+                    "html": "Hij die jullie geroepen heeft, is heilig. Wees daarom zelf ook heilig in heel je leven."
+                },
+                {
+                    "verse": 16,
+                    "text": "Er staat namelijk geschreven: Wees heilig, want ik ben heilig.",
+                    "html": "Er staat namelijk geschreven: <span class=\"god-speaks\"><i>Wees heilig, want ik ben heilig.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder aanzien van de persoon, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn.",
+                    "html": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder aanzien van de persoon, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn."
+                },
+                {
+                    "verse": 18,
+                    "text": "Jullie weten dat je niet met vergankelijke dingen vrijgekocht bent, zoals zilver of goud. Zo zijn jullie verlost uit het zinloze leven dat jullie van je voorouders gekregen hadden.",
+                    "html": "Jullie weten dat je niet met vergankelijke dingen vrijgekocht bent, zoals zilver of goud. Zo zijn jullie verlost uit het zinloze leven dat jullie van je voorouders gekregen hadden."
+                },
+                {
+                    "verse": 19,
+                    "text": "Jullie zijn vrijgekocht met het kostbare bloed van Christus, als van een onberispelijk en smetteloos lam.",
+                    "html": "Jullie zijn vrijgekocht met het kostbare bloed van Christus, als van een onberispelijk en smetteloos lam."
+                },
+                {
+                    "verse": 20,
+                    "text": "Hij was al gekend vóór de grondlegging van de wereld en is in deze laatste tijden verschenen om jullie.",
+                    "html": "Hij was al gekend vóór de grondlegging van de wereld en is in deze laatste tijden verschenen om jullie."
+                },
+                {
+                    "verse": 21,
+                    "text": "Door Hem geloven jullie in God, die Hem uit de doden opgewekt en heerlijkheid gegeven heeft. Zo rusten jullie geloof en hoop op God.",
+                    "html": "Door Hem geloven jullie in God, die Hem uit de doden opgewekt en heerlijkheid gegeven heeft. Zo rusten jullie geloof en hoop op God."
+                },
+                {
+                    "verse": 22,
+                    "text": "Jullie hebben je ziel gereinigd door gehoorzaam te zijn aan de waarheid, en zo oprecht lief te hebben. Heb elkaar dan vurig lief uit een zuiver hart.",
+                    "html": "Jullie hebben je ziel gereinigd door gehoorzaam te zijn aan de waarheid, en zo oprecht lief te hebben. Heb elkaar dan vurig lief uit een zuiver hart."
+                },
+                {
+                    "verse": 23,
+                    "text": "Jullie zijn namelijk opnieuw geboren, niet uit vergankelijk maar uit onvergankelijk zaad, door het levende en blijvende woord van God.",
+                    "html": "Jullie zijn namelijk opnieuw geboren, niet uit vergankelijk maar uit onvergankelijk zaad, door het levende en blijvende woord van God."
+                },
+                {
+                    "verse": 24,
+                    "text": "Er staat namelijk: Alle vlees is als gras en alle luister van de mens is als een bloem in het gras. Het gras verdort en de bloem valt af.",
+                    "html": "Er staat namelijk: <span class=\"direct-speech\"><i>Alle vlees is als gras en alle luister van de mens is als een bloem in het gras. Het gras verdort en de bloem valt af.</i></span>"
+                },
+                {
+                    "verse": 25,
+                    "text": "Maar het woord van de Heere blijft tot in eeuwigheid. Dat is het woord dat aan jullie verkondigd is.",
+                    "html": "<span class=\"direct-speech\"><i>Maar het woord van de Heere blijft tot in eeuwigheid.</i></span> Dat is het woord dat aan jullie verkondigd is."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Levende stenen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een geestelijk huis"
+                },
+                {
+                    "verse": 11,
+                    "title": "Leef goed tussen de volken"
+                },
+                {
+                    "verse": 18,
+                    "title": "Het voorbeeld van Christus"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Leg dus alle slechtheid af, en alle bedrog, schijnheiligheid, afgunst en kwaadsprekerij.",
+                    "html": "Leg dus alle slechtheid af, en alle bedrog, schijnheiligheid, afgunst en kwaadsprekerij."
+                },
+                {
+                    "verse": 2,
+                    "text": "Verlang als pasgeboren kinderen naar de zuivere melk van het woord. Daardoor kunnen jullie groeien tot redding.",
+                    "html": "Verlang als pasgeboren kinderen naar de zuivere melk van het woord. Daardoor kunnen jullie groeien tot redding."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie hebben immers geproefd dat de Heere goed is.",
+                    "html": "Jullie hebben immers geproefd dat de Heere goed is."
+                },
+                {
+                    "verse": 4,
+                    "text": "Kom naar Hem toe, de levende steen. Door de mensen is Hij afgewezen, maar bij God is Hij uitgekozen en kostbaar.",
+                    "html": "Kom naar Hem toe, de levende steen. Door de mensen is Hij afgewezen, maar bij God is Hij uitgekozen en kostbaar."
+                },
+                {
+                    "verse": 5,
+                    "text": "Laat jullie zelf ook als levende stenen gebouwd worden tot een geestelijk huis en een heilig priesterschap. Dan brengen jullie geestelijke offers, die God welgevallig zijn door Jezus Christus.",
+                    "html": "Laat jullie zelf ook als levende stenen gebouwd worden tot een geestelijk huis en een heilig priesterschap. Dan brengen jullie geestelijke offers, die God welgevallig zijn door Jezus Christus."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarom staat er in de Schrift: Kijk, ik leg in Sion een hoeksteen, uitgekozen en kostbaar. Wie in Hem gelooft, wordt niet beschaamd.",
+                    "html": "Daarom staat er in de Schrift: <span class=\"god-speaks\"><i>Kijk, ik leg in Sion een hoeksteen, uitgekozen en kostbaar. Wie in Hem gelooft, wordt niet beschaamd.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Voor jullie die geloven is Hij dus kostbaar. Maar voor de ongehoorzamen geldt: De steen die de bouwers afgekeurd hebben, is de hoeksteen geworden.",
+                    "html": "Voor jullie die geloven is Hij dus kostbaar. Maar voor de ongehoorzamen geldt: <span class=\"direct-speech\"><i>De steen die de bouwers afgekeurd hebben, is de hoeksteen geworden.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "En ook: Een steen waarover je struikelt en een rots waaraan je je stoot. Zij stoten zich aan het woord omdat zij ongehoorzaam zijn, en daartoe waren zij ook bestemd.",
+                    "html": "En ook: <span class=\"direct-speech\"><i>Een steen waarover je struikelt en een rots waaraan je je stoot.</i></span> Zij stoten zich aan het woord omdat zij ongehoorzaam zijn, en daartoe waren zij ook bestemd."
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar jullie zijn een uitgekozen geslacht, een koninklijk priesterschap, een heilig volk, een volk dat God Zijn eigendom noemt. Zo kunnen jullie de grote daden verkondigen van Hem die jullie uit de duisternis geroepen heeft tot Zijn wonderbaarlijke licht.",
+                    "html": "Maar jullie zijn een uitgekozen geslacht, een koninklijk priesterschap, een heilig volk, een volk dat God Zijn eigendom noemt. Zo kunnen jullie de grote daden verkondigen van Hem die jullie uit de duisternis geroepen heeft tot Zijn wonderbaarlijke licht."
+                },
+                {
+                    "verse": 10,
+                    "text": "Vroeger waren jullie geen volk, maar nu zijn jullie het volk van God. Vroeger kregen jullie geen ontferming, maar nu is die er wel.",
+                    "html": "Vroeger waren jullie geen volk, maar nu zijn jullie het volk van God. Vroeger kregen jullie geen ontferming, maar nu is die er wel."
+                },
+                {
+                    "verse": 11,
+                    "text": "Geliefden, ik vraag jullie dringend, als bijwoners en vreemdelingen: blijf weg bij de verlangens van het vlees, die strijd voeren tegen de ziel.",
+                    "html": "Geliefden, ik vraag jullie dringend, als bijwoners en vreemdelingen: blijf weg bij de verlangens van het vlees, die strijd voeren tegen de ziel."
+                },
+                {
+                    "verse": 12,
+                    "text": "Leef netjes tussen de volken. Zij spreken kwaad over jullie alsof jullie misdadigers zijn. Maar als zij jullie goede werken zien, zullen zij God eren op de dag dat Hij omziet.",
+                    "html": "Leef netjes tussen de volken. Zij spreken kwaad over jullie alsof jullie misdadigers zijn. Maar als zij jullie goede werken zien, zullen zij God eren op de dag dat Hij omziet."
+                },
+                {
+                    "verse": 13,
+                    "text": "Onderschik je dus aan alle menselijke orde, om de Heere. Dat geldt voor de keizer, als de hoogste macht,",
+                    "html": "Onderschik je dus aan alle menselijke orde, om de Heere. Dat geldt voor de keizer, als de hoogste macht,"
+                },
+                {
+                    "verse": 14,
+                    "text": "en voor de stadhouders, die door hem gestuurd worden om misdadigers te straffen en om te prijzen wie goed doen.",
+                    "html": "en voor de stadhouders, die door hem gestuurd worden om misdadigers te straffen en om te prijzen wie goed doen."
+                },
+                {
+                    "verse": 15,
+                    "text": "God wil namelijk dat jullie met goed doen de mond snoeren van dwaze mensen die niets weten.",
+                    "html": "God wil namelijk dat jullie met goed doen de mond snoeren van dwaze mensen die niets weten."
+                },
+                {
+                    "verse": 16,
+                    "text": "Leef als vrije mensen. Gebruik je vrijheid niet als dekmantel voor het kwaad, maar leef als dienaren van God.",
+                    "html": "Leef als vrije mensen. Gebruik je vrijheid niet als dekmantel voor het kwaad, maar leef als dienaren van God."
+                },
+                {
+                    "verse": 17,
+                    "text": "Geef ieder mens eer. Heb de gelovigen lief. Heb ontzag voor God. Eer de keizer.",
+                    "html": "Geef ieder mens eer. Heb de gelovigen lief. Heb ontzag voor God. Eer de keizer."
+                },
+                {
+                    "verse": 18,
+                    "text": "Slaven, onderschik je met alle ontzag aan je heren, niet alleen aan de goede en milde, maar ook aan de harde.",
+                    "html": "Slaven, onderschik je met alle ontzag aan je heren, niet alleen aan de goede en milde, maar ook aan de harde."
+                },
+                {
+                    "verse": 19,
+                    "text": "Het is namelijk genade als iemand verdriet verdraagt en ten onrechte lijdt, omdat hij aan God denkt.",
+                    "html": "Het is namelijk genade als iemand verdriet verdraagt en ten onrechte lijdt, omdat hij aan God denkt."
+                },
+                {
+                    "verse": 20,
+                    "text": "Wat is er eervol aan als jullie geslagen worden omdat jullie zondigen en dat verdragen? Maar lijden jullie omdat jullie goed doen, en verdragen jullie dat, dan is dat genade bij God.",
+                    "html": "Wat is er eervol aan als jullie geslagen worden omdat jullie zondigen en dat verdragen? Maar lijden jullie omdat jullie goed doen, en verdragen jullie dat, dan is dat genade bij God."
+                },
+                {
+                    "verse": 21,
+                    "text": "Daartoe zijn jullie geroepen. Christus heeft namelijk ook voor ons geleden en ons een voorbeeld nagelaten, zodat jullie Zijn voetstappen volgen.",
+                    "html": "Daartoe zijn jullie geroepen. Christus heeft namelijk ook voor ons geleden en ons een voorbeeld nagelaten, zodat jullie Zijn voetstappen volgen."
+                },
+                {
+                    "verse": 22,
+                    "text": "Hij heeft geen zonde gedaan en in Zijn mond is geen bedrog gevonden.",
+                    "html": "Hij heeft geen zonde gedaan en in Zijn mond is geen bedrog gevonden."
+                },
+                {
+                    "verse": 23,
+                    "text": "Toen Hij uitgescholden werd, schold Hij niet terug. Toen Hij leed, dreigde Hij niet. Hij gaf het over aan Hem die rechtvaardig oordeelt.",
+                    "html": "Toen Hij uitgescholden werd, schold Hij niet terug. Toen Hij leed, dreigde Hij niet. Hij gaf het over aan Hem die rechtvaardig oordeelt."
+                },
+                {
+                    "verse": 24,
+                    "text": "Hij heeft Zelf onze zonden in Zijn lichaam gedragen op het hout. Zo zouden wij, gestorven aan de zonden, leven voor de gerechtigheid. Door Zijn striemen zijn jullie genezen.",
+                    "html": "Hij heeft Zelf onze zonden in Zijn lichaam gedragen op het hout. Zo zouden wij, gestorven aan de zonden, leven voor de gerechtigheid. Door Zijn striemen zijn jullie genezen."
+                },
+                {
+                    "verse": 25,
+                    "text": "Jullie waren namelijk als dwalende schapen. Maar nu zijn jullie teruggekeerd naar de Herder en Opziener van je ziel.",
+                    "html": "Jullie waren namelijk als dwalende schapen. Maar nu zijn jullie teruggekeerd naar de Herder en Opziener van je ziel."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Man en vrouw, en lijden om het goede",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Vrouwen en mannen"
+                },
+                {
+                    "verse": 8,
+                    "title": "Wees eensgezind"
+                },
+                {
+                    "verse": 18,
+                    "title": "Christus en de doop"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Vrouwen, onderschik je aan je eigen man. Dan kunnen mannen die het woord niet gehoorzamen, zonder woorden gewonnen worden door het leven van hun vrouw.",
+                    "html": "Vrouwen, onderschik je aan je eigen man. Dan kunnen mannen die het woord niet gehoorzamen, zonder woorden gewonnen worden door het leven van hun vrouw."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij zien dan jullie zuivere leven vol ontzag.",
+                    "html": "Zij zien dan jullie zuivere leven vol ontzag."
+                },
+                {
+                    "verse": 3,
+                    "text": "Laat jullie sieraad niet uiterlijk zijn: gevlochten haar, gouden sieraden of mooie kleren.",
+                    "html": "Laat jullie sieraad niet uiterlijk zijn: gevlochten haar, gouden sieraden of mooie kleren."
+                },
+                {
+                    "verse": 4,
+                    "text": "Laat het de verborgen mens van het hart zijn, met het onvergankelijke sieraad van een zachtmoedige en stille geest. Dat is kostbaar voor God.",
+                    "html": "Laat het de verborgen mens van het hart zijn, met het onvergankelijke sieraad van een zachtmoedige en stille geest. Dat is kostbaar voor God."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zo sierden ook vroeger de heilige vrouwen zich die op God hoopten. Zij onderschikten zich aan hun eigen man.",
+                    "html": "Zo sierden ook vroeger de heilige vrouwen zich die op God hoopten. Zij onderschikten zich aan hun eigen man."
+                },
+                {
+                    "verse": 6,
+                    "text": "Zo gehoorzaamde Sara aan Abraham en noemde zij hem heer. Jullie zijn haar dochters geworden als jullie goed doen en je door niets bang laten maken.",
+                    "html": "Zo gehoorzaamde Sara aan Abraham en noemde zij hem heer. Jullie zijn haar dochters geworden als jullie goed doen en je door niets bang laten maken."
+                },
+                {
+                    "verse": 7,
+                    "text": "Mannen, leef net zo met begrip samen met je vrouw. Geef haar eer als de zwakkere. Jullie zijn samen erfgenaam van de genade van het leven. Dan wordt jullie gebed niet gehinderd.",
+                    "html": "Mannen, leef net zo met begrip samen met je vrouw. Geef haar eer als de zwakkere. Jullie zijn samen erfgenaam van de genade van het leven. Dan wordt jullie gebed niet gehinderd."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wees ten slotte allemaal eensgezind, meelevend en vol liefde voor elkaar. Wees barmhartig en vriendelijk.",
+                    "html": "Wees ten slotte allemaal eensgezind, meelevend en vol liefde voor elkaar. Wees barmhartig en vriendelijk."
+                },
+                {
+                    "verse": 9,
+                    "text": "Vergeld geen kwaad met kwaad en geen schelden met schelden. Zegen juist. Jullie zijn namelijk geroepen om zegen te erven.",
+                    "html": "Vergeld geen kwaad met kwaad en geen schelden met schelden. Zegen juist. Jullie zijn namelijk geroepen om zegen te erven."
+                },
+                {
+                    "verse": 10,
+                    "text": "Er staat namelijk: Wie van het leven wil houden en goede dagen wil zien, moet zijn tong weghouden van het kwaad. Hij moet niets bedrieglijks zeggen.",
+                    "html": "Er staat namelijk: <span class=\"direct-speech\"><i>Wie van het leven wil houden en goede dagen wil zien, moet zijn tong weghouden van het kwaad. Hij moet niets bedrieglijks zeggen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Laat hij weggaan bij het kwade en het goede doen. Laat hij vrede zoeken en die najagen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat hij weggaan bij het kwade en het goede doen. Laat hij vrede zoeken en die najagen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De ogen van de Heere zijn namelijk op de rechtvaardigen en Zijn oren op hun gebed. Maar het aangezicht van de Heere staat tegen wie kwaad doen.",
+                    "html": "<span class=\"direct-speech\"><i>De ogen van de Heere zijn namelijk op de rechtvaardigen en Zijn oren op hun gebed. Maar het aangezicht van de Heere staat tegen wie kwaad doen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "En wie zal jullie kwaad doen als jullie het goede najagen?",
+                    "html": "En wie zal jullie kwaad doen als jullie het goede najagen?"
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar lijden jullie om de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen.",
+                    "html": "Maar lijden jullie om de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Heilig Christus als Heere in jullie hart. Wees altijd klaar om verantwoording af te leggen aan iedereen die jullie vraagt naar de hoop die in jullie is. Doe dat met zachtmoedigheid en ontzag.",
+                    "html": "Heilig Christus als Heere in jullie hart. Wees altijd klaar om verantwoording af te leggen aan iedereen die jullie vraagt naar de hoop die in jullie is. Doe dat met zachtmoedigheid en ontzag."
+                },
+                {
+                    "verse": 16,
+                    "text": "Houd een goed geweten. Dan staan de mensen die kwaad spreken over jullie goede leven in Christus, beschaamd.",
+                    "html": "Houd een goed geweten. Dan staan de mensen die kwaad spreken over jullie goede leven in Christus, beschaamd."
+                },
+                {
+                    "verse": 17,
+                    "text": "Het is namelijk beter om te lijden omdat je goed doet, als God dat wil, dan omdat je kwaad doet.",
+                    "html": "Het is namelijk beter om te lijden omdat je goed doet, als God dat wil, dan omdat je kwaad doet."
+                },
+                {
+                    "verse": 18,
+                    "text": "Ook Christus heeft eens en voorgoed geleden voor de zonden, de Rechtvaardige voor de onrechtvaardigen. Zo bracht Hij ons bij God. Hij is gedood in het vlees, maar levend gemaakt door de Geest.",
+                    "html": "Ook Christus heeft eens en voorgoed geleden voor de zonden, de Rechtvaardige voor de onrechtvaardigen. Zo bracht Hij ons bij God. Hij is gedood in het vlees, maar levend gemaakt door de Geest."
+                },
+                {
+                    "verse": 19,
+                    "text": "In die Geest is Hij ook heengegaan en heeft Hij gepredikt aan de geesten in de gevangenis.",
+                    "html": "In die Geest is Hij ook heengegaan en heeft Hij gepredikt aan de geesten in de gevangenis."
+                },
+                {
+                    "verse": 20,
+                    "text": "Die waren vroeger ongehoorzaam, toen God geduldig wachtte in de dagen van Noach en de ark gebouwd werd. Daarin werden weinig mensen gered door het water, namelijk acht.",
+                    "html": "Die waren vroeger ongehoorzaam, toen God geduldig wachtte in de dagen van Noach en de ark gebouwd werd. Daarin werden weinig mensen gered door het water, namelijk acht."
+                },
+                {
+                    "verse": 21,
+                    "text": "Het tegenbeeld daarvan is de doop, die ons nu redt. Die doop is geen afwassen van vuil van het lichaam, maar de vraag van een goed geweten tot God, door de opstanding van Jezus Christus.",
+                    "html": "Het tegenbeeld daarvan is de doop, die ons nu redt. Die doop is geen afwassen van vuil van het lichaam, maar de vraag van een goed geweten tot God, door de opstanding van Jezus Christus."
+                },
+                {
+                    "verse": 22,
+                    "text": "Hij is naar de hemel gegaan en is aan de rechterhand van God. Engelen, machten en krachten zijn aan Hem onderworpen.",
+                    "html": "Hij is naar de hemel gegaan en is aan de rechterhand van God. Engelen, machten en krachten zijn aan Hem onderworpen."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Lijden met Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Leef naar de wil van God"
+                },
+                {
+                    "verse": 12,
+                    "title": "Schaam je niet"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Christus heeft dus in het vlees voor ons geleden. Wapen jullie met dezelfde gedachte: wie in het vlees geleden heeft, is opgehouden met de zonde.",
+                    "html": "Christus heeft dus in het vlees voor ons geleden. Wapen jullie met dezelfde gedachte: wie in het vlees geleden heeft, is opgehouden met de zonde."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zo kunnen jullie de rest van je leven in het vlees niet meer leven naar menselijke verlangens, maar naar de wil van God.",
+                    "html": "Zo kunnen jullie de rest van je leven in het vlees niet meer leven naar menselijke verlangens, maar naar de wil van God."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie hebben in de tijd die voorbij is genoeg gedaan wat de volken willen. Jullie leefden in losbandigheid, verlangens, dronkenschap, zwelgpartijen, drinkgelagen en verwerpelijke afgoderij.",
+                    "html": "Jullie hebben in de tijd die voorbij is genoeg gedaan wat de volken willen. Jullie leefden in losbandigheid, verlangens, dronkenschap, zwelgpartijen, drinkgelagen en verwerpelijke afgoderij."
+                },
+                {
+                    "verse": 4,
+                    "text": "Zij vinden het vreemd dat jullie niet meedoen aan diezelfde uitspattingen, en zij lasteren jullie.",
+                    "html": "Zij vinden het vreemd dat jullie niet meedoen aan diezelfde uitspattingen, en zij lasteren jullie."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zullen verantwoording afleggen aan Hem die klaarstaat om levenden en doden te oordelen.",
+                    "html": "Zij zullen verantwoording afleggen aan Hem die klaarstaat om levenden en doden te oordelen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarom is ook aan de doden het evangelie verkondigd. Zo zouden zij naar menselijke maatstaf in het vlees geoordeeld worden, maar naar God leven in de geest.",
+                    "html": "Daarom is ook aan de doden het evangelie verkondigd. Zo zouden zij naar menselijke maatstaf in het vlees geoordeeld worden, maar naar God leven in de geest."
+                },
+                {
+                    "verse": 7,
+                    "text": "Het einde van alle dingen is nabij. Wees dus nuchter en waak in de gebeden.",
+                    "html": "Het einde van alle dingen is nabij. Wees dus nuchter en waak in de gebeden."
+                },
+                {
+                    "verse": 8,
+                    "text": "Heb vooral vurige liefde voor elkaar, want de liefde bedekt een menigte zonden.",
+                    "html": "Heb vooral vurige liefde voor elkaar, want de liefde bedekt een menigte zonden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wees gastvrij voor elkaar, zonder te mopperen.",
+                    "html": "Wees gastvrij voor elkaar, zonder te mopperen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Laat ieder de gave die hij gekregen heeft gebruiken om de anderen te dienen. Wees goede beheerders van de veelzijdige genade van God.",
+                    "html": "Laat ieder de gave die hij gekregen heeft gebruiken om de anderen te dienen. Wees goede beheerders van de veelzijdige genade van God."
+                },
+                {
+                    "verse": 11,
+                    "text": "Spreekt iemand, laat hij dan spreken als met woorden van God. Dient iemand, laat hij dat doen uit de kracht die God geeft. Zo wordt God in alles geprezen door Jezus Christus. Hem komt de heerlijkheid en de kracht toe tot in alle eeuwigheid. Amen.",
+                    "html": "Spreekt iemand, laat hij dan spreken als met woorden van God. Dient iemand, laat hij dat doen uit de kracht die God geeft. Zo wordt God in alles geprezen door Jezus Christus. Hem komt de heerlijkheid en de kracht toe tot in alle eeuwigheid. Amen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Geliefden, wees niet verbaasd over het vuur van de verdrukking onder jullie, dat er is om jullie te beproeven. Het overkomt jullie niet als iets vreemds.",
+                    "html": "Geliefden, wees niet verbaasd over het vuur van de verdrukking onder jullie, dat er is om jullie te beproeven. Het overkomt jullie niet als iets vreemds."
+                },
+                {
+                    "verse": 13,
+                    "text": "Wees juist blij, omdat jullie delen in het lijden van Christus. Dan kunnen jullie ook juichen van blijdschap als Zijn heerlijkheid verschijnt.",
+                    "html": "Wees juist blij, omdat jullie delen in het lijden van Christus. Dan kunnen jullie ook juichen van blijdschap als Zijn heerlijkheid verschijnt."
+                },
+                {
+                    "verse": 14,
+                    "text": "Worden jullie beledigd om de Naam van Christus, dan zijn jullie gelukkig. De Geest van de heerlijkheid en van God rust namelijk op jullie.",
+                    "html": "Worden jullie beledigd om de Naam van Christus, dan zijn jullie gelukkig. De Geest van de heerlijkheid en van God rust namelijk op jullie."
+                },
+                {
+                    "verse": 15,
+                    "text": "Laat niemand van jullie lijden als moordenaar, dief of misdadiger, of als iemand die zich met andermans zaken bemoeit.",
+                    "html": "Laat niemand van jullie lijden als moordenaar, dief of misdadiger, of als iemand die zich met andermans zaken bemoeit."
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar lijdt iemand als christen, laat hij zich dan niet schamen. Laat hij God eren met die naam.",
+                    "html": "Maar lijdt iemand als christen, laat hij zich dan niet schamen. Laat hij God eren met die naam."
+                },
+                {
+                    "verse": 17,
+                    "text": "Het is namelijk de tijd dat het oordeel begint bij het huis van God. En begint het bij ons, wat zal dan het einde zijn van wie het evangelie van God ongehoorzaam zijn?",
+                    "html": "Het is namelijk de tijd dat het oordeel begint bij het huis van God. En begint het bij ons, wat zal dan het einde zijn van wie het evangelie van God ongehoorzaam zijn?"
+                },
+                {
+                    "verse": 18,
+                    "text": "En als de rechtvaardige nauwelijks gered wordt, waar zal de goddeloze en zondaar dan verschijnen?",
+                    "html": "En als de rechtvaardige nauwelijks gered wordt, waar zal de goddeloze en zondaar dan verschijnen?"
+                },
+                {
+                    "verse": 19,
+                    "text": "Laten daarom wie naar de wil van God lijden, hun ziel toevertrouwen aan de trouwe Schepper, terwijl zij goed doen.",
+                    "html": "Laten daarom wie naar de wil van God lijden, hun ziel toevertrouwen aan de trouwe Schepper, terwijl zij goed doen."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Weid de kudde van God",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Aan de oudsten"
+                },
+                {
+                    "verse": 8,
+                    "title": "Wees waakzaam"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De oudsten onder jullie roep ik op. Ik ben zelf ook een oudste en getuige van het lijden van Christus, en deel in de heerlijkheid die zal verschijnen.",
+                    "html": "De oudsten onder jullie roep ik op. Ik ben zelf ook een oudste en getuige van het lijden van Christus, en deel in de heerlijkheid die zal verschijnen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Weid de kudde van God die bij jullie is. Houd toezicht, niet gedwongen maar vrijwillig, en niet uit winstbejag maar van harte.",
+                    "html": "Weid de kudde van God die bij jullie is. Houd toezicht, niet gedwongen maar vrijwillig, en niet uit winstbejag maar van harte."
+                },
+                {
+                    "verse": 3,
+                    "text": "Heers niet over wie aan jullie zijn toevertrouwd, maar wees een voorbeeld voor de kudde.",
+                    "html": "Heers niet over wie aan jullie zijn toevertrouwd, maar wees een voorbeeld voor de kudde."
+                },
+                {
+                    "verse": 4,
+                    "text": "Dan zullen jullie, als de Opperherder verschijnt, de onverwelkelijke krans van de heerlijkheid krijgen.",
+                    "html": "Dan zullen jullie, als de Opperherder verschijnt, de onverwelkelijke krans van de heerlijkheid krijgen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Jongeren, onderschik je net zo aan de ouderen. Wees allemaal nederig tegenover elkaar. God staat namelijk tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade.",
+                    "html": "Jongeren, onderschik je net zo aan de ouderen. Wees allemaal nederig tegenover elkaar. God staat namelijk tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade."
+                },
+                {
+                    "verse": 6,
+                    "text": "Verneder je dus onder de sterke hand van God. Dan zal Hij jullie op Zijn tijd verhogen.",
+                    "html": "Verneder je dus onder de sterke hand van God. Dan zal Hij jullie op Zijn tijd verhogen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Werp al je zorgen op Hem, want Hij zorgt voor jullie.",
+                    "html": "Werp al je zorgen op Hem, want Hij zorgt voor jullie."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wees nuchter en waakzaam. Jullie tegenstander, de duivel, gaat rond als een brullende leeuw en zoekt wie hij kan verslinden.",
+                    "html": "Wees nuchter en waakzaam. Jullie tegenstander, de duivel, gaat rond als een brullende leeuw en zoekt wie hij kan verslinden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Bied hem weerstand en sta vast in het geloof. Jullie weten dat hetzelfde lijden overal in de wereld over jullie medegelovigen komt.",
+                    "html": "Bied hem weerstand en sta vast in het geloof. Jullie weten dat hetzelfde lijden overal in de wereld over jullie medegelovigen komt."
+                },
+                {
+                    "verse": 10,
+                    "text": "De God van alle genade heeft jullie geroepen tot Zijn eeuwige heerlijkheid in Christus Jezus. Na een korte tijd van lijden zal Hij jullie Zelf volmaken, bevestigen, versterken en vast zetten.",
+                    "html": "De God van alle genade heeft jullie geroepen tot Zijn eeuwige heerlijkheid in Christus Jezus. Na een korte tijd van lijden zal Hij jullie Zelf volmaken, bevestigen, versterken en vast zetten."
+                },
+                {
+                    "verse": 11,
+                    "text": "Hem zij de heerlijkheid en de kracht tot in alle eeuwigheid. Amen.",
+                    "html": "Hem zij de heerlijkheid en de kracht tot in alle eeuwigheid. Amen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie bemoedigen en verzekeren dat dit de echte genade van God is, waarin jullie staan.",
+                    "html": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie bemoedigen en verzekeren dat dit de echte genade van God is, waarin jullie staan."
+                },
+                {
+                    "verse": 13,
+                    "text": "De gemeenschap in Babylon, die met jullie uitgekozen is, groet jullie, en ook Markus, mijn zoon.",
+                    "html": "De gemeenschap in Babylon, die met jullie uitgekozen is, groet jullie, en ook Markus, mijn zoon."
+                },
+                {
+                    "verse": 14,
+                    "text": "Groet elkaar met een kus van liefde. Vrede voor jullie allemaal die in Christus Jezus zijn. Amen.",
+                    "html": "Groet elkaar met een kus van liefde. Vrede voor jullie allemaal die in Christus Jezus zijn. Amen."
+                }
+            ]
+        }
+    ]
+}

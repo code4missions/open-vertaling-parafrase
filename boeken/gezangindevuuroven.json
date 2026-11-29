@@ -1,0 +1,234 @@
+{
+    "book": {
+        "slug": "gezangindevuuroven",
+        "name": "Gezang in de vuuroven",
+        "testament": "AP",
+        "order": 49
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Het lied in de vuuroven",
+            "headings": [
+                {
+                    "verse": 51,
+                    "title": "Geprezen bent U, God van onze voorouders"
+                },
+                {
+                    "verse": 57,
+                    "title": "Alles wat God gemaakt heeft, prijs de Heere"
+                },
+                {
+                    "verse": 74,
+                    "title": "De aarde en wat erop leeft"
+                },
+                {
+                    "verse": 83,
+                    "title": "Israël, prijs de Heere"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 51,
+                    "text": "Toen zongen de drie als uit één mond, en zij prezen God in de oven en zeiden:",
+                    "html": "Toen zongen de drie als uit één mond, en zij prezen God in de oven en zeiden:"
+                },
+                {
+                    "verse": 52,
+                    "text": "Geprezen bent U, Heere, God van onze voorouders, die geprezen en hoog geroemd moet worden tot in eeuwigheid. Geprezen is Uw heerlijke naam, die heilig is en hoog geprezen en geroemd moet worden tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U, Heere, God van onze voorouders, die geprezen en hoog geroemd moet worden tot in eeuwigheid. Geprezen is Uw heerlijke naam, die heilig is en hoog geprezen en geroemd moet worden tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 53,
+                    "text": "Geprezen bent U in de tempel van Uw heilige heerlijkheid, en hoog geprezen en verheerlijkt bent U tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U in de tempel van Uw heilige heerlijkheid, en hoog geprezen en verheerlijkt bent U tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 54,
+                    "text": "Geprezen bent U, die op de cherubs zit en in de diepten kijkt, en hoog geprezen en geroemd bent U tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U, die op de cherubs zit en in de diepten kijkt, en hoog geprezen en geroemd bent U tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 55,
+                    "text": "Geprezen bent U op de troon van de heerlijkheid van Uw koninkrijk, en hoog geprezen en verheerlijkt bent U tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U op de troon van de heerlijkheid van Uw koninkrijk, en hoog geprezen en verheerlijkt bent U tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 56,
+                    "text": "Geprezen bent U in het gewelf van de hemel, en hoog geprezen en verheerlijkt tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U in het gewelf van de hemel, en hoog geprezen en verheerlijkt tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 57,
+                    "text": "Alle werken van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alle werken van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 58,
+                    "text": "Engelen van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Engelen van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 59,
+                    "text": "Hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 60,
+                    "text": "Al het water boven de hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Al het water boven de hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 61,
+                    "text": "Prijs de Heere, alle legers van de Heere, roem Hem en verhef Hem.",
+                    "html": "<span class=\"direct-speech\"><i>Prijs de Heere, alle legers van de Heere, roem Hem en verhef Hem.</i></span>"
+                },
+                {
+                    "verse": 62,
+                    "text": "Prijs de Heere, zon en maan, roem Hem en verhef Hem.",
+                    "html": "<span class=\"direct-speech\"><i>Prijs de Heere, zon en maan, roem Hem en verhef Hem.</i></span>"
+                },
+                {
+                    "verse": 63,
+                    "text": "Prijs de Heere, sterren aan de hemel, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Prijs de Heere, sterren aan de hemel, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 64,
+                    "text": "Alle regen en dauw, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alle regen en dauw, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 65,
+                    "text": "Alle winden, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alle winden, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 66,
+                    "text": "Vuur en hitte, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Vuur en hitte, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 67,
+                    "text": "Kou en warmte, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Kou en warmte, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 68,
+                    "text": "Dauw en rijp, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Dauw en rijp, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 69,
+                    "text": "Nachten en dagen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Nachten en dagen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 70,
+                    "text": "Licht en donker, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Licht en donker, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 71,
+                    "text": "Vorst en kou, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Vorst en kou, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 72,
+                    "text": "IJs en sneeuw, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>IJs en sneeuw, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 73,
+                    "text": "Bliksem en wolken, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Bliksem en wolken, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 74,
+                    "text": "Laat de aarde de Heere prijzen, Hem roemen en verheffen tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de aarde de Heere prijzen, Hem roemen en verheffen tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 75,
+                    "text": "Bergen en heuvels, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Bergen en heuvels, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 76,
+                    "text": "Alles wat op de aarde groeit, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alles wat op de aarde groeit, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 77,
+                    "text": "Bronnen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Bronnen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 78,
+                    "text": "Zeeën en rivieren, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Zeeën en rivieren, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 79,
+                    "text": "Zeemonsters en alles wat in het water beweegt, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Zeemonsters en alles wat in het water beweegt, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 80,
+                    "text": "Alle vogels van de hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alle vogels van de hemel, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 81,
+                    "text": "Alle wilde dieren en al het vee, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Alle wilde dieren en al het vee, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 82,
+                    "text": "Mensenkinderen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Mensenkinderen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 83,
+                    "text": "Israël, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Israël, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 84,
+                    "text": "Priesters van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Priesters van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 85,
+                    "text": "Dienaren van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Dienaren van de Heere, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 86,
+                    "text": "Geesten en zielen van de rechtvaardigen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geesten en zielen van de rechtvaardigen, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 87,
+                    "text": "Wie heilig en nederig van hart zijn, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Wie heilig en nederig van hart zijn, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 88,
+                    "text": "Ananias, Azaria en Misaël, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid. Want Hij heeft ons uit het dodenrijk getrokken, ons verlost uit de hand van de dood, ons behouden midden uit de brandende vlam van de oven en ons behouden midden uit het vuur.",
+                    "html": "<span class=\"direct-speech\"><i>Ananias, Azaria en Misaël, prijs de Heere, roem Hem en verhef Hem tot in eeuwigheid. Want Hij heeft ons uit het dodenrijk getrokken, ons verlost uit de hand van de dood, ons behouden midden uit de brandende vlam van de oven en ons behouden midden uit het vuur.</i></span>"
+                },
+                {
+                    "verse": 89,
+                    "text": "Dank de Heere, want Hij is goed, want Zijn barmhartigheid duurt tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Dank de Heere, want Hij is goed, want Zijn barmhartigheid duurt tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 90,
+                    "text": "Allen die ontzag hebben voor de Heere, prijs de God van de goden, roem Hem en dank Hem, want Zijn barmhartigheid duurt tot in alle eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Allen die ontzag hebben voor de Heere, prijs de God van de goden, roem Hem en dank Hem, want Zijn barmhartigheid duurt tot in alle eeuwigheid.</i></span>"
+                }
+            ]
+        }
+    ]
+}

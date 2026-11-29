@@ -1,0 +1,165 @@
+{
+    "book": {
+        "slug": "gebedvanazaria",
+        "name": "Gebed van Azaria",
+        "testament": "AP",
+        "order": 48
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Het gebed van Azaria in de oven",
+            "headings": [
+                {
+                    "verse": 24,
+                    "title": "U bent rechtvaardig in alles"
+                },
+                {
+                    "verse": 34,
+                    "title": "Geef ons niet helemaal over"
+                },
+                {
+                    "verse": 46,
+                    "title": "De engel in de oven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 24,
+                    "text": "Zij liepen midden in de vlam, zongen voor God en prezen de Heere.",
+                    "html": "Zij liepen midden in de vlam, zongen voor God en prezen de Heere."
+                },
+                {
+                    "verse": 25,
+                    "text": "Azaria stond op en bad. Midden in het vuur deed hij zijn mond open en zei:",
+                    "html": "Azaria stond op en bad. Midden in het vuur deed hij zijn mond open en zei:"
+                },
+                {
+                    "verse": 26,
+                    "text": "Geprezen bent U, Heere, God van onze voorouders. Uw naam zij geprezen en verheerlijkt tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen bent U, Heere, God van onze voorouders. Uw naam zij geprezen en verheerlijkt tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 27,
+                    "text": "Want U bent rechtvaardig in alles wat U ons gedaan hebt. Al Uw werken zijn waar, Uw wegen zijn recht en al Uw oordelen zijn waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Want U bent rechtvaardig in alles wat U ons gedaan hebt. Al Uw werken zijn waar, Uw wegen zijn recht en al Uw oordelen zijn waarheid.</i></span>"
+                },
+                {
+                    "verse": 28,
+                    "text": "U hebt ware oordelen geveld in alles wat U over ons gebracht hebt en over Jeruzalem, de heilige stad van onze voorouders. Want U hebt dit in waarheid en in recht over ons gebracht, om onze zonden.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt ware oordelen geveld in alles wat U over ons gebracht hebt en over Jeruzalem, de heilige stad van onze voorouders. Want U hebt dit in waarheid en in recht over ons gebracht, om onze zonden.</i></span>"
+                },
+                {
+                    "verse": 29,
+                    "text": "Omdat wij gezondigd hebben en goddeloos gehandeld toen wij van U afweken, en wij ons in alles vergrepen hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat wij gezondigd hebben en goddeloos gehandeld toen wij van U afweken, en wij ons in alles vergrepen hebben.</i></span>"
+                },
+                {
+                    "verse": 30,
+                    "text": "Wij hebben niet naar Uw geboden geluisterd en ze niet gehouden. Wij hebben niet gedaan wat U ons opgedragen had, zodat het ons goed zou gaan.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben niet naar Uw geboden geluisterd en ze niet gehouden. Wij hebben niet gedaan wat U ons opgedragen had, zodat het ons goed zou gaan.</i></span>"
+                },
+                {
+                    "verse": 31,
+                    "text": "En alles wat U over ons gebracht hebt en alles wat U ons gedaan hebt, dat hebt U in een waar oordeel gedaan.",
+                    "html": "<span class=\"direct-speech\"><i>En alles wat U over ons gebracht hebt en alles wat U ons gedaan hebt, dat hebt U in een waar oordeel gedaan.</i></span>"
+                },
+                {
+                    "verse": 32,
+                    "text": "U hebt ons overgegeven in de handen van goddeloze vijanden en van de meest vijandige afvalligen, en aan een onrechtvaardige koning, de slechtste van heel de wereld.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt ons overgegeven in de handen van goddeloze vijanden en van de meest vijandige afvalligen, en aan een onrechtvaardige koning, de slechtste van heel de wereld.</i></span>"
+                },
+                {
+                    "verse": 33,
+                    "text": "En nu durven wij onze mond niet open te doen. Wij zijn een schande en een spot geworden voor Uw dienaren en voor allen die U dienen.",
+                    "html": "<span class=\"direct-speech\"><i>En nu durven wij onze mond niet open te doen. Wij zijn een schande en een spot geworden voor Uw dienaren en voor allen die U dienen.</i></span>"
+                },
+                {
+                    "verse": 34,
+                    "text": "Maar geef ons niet helemaal over, om Uw naam, en verwerp Uw verbond niet.",
+                    "html": "<span class=\"direct-speech\"><i>Maar geef ons niet helemaal over, om Uw naam, en verwerp Uw verbond niet.</i></span>"
+                },
+                {
+                    "verse": 35,
+                    "text": "Neem Uw barmhartigheid niet van ons weg, om Abraham, van wie U houdt, en om Izak, Uw dienaar, en om Israël, Uw heilige,",
+                    "html": "<span class=\"direct-speech\"><i>Neem Uw barmhartigheid niet van ons weg, om Abraham, van wie U houdt, en om Izak, Uw dienaar, en om Israël, Uw heilige,</i></span>"
+                },
+                {
+                    "verse": 36,
+                    "text": "tegen wie U gezegd hebt dat U hun nageslacht talrijk zou maken als de sterren aan de hemel en als het zand aan de oever van de zee.",
+                    "html": "<span class=\"direct-speech\"><i>tegen wie U gezegd hebt dat U hun nageslacht talrijk zou maken als de sterren aan de hemel en als het zand aan de oever van de zee.</i></span>"
+                },
+                {
+                    "verse": 37,
+                    "text": "Want, Heere, wij zijn kleiner geworden dan alle volken, en wij zijn vandaag vernederd op heel de aarde, om onze zonden.",
+                    "html": "<span class=\"direct-speech\"><i>Want, Heere, wij zijn kleiner geworden dan alle volken, en wij zijn vandaag vernederd op heel de aarde, om onze zonden.</i></span>"
+                },
+                {
+                    "verse": 38,
+                    "text": "En wij hebben op dit moment geen vorst, geen profeet, geen leider, geen brandoffer, geen slachtoffer, geen graanoffer en geen reukoffer,",
+                    "html": "<span class=\"direct-speech\"><i>En wij hebben op dit moment geen vorst, geen profeet, geen leider, geen brandoffer, geen slachtoffer, geen graanoffer en geen reukoffer,</i></span>"
+                },
+                {
+                    "verse": 39,
+                    "text": "en geen plaats om van onze opbrengst aan U te offeren en genade te vinden.",
+                    "html": "<span class=\"direct-speech\"><i>en geen plaats om van onze opbrengst aan U te offeren en genade te vinden.</i></span>"
+                },
+                {
+                    "verse": 40,
+                    "text": "Maar neem ons aan met een gebroken hart en een verootmoedigde geest. Laat dit vandaag ons offer voor U zijn, als een brandoffer van rammen en stieren en van vele duizenden vette schapen, en laat het volmaakt zijn bij U. Want wie op U vertrouwen, zullen niet beschaamd staan.",
+                    "html": "<span class=\"direct-speech\"><i>Maar neem ons aan met een gebroken hart en een verootmoedigde geest. Laat dit vandaag ons offer voor U zijn, als een brandoffer van rammen en stieren en van vele duizenden vette schapen, en laat het volmaakt zijn bij U. Want wie op U vertrouwen, zullen niet beschaamd staan.</i></span>"
+                },
+                {
+                    "verse": 41,
+                    "text": "En nu volgen wij U met heel ons hart, wij hebben ontzag voor U en wij zoeken Uw gezicht.",
+                    "html": "<span class=\"direct-speech\"><i>En nu volgen wij U met heel ons hart, wij hebben ontzag voor U en wij zoeken Uw gezicht.</i></span>"
+                },
+                {
+                    "verse": 42,
+                    "text": "Laat ons daarom niet beschaamd staan, maar doe met ons naar Uw trouw en naar Uw grote barmhartigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Laat ons daarom niet beschaamd staan, maar doe met ons naar Uw trouw en naar Uw grote barmhartigheid.</i></span>"
+                },
+                {
+                    "verse": 43,
+                    "text": "Verlos ons hieruit naar Uw wonderen, en geef, Heere, eer aan Uw naam.",
+                    "html": "<span class=\"direct-speech\"><i>Verlos ons hieruit naar Uw wonderen, en geef, Heere, eer aan Uw naam.</i></span>"
+                },
+                {
+                    "verse": 44,
+                    "text": "Laat beschaamd worden allen die Uw dienaren kwaad doen. Laat hen te schande staan tegenover alle macht en laat hun kracht gebroken worden.",
+                    "html": "<span class=\"direct-speech\"><i>Laat beschaamd worden allen die Uw dienaren kwaad doen. Laat hen te schande staan tegenover alle macht en laat hun kracht gebroken worden.</i></span>"
+                },
+                {
+                    "verse": 45,
+                    "text": "Laat hen merken dat U de Heere bent, de enige God, die heerlijk is op heel de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>Laat hen merken dat U de Heere bent, de enige God, die heerlijk is op heel de aarde.</i></span>"
+                },
+                {
+                    "verse": 46,
+                    "text": "De dienaren van de koning die hen in de oven geworpen hadden, bleven de oven stoken met zwavel, pek, werk en rijshout.",
+                    "html": "De dienaren van de koning die hen in de oven geworpen hadden, bleven de oven stoken met zwavel, pek, werk en rijshout."
+                },
+                {
+                    "verse": 47,
+                    "text": "De vlam sloeg negenenveertig el boven de oven uit.",
+                    "html": "De vlam sloeg negenenveertig el boven de oven uit."
+                },
+                {
+                    "verse": 48,
+                    "text": "Zij sloeg verder en verbrandde de Chaldeeën die zij rondom de oven vond.",
+                    "html": "Zij sloeg verder en verbrandde de Chaldeeën die zij rondom de oven vond."
+                },
+                {
+                    "verse": 49,
+                    "text": "En de engel van de Heere daalde neer bij Azaria en zijn vrienden in de oven.",
+                    "html": "En de engel van de Heere daalde neer bij Azaria en zijn vrienden in de oven."
+                },
+                {
+                    "verse": 50,
+                    "text": "Hij duwde de vlam van het vuur de oven uit en maakte het midden van de oven alsof er een windje van dauw ruiste. Het vuur raakte hen helemaal niet en deed hun geen pijn en geen last aan.",
+                    "html": "Hij duwde de vlam van het vuur de oven uit en maakte het midden van de oven alsof er een windje van dauw ruiste. Het vuur raakte hen helemaal niet en deed hun geen pijn en geen last aan."
+                }
+            ]
+        }
+    ]
+}

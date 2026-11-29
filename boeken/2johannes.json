@@ -1,0 +1,91 @@
+{
+    "book": {
+        "slug": "2johannes",
+        "name": "2 Johannes",
+        "testament": "NT",
+        "order": 79
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Blijf in de leer van Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Groet en blijdschap"
+                },
+                {
+                    "verse": 7,
+                    "title": "Pas op voor misleiders"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van de oudste. Aan de uitverkoren vrouw en aan haar kinderen, die ik echt liefheb. En niet alleen ik, maar iedereen die de waarheid kent.",
+                    "html": "Van de oudste. Aan de uitverkoren vrouw en aan haar kinderen, die ik echt liefheb. En niet alleen ik, maar iedereen die de waarheid kent."
+                },
+                {
+                    "verse": 2,
+                    "text": "Dat is om de waarheid die in ons blijft en tot in eeuwigheid bij ons zal zijn.",
+                    "html": "Dat is om de waarheid die in ons blijft en tot in eeuwigheid bij ons zal zijn."
+                },
+                {
+                    "verse": 3,
+                    "text": "Genade, barmhartigheid en vrede zullen met ons zijn, in waarheid en liefde. Die komen van God de Vader en van de Heere Jezus Christus, de Zoon van de Vader.",
+                    "html": "Genade, barmhartigheid en vrede zullen met ons zijn, in waarheid en liefde. Die komen van God de Vader en van de Heere Jezus Christus, de Zoon van de Vader."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik was heel blij dat ik onder uw kinderen mensen vond die in de waarheid leven, zoals wij van de Vader het gebod gekregen hebben.",
+                    "html": "Ik was heel blij dat ik onder uw kinderen mensen vond die in de waarheid leven, zoals wij van de Vader het gebod gekregen hebben."
+                },
+                {
+                    "verse": 5,
+                    "text": "En nu vraag ik u iets, uitverkoren vrouw. Ik schrijf u geen nieuw gebod, maar het gebod dat wij vanaf het begin hadden: dat wij elkaar liefhebben.",
+                    "html": "En nu vraag ik u iets, uitverkoren vrouw. Ik schrijf u geen nieuw gebod, maar het gebod dat wij vanaf het begin hadden: dat wij elkaar liefhebben."
+                },
+                {
+                    "verse": 6,
+                    "text": "En dit is de liefde: dat wij leven naar Zijn geboden. Dit is het gebod dat jullie vanaf het begin gehoord hebben: dat jullie daarin leven.",
+                    "html": "En dit is de liefde: dat wij leven naar Zijn geboden. Dit is het gebod dat jullie vanaf het begin gehoord hebben: dat jullie daarin leven."
+                },
+                {
+                    "verse": 7,
+                    "text": "Er zijn namelijk veel misleiders de wereld in gegaan. Zij belijden niet dat Jezus Christus in het vlees gekomen is. Zo iemand is de misleider en de antichrist.",
+                    "html": "Er zijn namelijk veel misleiders de wereld in gegaan. Zij belijden niet dat Jezus Christus in het vlees gekomen is. Zo iemand is de misleider en de antichrist."
+                },
+                {
+                    "verse": 8,
+                    "text": "Let op jezelf, zodat wij niet kwijtraken waarvoor wij gewerkt hebben, maar een vol loon krijgen.",
+                    "html": "Let op jezelf, zodat wij niet kwijtraken waarvoor wij gewerkt hebben, maar een vol loon krijgen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie verder gaat en niet blijft in de leer van Christus, heeft God niet. Wie in de leer van Christus blijft, heeft zowel de Vader als de Zoon.",
+                    "html": "Wie verder gaat en niet blijft in de leer van Christus, heeft God niet. Wie in de leer van Christus blijft, heeft zowel de Vader als de Zoon."
+                },
+                {
+                    "verse": 10,
+                    "text": "Komt iemand bij jullie en brengt hij deze leer niet, ontvang hem dan niet in huis en groet hem niet.",
+                    "html": "Komt iemand bij jullie en brengt hij deze leer niet, ontvang hem dan niet in huis en groet hem niet."
+                },
+                {
+                    "verse": 11,
+                    "text": "Wie hem groet, deelt namelijk in zijn slechte werken.",
+                    "html": "Wie hem groet, deelt namelijk in zijn slechte werken."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik heb jullie veel te schrijven, maar ik wilde dat niet doen met papier en inkt. Ik hoop bij jullie te komen en persoonlijk te spreken, zodat onze blijdschap volkomen is.",
+                    "html": "Ik heb jullie veel te schrijven, maar ik wilde dat niet doen met papier en inkt. Ik hoop bij jullie te komen en persoonlijk te spreken, zodat onze blijdschap volkomen is."
+                },
+                {
+                    "verse": 13,
+                    "text": "De kinderen van uw uitverkoren zus groeten u. Amen.",
+                    "html": "De kinderen van uw uitverkoren zus groeten u. Amen."
+                }
+            ]
+        }
+    ]
+}

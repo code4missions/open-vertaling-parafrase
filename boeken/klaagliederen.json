@@ -1,0 +1,864 @@
+{
+    "book": {
+        "slug": "klaagliederen",
+        "name": "Klaagliederen",
+        "testament": "OT",
+        "order": 25
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Hoe eenzaam zit de stad",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De stad is een weduwe geworden"
+                },
+                {
+                    "verse": 12,
+                    "title": "Kijk toch, HEERE, naar mijn verdriet"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hoe eenzaam zit de stad die zo vol mensen was! Zij is als een weduwe geworden. Zij was groot onder de volken en een vorstin onder de gewesten. Nu moet zij belasting betalen.",
+                    "html": "Hoe eenzaam zit de stad die zo vol mensen was! Zij is als een weduwe geworden. Zij was groot onder de volken en een vorstin onder de gewesten. Nu moet zij belasting betalen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij huilt de hele nacht en de tranen lopen over haar wangen. Van al haar geliefden is er niemand die haar troost. Al haar vrienden werden ontrouw; zij zijn haar vijanden geworden.",
+                    "html": "Zij huilt de hele nacht en de tranen lopen over haar wangen. Van al haar geliefden is er niemand die haar troost. Al haar vrienden werden ontrouw; zij zijn haar vijanden geworden."
+                },
+                {
+                    "verse": 3,
+                    "text": "Juda is in ballingschap gegaan door ellende en zware slavernij. Het woont tussen de volken en vindt geen rust. Al zijn achtervolgers hebben het ingehaald in het nauw.",
+                    "html": "Juda is in ballingschap gegaan door ellende en zware slavernij. Het woont tussen de volken en vindt geen rust. Al zijn achtervolgers hebben het ingehaald in het nauw."
+                },
+                {
+                    "verse": 4,
+                    "text": "De wegen naar Sion treuren, want niemand komt nog naar het feest. Al haar poorten liggen verlaten en haar priesters zuchten. Haar jonge vrouwen zijn bedroefd en zij is bitter van verdriet.",
+                    "html": "De wegen naar Sion treuren, want niemand komt nog naar het feest. Al haar poorten liggen verlaten en haar priesters zuchten. Haar jonge vrouwen zijn bedroefd en zij is bitter van verdriet."
+                },
+                {
+                    "verse": 5,
+                    "text": "Haar tegenstanders hebben de macht gekregen en haar vijanden leven rustig. Want de HEERE heeft haar verdriet gedaan om haar vele overtredingen. Haar kinderen zijn als gevangenen weggevoerd, voor de ogen van de vijand.",
+                    "html": "Haar tegenstanders hebben de macht gekregen en haar vijanden leven rustig. Want de HEERE heeft haar verdriet gedaan om haar vele overtredingen. Haar kinderen zijn als gevangenen weggevoerd, voor de ogen van de vijand."
+                },
+                {
+                    "verse": 6,
+                    "text": "Alle pracht is weg bij de dochter van Sion. Haar vorsten zijn als herten die geen weide vinden. Krachteloos vluchten zij voor wie hen achtervolgt.",
+                    "html": "Alle pracht is weg bij de dochter van Sion. Haar vorsten zijn als herten die geen weide vinden. Krachteloos vluchten zij voor wie hen achtervolgt."
+                },
+                {
+                    "verse": 7,
+                    "text": "In de dagen van haar ellende en haar zwerven denkt Jeruzalem terug aan alles wat zij vroeger had. Haar volk viel in de hand van de vijand en niemand hielp haar. De vijanden keken naar haar en lachten om haar ondergang.",
+                    "html": "In de dagen van haar ellende en haar zwerven denkt Jeruzalem terug aan alles wat zij vroeger had. Haar volk viel in de hand van de vijand en niemand hielp haar. De vijanden keken naar haar en lachten om haar ondergang."
+                },
+                {
+                    "verse": 8,
+                    "text": "Jeruzalem heeft zwaar gezondigd. Daarom is zij onrein geworden. Allen die haar eerden, kijken op haar neer, want zij hebben haar naaktheid gezien. Zij zucht zelf ook en draait zich beschaamd om.",
+                    "html": "Jeruzalem heeft zwaar gezondigd. Daarom is zij onrein geworden. Allen die haar eerden, kijken op haar neer, want zij hebben haar naaktheid gezien. Zij zucht zelf ook en draait zich beschaamd om."
+                },
+                {
+                    "verse": 9,
+                    "text": "Haar onreinheid kleeft aan haar rokken. Zij dacht niet aan haar einde. Daarom is zij diep gevallen en niemand troost haar. HEERE, kijk naar mijn ellende, want de vijand maakt zich groot.",
+                    "html": "Haar onreinheid kleeft aan haar rokken. Zij dacht niet aan haar einde. Daarom is zij diep gevallen en niemand troost haar. <span class=\"direct-speech\"><i>HEERE, kijk naar mijn ellende, want de vijand maakt zich groot.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "De vijand heeft zijn hand uitgestrekt naar alles wat zij liefhad. Zij moest toezien hoe vreemde volken haar heiligdom binnengingen. En U had juist verboden dat zij in Uw vergadering zouden komen.",
+                    "html": "De vijand heeft zijn hand uitgestrekt naar alles wat zij liefhad. Zij moest toezien hoe vreemde volken haar heiligdom binnengingen. En U had juist verboden dat zij in Uw vergadering zouden komen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Heel haar volk zucht en zoekt brood. Zij gaven hun kostbaarheden voor eten, om in leven te blijven. Kijk, HEERE, en zie hoe waardeloos ik geworden ben.",
+                    "html": "Heel haar volk zucht en zoekt brood. Zij gaven hun kostbaarheden voor eten, om in leven te blijven. <span class=\"direct-speech\"><i>Kijk, HEERE, en zie hoe waardeloos ik geworden ben.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Raakt het jullie niet, jullie allemaal die voorbijkomen? Kijk toch en zie of er pijn is zoals mijn pijn, die mij is aangedaan. De HEERE deed mij verdriet op de dag van Zijn brandende toorn.",
+                    "html": "<span class=\"direct-speech\"><i>Raakt het jullie niet, jullie allemaal die voorbijkomen? Kijk toch en zie of er pijn is zoals mijn pijn, die mij is aangedaan. De HEERE deed mij verdriet op de dag van Zijn brandende toorn.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Uit de hoogte stuurde Hij een vuur in mijn botten en Hij liet het heersen. Hij spande een net voor mijn voeten en dreef mij terug. Hij maakte mij eenzaam en ziek, de hele dag.",
+                    "html": "<span class=\"direct-speech\"><i>Uit de hoogte stuurde Hij een vuur in mijn botten en Hij liet het heersen. Hij spande een net voor mijn voeten en dreef mij terug. Hij maakte mij eenzaam en ziek, de hele dag.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Het juk van mijn overtredingen is door Zijn hand vastgebonden. Zij zijn samengevlochten en drukken op mijn nek. Hij heeft mijn kracht gebroken. De HEERE gaf mij in handen waaruit ik niet kan opstaan.",
+                    "html": "<span class=\"direct-speech\"><i>Het juk van mijn overtredingen is door Zijn hand vastgebonden. Zij zijn samengevlochten en drukken op mijn nek. Hij heeft mijn kracht gebroken. De HEERE gaf mij in handen waaruit ik niet kan opstaan.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "De HEERE verwierp alle sterke mannen in mijn midden. Hij riep een menigte tegen mij op om mijn jonge mannen te breken. De HEERE trad de wijnpers voor de jonge dochter van Juda.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE verwierp alle sterke mannen in mijn midden. Hij riep een menigte tegen mij op om mijn jonge mannen te breken. De HEERE trad de wijnpers voor de jonge dochter van Juda.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Daarom huil ik. Mijn ogen, mijn ogen stromen van tranen. Want de trooster die mij op zou beuren, is ver van mij. Mijn kinderen zijn verloren, want de vijand heeft gewonnen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom huil ik. Mijn ogen, mijn ogen stromen van tranen. Want de trooster die mij op zou beuren, is ver van mij. Mijn kinderen zijn verloren, want de vijand heeft gewonnen.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Sion strekt haar handen uit, maar niemand troost haar. De HEERE heeft over Jakob bevolen dat zijn buren zijn vijanden zouden zijn. Jeruzalem is onder hen onrein geworden.",
+                    "html": "<span class=\"direct-speech\"><i>Sion strekt haar handen uit, maar niemand troost haar. De HEERE heeft over Jakob bevolen dat zijn buren zijn vijanden zouden zijn. Jeruzalem is onder hen onrein geworden.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "De HEERE is rechtvaardig, want ik was ongehoorzaam aan Zijn mond. Hoor toch, alle volken, en zie mijn pijn. Mijn jonge vrouwen en mijn jonge mannen zijn in ballingschap gegaan.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is rechtvaardig, want ik was ongehoorzaam aan Zijn mond. Hoor toch, alle volken, en zie mijn pijn. Mijn jonge vrouwen en mijn jonge mannen zijn in ballingschap gegaan.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik riep naar mijn geliefden, maar zij bedrogen mij. Mijn priesters en mijn oudsten stierven in de stad. Zij zochten eten om in leven te blijven.",
+                    "html": "<span class=\"direct-speech\"><i>Ik riep naar mijn geliefden, maar zij bedrogen mij. Mijn priesters en mijn oudsten stierven in de stad. Zij zochten eten om in leven te blijven.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Kijk toch, HEERE, want ik ben benauwd. Alles in mij is in beroering en mijn hart keert zich om, want ik ben heel opstandig geweest. Buiten beroofde het zwaard mij van mijn kinderen; binnen heerst de dood.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk toch, HEERE, want ik ben benauwd. Alles in mij is in beroering en mijn hart keert zich om, want ik ben heel opstandig geweest. Buiten beroofde het zwaard mij van mijn kinderen; binnen heerst de dood.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Zij horen dat ik zucht, maar niemand troost mij. Al mijn vijanden horen van mijn onheil en zijn blij dat U het gedaan hebt. Laat de dag komen die U hebt aangekondigd; dan zullen zij zijn zoals ik.",
+                    "html": "<span class=\"direct-speech\"><i>Zij horen dat ik zucht, maar niemand troost mij. Al mijn vijanden horen van mijn onheil en zijn blij dat U het gedaan hebt. Laat de dag komen die U hebt aangekondigd; dan zullen zij zijn zoals ik.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Laat al hun kwaad voor U komen. Doe met hen zoals U met mij gedaan hebt om al mijn overtredingen. Want ik zucht veel en mijn hart is moe.",
+                    "html": "<span class=\"direct-speech\"><i>Laat al hun kwaad voor U komen. Doe met hen zoals U met mij gedaan hebt om al mijn overtredingen. Want ik zucht veel en mijn hart is moe.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "De HEERE was als een vijand",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Hij brak wat Hij gebouwd had"
+                },
+                {
+                    "verse": 11,
+                    "title": "Mijn ogen zijn op van tranen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hoe heeft de HEERE de dochter van Sion in Zijn toorn met een wolk bedekt! Hij wierp de pracht van Israël van de hemel op de aarde. Op de dag van Zijn toorn dacht Hij niet aan de voetbank van Zijn voeten.",
+                    "html": "Hoe heeft de HEERE de dochter van Sion in Zijn toorn met een wolk bedekt! Hij wierp de pracht van Israël van de hemel op de aarde. Op de dag van Zijn toorn dacht Hij niet aan de voetbank van Zijn voeten."
+                },
+                {
+                    "verse": 2,
+                    "text": "De HEERE verslond alle woningen van Jakob en spaarde ze niet. In Zijn woede brak Hij de vestingen van de dochter van Juda af. Hij haalde ze tegen de grond. Hij onteerde het koninkrijk en zijn vorsten.",
+                    "html": "De HEERE verslond alle woningen van Jakob en spaarde ze niet. In Zijn woede brak Hij de vestingen van de dochter van Juda af. Hij haalde ze tegen de grond. Hij onteerde het koninkrijk en zijn vorsten."
+                },
+                {
+                    "verse": 3,
+                    "text": "In brandende toorn hakte Hij de hele hoorn van Israël af. Hij trok Zijn rechterhand terug toen de vijand kwam. Hij laaide tegen Jakob op als een vlammend vuur dat alles verteert.",
+                    "html": "In brandende toorn hakte Hij de hele hoorn van Israël af. Hij trok Zijn rechterhand terug toen de vijand kwam. Hij laaide tegen Jakob op als een vlammend vuur dat alles verteert."
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij spande Zijn boog als een vijand. Hij stelde zich met Zijn rechterhand op als tegenstander. Alles wat het oog liefhad, doodde Hij. In de tent van de dochter van Sion goot Hij Zijn woede uit als vuur.",
+                    "html": "Hij spande Zijn boog als een vijand. Hij stelde zich met Zijn rechterhand op als tegenstander. Alles wat het oog liefhad, doodde Hij. In de tent van de dochter van Sion goot Hij Zijn woede uit als vuur."
+                },
+                {
+                    "verse": 5,
+                    "text": "De HEERE werd als een vijand. Hij verslond Israël en verslond al haar paleizen. Hij vernielde haar vestingen. Bij de dochter van Juda liet Hij het klagen en kermen aanzwellen.",
+                    "html": "De HEERE werd als een vijand. Hij verslond Israël en verslond al haar paleizen. Hij vernielde haar vestingen. Bij de dochter van Juda liet Hij het klagen en kermen aanzwellen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij rukte Zijn hut weg alsof het een tuinhuis was. Hij vernielde de plaats waar Hij Zijn volk ontmoette. De HEERE liet in Sion het feest en de sabbat vergeten. In Zijn brandende toorn verwierp Hij koning en priester.",
+                    "html": "Hij rukte Zijn hut weg alsof het een tuinhuis was. Hij vernielde de plaats waar Hij Zijn volk ontmoette. De HEERE liet in Sion het feest en de sabbat vergeten. In Zijn brandende toorn verwierp Hij koning en priester."
+                },
+                {
+                    "verse": 7,
+                    "text": "De HEERE verstootte Zijn altaar en verwierp Zijn heiligdom. Hij gaf de muren van haar paleizen in de hand van de vijand. Zij schreeuwden in het huis van de HEERE als op een feestdag.",
+                    "html": "De HEERE verstootte Zijn altaar en verwierp Zijn heiligdom. Hij gaf de muren van haar paleizen in de hand van de vijand. Zij schreeuwden in het huis van de HEERE als op een feestdag."
+                },
+                {
+                    "verse": 8,
+                    "text": "De HEERE besloot de muur van de dochter van Sion te vernielen. Hij spande er het meetlint over en trok Zijn hand niet terug voordat Hij haar verslond. Muur en voormuur liet Hij treuren; samen zijn zij verzwakt.",
+                    "html": "De HEERE besloot de muur van de dochter van Sion te vernielen. Hij spande er het meetlint over en trok Zijn hand niet terug voordat Hij haar verslond. Muur en voormuur liet Hij treuren; samen zijn zij verzwakt."
+                },
+                {
+                    "verse": 9,
+                    "text": "Haar poorten zijn in de grond gezakt. Hij vernielde en brak haar grendels. Haar koning en haar vorsten zijn onder de volken. Er is geen wet meer en haar profeten krijgen geen visioen van de HEERE.",
+                    "html": "Haar poorten zijn in de grond gezakt. Hij vernielde en brak haar grendels. Haar koning en haar vorsten zijn onder de volken. Er is geen wet meer en haar profeten krijgen geen visioen van de HEERE."
+                },
+                {
+                    "verse": 10,
+                    "text": "De oudsten van de dochter van Sion zitten zwijgend op de grond. Zij gooien stof op hun hoofd en dragen rouwkleren. De jonge vrouwen van Jeruzalem laten hun hoofd hangen.",
+                    "html": "De oudsten van de dochter van Sion zitten zwijgend op de grond. Zij gooien stof op hun hoofd en dragen rouwkleren. De jonge vrouwen van Jeruzalem laten hun hoofd hangen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Mijn ogen zijn op van tranen en alles in mij is in beroering. Mijn hart is uitgestort op de grond om de ondergang van mijn volk. Want kinderen en zuigelingen vallen flauw op de pleinen van de stad.",
+                    "html": "Mijn ogen zijn op van tranen en alles in mij is in beroering. Mijn hart is uitgestort op de grond om de ondergang van mijn volk. Want kinderen en zuigelingen vallen flauw op de pleinen van de stad."
+                },
+                {
+                    "verse": 12,
+                    "text": "Zij zeggen tegen hun moeders: waar is brood en wijn? Zij vallen flauw op de pleinen van de stad, als gewonden. Zij blazen hun laatste adem uit in de armen van hun moeders.",
+                    "html": "Zij zeggen tegen hun moeders: <span class=\"direct-speech\"><i>waar is brood en wijn? Zij vallen flauw op de pleinen van de stad, als gewonden. Zij blazen hun laatste adem uit in de armen van hun moeders.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Wat zal ik van je zeggen? Waarmee zal ik je vergelijken, dochter van Jeruzalem? Waarmee zal ik je vergelijken om je te troosten, jonge dochter van Sion? Je ondergang is zo groot als de zee. Wie kan je genezen?",
+                    "html": "Wat zal ik van je zeggen? Waarmee zal ik je vergelijken, dochter van Jeruzalem? Waarmee zal ik je vergelijken om je te troosten, jonge dochter van Sion? Je ondergang is zo groot als de zee. Wie kan je genezen?"
+                },
+                {
+                    "verse": 14,
+                    "text": "Je profeten zagen voor jou dwaze en waardeloze dingen. Zij lieten jouw schuld niet zien om je ballingschap af te wenden. Zij zagen voor jou alleen loze woorden en misleiding.",
+                    "html": "Je profeten zagen voor jou dwaze en waardeloze dingen. Zij lieten jouw schuld niet zien om je ballingschap af te wenden. Zij zagen voor jou alleen loze woorden en misleiding."
+                },
+                {
+                    "verse": 15,
+                    "text": "Iedereen die voorbijkomt, klapt in de handen om jou. Zij sissen en schudden hun hoofd om de dochter van Jeruzalem. Zij zeggen: is dit de stad waarvan men zei dat zij volmaakt mooi was, een vreugde voor de hele aarde?",
+                    "html": "Iedereen die voorbijkomt, klapt in de handen om jou. Zij sissen en schudden hun hoofd om de dochter van Jeruzalem. Zij zeggen: <span class=\"direct-speech\"><i>is dit de stad waarvan men zei dat zij volmaakt mooi was, een vreugde voor de hele aarde?</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Al je vijanden sperren hun mond tegen je open. Zij sissen en knarsen met hun tanden. Zij zeggen: wij hebben haar verslonden. Dit is de dag waarop wij gewacht hebben; wij hebben hem meegemaakt en gezien.",
+                    "html": "Al je vijanden sperren hun mond tegen je open. Zij sissen en knarsen met hun tanden. Zij zeggen: <span class=\"direct-speech\"><i>wij hebben haar verslonden. Dit is de dag waarop wij gewacht hebben; wij hebben hem meegemaakt en gezien.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "De HEERE heeft gedaan wat Hij van plan was. Hij heeft Zijn woord vervuld dat Hij lang geleden gaf. Hij brak af en spaarde niet. Hij gaf de vijand vreugde over jou en verhoogde de hoorn van je tegenstanders.",
+                    "html": "De HEERE heeft gedaan wat Hij van plan was. Hij heeft Zijn woord vervuld dat Hij lang geleden gaf. Hij brak af en spaarde niet. Hij gaf de vijand vreugde over jou en verhoogde de hoorn van je tegenstanders."
+                },
+                {
+                    "verse": 18,
+                    "text": "Hun hart schreeuwde naar de HEERE. Muur van de dochter van Sion, laat je tranen dag en nacht stromen als een beek. Gun jezelf geen rust; laat je ogen niet ophouden.",
+                    "html": "Hun hart schreeuwde naar de HEERE. Muur van de dochter van Sion, laat je tranen dag en nacht stromen als een beek. Gun jezelf geen rust; laat je ogen niet ophouden."
+                },
+                {
+                    "verse": 19,
+                    "text": "Sta op en roep in de nacht, bij het begin van elke nachtwake. Stort je hart uit als water voor het gezicht van de HEERE. Hef je handen naar Hem op voor het leven van je kinderen, die van honger flauwvallen op elke straathoek.",
+                    "html": "Sta op en roep in de nacht, bij het begin van elke nachtwake. Stort je hart uit als water voor het gezicht van de HEERE. Hef je handen naar Hem op voor het leven van je kinderen, die van honger flauwvallen op elke straathoek."
+                },
+                {
+                    "verse": 20,
+                    "text": "Kijk toch, HEERE, en zie wie U dit hebt aangedaan. Moeten vrouwen dan hun eigen kinderen eten, de kleintjes die zij dragen? Moeten profeet en priester dan gedood worden in het heiligdom van de HEERE?",
+                    "html": "Kijk toch, HEERE, en zie wie U dit hebt aangedaan. Moeten vrouwen dan hun eigen kinderen eten, de kleintjes die zij dragen? Moeten profeet en priester dan gedood worden in het heiligdom van de HEERE?"
+                },
+                {
+                    "verse": 21,
+                    "text": "Jong en oud liggen op straat op de grond. Mijn jonge vrouwen en mijn jonge mannen zijn door het zwaard gevallen. U hebt hen gedood op de dag van Uw toorn. U hebt hen geslacht en niet gespaard.",
+                    "html": "Jong en oud liggen op straat op de grond. Mijn jonge vrouwen en mijn jonge mannen zijn door het zwaard gevallen. U hebt hen gedood op de dag van Uw toorn. U hebt hen geslacht en niet gespaard."
+                },
+                {
+                    "verse": 22,
+                    "text": "U riep de verschrikkingen van alle kanten op, als voor een feestdag. Op de dag van de toorn van de HEERE is niemand ontkomen of overgebleven. Wie ik gedragen en grootgebracht heb, heeft mijn vijand omgebracht.",
+                    "html": "U riep de verschrikkingen van alle kanten op, als voor een feestdag. Op de dag van de toorn van de HEERE is niemand ontkomen of overgebleven. Wie ik gedragen en grootgebracht heb, heeft mijn vijand omgebracht."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Elke morgen nieuw",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ik ben de man die ellende zag"
+                },
+                {
+                    "verse": 22,
+                    "title": "De trouw van de HEERE is groot"
+                },
+                {
+                    "verse": 40,
+                    "title": "Laten wij terugkeren naar de HEERE"
+                },
+                {
+                    "verse": 55,
+                    "title": "U hebt mijn stem gehoord"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik ben de man die ellende gezien heeft door de stok van Zijn woede.",
+                    "html": "Ik ben de man die ellende gezien heeft door de stok van Zijn woede."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij heeft mij geleid en gebracht in het donker, niet in het licht.",
+                    "html": "Hij heeft mij geleid en gebracht in het donker, niet in het licht."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ja, tegen mij keerde Hij zich; de hele dag hief Hij Zijn hand tegen mij op.",
+                    "html": "Ja, tegen mij keerde Hij zich; de hele dag hief Hij Zijn hand tegen mij op."
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij liet mijn vlees en mijn huid verouderen. Hij brak mijn botten.",
+                    "html": "Hij liet mijn vlees en mijn huid verouderen. Hij brak mijn botten."
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij bouwde een wal tegen mij op. Hij omringde mij met bitterheid en moeite.",
+                    "html": "Hij bouwde een wal tegen mij op. Hij omringde mij met bitterheid en moeite."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij liet mij wonen in het donker, als mensen die al lang dood zijn.",
+                    "html": "Hij liet mij wonen in het donker, als mensen die al lang dood zijn."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij muurde mij in, zodat ik er niet uit kan. Hij maakte mijn boeien zwaar.",
+                    "html": "Hij muurde mij in, zodat ik er niet uit kan. Hij maakte mijn boeien zwaar."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ook als ik roep en schreeuw, sluit Hij Zijn oren voor mijn gebed.",
+                    "html": "Ook als ik roep en schreeuw, sluit Hij Zijn oren voor mijn gebed."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij muurde mijn wegen dicht met gehouwen stenen. Hij maakte mijn paden krom.",
+                    "html": "Hij muurde mijn wegen dicht met gehouwen stenen. Hij maakte mijn paden krom."
+                },
+                {
+                    "verse": 10,
+                    "text": "Hij is voor mij een beer die op de loer ligt, een leeuw in een schuilplaats.",
+                    "html": "Hij is voor mij een beer die op de loer ligt, een leeuw in een schuilplaats."
+                },
+                {
+                    "verse": 11,
+                    "text": "Hij dreef mij van mijn weg af en verscheurde mij. Hij maakte mij eenzaam.",
+                    "html": "Hij dreef mij van mijn weg af en verscheurde mij. Hij maakte mij eenzaam."
+                },
+                {
+                    "verse": 12,
+                    "text": "Hij spande Zijn boog en zette mij neer als doelwit voor de pijl.",
+                    "html": "Hij spande Zijn boog en zette mij neer als doelwit voor de pijl."
+                },
+                {
+                    "verse": 13,
+                    "text": "Hij schoot Zijn pijlen diep in mijn binnenste.",
+                    "html": "Hij schoot Zijn pijlen diep in mijn binnenste."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik ben voor heel mijn volk een mikpunt van spot geworden, hun spotlied de hele dag.",
+                    "html": "Ik ben voor heel mijn volk een mikpunt van spot geworden, hun spotlied de hele dag."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij vulde mij met bitterheid en maakte mij dronken van alsem.",
+                    "html": "Hij vulde mij met bitterheid en maakte mij dronken van alsem."
+                },
+                {
+                    "verse": 16,
+                    "text": "Hij brak mijn tanden op steengruis. Hij drukte mij neer in de as.",
+                    "html": "Hij brak mijn tanden op steengruis. Hij drukte mij neer in de as."
+                },
+                {
+                    "verse": 17,
+                    "text": "U hebt mijn leven ver van de vrede gestoten. Ik ben vergeten wat goed is.",
+                    "html": "U hebt mijn leven ver van de vrede gestoten. Ik ben vergeten wat goed is."
+                },
+                {
+                    "verse": 18,
+                    "text": "Toen zei ik: mijn kracht is weg en ook mijn hoop op de HEERE.",
+                    "html": "Toen zei ik: <span class=\"direct-speech\"><i>mijn kracht is weg en ook mijn hoop op de HEERE.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Denk aan mijn ellende en mijn zwerven, aan de alsem en de bitterheid.",
+                    "html": "Denk aan mijn ellende en mijn zwerven, aan de alsem en de bitterheid."
+                },
+                {
+                    "verse": 20,
+                    "text": "Mijn ziel denkt er steeds aan en buigt zich diep in mij neer.",
+                    "html": "Mijn ziel denkt er steeds aan en buigt zich diep in mij neer."
+                },
+                {
+                    "verse": 21,
+                    "text": "Dit neem ik ter harte, en daarom heb ik hoop.",
+                    "html": "Dit neem ik ter harte, en daarom heb ik hoop."
+                },
+                {
+                    "verse": 22,
+                    "text": "Het is de trouw van de HEERE dat wij niet vergaan zijn. Zijn barmhartigheid houdt niet op.",
+                    "html": "Het is de trouw van de HEERE dat wij niet vergaan zijn. Zijn barmhartigheid houdt niet op."
+                },
+                {
+                    "verse": 23,
+                    "text": "Elke morgen is zij nieuw. Uw trouw is groot.",
+                    "html": "Elke morgen is zij nieuw. Uw trouw is groot."
+                },
+                {
+                    "verse": 24,
+                    "text": "De HEERE is mijn deel, zegt mijn ziel. Daarom zal ik op Hem hopen.",
+                    "html": "De HEERE is mijn deel, zegt mijn ziel. Daarom zal ik op Hem hopen."
+                },
+                {
+                    "verse": 25,
+                    "text": "De HEERE is goed voor wie op Hem wachten, voor de mens die Hem zoekt.",
+                    "html": "De HEERE is goed voor wie op Hem wachten, voor de mens die Hem zoekt."
+                },
+                {
+                    "verse": 26,
+                    "text": "Het is goed om in stilte te hopen op de redding van de HEERE.",
+                    "html": "Het is goed om in stilte te hopen op de redding van de HEERE."
+                },
+                {
+                    "verse": 27,
+                    "text": "Het is goed voor een mens om in zijn jeugd het juk te dragen.",
+                    "html": "Het is goed voor een mens om in zijn jeugd het juk te dragen."
+                },
+                {
+                    "verse": 28,
+                    "text": "Laat hij alleen zitten en zwijgen, want de HEERE heeft het hem opgelegd.",
+                    "html": "Laat hij alleen zitten en zwijgen, want de HEERE heeft het hem opgelegd."
+                },
+                {
+                    "verse": 29,
+                    "text": "Laat hij zijn mond in het stof steken en zeggen: misschien is er nog hoop.",
+                    "html": "Laat hij zijn mond in het stof steken en zeggen: <span class=\"direct-speech\"><i>misschien is er nog hoop.</i></span>"
+                },
+                {
+                    "verse": 30,
+                    "text": "Laat hij zijn wang geven aan wie hem slaat en zich verzadigen met smaad.",
+                    "html": "Laat hij zijn wang geven aan wie hem slaat en zich verzadigen met smaad."
+                },
+                {
+                    "verse": 31,
+                    "text": "Want de HEERE verstoot niet voor altijd.",
+                    "html": "Want de HEERE verstoot niet voor altijd."
+                },
+                {
+                    "verse": 32,
+                    "text": "Als Hij verdriet doet, ontfermt Hij zich weer om Zijn grote trouw.",
+                    "html": "Als Hij verdriet doet, ontfermt Hij zich weer om Zijn grote trouw."
+                },
+                {
+                    "verse": 33,
+                    "text": "Want Hij kwelt de mensen niet van harte en doet hun geen verdriet uit lust.",
+                    "html": "Want Hij kwelt de mensen niet van harte en doet hun geen verdriet uit lust."
+                },
+                {
+                    "verse": 34,
+                    "text": "Dat men alle gevangenen van de aarde onder de voeten vertrapt,",
+                    "html": "Dat men alle gevangenen van de aarde onder de voeten vertrapt,"
+                },
+                {
+                    "verse": 35,
+                    "text": "dat men het recht van een mens buigt voor het gezicht van de Allerhoogste,",
+                    "html": "dat men het recht van een mens buigt voor het gezicht van de Allerhoogste,"
+                },
+                {
+                    "verse": 36,
+                    "text": "dat men iemand onrecht doet in zijn rechtszaak: zou de HEERE dat niet zien?",
+                    "html": "dat men iemand onrecht doet in zijn rechtszaak: zou de HEERE dat niet zien?"
+                },
+                {
+                    "verse": 37,
+                    "text": "Wie zegt iets en het gebeurt, zonder dat de HEERE het beveelt?",
+                    "html": "Wie zegt iets en het gebeurt, zonder dat de HEERE het beveelt?"
+                },
+                {
+                    "verse": 38,
+                    "text": "Komt niet uit de mond van de Allerhoogste zowel het kwade als het goede?",
+                    "html": "Komt niet uit de mond van de Allerhoogste zowel het kwade als het goede?"
+                },
+                {
+                    "verse": 39,
+                    "text": "Waarom klaagt dan een levend mens? Laat ieder klagen over zijn eigen zonden.",
+                    "html": "Waarom klaagt dan een levend mens? Laat ieder klagen over zijn eigen zonden."
+                },
+                {
+                    "verse": 40,
+                    "text": "Laten wij onze wegen onderzoeken en doorzoeken en terugkeren naar de HEERE.",
+                    "html": "Laten wij onze wegen onderzoeken en doorzoeken en terugkeren naar de HEERE."
+                },
+                {
+                    "verse": 41,
+                    "text": "Laten wij ons hart en onze handen opheffen naar God in de hemel en zeggen:",
+                    "html": "Laten wij ons hart en onze handen opheffen naar God in de hemel en zeggen:"
+                },
+                {
+                    "verse": 42,
+                    "text": "Wij hebben overtreden en wij zijn opstandig geweest. Daarom hebt U niet gespaard.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben overtreden en wij zijn opstandig geweest. Daarom hebt U niet gespaard.</i></span>"
+                },
+                {
+                    "verse": 43,
+                    "text": "U hebt zich met toorn bedekt en ons achtervolgd. U hebt gedood en niet gespaard.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt zich met toorn bedekt en ons achtervolgd. U hebt gedood en niet gespaard.</i></span>"
+                },
+                {
+                    "verse": 44,
+                    "text": "U hebt zich met een wolk bedekt, zodat er geen gebed doorkwam.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt zich met een wolk bedekt, zodat er geen gebed doorkwam.</i></span>"
+                },
+                {
+                    "verse": 45,
+                    "text": "U hebt ons tot uitschot en afval gemaakt te midden van de volken.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt ons tot uitschot en afval gemaakt te midden van de volken.</i></span>"
+                },
+                {
+                    "verse": 46,
+                    "text": "Al onze vijanden sperren hun mond tegen ons open.",
+                    "html": "Al onze vijanden sperren hun mond tegen ons open."
+                },
+                {
+                    "verse": 47,
+                    "text": "Angst en een kuil zijn over ons gekomen, verwoesting en ondergang.",
+                    "html": "Angst en een kuil zijn over ons gekomen, verwoesting en ondergang."
+                },
+                {
+                    "verse": 48,
+                    "text": "Mijn ogen stromen als waterbeken om de ondergang van mijn volk.",
+                    "html": "Mijn ogen stromen als waterbeken om de ondergang van mijn volk."
+                },
+                {
+                    "verse": 49,
+                    "text": "Mijn ogen stromen en houden niet op, want er is geen rust.",
+                    "html": "Mijn ogen stromen en houden niet op, want er is geen rust."
+                },
+                {
+                    "verse": 50,
+                    "text": "Dat gaat door tot de HEERE uit de hemel neerkijkt en het ziet.",
+                    "html": "Dat gaat door tot de HEERE uit de hemel neerkijkt en het ziet."
+                },
+                {
+                    "verse": 51,
+                    "text": "Wat mijn ogen zien, doet mij pijn om alle dochters van mijn stad.",
+                    "html": "Wat mijn ogen zien, doet mij pijn om alle dochters van mijn stad."
+                },
+                {
+                    "verse": 52,
+                    "text": "Wie mij zonder reden haten, hebben op mij gejaagd als op een vogel.",
+                    "html": "Wie mij zonder reden haten, hebben op mij gejaagd als op een vogel."
+                },
+                {
+                    "verse": 53,
+                    "text": "Zij wierpen mij levend in een put en gooiden een steen op mij.",
+                    "html": "Zij wierpen mij levend in een put en gooiden een steen op mij."
+                },
+                {
+                    "verse": 54,
+                    "text": "Het water stroomde over mijn hoofd. Ik zei: ik ben verloren.",
+                    "html": "Het water stroomde over mijn hoofd. Ik zei: <span class=\"direct-speech\"><i>ik ben verloren.</i></span>"
+                },
+                {
+                    "verse": 55,
+                    "text": "HEERE, ik heb Uw naam aangeroepen uit de diepste put.",
+                    "html": "HEERE, ik heb Uw naam aangeroepen uit de diepste put."
+                },
+                {
+                    "verse": 56,
+                    "text": "U hebt mijn stem gehoord. Sluit Uw oor niet voor mijn zuchten en mijn roepen.",
+                    "html": "U hebt mijn stem gehoord. Sluit Uw oor niet voor mijn zuchten en mijn roepen."
+                },
+                {
+                    "verse": 57,
+                    "text": "U kwam dichtbij op de dag dat ik U aanriep. U zei: wees niet bang.",
+                    "html": "U kwam dichtbij op de dag dat ik U aanriep. U zei: <span class=\"god-speaks\"><i>wees niet bang.</i></span>"
+                },
+                {
+                    "verse": 58,
+                    "text": "HEERE, U hebt het voor mij opgenomen. U hebt mijn leven gered.",
+                    "html": "HEERE, U hebt het voor mij opgenomen. U hebt mijn leven gered."
+                },
+                {
+                    "verse": 59,
+                    "text": "HEERE, U hebt gezien welk onrecht mij is aangedaan. Spreek recht in mijn zaak.",
+                    "html": "HEERE, U hebt gezien welk onrecht mij is aangedaan. Spreek recht in mijn zaak."
+                },
+                {
+                    "verse": 60,
+                    "text": "U hebt al hun wraak gezien en al hun plannen tegen mij.",
+                    "html": "U hebt al hun wraak gezien en al hun plannen tegen mij."
+                },
+                {
+                    "verse": 61,
+                    "text": "HEERE, U hebt hun spot gehoord en al hun plannen tegen mij.",
+                    "html": "HEERE, U hebt hun spot gehoord en al hun plannen tegen mij."
+                },
+                {
+                    "verse": 62,
+                    "text": "U hoort wat mijn tegenstanders zeggen en wat zij de hele dag over mij bedenken.",
+                    "html": "U hoort wat mijn tegenstanders zeggen en wat zij de hele dag over mij bedenken."
+                },
+                {
+                    "verse": 63,
+                    "text": "Kijk toch: of zij zitten of staan, ik ben hun spotlied.",
+                    "html": "Kijk toch: of zij zitten of staan, ik ben hun spotlied."
+                },
+                {
+                    "verse": 64,
+                    "text": "HEERE, geef hun terug wat zij verdienen, naar het werk van hun handen.",
+                    "html": "HEERE, geef hun terug wat zij verdienen, naar het werk van hun handen."
+                },
+                {
+                    "verse": 65,
+                    "text": "Maak hun hart ongevoelig. Laat Uw vloek over hen komen.",
+                    "html": "Maak hun hart ongevoelig. Laat Uw vloek over hen komen."
+                },
+                {
+                    "verse": 66,
+                    "text": "Achtervolg hen met toorn en vernietig hen onder de hemel van de HEERE.",
+                    "html": "Achtervolg hen met toorn en vernietig hen onder de hemel van de HEERE."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Het goud is dof geworden",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Kinderen vragen om brood"
+                },
+                {
+                    "verse": 12,
+                    "title": "De schuld van profeten en priesters"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hoe is het goud dof geworden, het mooie goud veranderd! De stenen van het heiligdom liggen verstrooid op elke straathoek.",
+                    "html": "Hoe is het goud dof geworden, het mooie goud veranderd! De stenen van het heiligdom liggen verstrooid op elke straathoek."
+                },
+                {
+                    "verse": 2,
+                    "text": "De kostbare kinderen van Sion waren zoveel waard als fijn goud. Hoe worden zij nu gerekend als aarden kruiken, werk van de handen van een pottenbakker!",
+                    "html": "De kostbare kinderen van Sion waren zoveel waard als fijn goud. Hoe worden zij nu gerekend als aarden kruiken, werk van de handen van een pottenbakker!"
+                },
+                {
+                    "verse": 3,
+                    "text": "Zelfs jakhalzen geven hun jongen de borst en zogen hen. Maar de dochter van mijn volk is hard geworden, als struisvogels in de woestijn.",
+                    "html": "Zelfs jakhalzen geven hun jongen de borst en zogen hen. Maar de dochter van mijn volk is hard geworden, als struisvogels in de woestijn."
+                },
+                {
+                    "verse": 4,
+                    "text": "De tong van de zuigeling kleeft van dorst aan zijn gehemelte. De kinderen vragen om brood, maar niemand geeft het hun.",
+                    "html": "De tong van de zuigeling kleeft van dorst aan zijn gehemelte. De kinderen vragen om brood, maar niemand geeft het hun."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie lekker aten, komen om op straat. Wie in purper werden gedragen, liggen nu op de vuilnishoop.",
+                    "html": "Wie lekker aten, komen om op straat. Wie in purper werden gedragen, liggen nu op de vuilnishoop."
+                },
+                {
+                    "verse": 6,
+                    "text": "De schuld van de dochter van mijn volk is groter dan de zonde van Sodom. Die stad werd in een ogenblik omgekeerd, zonder dat er een hand naar haar werd uitgestoken.",
+                    "html": "De schuld van de dochter van mijn volk is groter dan de zonde van Sodom. Die stad werd in een ogenblik omgekeerd, zonder dat er een hand naar haar werd uitgestoken."
+                },
+                {
+                    "verse": 7,
+                    "text": "Haar vorsten waren zuiverder dan sneeuw en witter dan melk. Hun lichaam was roder dan koraal en hun gestalte was als saffier.",
+                    "html": "Haar vorsten waren zuiverder dan sneeuw en witter dan melk. Hun lichaam was roder dan koraal en hun gestalte was als saffier."
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar nu is hun gezicht zwarter dan roet en men herkent hen niet op straat. Hun huid kleeft aan hun botten; die is verdord als hout.",
+                    "html": "Maar nu is hun gezicht zwarter dan roet en men herkent hen niet op straat. Hun huid kleeft aan hun botten; die is verdord als hout."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie door het zwaard vielen, hadden het beter dan wie door de honger stierven. Die laatsten kwijnden weg als doorstoken mensen, omdat het land niets meer opbracht.",
+                    "html": "Wie door het zwaard vielen, hadden het beter dan wie door de honger stierven. Die laatsten kwijnden weg als doorstoken mensen, omdat het land niets meer opbracht."
+                },
+                {
+                    "verse": 10,
+                    "text": "De handen van liefdevolle vrouwen hebben hun eigen kinderen gekookt. Zij werden hun tot voedsel bij de ondergang van de dochter van mijn volk.",
+                    "html": "De handen van liefdevolle vrouwen hebben hun eigen kinderen gekookt. Zij werden hun tot voedsel bij de ondergang van de dochter van mijn volk."
+                },
+                {
+                    "verse": 11,
+                    "text": "De HEERE heeft Zijn woede helemaal uitgestort. Hij goot de gloed van Zijn toorn uit. Hij stak in Sion een vuur aan dat haar fundamenten verteerde.",
+                    "html": "De HEERE heeft Zijn woede helemaal uitgestort. Hij goot de gloed van Zijn toorn uit. Hij stak in Sion een vuur aan dat haar fundamenten verteerde."
+                },
+                {
+                    "verse": 12,
+                    "text": "De koningen van de aarde zouden het niet geloofd hebben, en de bewoners van de wereld ook niet. Toch gingen vijand en tegenstander de poorten van Jeruzalem binnen.",
+                    "html": "De koningen van de aarde zouden het niet geloofd hebben, en de bewoners van de wereld ook niet. Toch gingen vijand en tegenstander de poorten van Jeruzalem binnen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Het kwam door de zonden van haar profeten en de misdaden van haar priesters. Zij vergoten in haar midden het bloed van rechtvaardigen.",
+                    "html": "Het kwam door de zonden van haar profeten en de misdaden van haar priesters. Zij vergoten in haar midden het bloed van rechtvaardigen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Zij zwierven als blinden door de straten, besmeurd met bloed. Niemand kon nog hun kleren aanraken.",
+                    "html": "Zij zwierven als blinden door de straten, besmeurd met bloed. Niemand kon nog hun kleren aanraken."
+                },
+                {
+                    "verse": 15,
+                    "text": "Men riep naar hen: opzij, een onreine! Opzij, opzij, raak hem niet aan! Zij vluchtten weg en zwierven rond. Onder de volken zei men: hier mogen zij niet langer wonen.",
+                    "html": "Men riep naar hen: <span class=\"direct-speech\"><i>opzij, een onreine! Opzij, opzij, raak hem niet aan! Zij vluchtten weg en zwierven rond. Onder de volken zei men:</i></span> <span class=\"direct-speech\"><i>hier mogen zij niet langer wonen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Het gezicht van de HEERE heeft hen verstrooid. Hij kijkt niet meer naar hen om. Men had geen eerbied voor de priesters en geen genade voor de oudsten.",
+                    "html": "Het gezicht van de HEERE heeft hen verstrooid. Hij kijkt niet meer naar hen om. Men had geen eerbied voor de priesters en geen genade voor de oudsten."
+                },
+                {
+                    "verse": 17,
+                    "text": "Onze ogen werden moe van het uitkijken naar hulp die niet kwam. Wij bleven uitkijken naar een volk dat ons niet kon redden.",
+                    "html": "Onze ogen werden moe van het uitkijken naar hulp die niet kwam. Wij bleven uitkijken naar een volk dat ons niet kon redden."
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij loerden op elke stap die wij zetten, zodat wij niet meer over onze pleinen konden lopen. Ons einde kwam dichtbij; onze dagen waren vol. Ja, ons einde was gekomen.",
+                    "html": "Zij loerden op elke stap die wij zetten, zodat wij niet meer over onze pleinen konden lopen. Ons einde kwam dichtbij; onze dagen waren vol. Ja, ons einde was gekomen."
+                },
+                {
+                    "verse": 19,
+                    "text": "Onze achtervolgers waren sneller dan de arenden in de lucht. Zij joegen ons op in de bergen en lagen ons op te wachten in de woestijn.",
+                    "html": "Onze achtervolgers waren sneller dan de arenden in de lucht. Zij joegen ons op in de bergen en lagen ons op te wachten in de woestijn."
+                },
+                {
+                    "verse": 20,
+                    "text": "De adem van ons leven, de gezalfde van de HEERE, werd gevangen in hun kuilen. Van hem zeiden wij: in zijn schaduw zullen wij leven tussen de volken.",
+                    "html": "De adem van ons leven, de gezalfde van de HEERE, werd gevangen in hun kuilen. Van hem zeiden wij: <span class=\"direct-speech\"><i>in zijn schaduw zullen wij leven tussen de volken.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Wees maar blij en juich, dochter van Edom, die in het land Uz woont. Ook tot jou komt de beker. Je zult dronken worden en je naaktheid tonen.",
+                    "html": "Wees maar blij en juich, dochter van Edom, die in het land Uz woont. Ook tot jou komt de beker. Je zult dronken worden en je naaktheid tonen."
+                },
+                {
+                    "verse": 22,
+                    "text": "Je schuld is voorbij, dochter van Sion. Hij zal je niet opnieuw wegvoeren. Maar jouw schuld, dochter van Edom, zal Hij bezoeken. Hij zal je zonden blootleggen.",
+                    "html": "Je schuld is voorbij, dochter van Sion. Hij zal je niet opnieuw wegvoeren. Maar jouw schuld, dochter van Edom, zal Hij bezoeken. Hij zal je zonden blootleggen."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Breng ons terug, HEERE",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Denk aan wat ons overkomen is"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Denk aan wat ons overkomen is, HEERE. Kijk toch en zie hoe wij vernederd worden.",
+                    "html": "Denk aan wat ons overkomen is, HEERE. Kijk toch en zie hoe wij vernederd worden."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ons erfdeel is in handen van vreemden gekomen, onze huizen in handen van buitenlanders.",
+                    "html": "Ons erfdeel is in handen van vreemden gekomen, onze huizen in handen van buitenlanders."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wij zijn wezen geworden, zonder vader. Onze moeders zijn als weduwen.",
+                    "html": "Wij zijn wezen geworden, zonder vader. Onze moeders zijn als weduwen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ons eigen water moeten wij met geld betalen. Voor ons hout moeten wij een prijs neerleggen.",
+                    "html": "Ons eigen water moeten wij met geld betalen. Voor ons hout moeten wij een prijs neerleggen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wij worden opgejaagd met het juk op onze nek. Wij zijn moe, maar krijgen geen rust.",
+                    "html": "Wij worden opgejaagd met het juk op onze nek. Wij zijn moe, maar krijgen geen rust."
+                },
+                {
+                    "verse": 6,
+                    "text": "Wij gaven ons over aan Egypte en aan Assur om genoeg brood te krijgen.",
+                    "html": "Wij gaven ons over aan Egypte en aan Assur om genoeg brood te krijgen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Onze vaderen hebben gezondigd en zij zijn er niet meer. Wij dragen hun schuld.",
+                    "html": "Onze vaderen hebben gezondigd en zij zijn er niet meer. Wij dragen hun schuld."
+                },
+                {
+                    "verse": 8,
+                    "text": "Slaven heersen over ons en niemand rukt ons uit hun hand.",
+                    "html": "Slaven heersen over ons en niemand rukt ons uit hun hand."
+                },
+                {
+                    "verse": 9,
+                    "text": "Met gevaar voor ons leven halen wij ons brood, want in de woestijn dreigt het zwaard.",
+                    "html": "Met gevaar voor ons leven halen wij ons brood, want in de woestijn dreigt het zwaard."
+                },
+                {
+                    "verse": 10,
+                    "text": "Onze huid is zwart geworden als een oven door de brandende honger.",
+                    "html": "Onze huid is zwart geworden als een oven door de brandende honger."
+                },
+                {
+                    "verse": 11,
+                    "text": "Zij hebben de vrouwen in Sion onteerd en de jonge vrouwen in de steden van Juda.",
+                    "html": "Zij hebben de vrouwen in Sion onteerd en de jonge vrouwen in de steden van Juda."
+                },
+                {
+                    "verse": 12,
+                    "text": "Vorsten werden door hun hand opgehangen. Voor de oudsten had men geen eerbied.",
+                    "html": "Vorsten werden door hun hand opgehangen. Voor de oudsten had men geen eerbied."
+                },
+                {
+                    "verse": 13,
+                    "text": "Jonge mannen moesten de molen draaien. Jongens bezweken onder het hout.",
+                    "html": "Jonge mannen moesten de molen draaien. Jongens bezweken onder het hout."
+                },
+                {
+                    "verse": 14,
+                    "text": "De oudsten zitten niet meer in de poort. De jonge mannen spelen geen muziek meer.",
+                    "html": "De oudsten zitten niet meer in de poort. De jonge mannen spelen geen muziek meer."
+                },
+                {
+                    "verse": 15,
+                    "text": "De vreugde van ons hart is voorbij. Onze dans is in rouw veranderd.",
+                    "html": "De vreugde van ons hart is voorbij. Onze dans is in rouw veranderd."
+                },
+                {
+                    "verse": 16,
+                    "text": "De kroon is van ons hoofd gevallen. Wee ons, want wij hebben gezondigd.",
+                    "html": "De kroon is van ons hoofd gevallen. Wee ons, want wij hebben gezondigd."
+                },
+                {
+                    "verse": 17,
+                    "text": "Daarom is ons hart moe. Daarom zijn onze ogen dof geworden.",
+                    "html": "Daarom is ons hart moe. Daarom zijn onze ogen dof geworden."
+                },
+                {
+                    "verse": 18,
+                    "text": "Het komt door de berg Sion, die verwoest is en waar de vossen over lopen.",
+                    "html": "Het komt door de berg Sion, die verwoest is en waar de vossen over lopen."
+                },
+                {
+                    "verse": 19,
+                    "text": "Maar U, HEERE, troont voor altijd. Uw troon staat van geslacht op geslacht.",
+                    "html": "Maar U, HEERE, troont voor altijd. Uw troon staat van geslacht op geslacht."
+                },
+                {
+                    "verse": 20,
+                    "text": "Waarom zou U ons voorgoed vergeten? Waarom zou U ons zo lang verlaten?",
+                    "html": "Waarom zou U ons voorgoed vergeten? Waarom zou U ons zo lang verlaten?"
+                },
+                {
+                    "verse": 21,
+                    "text": "HEERE, breng ons terug naar U, dan keren wij terug. Maak onze dagen weer nieuw als vroeger.",
+                    "html": "HEERE, breng ons terug naar U, dan keren wij terug. Maak onze dagen weer nieuw als vroeger."
+                },
+                {
+                    "verse": 22,
+                    "text": "Of zou U ons helemaal verwerpen? Zou U zo lang boos op ons blijven?",
+                    "html": "Of zou U ons helemaal verwerpen? Zou U zo lang boos op ons blijven?"
+                }
+            ]
+        }
+    ]
+}

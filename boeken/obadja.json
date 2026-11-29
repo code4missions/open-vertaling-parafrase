@@ -1,0 +1,135 @@
+{
+    "book": {
+        "slug": "obadja",
+        "name": "Obadja",
+        "testament": "OT",
+        "order": 31
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Het visioen van Obadja",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De trots van Edom"
+                },
+                {
+                    "verse": 10,
+                    "title": "Het geweld tegen je broer Jakob"
+                },
+                {
+                    "verse": 17,
+                    "title": "Op de berg Sion zal redding zijn"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het visioen van Obadja. Dit zegt de Heere HEERE over Edom: Wij hebben een bericht van de HEERE gehoord. Er is een gezant naar de volken gestuurd: sta op, laten wij tegen hen ten strijde trekken.",
+                    "html": "Het visioen van Obadja. Dit zegt de Heere HEERE over Edom: <span class=\"god-speaks\"><i>Wij hebben een bericht van de HEERE gehoord. Er is een gezant naar de volken gestuurd: <span class=\"direct-speech\"><i>sta op, laten wij tegen hen ten strijde trekken.</i></span></i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Kijk, ik heb je klein gemaakt onder de volken. Je wordt diep veracht.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik heb je klein gemaakt onder de volken. Je wordt diep veracht.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "De trots van je hart heeft je bedrogen. Jij woont in de kloven van de rotsen, hoog in je woning. Je zegt in je hart: wie zou mij op de grond kunnen gooien?",
+                    "html": "<span class=\"god-speaks\"><i>De trots van je hart heeft je bedrogen. Jij woont in de kloven van de rotsen, hoog in je woning. Je zegt in je hart: <span class=\"direct-speech\"><i>wie zou mij op de grond kunnen gooien?</i></span></i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Al vloog je zo hoog als een arend en bouwde je je nest tussen de sterren: toch haal ik je daar naar beneden. Zo zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Al vloog je zo hoog als een arend en bouwde je je nest tussen de sterren: toch haal ik je daar naar beneden. Zo zegt de HEERE.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Als er dieven bij je gekomen waren, of rovers in de nacht, zouden zij dan niet gestolen hebben tot zij genoeg hadden? Hoe erg ben jij verwoest! Als er druivenplukkers bij je gekomen waren, zouden zij dan geen nalezing hebben overgelaten?",
+                    "html": "<span class=\"god-speaks\"><i>Als er dieven bij je gekomen waren, of rovers in de nacht, zouden zij dan niet gestolen hebben tot zij genoeg hadden? Hoe erg ben jij verwoest! Als er druivenplukkers bij je gekomen waren, zouden zij dan geen nalezing hebben overgelaten?</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Hoe grondig is Ezau doorzocht en zijn verborgen schatten opgespoord!",
+                    "html": "<span class=\"god-speaks\"><i>Hoe grondig is Ezau doorzocht en zijn verborgen schatten opgespoord!</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Al je bondgenoten hebben je tot aan de grens gebracht. Je vrienden hebben je bedrogen en overweldigd. Wie jouw brood aten, zetten een val voor je. Hij heeft er niets van gemerkt.",
+                    "html": "<span class=\"god-speaks\"><i>Al je bondgenoten hebben je tot aan de grens gebracht. Je vrienden hebben je bedrogen en overweldigd. Wie jouw brood aten, zetten een val voor je. Hij heeft er niets van gemerkt.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Zal ik op die dag niet de wijzen uit Edom laten verdwijnen, zegt de HEERE, en het inzicht uit het bergland van Ezau?",
+                    "html": "<span class=\"god-speaks\"><i>Zal ik op die dag niet de wijzen uit Edom laten verdwijnen, zegt de HEERE, en het inzicht uit het bergland van Ezau?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Je helden zullen bang zijn, Theman. Zo wordt iedereen uit het bergland van Ezau door moord uitgeroeid.",
+                    "html": "<span class=\"god-speaks\"><i>Je helden zullen bang zijn, Theman. Zo wordt iedereen uit het bergland van Ezau door moord uitgeroeid.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Om het geweld tegen je broer Jakob zul je met schaamte bedekt worden. Je zult voor altijd uitgeroeid worden.",
+                    "html": "<span class=\"god-speaks\"><i>Om het geweld tegen je broer Jakob zul je met schaamte bedekt worden. Je zult voor altijd uitgeroeid worden.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Je stond erbij op de dag dat vreemden zijn leger wegvoerden. Buitenlanders kwamen zijn poorten binnen en wierpen het lot over Jeruzalem. Toen was jij net als een van hen.",
+                    "html": "<span class=\"god-speaks\"><i>Je stond erbij op de dag dat vreemden zijn leger wegvoerden. Buitenlanders kwamen zijn poorten binnen en wierpen het lot over Jeruzalem. Toen was jij net als een van hen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Je had niet moeten toekijken op de dag van je broer, de dag van zijn ongeluk. Je had niet blij moeten zijn over de mensen van Juda op de dag van hun ondergang. Je had niet zo hoog moeten opgeven op de dag van hun nood.",
+                    "html": "<span class=\"god-speaks\"><i>Je had niet moeten toekijken op de dag van je broer, de dag van zijn ongeluk. Je had niet blij moeten zijn over de mensen van Juda op de dag van hun ondergang. Je had niet zo hoog moeten opgeven op de dag van hun nood.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Je had de poort van mijn volk niet moeten binnengaan op de dag van hun onheil. Jij had niet naar zijn ellende moeten kijken op die dag. Je had je handen niet moeten uitstrekken naar zijn bezit op de dag van zijn onheil.",
+                    "html": "<span class=\"god-speaks\"><i>Je had de poort van mijn volk niet moeten binnengaan op de dag van hun onheil. Jij had niet naar zijn ellende moeten kijken op die dag. Je had je handen niet moeten uitstrekken naar zijn bezit op de dag van zijn onheil.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Je had niet op de kruising moeten staan om zijn vluchtelingen af te snijden. Je had wie van hem overbleef niet moeten uitleveren op de dag van de nood.",
+                    "html": "<span class=\"god-speaks\"><i>Je had niet op de kruising moeten staan om zijn vluchtelingen af te snijden. Je had wie van hem overbleef niet moeten uitleveren op de dag van de nood.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Want de dag van de HEERE is nabij voor alle volken. Zoals jij gedaan hebt, zal met jou gedaan worden. Je daad zal op je eigen hoofd terugkomen.",
+                    "html": "<span class=\"god-speaks\"><i>Want de dag van de HEERE is nabij voor alle volken. Zoals jij gedaan hebt, zal met jou gedaan worden. Je daad zal op je eigen hoofd terugkomen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Want zoals jullie gedronken hebben op mijn heilige berg, zo zullen alle volken steeds drinken. Ja, zij zullen drinken en slikken en het zal zijn alsof zij nooit bestaan hebben.",
+                    "html": "<span class=\"god-speaks\"><i>Want zoals jullie gedronken hebben op mijn heilige berg, zo zullen alle volken steeds drinken. Ja, zij zullen drinken en slikken en het zal zijn alsof zij nooit bestaan hebben.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Maar op de berg Sion zal redding zijn en die berg zal heilig zijn. Het huis van Jakob zal zijn bezit weer in bezit nemen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar op de berg Sion zal redding zijn en die berg zal heilig zijn. Het huis van Jakob zal zijn bezit weer in bezit nemen.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Het huis van Jakob zal een vuur zijn en het huis van Jozef een vlam. Het huis van Ezau zal stoppels zijn. Zij zullen tegen hen ontbranden en hen verteren. Van het huis van Ezau zal niemand overblijven, want de HEERE heeft het gesproken.",
+                    "html": "<span class=\"god-speaks\"><i>Het huis van Jakob zal een vuur zijn en het huis van Jozef een vlam. Het huis van Ezau zal stoppels zijn. Zij zullen tegen hen ontbranden en hen verteren. Van het huis van Ezau zal niemand overblijven, want de HEERE heeft het gesproken.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "De mensen uit het zuiden zullen het bergland van Ezau in bezit nemen en de mensen uit de laagte het land van de Filistijnen. Ja, zij zullen het gebied van Efraïm en het gebied van Samaria in bezit nemen, en Benjamin zal Gilead krijgen.",
+                    "html": "<span class=\"god-speaks\"><i>De mensen uit het zuiden zullen het bergland van Ezau in bezit nemen en de mensen uit de laagte het land van de Filistijnen. Ja, zij zullen het gebied van Efraïm en het gebied van Samaria in bezit nemen, en Benjamin zal Gilead krijgen.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "De ballingen uit dit leger van de Israëlieten zullen het land van de Kanaänieten tot aan Zarfath in bezit nemen. De ballingen uit Jeruzalem die in Sefarad zijn, zullen de steden van het zuiden in bezit nemen.",
+                    "html": "<span class=\"god-speaks\"><i>De ballingen uit dit leger van de Israëlieten zullen het land van de Kanaänieten tot aan Zarfath in bezit nemen. De ballingen uit Jeruzalem die in Sefarad zijn, zullen de steden van het zuiden in bezit nemen.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Redders zullen de berg Sion opgaan om het bergland van Ezau te oordelen. En het koninkrijk zal van de HEERE zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Redders zullen de berg Sion opgaan om het bergland van Ezau te oordelen. En het koninkrijk zal van de HEERE zijn.</i></span>"
+                }
+            ]
+        }
+    ]
+}

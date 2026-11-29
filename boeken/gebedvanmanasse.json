@@ -1,0 +1,100 @@
+{
+    "book": {
+        "slug": "gebedvanmanasse",
+        "name": "Gebed van Manasse",
+        "testament": "AP",
+        "order": 52
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Het gebed van Manasse",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "U die hemel en aarde gemaakt hebt"
+                },
+                {
+                    "verse": 6,
+                    "title": "Uw barmhartigheid is niet te meten"
+                },
+                {
+                    "verse": 9,
+                    "title": "Mijn zonden zijn meer dan het zand"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Heere, almachtige God, God van onze voorouders Abraham, Izak en Jakob en van hun nageslacht,",
+                    "html": "<span class=\"direct-speech\"><i>Heere, almachtige God, God van onze voorouders Abraham, Izak en Jakob en van hun nageslacht,</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "U die hemel en aarde gemaakt hebt met al hun pracht,",
+                    "html": "<span class=\"direct-speech\"><i>U die hemel en aarde gemaakt hebt met al hun pracht,</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "U die de zee verzegeld hebt met Uw bevelend woord en de diepte afgesloten en verzegeld hebt door Uw ontzagwekkende en heerlijke naam,",
+                    "html": "<span class=\"direct-speech\"><i>U die de zee verzegeld hebt met Uw bevelend woord en de diepte afgesloten en verzegeld hebt door Uw ontzagwekkende en heerlijke naam,</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "voor wie alles beeft en siddert voor Uw machtige gezicht.",
+                    "html": "<span class=\"direct-speech\"><i>voor wie alles beeft en siddert voor Uw machtige gezicht.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Want de majesteit van Uw heerlijkheid is niet te dragen, en de dreiging van Uw toorn tegen de zonde is niet te verduren.",
+                    "html": "<span class=\"direct-speech\"><i>Want de majesteit van Uw heerlijkheid is niet te dragen, en de dreiging van Uw toorn tegen de zonde is niet te verduren.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar de barmhartigheid van Uw beloften is niet te meten en niet te doorgronden. Want U, Heere, bent de Allerhoogste. U bent geduldig, groot in goedheid en zeer genadig, en U hebt spijt over de mensenkinderen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar de barmhartigheid van Uw beloften is niet te meten en niet te doorgronden. Want U, Heere, bent de Allerhoogste. U bent geduldig, groot in goedheid en zeer genadig, en U hebt spijt over de mensenkinderen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "U, Heere, hebt naar Uw grote goedheid beloofd dat U spijt zult hebben en dat U zult vergeven wie tegen U gezondigd hebben. Door Uw vele ontfermingen geeft U, naar Uw besluit, aan zondaars berouw dat leidt tot redding.",
+                    "html": "<span class=\"direct-speech\"><i>U, Heere, hebt naar Uw grote goedheid beloofd dat U spijt zult hebben en dat U zult vergeven wie tegen U gezondigd hebben. Door Uw vele ontfermingen geeft U, naar Uw besluit, aan zondaars berouw dat leidt tot redding.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "U, Heere, bent een God van de rechtvaardigen. U hebt geen berouw opgelegd aan de rechtvaardigen Abraham, Izak en Jakob, die niet tegen U gezondigd hebben. Maar U hebt mij berouw opgelegd, die een zondaar ben.",
+                    "html": "<span class=\"direct-speech\"><i>U, Heere, bent een God van de rechtvaardigen. U hebt geen berouw opgelegd aan de rechtvaardigen Abraham, Izak en Jakob, die niet tegen U gezondigd hebben. Maar U hebt mij berouw opgelegd, die een zondaar ben.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Want mijn zonden zijn meer dan het zand aan de zee. Mijn overtredingen, Heere, zijn heel veel; mijn overtredingen zijn heel veel. Ik ben het niet waard om met mijn ogen naar de hoge hemel te kijken, zo talrijk zijn mijn overtredingen.",
+                    "html": "<span class=\"direct-speech\"><i>Want mijn zonden zijn meer dan het zand aan de zee. Mijn overtredingen, Heere, zijn heel veel; mijn overtredingen zijn heel veel. Ik ben het niet waard om met mijn ogen naar de hoge hemel te kijken, zo talrijk zijn mijn overtredingen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik ben gekromd in zware ijzeren boeien. Ik kan mijn hoofd niet opheffen en ik heb geen rust, omdat ik Uw toorn heb opgewekt en kwaad voor Uw ogen heb gedaan. Ik heb Uw wil niet gedaan en Uw geboden niet gehouden, maar ik heb gruwelbeelden opgericht en veel afschuwelijks gedaan.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben gekromd in zware ijzeren boeien. Ik kan mijn hoofd niet opheffen en ik heb geen rust, omdat ik Uw toorn heb opgewekt en kwaad voor Uw ogen heb gedaan. Ik heb Uw wil niet gedaan en Uw geboden niet gehouden, maar ik heb gruwelbeelden opgericht en veel afschuwelijks gedaan.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Nu buig ik de knieën van mijn hart en vraag U om genade. Ik heb gezondigd, Heere, ik heb gezondigd, en ik erken mijn misdaden.",
+                    "html": "<span class=\"direct-speech\"><i>Nu buig ik de knieën van mijn hart en vraag U om genade. Ik heb gezondigd, Heere, ik heb gezondigd, en ik erken mijn misdaden.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarom bid en smeek ik U: vergeef het mij, Heere, vergeef het mij. Vernietig mij niet in mijn zonden, wees niet eeuwig boos op mij, houd het kwaad niet tegen mij vast en veroordeel mij niet tot in de diepten van de aarde. Want U bent God, een God van wie berouw hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom bid en smeek ik U: vergeef het mij, Heere, vergeef het mij. Vernietig mij niet in mijn zonden, wees niet eeuwig boos op mij, houd het kwaad niet tegen mij vast en veroordeel mij niet tot in de diepten van de aarde. Want U bent God, een God van wie berouw hebben.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Bewijs mij al Uw goedheid en behoud mij, die het niet waard ben, naar Uw grote barmhartigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Bewijs mij al Uw goedheid en behoud mij, die het niet waard ben, naar Uw grote barmhartigheid.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "En ik zal U prijzen, al de dagen van mijn leven. Want alle machten van de hemel prijzen U, en U komt de heerlijkheid toe tot in alle eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>En ik zal U prijzen, al de dagen van mijn leven. Want alle machten van de hemel prijzen U, en U komt de heerlijkheid toe tot in alle eeuwigheid.</i></span>"
+                }
+            ]
+        }
+    ]
+}

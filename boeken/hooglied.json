@@ -1,0 +1,723 @@
+{
+    "book": {
+        "slug": "hooglied",
+        "name": "Hooglied",
+        "testament": "OT",
+        "order": 22
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Het lied van de liefde",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Trek mij mee"
+                },
+                {
+                    "verse": 9,
+                    "title": "Mijn liefste"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het Hooglied, dat van Salomo is.",
+                    "html": "Het Hooglied, dat van Salomo is."
+                },
+                {
+                    "verse": 2,
+                    "text": "Laat hij mij kussen met de kussen van zijn mond! Want jouw liefde is beter dan wijn.",
+                    "html": "<span class=\"direct-speech\"><i>Laat hij mij kussen met de kussen van zijn mond! Want jouw liefde is beter dan wijn.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Je oliën geuren heerlijk. Je naam is als uitgegoten olie. Daarom houden de meisjes van je.",
+                    "html": "<span class=\"direct-speech\"><i>Je oliën geuren heerlijk. Je naam is als uitgegoten olie. Daarom houden de meisjes van je.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. Terecht houden zij van je.",
+                    "html": "<span class=\"direct-speech\"><i>Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. Terecht houden zij van je.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik ben donker en toch mooi, meisjes van Jeruzalem, als de tenten van Kedar, als de gordijnen van Salomo.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben donker en toch mooi, meisjes van Jeruzalem, als de tenten van Kedar, als de gordijnen van Salomo.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Kijk mij niet aan omdat ik donker ben, want de zon heeft mij verbrand. De zonen van mijn moeder waren kwaad op mij. Zij zetten mij bij de wijngaarden. Mijn eigen wijngaard heb ik niet bewaakt.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk mij niet aan omdat ik donker ben, want de zon heeft mij verbrand. De zonen van mijn moeder waren kwaad op mij. Zij zetten mij bij de wijngaarden. Mijn eigen wijngaard heb ik niet bewaakt.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Vertel mij, jij van wie ik zoveel houd, waar je weidt en waar je de kudde in de middag laat rusten. Waarom zou ik rondlopen met een sluier bij de kudden van je vrienden?",
+                    "html": "<span class=\"direct-speech\"><i>Vertel mij, jij van wie ik zoveel houd, waar je weidt en waar je de kudde in de middag laat rusten. Waarom zou ik rondlopen met een sluier bij de kudden van je vrienden?</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Als je het niet weet, mooiste van alle vrouwen, ga dan in de sporen van de schapen. Laat je geiten weiden bij de tenten van de herders.",
+                    "html": "<span class=\"direct-speech\"><i>Als je het niet weet, mooiste van alle vrouwen, ga dan in de sporen van de schapen. Laat je geiten weiden bij de tenten van de herders.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Mijn vriendin, ik vergelijk je met een merrie voor de wagens van Farao.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn vriendin, ik vergelijk je met een merrie voor de wagens van Farao.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Je wangen staan mooi tussen de kettinkjes, je hals in de snoeren van parels.",
+                    "html": "<span class=\"direct-speech\"><i>Je wangen staan mooi tussen de kettinkjes, je hals in de snoeren van parels.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Wij zullen gouden kettinkjes voor je maken, met zilveren stipjes.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zullen gouden kettinkjes voor je maken, met zilveren stipjes.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Zolang de koning aan zijn tafel zit, geeft mijn nardus haar geur.",
+                    "html": "<span class=\"direct-speech\"><i>Zolang de koning aan zijn tafel zit, geeft mijn nardus haar geur.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Mijn liefste is voor mij een bundeltje mirre, dat tussen mijn borsten rust.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste is voor mij een bundeltje mirre, dat tussen mijn borsten rust.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Mijn liefste is voor mij een tros hennabloemen uit de wijngaarden van En-Gedi.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste is voor mij een tros hennabloemen uit de wijngaarden van En-Gedi.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duiven.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duiven.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Kijk, jij bent mooi, mijn liefste, echt heerlijk. Ons bed is groen.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, jij bent mooi, mijn liefste, echt heerlijk. Ons bed is groen.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "De balken van ons huis zijn ceders, onze zoldering is van cipressen.",
+                    "html": "<span class=\"direct-speech\"><i>De balken van ons huis zijn ceders, onze zoldering is van cipressen.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Een lelie tussen de distels",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ik ben ziek van liefde"
+                },
+                {
+                    "verse": 8,
+                    "title": "De stem van mijn liefste"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik ben een roos van Saron, een lelie van de dalen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben een roos van Saron, een lelie van de dalen.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Als een lelie tussen de distels, zo is mijn vriendin tussen de meisjes.",
+                    "html": "<span class=\"direct-speech\"><i>Als een lelie tussen de distels, zo is mijn vriendin tussen de meisjes.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Als een appelboom tussen de bomen van het bos, zo is mijn liefste tussen de jongens. Ik zit graag in zijn schaduw, en zijn vrucht is zoet voor mijn mond.",
+                    "html": "<span class=\"direct-speech\"><i>Als een appelboom tussen de bomen van het bos, zo is mijn liefste tussen de jongens. Ik zit graag in zijn schaduw, en zijn vrucht is zoet voor mijn mond.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij bracht mij in het wijnhuis, en zijn vlag boven mij is liefde.",
+                    "html": "<span class=\"direct-speech\"><i>Hij bracht mij in het wijnhuis, en zijn vlag boven mij is liefde.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Houd mij overeind met rozijnenkoeken, verkwik mij met appels, want ik ben ziek van liefde.",
+                    "html": "<span class=\"direct-speech\"><i>Houd mij overeind met rozijnenkoeken, verkwik mij met appels, want ik ben ziek van liefde.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Dat is de stem van mijn liefste! Kijk, daar komt hij, springend over de bergen, huppelend over de heuvels.",
+                    "html": "<span class=\"direct-speech\"><i>Dat is de stem van mijn liefste! Kijk, daar komt hij, springend over de bergen, huppelend over de heuvels.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en tuurt door de traliën.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en tuurt door de traliën.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Mijn liefste antwoordt en zegt tegen mij: Sta op, mijn vriendin, mijn mooiste, en kom mee!",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste antwoordt en zegt tegen mij:</i></span> <span class=\"direct-speech\"><i>Sta op, mijn vriendin, mijn mooiste, en kom mee!</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Want kijk, de winter is voorbij en de regentijd is over.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Want kijk, de winter is voorbij en de regentijd is over.</i></span></i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De bloemen komen tevoorschijn in het land, de tijd van zingen breekt aan, en in ons land klinkt de tortelduif.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>De bloemen komen tevoorschijn in het land, de tijd van zingen breekt aan, en in ons land klinkt de tortelduif.</i></span></i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "De vijgenboom geeft zijn eerste vijgen, en de bloeiende wijnstokken geuren. Sta op, mijn vriendin, mijn mooiste, en kom mee!",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>De vijgenboom geeft zijn eerste vijgen, en de bloeiende wijnstokken geuren. Sta op, mijn vriendin, mijn mooiste, en kom mee!</i></span></i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Mijn duif in de kloven van de rots, in de schuilhoek van de steile wand, laat mij je gezicht zien en je stem horen. Want je stem is zoet en je gezicht is mooi.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Mijn duif in de kloven van de rots, in de schuilhoek van de steile wand, laat mij je gezicht zien en je stem horen. Want je stem is zoet en je gezicht is mooi.</i></span></i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden staan in bloei.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden staan in bloei.</i></span></i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Mijn liefste is van mij en ik ben van hem. Hij weidt tussen de lelies.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste is van mij en ik ben van hem. Hij weidt tussen de lelies.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Tot de dag aanbreekt en de schaduwen vluchten: kom terug, mijn liefste, als een gazelle of een jong hert op de bergen van Bether.",
+                    "html": "<span class=\"direct-speech\"><i>Tot de dag aanbreekt en de schaduwen vluchten: kom terug, mijn liefste, als een gazelle of een jong hert op de bergen van Bether.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Ik zocht hem van wie ik houd",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zoeken in de nacht"
+                },
+                {
+                    "verse": 6,
+                    "title": "De draagstoel van Salomo"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.",
+                    "html": "<span class=\"direct-speech\"><i>In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik sta op en ga de stad rond, door de wijken en de straten. Ik zoek hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.",
+                    "html": "<span class=\"direct-speech\"><i>Ik sta op en ga de stad rond, door de wijken en de straten. Ik zoek hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "De wachters die de stad rondgingen, vonden mij. Ik vroeg hun of zij hem gezien hadden van wie ik zoveel houd.",
+                    "html": "<span class=\"direct-speech\"><i>De wachters die de stad rondgingen, vonden mij. Ik vroeg hun of zij hem gezien hadden van wie ik zoveel houd.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan. Zo bracht ik hem in het huis van mijn moeder, in de kamer van wie mij gebaard heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan. Zo bracht ik hem in het huis van mijn moeder, in de kamer van wie mij gebaard heeft.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Wie komt daar uit de woestijn omhoog, als zuilen van rook, geurend van mirre en wierook, van alle poeders van de koopman?",
+                    "html": "Wie komt daar uit de woestijn omhoog, als zuilen van rook, geurend van mirre en wierook, van alle poeders van de koopman?"
+                },
+                {
+                    "verse": 7,
+                    "text": "Kijk, dat is de draagstoel van Salomo. Zestig helden uit Israël staan eromheen.",
+                    "html": "Kijk, dat is de draagstoel van Salomo. Zestig helden uit Israël staan eromheen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zij dragen allemaal een zwaard en zijn geoefend voor de strijd. Ieder heeft zijn zwaard op de heup vanwege de schrik van de nacht.",
+                    "html": "Zij dragen allemaal een zwaard en zijn geoefend voor de strijd. Ieder heeft zijn zwaard op de heup vanwege de schrik van de nacht."
+                },
+                {
+                    "verse": 9,
+                    "text": "Koning Salomo heeft voor zichzelf een draagkoets gemaakt van hout uit de Libanon.",
+                    "html": "Koning Salomo heeft voor zichzelf een draagkoets gemaakt van hout uit de Libanon."
+                },
+                {
+                    "verse": 10,
+                    "text": "De stijlen maakte hij van zilver, de bodem van goud en de zitting van purper. Van binnen was zij bekleed met liefde van de meisjes van Jeruzalem.",
+                    "html": "De stijlen maakte hij van zilver, de bodem van goud en de zitting van purper. Van binnen was zij bekleed met liefde van de meisjes van Jeruzalem."
+                },
+                {
+                    "verse": 11,
+                    "text": "Kom naar buiten, meisjes van Sion, en kijk naar koning Salomo. Hij draagt de kroon waarmee zijn moeder hem kroonde op zijn bruiloftsdag, op de dag dat zijn hart blij was.",
+                    "html": "Kom naar buiten, meisjes van Sion, en kijk naar koning Salomo. Hij draagt de kroon waarmee zijn moeder hem kroonde op zijn bruiloftsdag, op de dag dat zijn hart blij was."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Je bent helemaal mooi",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Mijn vriendin is mooi"
+                },
+                {
+                    "verse": 8,
+                    "title": "Een afgesloten tuin"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Kijk, je bent mooi, mijn vriendin, kijk, je bent mooi. Je ogen zijn duiven achter je sluier. Je haar is als een kudde geiten die van de berg Gilead afdaalt.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, je bent mooi, mijn vriendin, kijk, je bent mooi. Je ogen zijn duiven achter je sluier. Je haar is als een kudde geiten die van de berg Gilead afdaalt.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.",
+                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Je lippen zijn als een scharlaken draad, en je mond is lieflijk. Je slapen achter je sluier zijn als een halve granaatappel.",
+                    "html": "<span class=\"direct-speech\"><i>Je lippen zijn als een scharlaken draad, en je mond is lieflijk. Je slapen achter je sluier zijn als een halve granaatappel.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Je hals is als de toren van David, gebouwd met rijen stenen. Er hangen duizend schilden aan, allemaal schilden van helden.",
+                    "html": "<span class=\"direct-speech\"><i>Je hals is als de toren van David, gebouwd met rijen stenen. Er hangen duizend schilden aan, allemaal schilden van helden.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Je borsten zijn als twee jongen, een tweeling van een gazelle, die tussen de lelies weiden.",
+                    "html": "<span class=\"direct-speech\"><i>Je borsten zijn als twee jongen, een tweeling van een gazelle, die tussen de lelies weiden.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Tot de dag aanbreekt en de schaduwen vluchten, zal ik naar de berg van de mirre gaan, naar de heuvel van de wierook.",
+                    "html": "<span class=\"direct-speech\"><i>Tot de dag aanbreekt en de schaduwen vluchten, zal ik naar de berg van de mirre gaan, naar de heuvel van de wierook.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Je bent helemaal mooi, mijn vriendin, er is geen gebrek aan jou.",
+                    "html": "<span class=\"direct-speech\"><i>Je bent helemaal mooi, mijn vriendin, er is geen gebrek aan jou.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Kom met mij mee van de Libanon, mijn bruid, kom met mij mee van de Libanon. Kijk uit vanaf de top van de Amana, vanaf de top van de Senir en de Hermon. Kijk vanaf de holen van de leeuwen en de bergen van de luipaarden.",
+                    "html": "<span class=\"direct-speech\"><i>Kom met mij mee van de Libanon, mijn bruid, kom met mij mee van de Libanon. Kijk uit vanaf de top van de Amana, vanaf de top van de Senir en de Hermon. Kijk vanaf de holen van de leeuwen en de bergen van de luipaarden.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Je hebt mijn hart gestolen, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één steen van je halsketting.",
+                    "html": "<span class=\"direct-speech\"><i>Je hebt mijn hart gestolen, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één steen van je halsketting.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Wat is jouw liefde mooi, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.",
+                    "html": "<span class=\"direct-speech\"><i>Wat is jouw liefde mooi, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Je lippen druppen van honing, mijn bruid. Honing en melk liggen onder je tong, en de geur van je kleren is als de geur van de Libanon.",
+                    "html": "<span class=\"direct-speech\"><i>Je lippen druppen van honing, mijn bruid. Honing en melk liggen onder je tong, en de geur van je kleren is als de geur van de Libanon.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Je bent een afgesloten tuin, mijn bruid, een afgesloten bron, een verzegelde put.",
+                    "html": "<span class=\"direct-speech\"><i>Je bent een afgesloten tuin, mijn bruid, een afgesloten bron, een verzegelde put.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Wat uit jou opkomt, is een paradijs van granaatappels met de beste vruchten, met hennabloemen en nardus,",
+                    "html": "<span class=\"direct-speech\"><i>Wat uit jou opkomt, is een paradijs van granaatappels met de beste vruchten, met hennabloemen en nardus,</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "met nardus en saffraan, kalmoes en kaneel, met allerlei geurige bomen, mirre en aloë, met de fijnste specerijen.",
+                    "html": "<span class=\"direct-speech\"><i>met nardus en saffraan, kalmoes en kaneel, met allerlei geurige bomen, mirre en aloë, met de fijnste specerijen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Jij bent een bron in de tuinen, een put met stromend water dat van de Libanon komt.",
+                    "html": "<span class=\"direct-speech\"><i>Jij bent een bron in de tuinen, een put met stromend water dat van de Libanon komt.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Word wakker, noordenwind, en kom, zuidenwind! Waai door mijn tuin, zodat de geuren naar buiten stromen. Laat mijn liefste in zijn tuin komen en van zijn beste vruchten eten.",
+                    "html": "<span class=\"direct-speech\"><i>Word wakker, noordenwind, en kom, zuidenwind! Waai door mijn tuin, zodat de geuren naar buiten stromen. Laat mijn liefste in zijn tuin komen en van zijn beste vruchten eten.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Ik sliep, maar mijn hart was wakker",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Doe open, mijn liefste"
+                },
+                {
+                    "verse": 9,
+                    "title": "Wat heeft jouw liefste meer?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik ben in mijn tuin gekomen, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken van liefde!",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben in mijn tuin gekomen, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken van liefde!</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste: Doe open, mijn liefste, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.",
+                    "html": "<span class=\"direct-speech\"><i>Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste:</i></span> <span class=\"direct-speech\"><i>Doe open, mijn liefste, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik heb mijn kleed al uitgedaan, moet ik het weer aantrekken? Ik heb mijn voeten al gewassen, moet ik ze weer vuil maken?",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb mijn kleed al uitgedaan, moet ik het weer aantrekken? Ik heb mijn voeten al gewassen, moet ik ze weer vuil maken?</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Mijn liefste stak zijn hand door de opening van de deur, en mijn hart ging naar hem uit.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste stak zijn hand door de opening van de deur, en mijn hart ging naar hem uit.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik stond op om mijn liefste open te doen. Mijn handen dropen van mirre, mijn vingers van vloeiende mirre, op de greep van de grendel.",
+                    "html": "<span class=\"direct-speech\"><i>Ik stond op om mijn liefste open te doen. Mijn handen dropen van mirre, mijn vingers van vloeiende mirre, op de greep van de grendel.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik deed open voor mijn liefste, maar hij was weg. Hij was al doorgelopen. Mijn ziel bezweek toen hij sprak. Ik zocht hem, maar ik vond hem niet. Ik riep hem, maar hij antwoordde niet.",
+                    "html": "<span class=\"direct-speech\"><i>Ik deed open voor mijn liefste, maar hij was weg. Hij was al doorgelopen. Mijn ziel bezweek toen hij sprak. Ik zocht hem, maar ik vond hem niet. Ik riep hem, maar hij antwoordde niet.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "De wachters die de stad rondgingen, vonden mij. Zij sloegen mij en verwondden mij. De wachters op de muren namen mij mijn sluier af.",
+                    "html": "<span class=\"direct-speech\"><i>De wachters die de stad rondgingen, vonden mij. Zij sloegen mij en verwondden mij. De wachters op de muren namen mij mijn sluier af.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik bezweer jullie, meisjes van Jeruzalem: als jullie mijn liefste vinden, zeg hem dan dat ik ziek ben van liefde.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem: als jullie mijn liefste vinden, zeg hem dan dat ik ziek ben van liefde.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Wat heeft jouw liefste meer dan een ander, mooiste van alle vrouwen? Wat heeft jouw liefste meer dan een ander, dat je ons zo bezweert?",
+                    "html": "<span class=\"direct-speech\"><i>Wat heeft jouw liefste meer dan een ander, mooiste van alle vrouwen? Wat heeft jouw liefste meer dan een ander, dat je ons zo bezweert?</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Mijn liefste is stralend en rood, hij valt op tussen tienduizend.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste is stralend en rood, hij valt op tussen tienduizend.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Zijn hoofd is van het zuiverste goud. Zijn haren zijn gekruld en zwart als een raaf.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn hoofd is van het zuiverste goud. Zijn haren zijn gekruld en zwart als een raaf.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Zijn ogen zijn als duiven bij waterstromen, gewassen in melk, gevat als edelstenen.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn ogen zijn als duiven bij waterstromen, gewassen in melk, gevat als edelstenen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Zijn wangen zijn als een bed van specerijen, als torentjes van geurige kruiden. Zijn lippen zijn lelies die druipen van vloeiende mirre.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn wangen zijn als een bed van specerijen, als torentjes van geurige kruiden. Zijn lippen zijn lelies die druipen van vloeiende mirre.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Zijn handen zijn als gouden staven, bezet met turkoois. Zijn buik is als glanzend ivoor, bedekt met saffieren.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn handen zijn als gouden staven, bezet met turkoois. Zijn buik is als glanzend ivoor, bedekt met saffieren.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Zijn benen zijn als marmeren pilaren op voetstukken van zuiver goud. Zijn gestalte is als de Libanon, uitgelezen als de ceders.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn benen zijn als marmeren pilaren op voetstukken van zuiver goud. Zijn gestalte is als de Libanon, uitgelezen als de ceders.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Zijn mond is enkel zoetheid, en alles aan hem is begeerlijk. Zo is mijn liefste, zo is mijn vriend, meisjes van Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn mond is enkel zoetheid, en alles aan hem is begeerlijk. Zo is mijn liefste, zo is mijn vriend, meisjes van Jeruzalem.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "Waar is jouw liefste heen gegaan?",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Mijn liefste is naar zijn tuin"
+                },
+                {
+                    "verse": 4,
+                    "title": "Mooi als de dageraad"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Waar is jouw liefste heen gegaan, mooiste van alle vrouwen? Welke kant is hij op, dan zoeken wij hem met jou?",
+                    "html": "<span class=\"direct-speech\"><i>Waar is jouw liefste heen gegaan, mooiste van alle vrouwen? Welke kant is hij op, dan zoeken wij hem met jou?</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Mijn liefste is naar zijn tuin gegaan, naar de bedden met specerijen, om te weiden in de tuinen en lelies te plukken.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste is naar zijn tuin gegaan, naar de bedden met specerijen, om te weiden in de tuinen en lelies te plukken.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik ben van mijn liefste en mijn liefste is van mij. Hij weidt tussen de lelies.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben van mijn liefste en mijn liefste is van mij. Hij weidt tussen de lelies.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Je bent mooi, mijn vriendin, als Thirza, lieflijk als Jeruzalem, ontzagwekkend als een leger met vaandels.",
+                    "html": "<span class=\"direct-speech\"><i>Je bent mooi, mijn vriendin, als Thirza, lieflijk als Jeruzalem, ontzagwekkend als een leger met vaandels.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Wend je ogen van mij af, want zij overweldigen mij. Je haar is als een kudde geiten die van Gilead afdaalt.",
+                    "html": "<span class=\"direct-speech\"><i>Wend je ogen van mij af, want zij overweldigen mij. Je haar is als een kudde geiten die van Gilead afdaalt.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.",
+                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Je slapen achter je sluier zijn als een halve granaatappel.",
+                    "html": "<span class=\"direct-speech\"><i>Je slapen achter je sluier zijn als een halve granaatappel.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Er zijn zestig koninginnen en tachtig bijvrouwen, en meisjes zonder getal.",
+                    "html": "<span class=\"direct-speech\"><i>Er zijn zestig koninginnen en tachtig bijvrouwen, en meisjes zonder getal.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de lieveling van wie haar gebaard heeft. De meisjes zagen haar en prezen haar gelukkig. De koninginnen en de bijvrouwen roemden haar.",
+                    "html": "<span class=\"direct-speech\"><i>Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de lieveling van wie haar gebaard heeft. De meisjes zagen haar en prezen haar gelukkig. De koninginnen en de bijvrouwen roemden haar.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Wie is zij, die opkomt als de dageraad, mooi als de maan, zuiver als de zon, ontzagwekkend als een leger met vaandels?",
+                    "html": "<span class=\"direct-speech\"><i>Wie is zij, die opkomt als de dageraad, mooi als de maan, zuiver als de zon, ontzagwekkend als een leger met vaandels?</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik ging naar de notentuin om te kijken naar het groen in het dal. Ik wilde zien of de wijnstok bloeide en de granaatbomen uitliepen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ging naar de notentuin om te kijken naar het groen in het dal. Ik wilde zien of de wijnstok bloeide en de granaatbomen uitliepen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Voordat ik het wist, bracht mijn verlangen mij op de wagens van mijn volk.",
+                    "html": "<span class=\"direct-speech\"><i>Voordat ik het wist, bracht mijn verlangen mij op de wagens van mijn volk.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Kom terug, kom terug, Sulammit! Kom terug, kom terug, zodat wij naar je kunnen kijken. Waarom kijken jullie naar de Sulammit, als naar een dans van twee koren?",
+                    "html": "<span class=\"direct-speech\"><i>Kom terug, kom terug, Sulammit! Kom terug, kom terug, zodat wij naar je kunnen kijken. Waarom kijken jullie naar de Sulammit, als naar een dans van twee koren?</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 7,
+            "title": "Hoe mooi zijn je voeten",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Van hoofd tot voeten"
+                },
+                {
+                    "verse": 10,
+                    "title": "Ik ben van mijn liefste"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hoe mooi zijn je voeten in je sandalen, dochter van een edelman! De rondingen van je heupen zijn als sieraden, werk van een kunstenaar.",
+                    "html": "<span class=\"direct-speech\"><i>Hoe mooi zijn je voeten in je sandalen, dochter van een edelman! De rondingen van je heupen zijn als sieraden, werk van een kunstenaar.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Je navel is als een ronde schaal waarin de wijn niet ontbreekt. Je buik is als een berg tarwe, omzoomd met lelies.",
+                    "html": "<span class=\"direct-speech\"><i>Je navel is als een ronde schaal waarin de wijn niet ontbreekt. Je buik is als een berg tarwe, omzoomd met lelies.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Je borsten zijn als twee jongen, een tweeling van een gazelle.",
+                    "html": "<span class=\"direct-speech\"><i>Je borsten zijn als twee jongen, een tweeling van een gazelle.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Je hals is als een toren van ivoor. Je ogen zijn als de vijvers van Hesbon bij de poort van Bath-Rabbim. Je neus is als de toren van de Libanon, die naar Damaskus kijkt.",
+                    "html": "<span class=\"direct-speech\"><i>Je hals is als een toren van ivoor. Je ogen zijn als de vijvers van Hesbon bij de poort van Bath-Rabbim. Je neus is als de toren van de Libanon, die naar Damaskus kijkt.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Je hoofd rijst op als de Karmel, en je haar glanst als purper. Een koning ligt gevangen in die lokken.",
+                    "html": "<span class=\"direct-speech\"><i>Je hoofd rijst op als de Karmel, en je haar glanst als purper. Een koning ligt gevangen in die lokken.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Wat ben je mooi en wat ben je lieflijk, liefde vol verrukking!",
+                    "html": "<span class=\"direct-speech\"><i>Wat ben je mooi en wat ben je lieflijk, liefde vol verrukking!</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Je gestalte lijkt op een palmboom, en je borsten op de trossen.",
+                    "html": "<span class=\"direct-speech\"><i>Je gestalte lijkt op een palmboom, en je borsten op de trossen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Laat je borsten dan zijn als druiventrossen en de geur van je adem als appels.",
+                    "html": "<span class=\"direct-speech\"><i>Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Laat je borsten dan zijn als druiventrossen en de geur van je adem als appels.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Je mond is als goede wijn die zacht naar binnen gaat en de lippen van slapers doet spreken.",
+                    "html": "<span class=\"direct-speech\"><i>Je mond is als goede wijn die zacht naar binnen gaat en de lippen van slapers doet spreken.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik ben van mijn liefste, en zijn verlangen gaat naar mij uit.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben van mijn liefste, en zijn verlangen gaat naar mij uit.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Kom, mijn liefste, laten wij het veld in gaan en overnachten tussen de hennabloemen.",
+                    "html": "<span class=\"direct-speech\"><i>Kom, mijn liefste, laten wij het veld in gaan en overnachten tussen de hennabloemen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Laten wij vroeg naar de wijngaarden gaan en kijken of de wijnstok bloeit, of de knoppen zich openen en de granaatbomen uitlopen. Daar zal ik jou mijn liefde geven.",
+                    "html": "<span class=\"direct-speech\"><i>Laten wij vroeg naar de wijngaarden gaan en kijken of de wijnstok bloeit, of de knoppen zich openen en de granaatbomen uitlopen. Daar zal ik jou mijn liefde geven.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "De liefdesappels geuren, en bij onze deuren liggen allerlei kostbare vruchten, nieuwe en oude. Die heb ik voor jou bewaard, mijn liefste.",
+                    "html": "<span class=\"direct-speech\"><i>De liefdesappels geuren, en bij onze deuren liggen allerlei kostbare vruchten, nieuwe en oude. Die heb ik voor jou bewaard, mijn liefste.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 8,
+            "title": "Sterk als de dood is de liefde",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zet mij als een zegel op je hart"
+                },
+                {
+                    "verse": 8,
+                    "title": "Ons kleine zusje"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Was jij maar mijn broer, gevoed aan de borsten van mijn moeder! Dan zou ik je op straat kussen als ik je vond, en niemand zou mij daarom verachten.",
+                    "html": "<span class=\"direct-speech\"><i>Was jij maar mijn broer, gevoed aan de borsten van mijn moeder! Dan zou ik je op straat kussen als ik je vond, en niemand zou mij daarom verachten.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik zou je meenemen naar het huis van mijn moeder, die mij heeft grootgebracht. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zou je meenemen naar het huis van mijn moeder, die mij heeft grootgebracht. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik bezweer jullie, meisjes van Jeruzalem: maak de liefde niet wakker voordat zij het zelf wil.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem: maak de liefde niet wakker voordat zij het zelf wil.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie komt daar omhoog uit de woestijn, leunend op haar liefste? Onder de appelboom heb ik je gewekt. Daar heeft je moeder je gebaard, daar kreeg zij weeën om jou.",
+                    "html": "<span class=\"direct-speech\"><i>Wie komt daar omhoog uit de woestijn, leunend op haar liefste? Onder de appelboom heb ik je gewekt. Daar heeft je moeder je gebaard, daar kreeg zij weeën om jou.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Zet mij als een zegel op je hart, als een zegel op je arm. Want de liefde is sterk als de dood, en de hartstocht hard als het graf. Haar vonken zijn vurige vonken, een vlam van de HEERE.",
+                    "html": "<span class=\"direct-speech\"><i>Zet mij als een zegel op je hart, als een zegel op je arm. Want de liefde is sterk als de dood, en de hartstocht hard als het graf. Haar vonken zijn vurige vonken, een vlam van de HEERE.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem alleen maar uitlachen.",
+                    "html": "<span class=\"direct-speech\"><i>Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem alleen maar uitlachen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Wij hebben een klein zusje, dat nog geen borsten heeft. Wat zullen wij met haar doen op de dag dat men om haar komt vragen?",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben een klein zusje, dat nog geen borsten heeft. Wat zullen wij met haar doen op de dag dat men om haar komt vragen?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Is zij een muur, dan bouwen wij een zilveren kanteel op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.",
+                    "html": "<span class=\"direct-speech\"><i>Is zij een muur, dan bouwen wij een zilveren kanteel op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik ben een muur, en mijn borsten zijn als torens. Zo werd ik in zijn ogen iemand die vrede vindt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben een muur, en mijn borsten zijn als torens. Zo werd ik in zijn ogen iemand die vrede vindt.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Salomo had een wijngaard in Baäl-Hamon. Hij gaf die wijngaard aan wachters, en ieder moest voor de opbrengst duizend zilverstukken betalen.",
+                    "html": "<span class=\"direct-speech\"><i>Salomo had een wijngaard in Baäl-Hamon. Hij gaf die wijngaard aan wachters, en ieder moest voor de opbrengst duizend zilverstukken betalen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Mijn eigen wijngaard heb ik voor mij. De duizend zilverstukken zijn voor jou, Salomo, en tweehonderd voor wie zijn vruchten bewaken.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn eigen wijngaard heb ik voor mij. De duizend zilverstukken zijn voor jou, Salomo, en tweehonderd voor wie zijn vruchten bewaken.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Jij die in de tuinen woont, de vrienden luisteren naar je stem. Laat mij die horen!",
+                    "html": "<span class=\"direct-speech\"><i>Jij die in de tuinen woont, de vrienden luisteren naar je stem. Laat mij die horen!</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Kom snel, mijn liefste, en wees als een gazelle of een jong hert op de bergen vol specerijen.",
+                    "html": "<span class=\"direct-speech\"><i>Kom snel, mijn liefste, en wees als een gazelle of een jong hert op de bergen vol specerijen.</i></span>"
+                }
+            ]
+        }
+    ]
+}

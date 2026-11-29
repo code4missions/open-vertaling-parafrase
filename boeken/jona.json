@@ -1,0 +1,302 @@
+{
+    "book": {
+        "slug": "jona",
+        "name": "Jona",
+        "testament": "OT",
+        "order": 32
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Jona vlucht naar Tarsis",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een storm op zee"
+                },
+                {
+                    "verse": 11,
+                    "title": "Overboord"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het woord van de HEERE kwam tot Jona, de zoon van Amitthai.",
+                    "html": "Het woord van de HEERE kwam tot Jona, de zoon van Amitthai."
+                },
+                {
+                    "verse": 2,
+                    "text": "Sta op en ga naar de grote stad Ninevé. Waarschuw haar, want hun kwaad is tot mij opgestegen.",
+                    "html": "<span class=\"god-speaks\"><i>Sta op en ga naar de grote stad Ninevé. Waarschuw haar, want hun kwaad is tot mij opgestegen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Maar Jona stond op om naar Tarsis te vluchten, weg van de HEERE. Hij ging naar Jafo en vond daar een schip dat naar Tarsis ging. Hij betaalde de overtocht en ging aan boord om met hen mee te varen naar Tarsis, weg van de HEERE.",
+                    "html": "Maar Jona stond op om naar Tarsis te vluchten, weg van de HEERE. Hij ging naar Jafo en vond daar een schip dat naar Tarsis ging. Hij betaalde de overtocht en ging aan boord om met hen mee te varen naar Tarsis, weg van de HEERE."
+                },
+                {
+                    "verse": 4,
+                    "text": "Maar de HEERE wierp een sterke wind op de zee. Er kwam een zware storm op zee en het schip dreigde te breken.",
+                    "html": "Maar de HEERE wierp een sterke wind op de zee. Er kwam een zware storm op zee en het schip dreigde te breken."
+                },
+                {
+                    "verse": 5,
+                    "text": "Toen werden de zeelui bang. Ieder riep tot zijn eigen god. Zij gooiden de lading in zee om het schip lichter te maken. Maar Jona was in het ruim gegaan. Hij lag daar en sliep diep.",
+                    "html": "Toen werden de zeelui bang. Ieder riep tot zijn eigen god. Zij gooiden de lading in zee om het schip lichter te maken. Maar Jona was in het ruim gegaan. Hij lag daar en sliep diep."
+                },
+                {
+                    "verse": 6,
+                    "text": "De kapitein kwam bij hem en zei tegen hem: Wat doe jij, slaapkop? Sta op en roep tot je God. Misschien denkt die God aan ons, zodat wij niet vergaan.",
+                    "html": "De kapitein kwam bij hem en zei tegen hem: <span class=\"direct-speech\"><i>Wat doe jij, slaapkop? Sta op en roep tot je God. Misschien denkt die God aan ons, zodat wij niet vergaan.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Toen zeiden zij tegen elkaar: Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt. Zij wierpen het lot en het lot viel op Jona.",
+                    "html": "Toen zeiden zij tegen elkaar: <span class=\"direct-speech\"><i>Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt. Zij wierpen het lot en het lot viel op Jona.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Toen zeiden zij tegen hem: Vertel ons door wiens schuld dit onheil ons overkomt. Wat is je werk en waar kom je vandaan? Wat is je land en uit welk volk kom je?",
+                    "html": "Toen zeiden zij tegen hem: <span class=\"direct-speech\"><i>Vertel ons door wiens schuld dit onheil ons overkomt. Wat is je werk en waar kom je vandaan? Wat is je land en uit welk volk kom je?</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij zei tegen hen: Ik ben een Hebreeër. Ik heb ontzag voor de HEERE, de God van de hemel, die de zee en het land gemaakt heeft.",
+                    "html": "Hij zei tegen hen: <span class=\"direct-speech\"><i>Ik ben een Hebreeër. Ik heb ontzag voor de HEERE, de God van de hemel, die de zee en het land gemaakt heeft.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Toen werden die mannen heel bang. Zij zeiden tegen hem: Waarom heb je dit gedaan? Want de mannen wisten dat hij op de vlucht was voor de HEERE; hij had het hun verteld.",
+                    "html": "Toen werden die mannen heel bang. Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Waarom heb je dit gedaan? Want de mannen wisten dat hij op de vlucht was voor de HEERE; hij had het hun verteld.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Zij zeiden tegen hem: Wat moeten wij met je doen, zodat de zee ons met rust laat? Want de zee werd steeds wilder.",
+                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wat moeten wij met je doen, zodat de zee ons met rust laat? Want de zee werd steeds wilder.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Hij zei tegen hen: Pak mij op en gooi mij in zee, dan zal de zee jullie met rust laten. Want ik weet dat deze zware storm door mij over jullie komt.",
+                    "html": "Hij zei tegen hen: <span class=\"direct-speech\"><i>Pak mij op en gooi mij in zee, dan zal de zee jullie met rust laten. Want ik weet dat deze zware storm door mij over jullie komt.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Maar de mannen roeiden om het schip terug naar het land te brengen. Het lukte hun niet, want de zee werd steeds wilder tegen hen.",
+                    "html": "Maar de mannen roeiden om het schip terug naar het land te brengen. Het lukte hun niet, want de zee werd steeds wilder tegen hen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Toen riepen zij tot de HEERE: Ach HEERE, laat ons toch niet vergaan om het leven van deze man. Leg geen onschuldig bloed op ons. Want U, HEERE, hebt gedaan wat U wilde.",
+                    "html": "Toen riepen zij tot de HEERE: <span class=\"direct-speech\"><i>Ach HEERE, laat ons toch niet vergaan om het leven van deze man. Leg geen onschuldig bloed op ons. Want U, HEERE, hebt gedaan wat U wilde.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Zij pakten Jona op en gooiden hem in zee. Toen bedaarde de woede van de zee.",
+                    "html": "Zij pakten Jona op en gooiden hem in zee. Toen bedaarde de woede van de zee."
+                },
+                {
+                    "verse": 16,
+                    "text": "De mannen kregen groot ontzag voor de HEERE. Zij brachten de HEERE een offer en deden beloften.",
+                    "html": "De mannen kregen groot ontzag voor de HEERE. Zij brachten de HEERE een offer en deden beloften."
+                },
+                {
+                    "verse": 17,
+                    "text": "De HEERE liet een grote vis komen om Jona op te slokken. Jona zat drie dagen en drie nachten in de buik van de vis.",
+                    "html": "De HEERE liet een grote vis komen om Jona op te slokken. Jona zat drie dagen en drie nachten in de buik van de vis."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Het gebed uit de vis",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Uit de diepte riep ik"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Jona bad tot de HEERE, zijn God, uit de buik van de vis.",
+                    "html": "Jona bad tot de HEERE, zijn God, uit de buik van de vis."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij zei: In mijn nood riep ik tot de HEERE en Hij antwoordde mij. Uit de buik van het dodenrijk schreeuwde ik en U hoorde mijn stem.",
+                    "html": "Hij zei: <span class=\"direct-speech\"><i>In mijn nood riep ik tot de HEERE en Hij antwoordde mij. Uit de buik van het dodenrijk schreeuwde ik en U hoorde mijn stem.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Want U had mij in de diepte gegooid, in het hart van de zee. De stroom omringde mij. Al Uw golven en baren sloegen over mij heen.",
+                    "html": "<span class=\"direct-speech\"><i>Want U had mij in de diepte gegooid, in het hart van de zee. De stroom omringde mij. Al Uw golven en baren sloegen over mij heen.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik zei: ik ben weggestoten van voor Uw ogen. Toch zal ik Uw heilige tempel weer zien.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zei: <span class=\"direct-speech\"><i>ik ben weggestoten van voor Uw ogen. Toch zal ik Uw heilige tempel weer zien.</i></span></i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Het water kwam mij tot aan de keel. De diepte omringde mij. Het zeewier zat om mijn hoofd gewikkeld.",
+                    "html": "<span class=\"direct-speech\"><i>Het water kwam mij tot aan de keel. De diepte omringde mij. Het zeewier zat om mijn hoofd gewikkeld.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik zonk tot de voet van de bergen. De grendels van de aarde sloten zich voor altijd achter mij. Maar U hebt mijn leven uit de put omhooggehaald, HEERE, mijn God.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zonk tot de voet van de bergen. De grendels van de aarde sloten zich voor altijd achter mij. Maar U hebt mijn leven uit de put omhooggehaald, HEERE, mijn God.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Toen mijn leven in mij wegvloeide, dacht ik aan de HEERE. Mijn gebed kwam bij U, in Uw heilige tempel.",
+                    "html": "<span class=\"direct-speech\"><i>Toen mijn leven in mij wegvloeide, dacht ik aan de HEERE. Mijn gebed kwam bij U, in Uw heilige tempel.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Wie zich vastklampen aan nietige afgoden, laten hun trouw los.",
+                    "html": "Wie zich vastklampen aan nietige afgoden, laten hun trouw los."
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar ik zal U offeren met een lied van dank. Wat ik beloofd heb, zal ik nakomen. De redding komt van de HEERE.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik zal U offeren met een lied van dank. Wat ik beloofd heb, zal ik nakomen. De redding komt van de HEERE.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Toen sprak de HEERE tot de vis en die spuwde Jona uit op het land.",
+                    "html": "Toen sprak de HEERE tot de vis en die spuwde Jona uit op het land."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Ninevé keert terug",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Nog veertig dagen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het woord van de HEERE kwam voor de tweede keer tot Jona.",
+                    "html": "Het woord van de HEERE kwam voor de tweede keer tot Jona."
+                },
+                {
+                    "verse": 2,
+                    "text": "Sta op en ga naar de grote stad Ninevé. Verkondig daar de boodschap die ik je zeg.",
+                    "html": "<span class=\"god-speaks\"><i>Sta op en ga naar de grote stad Ninevé. Verkondig daar de boodschap die ik je zeg.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen stond Jona op en ging naar Ninevé, zoals de HEERE gezegd had. Ninevé was een geweldig grote stad, drie dagreizen groot.",
+                    "html": "Toen stond Jona op en ging naar Ninevé, zoals de HEERE gezegd had. Ninevé was een geweldig grote stad, drie dagreizen groot."
+                },
+                {
+                    "verse": 4,
+                    "text": "Jona begon de stad in te gaan, één dagreis ver. Hij riep: Nog veertig dagen en Ninevé wordt omgekeerd.",
+                    "html": "Jona begon de stad in te gaan, één dagreis ver. Hij riep: <span class=\"direct-speech\"><i>Nog veertig dagen en Ninevé wordt omgekeerd.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "De mensen van Ninevé geloofden in God. Zij riepen een vastentijd uit en trokken rouwkleren aan, van groot tot klein.",
+                    "html": "De mensen van Ninevé geloofden in God. Zij riepen een vastentijd uit en trokken rouwkleren aan, van groot tot klein."
+                },
+                {
+                    "verse": 6,
+                    "text": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten.",
+                    "html": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij liet in Ninevé afkondigen op bevel van de koning en zijn machthebbers: Mensen en dieren, runderen en schapen mogen niets eten. Zij mogen niet grazen en geen water drinken.",
+                    "html": "Hij liet in Ninevé afkondigen op bevel van de koning en zijn machthebbers: <span class=\"direct-speech\"><i>Mensen en dieren, runderen en schapen mogen niets eten. Zij mogen niet grazen en geen water drinken.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Mensen en dieren moeten rouwkleren dragen en luid tot God roepen. Iedereen moet zich bekeren van zijn slechte weg en van het geweld in zijn handen.",
+                    "html": "<span class=\"direct-speech\"><i>Mensen en dieren moeten rouwkleren dragen en luid tot God roepen. Iedereen moet zich bekeren van zijn slechte weg en van het geweld in zijn handen.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie weet keert God zich om en krijgt Hij spijt. Misschien laat Hij Zijn brandende toorn varen, zodat wij niet vergaan.",
+                    "html": "<span class=\"direct-speech\"><i>Wie weet keert God zich om en krijgt Hij spijt. Misschien laat Hij Zijn brandende toorn varen, zodat wij niet vergaan.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "God zag wat zij deden: zij bekeerden zich van hun slechte weg. Toen kreeg God spijt over het onheil dat Hij gezegd had hun te zullen doen. Hij deed het niet.",
+                    "html": "God zag wat zij deden: zij bekeerden zich van hun slechte weg. Toen kreeg God spijt over het onheil dat Hij gezegd had hun te zullen doen. Hij deed het niet."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Jona is boos",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De plant en de worm"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Dit deed Jona veel verdriet en hij werd woedend.",
+                    "html": "Dit deed Jona veel verdriet en hij werd woedend."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij bad tot de HEERE en zei: Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouw, en dat U spijt krijgt over het onheil.",
+                    "html": "Hij bad tot de HEERE en zei: <span class=\"direct-speech\"><i>Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouw, en dat U spijt krijgt over het onheil.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Neem nu toch mijn leven van mij weg, HEERE. Want het is beter voor mij om te sterven dan te leven.",
+                    "html": "<span class=\"direct-speech\"><i>Neem nu toch mijn leven van mij weg, HEERE. Want het is beter voor mij om te sterven dan te leven.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De HEERE zei: Is het terecht dat je boos bent?",
+                    "html": "De HEERE zei: <span class=\"god-speaks\"><i>Is het terecht dat je boos bent?</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Jona ging de stad uit en ging ten oosten van de stad zitten. Daar maakte hij een afdakje en zat eronder in de schaduw. Zo wilde hij zien wat er met de stad zou gebeuren.",
+                    "html": "Jona ging de stad uit en ging ten oosten van de stad zitten. Daar maakte hij een afdakje en zat eronder in de schaduw. Zo wilde hij zien wat er met de stad zou gebeuren."
+                },
+                {
+                    "verse": 6,
+                    "text": "God, de HEERE, liet een plant opkomen boven Jona, om schaduw over zijn hoofd te geven en hem van zijn ergernis te bevrijden. Jona was heel blij met die plant.",
+                    "html": "God, de HEERE, liet een plant opkomen boven Jona, om schaduw over zijn hoofd te geven en hem van zijn ergernis te bevrijden. Jona was heel blij met die plant."
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar de volgende dag, bij het aanbreken van de dageraad, liet God een worm komen. Die stak de plant, zodat hij verdorde.",
+                    "html": "Maar de volgende dag, bij het aanbreken van de dageraad, liet God een worm komen. Die stak de plant, zodat hij verdorde."
+                },
+                {
+                    "verse": 8,
+                    "text": "Toen de zon opkwam, liet God een verzengende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij flauwviel. Hij wilde graag sterven en zei: Het is beter voor mij om te sterven dan te leven.",
+                    "html": "Toen de zon opkwam, liet God een verzengende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij flauwviel. Hij wilde graag sterven en zei: <span class=\"direct-speech\"><i>Het is beter voor mij om te sterven dan te leven.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Toen zei God tegen Jona: Is het terecht dat je boos bent om die plant? Hij zei: Terecht ben ik boos, tot de dood toe.",
+                    "html": "Toen zei God tegen Jona: <span class=\"god-speaks\"><i>Is het terecht dat je boos bent om die plant? Hij zei: <span class=\"direct-speech\"><i>Terecht ben ik boos, tot de dood toe.</i></span></i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "De HEERE zei: Jij hebt medelijden met die plant, waarvoor je niet gewerkt hebt en die je niet hebt laten groeien. Hij kwam op in één nacht en verging in één nacht.",
+                    "html": "De HEERE zei: <span class=\"god-speaks\"><i>Jij hebt medelijden met die plant, waarvoor je niet gewerkt hebt en die je niet hebt laten groeien. Hij kwam op in één nacht en verging in één nacht.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Zou ik dan geen medelijden hebben met die grote stad Ninevé? Daar wonen meer dan honderdtwintigduizend mensen die het verschil niet weten tussen hun rechterhand en hun linkerhand, en er is ook veel vee.",
+                    "html": "<span class=\"god-speaks\"><i>Zou ik dan geen medelijden hebben met die grote stad Ninevé? Daar wonen meer dan honderdtwintigduizend mensen die het verschil niet weten tussen hun rechterhand en hun linkerhand, en er is ook veel vee.</i></span>"
+                }
+            ]
+        }
+    ]
+}

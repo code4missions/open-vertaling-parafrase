@@ -1,0 +1,679 @@
+{
+    "book": {
+        "slug": "1timotheus",
+        "name": "1 Timotheüs",
+        "testament": "NT",
+        "order": 70
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Houd vast aan de gezonde leer",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Geen andere leer"
+                },
+                {
+                    "verse": 12,
+                    "title": "Genade voor de grootste zondaar"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Paulus, apostel van Jezus Christus in opdracht van God, onze Redder, en van de Heere Jezus Christus, die onze hoop is.",
+                    "html": "Van Paulus, apostel van Jezus Christus in opdracht van God, onze Redder, en van de Heere Jezus Christus, die onze hoop is."
+                },
+                {
+                    "verse": 2,
+                    "text": "Aan Timotheüs, mijn echte zoon in het geloof. Genade, barmhartigheid en vrede voor jou, van God onze Vader en van Christus Jezus, onze Heere.",
+                    "html": "Aan Timotheüs, mijn echte zoon in het geloof. Genade, barmhartigheid en vrede voor jou, van God onze Vader en van Christus Jezus, onze Heere."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik heb je gevraagd in Efeze te blijven toen ik naar Macedonië reisde. Dat vraag ik nog steeds. Draag sommigen op geen andere leer te brengen.",
+                    "html": "Ik heb je gevraagd in Efeze te blijven toen ik naar Macedonië reisde. Dat vraag ik nog steeds. Draag sommigen op geen andere leer te brengen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Zij moeten zich ook niet bezighouden met verzinsels en eindeloze geslachtslijsten. Die leveren alleen maar vragen en ruzie op en niet het werk van God, dat door geloof komt.",
+                    "html": "Zij moeten zich ook niet bezighouden met verzinsels en eindeloze geslachtslijsten. Die leveren alleen maar vragen en ruzie op en niet het werk van God, dat door geloof komt."
+                },
+                {
+                    "verse": 5,
+                    "text": "Het doel van dit gebod is liefde, uit een zuiver hart, een goed geweten en een oprecht geloof.",
+                    "html": "Het doel van dit gebod is liefde, uit een zuiver hart, een goed geweten en een oprecht geloof."
+                },
+                {
+                    "verse": 6,
+                    "text": "Sommigen zijn daarvan afgeweken en verdwaald in leeg gepraat.",
+                    "html": "Sommigen zijn daarvan afgeweken en verdwaald in leeg gepraat."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zij willen leraars van de wet zijn, maar begrijpen niet wat zij zeggen of met stelligheid beweren.",
+                    "html": "Zij willen leraars van de wet zijn, maar begrijpen niet wat zij zeggen of met stelligheid beweren."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wij weten dat de wet goed is, als iemand haar gebruikt zoals het hoort.",
+                    "html": "Wij weten dat de wet goed is, als iemand haar gebruikt zoals het hoort."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij moet weten dat de wet er niet is voor rechtvaardige mensen. Zij is er voor wie onrechtvaardig en opstandig zijn, voor goddelozen en zondaars. Zij is er ook voor wie onheilig zijn, voor wie hun vader of moeder doden en voor moordenaars.",
+                    "html": "Hij moet weten dat de wet er niet is voor rechtvaardige mensen. Zij is er voor wie onrechtvaardig en opstandig zijn, voor goddelozen en zondaars. Zij is er ook voor wie onheilig zijn, voor wie hun vader of moeder doden en voor moordenaars."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ook voor wie ontucht plegen, met mannen slapen, mensen roven, liegen of meineed plegen, en voor al het andere dat ingaat tegen de gezonde leer.",
+                    "html": "Ook voor wie ontucht plegen, met mannen slapen, mensen roven, liegen of meineed plegen, en voor al het andere dat ingaat tegen de gezonde leer."
+                },
+                {
+                    "verse": 11,
+                    "text": "Die leer past bij het heerlijke evangelie van de gelukkige God, dat aan mij is toevertrouwd.",
+                    "html": "Die leer past bij het heerlijke evangelie van de gelukkige God, dat aan mij is toevertrouwd."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik dank Christus Jezus, onze Heere, die mij kracht gegeven heeft. Hij vond mij betrouwbaar en gaf mij deze dienst.",
+                    "html": "Ik dank Christus Jezus, onze Heere, die mij kracht gegeven heeft. Hij vond mij betrouwbaar en gaf mij deze dienst."
+                },
+                {
+                    "verse": 13,
+                    "text": "Vroeger was ik een godslasteraar, een vervolger en een geweldenaar. Toch kreeg ik barmhartigheid, want ik deed het uit onwetendheid, in ongeloof.",
+                    "html": "Vroeger was ik een godslasteraar, een vervolger en een geweldenaar. Toch kreeg ik barmhartigheid, want ik deed het uit onwetendheid, in ongeloof."
+                },
+                {
+                    "verse": 14,
+                    "text": "De genade van onze Heere is overvloedig geweest, met geloof en liefde in Christus Jezus.",
+                    "html": "De genade van onze Heere is overvloedig geweest, met geloof en liefde in Christus Jezus."
+                },
+                {
+                    "verse": 15,
+                    "text": "Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden. Christus Jezus is in de wereld gekomen om zondaars te redden, en ik ben de eerste van hen.",
+                    "html": "Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden. Christus Jezus is in de wereld gekomen om zondaars te redden, en ik ben de eerste van hen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Juist daarom kreeg ik barmhartigheid. Zo kon Jezus Christus aan mij, de eerste, al Zijn geduld laten zien, als voorbeeld voor wie in Hem gaan geloven tot eeuwig leven.",
+                    "html": "Juist daarom kreeg ik barmhartigheid. Zo kon Jezus Christus aan mij, de eerste, al Zijn geduld laten zien, als voorbeeld voor wie in Hem gaan geloven tot eeuwig leven."
+                },
+                {
+                    "verse": 17,
+                    "text": "De Koning van de eeuwen, de onvergankelijke, de onzichtbare, de enige God, zij eer en heerlijkheid tot in alle eeuwigheid. Amen.",
+                    "html": "De Koning van de eeuwen, de onvergankelijke, de onzichtbare, de enige God, zij eer en heerlijkheid tot in alle eeuwigheid. Amen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Dit gebod geef ik jou, mijn zoon Timotheüs. Strijd de goede strijd, zoals de profetieën over jou dat aangeven.",
+                    "html": "Dit gebod geef ik jou, mijn zoon Timotheüs. Strijd de goede strijd, zoals de profetieën over jou dat aangeven."
+                },
+                {
+                    "verse": 19,
+                    "text": "Houd vast aan het geloof en aan een goed geweten. Sommigen hebben dat weggeduwd en zijn in hun geloof schipbreuk geleden.",
+                    "html": "Houd vast aan het geloof en aan een goed geweten. Sommigen hebben dat weggeduwd en zijn in hun geloof schipbreuk geleden."
+                },
+                {
+                    "verse": 20,
+                    "text": "Onder hen zijn Hymeneüs en Alexander. Ik heb hen aan de satan overgegeven, zodat zij leren niet meer te lasteren.",
+                    "html": "Onder hen zijn Hymeneüs en Alexander. Ik heb hen aan de satan overgegeven, zodat zij leren niet meer te lasteren."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Bid voor alle mensen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Één God en één Middelaar"
+                },
+                {
+                    "verse": 8,
+                    "title": "Mannen en vrouwen in de samenkomst"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Allereerst vraag ik dat er gesmeekt, gebeden en gedankt wordt voor alle mensen, en dat er voor hen gepleit wordt.",
+                    "html": "Allereerst vraag ik dat er gesmeekt, gebeden en gedankt wordt voor alle mensen, en dat er voor hen gepleit wordt."
+                },
+                {
+                    "verse": 2,
+                    "text": "Bid voor koningen en voor iedereen met gezag. Dan kunnen wij een rustig en stil leven leiden, in alle vroomheid en eerbaarheid.",
+                    "html": "Bid voor koningen en voor iedereen met gezag. Dan kunnen wij een rustig en stil leven leiden, in alle vroomheid en eerbaarheid."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dat is goed en aangenaam voor God, onze Redder.",
+                    "html": "Dat is goed en aangenaam voor God, onze Redder."
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij wil dat alle mensen gered worden en tot kennis van de waarheid komen.",
+                    "html": "Hij wil dat alle mensen gered worden en tot kennis van de waarheid komen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Er is namelijk één God, en één Middelaar tussen God en mensen: de Mens Christus Jezus.",
+                    "html": "Er is namelijk één God, en één Middelaar tussen God en mensen: de Mens Christus Jezus."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij heeft Zijn leven gegeven als losprijs voor allen. Dat werd op de juiste tijd bekend.",
+                    "html": "Hij heeft Zijn leven gegeven als losprijs voor allen. Dat werd op de juiste tijd bekend."
+                },
+                {
+                    "verse": 7,
+                    "text": "Daarvoor ben ik aangesteld als verkondiger en apostel. Ik spreek de waarheid in Christus, ik lieg niet. Ik ben een leraar van de volken, in geloof en waarheid.",
+                    "html": "Daarvoor ben ik aangesteld als verkondiger en apostel. Ik spreek de waarheid in Christus, ik lieg niet. Ik ben een leraar van de volken, in geloof en waarheid."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik wil dus dat de mannen overal bidden. Laat hen heilige handen opheffen, zonder woede en ruzie.",
+                    "html": "Ik wil dus dat de mannen overal bidden. Laat hen heilige handen opheffen, zonder woede en ruzie."
+                },
+                {
+                    "verse": 9,
+                    "text": "Ik wil ook dat de vrouwen zich net kleden, met bescheidenheid en beheersing. Niet met opgemaakte vlechten, goud, parels of dure kleren.",
+                    "html": "Ik wil ook dat de vrouwen zich net kleden, met bescheidenheid en beheersing. Niet met opgemaakte vlechten, goud, parels of dure kleren."
+                },
+                {
+                    "verse": 10,
+                    "text": "Laat hen zich sieren met goede werken. Dat past bij vrouwen die zeggen dat zij God dienen.",
+                    "html": "Laat hen zich sieren met goede werken. Dat past bij vrouwen die zeggen dat zij God dienen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Laat een vrouw in stilte leren, in alle onderschikking.",
+                    "html": "Laat een vrouw in stilte leren, in alle onderschikking."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik sta niet toe dat een vrouw onderwijst of over de man heerst. Ik wil dat zij stil is.",
+                    "html": "Ik sta niet toe dat een vrouw onderwijst of over de man heerst. Ik wil dat zij stil is."
+                },
+                {
+                    "verse": 13,
+                    "text": "Adam is namelijk eerst gemaakt en daarna Eva.",
+                    "html": "Adam is namelijk eerst gemaakt en daarna Eva."
+                },
+                {
+                    "verse": 14,
+                    "text": "En Adam is niet misleid, maar de vrouw werd misleid en overtrad het gebod.",
+                    "html": "En Adam is niet misleid, maar de vrouw werd misleid en overtrad het gebod."
+                },
+                {
+                    "verse": 15,
+                    "text": "Toch zal zij gered worden door kinderen te krijgen, als zij blijft in geloof, liefde en heiliging, met beheersing.",
+                    "html": "Toch zal zij gered worden door kinderen te krijgen, als zij blijft in geloof, liefde en heiliging, met beheersing."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Opzieners en dienaren",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie leiding geeft"
+                },
+                {
+                    "verse": 8,
+                    "title": "Wie dient"
+                },
+                {
+                    "verse": 14,
+                    "title": "Het geheim van de vroomheid"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Dit woord is betrouwbaar: wie graag opziener wil zijn, verlangt naar een mooie taak.",
+                    "html": "Dit woord is betrouwbaar: wie graag opziener wil zijn, verlangt naar een mooie taak."
+                },
+                {
+                    "verse": 2,
+                    "text": "Een opziener moet onberispelijk zijn, man van één vrouw, waakzaam, beheerst, eerbaar, gastvrij en in staat om te onderwijzen.",
+                    "html": "Een opziener moet onberispelijk zijn, man van één vrouw, waakzaam, beheerst, eerbaar, gastvrij en in staat om te onderwijzen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij mag niet aan de wijn verslaafd zijn, geen ruziemaker, niet uit op oneerlijke winst. Hij moet mild zijn, vreedzaam en niet geldzuchtig.",
+                    "html": "Hij mag niet aan de wijn verslaafd zijn, geen ruziemaker, niet uit op oneerlijke winst. Hij moet mild zijn, vreedzaam en niet geldzuchtig."
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij moet zijn eigen huis goed leiden en zijn kinderen met alle waardigheid in gehoorzaamheid houden.",
+                    "html": "Hij moet zijn eigen huis goed leiden en zijn kinderen met alle waardigheid in gehoorzaamheid houden."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie zijn eigen huis niet weet te leiden, hoe kan die dan zorgen voor de gemeenschap van God?",
+                    "html": "Wie zijn eigen huis niet weet te leiden, hoe kan die dan zorgen voor de gemeenschap van God?"
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij mag geen pasbekeerde zijn, anders raakt hij opgeblazen en valt hij onder het oordeel van de duivel.",
+                    "html": "Hij mag geen pasbekeerde zijn, anders raakt hij opgeblazen en valt hij onder het oordeel van de duivel."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij moet ook een goede naam hebben bij wie buiten staan. Anders komt hij in opspraak en valt hij in de strik van de duivel.",
+                    "html": "Hij moet ook een goede naam hebben bij wie buiten staan. Anders komt hij in opspraak en valt hij in de strik van de duivel."
+                },
+                {
+                    "verse": 8,
+                    "text": "De dienaren moeten net zo eerbaar zijn, niet met twee tongen spreken, niet aan de wijn verslaafd en niet uit op oneerlijke winst.",
+                    "html": "De dienaren moeten net zo eerbaar zijn, niet met twee tongen spreken, niet aan de wijn verslaafd en niet uit op oneerlijke winst."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij moeten het geheim van het geloof vasthouden in een zuiver geweten.",
+                    "html": "Zij moeten het geheim van het geloof vasthouden in een zuiver geweten."
+                },
+                {
+                    "verse": 10,
+                    "text": "Laat hen eerst beproefd worden. Zijn zij onberispelijk, dan mogen zij daarna dienen.",
+                    "html": "Laat hen eerst beproefd worden. Zijn zij onberispelijk, dan mogen zij daarna dienen."
+                },
+                {
+                    "verse": 11,
+                    "text": "De vrouwen moeten net zo eerbaar zijn, geen kwaadspreeksters, maar waakzaam en in alles betrouwbaar.",
+                    "html": "De vrouwen moeten net zo eerbaar zijn, geen kwaadspreeksters, maar waakzaam en in alles betrouwbaar."
+                },
+                {
+                    "verse": 12,
+                    "text": "Laat de dienaren man van één vrouw zijn en hun kinderen en hun eigen huis goed leiden.",
+                    "html": "Laat de dienaren man van één vrouw zijn en hun kinderen en hun eigen huis goed leiden."
+                },
+                {
+                    "verse": 13,
+                    "text": "Wie goed gediend hebben, krijgen een goede positie en veel vrijmoedigheid in het geloof in Christus Jezus.",
+                    "html": "Wie goed gediend hebben, krijgen een goede positie en veel vrijmoedigheid in het geloof in Christus Jezus."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik schrijf je dit, al hoop ik snel bij je te komen.",
+                    "html": "Ik schrijf je dit, al hoop ik snel bij je te komen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Blijf ik toch langer weg, dan weet je hoe men zich moet gedragen in het huis van God. Dat is de gemeenschap van de levende God, een pilaar en fundament van de waarheid.",
+                    "html": "Blijf ik toch langer weg, dan weet je hoe men zich moet gedragen in het huis van God. Dat is de gemeenschap van de levende God, een pilaar en fundament van de waarheid."
+                },
+                {
+                    "verse": 16,
+                    "text": "En het geheim van de vroomheid is zonder twijfel groot. God is geopenbaard in het vlees, gerechtvaardigd in de Geest en gezien door de engelen. Hij is verkondigd onder de volken, geloofd in de wereld en opgenomen in heerlijkheid.",
+                    "html": "En het geheim van de vroomheid is zonder twijfel groot. God is geopenbaard in het vlees, gerechtvaardigd in de Geest en gezien door de engelen. Hij is verkondigd onder de volken, geloofd in de wereld en opgenomen in heerlijkheid."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Een goed dienaar van Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Dwaalleer in de laatste tijd"
+                },
+                {
+                    "verse": 6,
+                    "title": "Oefen jezelf in vroomheid"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De Geest zegt duidelijk dat in de laatste tijd sommigen van het geloof zullen afvallen. Zij zullen zich richten op misleidende geesten en op leringen van boze geesten.",
+                    "html": "De Geest zegt duidelijk dat in de laatste tijd sommigen van het geloof zullen afvallen. Zij zullen zich richten op misleidende geesten en op leringen van boze geesten."
+                },
+                {
+                    "verse": 2,
+                    "text": "Dat komt door huichelaars die liegen en die hun eigen geweten hebben dichtgeschroeid.",
+                    "html": "Dat komt door huichelaars die liegen en die hun eigen geweten hebben dichtgeschroeid."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zij verbieden te trouwen en dragen op om bepaald voedsel te laten staan. God heeft dat juist geschapen om met dank te gebruiken door wie geloven en de waarheid kennen.",
+                    "html": "Zij verbieden te trouwen en dragen op om bepaald voedsel te laten staan. God heeft dat juist geschapen om met dank te gebruiken door wie geloven en de waarheid kennen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Alles wat God geschapen heeft is namelijk goed. Niets hoeft afgewezen te worden als het met dank aangenomen wordt.",
+                    "html": "Alles wat God geschapen heeft is namelijk goed. Niets hoeft afgewezen te worden als het met dank aangenomen wordt."
+                },
+                {
+                    "verse": 5,
+                    "text": "Het wordt namelijk geheiligd door het woord van God en door het gebed.",
+                    "html": "Het wordt namelijk geheiligd door het woord van God en door het gebed."
+                },
+                {
+                    "verse": 6,
+                    "text": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus. Dan word je gevoed door de woorden van het geloof en door de goede leer die je gevolgd hebt.",
+                    "html": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus. Dan word je gevoed door de woorden van het geloof en door de goede leer die je gevolgd hebt."
+                },
+                {
+                    "verse": 7,
+                    "text": "Wijs de goddeloze verzinsels van oude vrouwen af. Oefen jezelf juist in de vroomheid.",
+                    "html": "Wijs de goddeloze verzinsels van oude vrouwen af. Oefen jezelf juist in de vroomheid."
+                },
+                {
+                    "verse": 8,
+                    "text": "Lichamelijke oefening heeft weinig nut, maar vroomheid heeft nut voor alles. Zij heeft de belofte van dit leven en van het leven dat komt.",
+                    "html": "Lichamelijke oefening heeft weinig nut, maar vroomheid heeft nut voor alles. Zij heeft de belofte van dit leven en van het leven dat komt."
+                },
+                {
+                    "verse": 9,
+                    "text": "Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden.",
+                    "html": "Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden."
+                },
+                {
+                    "verse": 10,
+                    "text": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Redder van alle mensen, vooral van de gelovigen.",
+                    "html": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Redder van alle mensen, vooral van de gelovigen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Draag dit op en onderwijs het.",
+                    "html": "Draag dit op en onderwijs het."
+                },
+                {
+                    "verse": 12,
+                    "text": "Laat niemand op je neerkijken omdat je jong bent. Wees juist een voorbeeld voor de gelovigen in woord, in leven, in liefde, in geest, in geloof en in zuiverheid.",
+                    "html": "Laat niemand op je neerkijken omdat je jong bent. Wees juist een voorbeeld voor de gelovigen in woord, in leven, in liefde, in geest, in geloof en in zuiverheid."
+                },
+                {
+                    "verse": 13,
+                    "text": "Houd vol in het voorlezen, het bemoedigen en het onderwijzen, totdat ik kom.",
+                    "html": "Houd vol in het voorlezen, het bemoedigen en het onderwijzen, totdat ik kom."
+                },
+                {
+                    "verse": 14,
+                    "text": "Verwaarloos de gave niet die in je is. Die heb je gekregen door profetie, toen de oudsten je de handen oplegden.",
+                    "html": "Verwaarloos de gave niet die in je is. Die heb je gekregen door profetie, toen de oudsten je de handen oplegden."
+                },
+                {
+                    "verse": 15,
+                    "text": "Denk hierover na en ga hier helemaal in op. Dan is je groei voor iedereen zichtbaar.",
+                    "html": "Denk hierover na en ga hier helemaal in op. Dan is je groei voor iedereen zichtbaar."
+                },
+                {
+                    "verse": 16,
+                    "text": "Let op jezelf en op de leer. Houd daarin vol. Als je dat doet, red je jezelf en wie naar je luisteren.",
+                    "html": "Let op jezelf en op de leer. Houd daarin vol. Als je dat doet, red je jezelf en wie naar je luisteren."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Zorg voor de weduwen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Hoe je met mensen omgaat"
+                },
+                {
+                    "verse": 3,
+                    "title": "Weduwen en hun families"
+                },
+                {
+                    "verse": 17,
+                    "title": "Oudsten en goede werken"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wijs een oude man niet hard terecht, maar spreek hem aan als een vader. Spreek jonge mannen aan als je eigen broer.",
+                    "html": "Wijs een oude man niet hard terecht, maar spreek hem aan als een vader. Spreek jonge mannen aan als je eigen broer."
+                },
+                {
+                    "verse": 2,
+                    "text": "Spreek oude vrouwen aan als moeders en jonge vrouwen als je eigen zus, in alle zuiverheid.",
+                    "html": "Spreek oude vrouwen aan als moeders en jonge vrouwen als je eigen zus, in alle zuiverheid."
+                },
+                {
+                    "verse": 3,
+                    "text": "Eer de weduwen die echt weduwe zijn.",
+                    "html": "Eer de weduwen die echt weduwe zijn."
+                },
+                {
+                    "verse": 4,
+                    "text": "Heeft een weduwe kinderen of kleinkinderen? Laten die dan eerst thuis leren hun eigen familie te eren en hun ouders terug te geven wat zij kregen. Dat is goed en aangenaam voor God.",
+                    "html": "Heeft een weduwe kinderen of kleinkinderen? Laten die dan eerst thuis leren hun eigen familie te eren en hun ouders terug te geven wat zij kregen. Dat is goed en aangenaam voor God."
+                },
+                {
+                    "verse": 5,
+                    "text": "Wie echt weduwe is en alleen achterblijft, hoopt op God. Zij blijft dag en nacht smeken en bidden.",
+                    "html": "Wie echt weduwe is en alleen achterblijft, hoopt op God. Zij blijft dag en nacht smeken en bidden."
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar wie leeft voor haar genot, is levend dood.",
+                    "html": "Maar wie leeft voor haar genot, is levend dood."
+                },
+                {
+                    "verse": 7,
+                    "text": "Draag dit op, zodat zij onberispelijk zijn.",
+                    "html": "Draag dit op, zodat zij onberispelijk zijn."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zorgt iemand niet voor zijn eigen mensen, en vooral niet voor zijn huisgenoten, dan heeft hij het geloof verloochend. Hij is erger dan een ongelovige.",
+                    "html": "Zorgt iemand niet voor zijn eigen mensen, en vooral niet voor zijn huisgenoten, dan heeft hij het geloof verloochend. Hij is erger dan een ongelovige."
+                },
+                {
+                    "verse": 9,
+                    "text": "Laat een weduwe pas op de lijst komen als zij minstens zestig jaar is en de vrouw van één man is geweest.",
+                    "html": "Laat een weduwe pas op de lijst komen als zij minstens zestig jaar is en de vrouw van één man is geweest."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij moet bekendstaan om haar goede werken. Zij heeft kinderen opgevoed, was gastvrij en waste de voeten van de heiligen. Zij heeft mensen in nood geholpen en elk goed werk nagejaagd.",
+                    "html": "Zij moet bekendstaan om haar goede werken. Zij heeft kinderen opgevoed, was gastvrij en waste de voeten van de heiligen. Zij heeft mensen in nood geholpen en elk goed werk nagejaagd."
+                },
+                {
+                    "verse": 11,
+                    "text": "Neem jonge weduwen niet op. Als hun verlangens sterker worden dan hun band met Christus, willen zij trouwen.",
+                    "html": "Neem jonge weduwen niet op. Als hun verlangens sterker worden dan hun band met Christus, willen zij trouwen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Dan krijgen zij een oordeel, omdat zij hun eerste belofte hebben gebroken.",
+                    "html": "Dan krijgen zij een oordeel, omdat zij hun eerste belofte hebben gebroken."
+                },
+                {
+                    "verse": 13,
+                    "text": "Bovendien leren zij van huis tot huis te gaan zonder iets te doen. Zij zijn niet alleen lui, maar ook roddelaars. Zij bemoeien zich met alles en zeggen dingen die niet horen.",
+                    "html": "Bovendien leren zij van huis tot huis te gaan zonder iets te doen. Zij zijn niet alleen lui, maar ook roddelaars. Zij bemoeien zich met alles en zeggen dingen die niet horen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik wil daarom dat jonge weduwen trouwen, kinderen krijgen en hun huis leiden. Dan geven zij de tegenstander geen aanleiding om kwaad te spreken.",
+                    "html": "Ik wil daarom dat jonge weduwen trouwen, kinderen krijgen en hun huis leiden. Dan geven zij de tegenstander geen aanleiding om kwaad te spreken."
+                },
+                {
+                    "verse": 15,
+                    "text": "Sommigen zijn namelijk al afgedwaald, achter de satan aan.",
+                    "html": "Sommigen zijn namelijk al afgedwaald, achter de satan aan."
+                },
+                {
+                    "verse": 16,
+                    "text": "Heeft een gelovige man of vrouw weduwen in de familie, laat die hen dan helpen. Dan wordt de gemeenschap niet belast en kan zij helpen wie echt weduwe zijn.",
+                    "html": "Heeft een gelovige man of vrouw weduwen in de familie, laat die hen dan helpen. Dan wordt de gemeenschap niet belast en kan zij helpen wie echt weduwe zijn."
+                },
+                {
+                    "verse": 17,
+                    "text": "Laat de oudsten die goed leiding geven dubbele eer krijgen, vooral wie zich inzetten voor het woord en het onderwijs.",
+                    "html": "Laat de oudsten die goed leiding geven dubbele eer krijgen, vooral wie zich inzetten voor het woord en het onderwijs."
+                },
+                {
+                    "verse": 18,
+                    "text": "De Schrift zegt namelijk: Je mag een os die dorst geen muilkorf omdoen, en: De arbeider is zijn loon waard.",
+                    "html": "De Schrift zegt namelijk: <span class=\"direct-speech\"><i>Je mag een os die dorst geen muilkorf omdoen,</i></span> en: <span class=\"direct-speech\"><i>De arbeider is zijn loon waard.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Neem geen beschuldiging tegen een oudste aan, behalve op het woord van twee of drie getuigen.",
+                    "html": "Neem geen beschuldiging tegen een oudste aan, behalve op het woord van twee of drie getuigen."
+                },
+                {
+                    "verse": 20,
+                    "text": "Wijs wie zondigen terecht waar iedereen bij is, zodat ook de anderen ontzag krijgen.",
+                    "html": "Wijs wie zondigen terecht waar iedereen bij is, zodat ook de anderen ontzag krijgen."
+                },
+                {
+                    "verse": 21,
+                    "text": "Ik roep God, de Heere Jezus Christus en de uitverkoren engelen op als getuigen. Houd je hieraan zonder vooroordeel en doe niets uit voorkeur.",
+                    "html": "Ik roep God, de Heere Jezus Christus en de uitverkoren engelen op als getuigen. Houd je hieraan zonder vooroordeel en doe niets uit voorkeur."
+                },
+                {
+                    "verse": 22,
+                    "text": "Leg niemand te snel de handen op en deel niet in de zonden van anderen. Houd jezelf zuiver.",
+                    "html": "Leg niemand te snel de handen op en deel niet in de zonden van anderen. Houd jezelf zuiver."
+                },
+                {
+                    "verse": 23,
+                    "text": "Drink niet langer alleen water. Neem ook wat wijn, om je maag en je vele zwakheden.",
+                    "html": "Drink niet langer alleen water. Neem ook wat wijn, om je maag en je vele zwakheden."
+                },
+                {
+                    "verse": 24,
+                    "text": "Bij sommige mensen zijn de zonden al zichtbaar en gaan zij voor hen uit naar het oordeel. Bij anderen komen zij pas later aan het licht.",
+                    "html": "Bij sommige mensen zijn de zonden al zichtbaar en gaan zij voor hen uit naar het oordeel. Bij anderen komen zij pas later aan het licht."
+                },
+                {
+                    "verse": 25,
+                    "text": "Zo zijn ook de goede werken al zichtbaar. En wat nog niet zichtbaar is, kan niet verborgen blijven.",
+                    "html": "Zo zijn ook de goede werken al zichtbaar. En wat nog niet zichtbaar is, kan niet verborgen blijven."
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "Vroomheid met tevredenheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Slaven en dwaalleraars"
+                },
+                {
+                    "verse": 11,
+                    "title": "Strijd de goede strijd"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Slaven die onder een juk leven, moeten hun heren alle eer waard vinden. Anders wordt de Naam van God en de leer gelasterd.",
+                    "html": "Slaven die onder een juk leven, moeten hun heren alle eer waard vinden. Anders wordt de Naam van God en de leer gelasterd."
+                },
+                {
+                    "verse": 2,
+                    "text": "Wie gelovige heren hebben, moeten niet op hen neerkijken omdat zij bij dezelfde familie horen. Zij moeten juist beter dienen, want hun heren zijn gelovig en geliefd en delen in dezelfde weldaad. Onderwijs dit en houd het voor.",
+                    "html": "Wie gelovige heren hebben, moeten niet op hen neerkijken omdat zij bij dezelfde familie horen. Zij moeten juist beter dienen, want hun heren zijn gelovig en geliefd en delen in dezelfde weldaad. Onderwijs dit en houd het voor."
+                },
+                {
+                    "verse": 3,
+                    "text": "Brengt iemand een andere leer? Houdt hij zich niet aan de gezonde woorden van onze Heere Jezus Christus en aan de leer die bij de vroomheid past?",
+                    "html": "Brengt iemand een andere leer? Houdt hij zich niet aan de gezonde woorden van onze Heere Jezus Christus en aan de leer die bij de vroomheid past?"
+                },
+                {
+                    "verse": 4,
+                    "text": "Dan is hij opgeblazen en weet hij niets. Hij is ziek van vragen en woordenstrijd, en daaruit komen afgunst, ruzie, laster en kwade verdenkingen.",
+                    "html": "Dan is hij opgeblazen en weet hij niets. Hij is ziek van vragen en woordenstrijd, en daaruit komen afgunst, ruzie, laster en kwade verdenkingen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zulke mensen hebben een bedorven verstand en missen de waarheid. Zij denken dat vroomheid een verdienmodel is. Blijf bij hen weg.",
+                    "html": "Zulke mensen hebben een bedorven verstand en missen de waarheid. Zij denken dat vroomheid een verdienmodel is. Blijf bij hen weg."
+                },
+                {
+                    "verse": 6,
+                    "text": "Vroomheid met tevredenheid is juist een grote winst.",
+                    "html": "Vroomheid met tevredenheid is juist een grote winst."
+                },
+                {
+                    "verse": 7,
+                    "text": "Wij hebben niets in de wereld meegebracht en het is duidelijk dat wij er ook niets uit kunnen meenemen.",
+                    "html": "Wij hebben niets in de wereld meegebracht en het is duidelijk dat wij er ook niets uit kunnen meenemen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Als wij voedsel en kleding hebben, zijn wij daarmee tevreden.",
+                    "html": "Als wij voedsel en kleding hebben, zijn wij daarmee tevreden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie rijk willen worden, komen in verleiding en in een strik. Zij vallen in veel dwaze en schadelijke verlangens, die mensen doen wegzinken in verderf en ondergang.",
+                    "html": "Wie rijk willen worden, komen in verleiding en in een strik. Zij vallen in veel dwaze en schadelijke verlangens, die mensen doen wegzinken in verderf en ondergang."
+                },
+                {
+                    "verse": 10,
+                    "text": "De liefde voor geld is namelijk een wortel van alle kwaad. Sommigen zijn daarnaar gaan verlangen en zijn van het geloof afgedwaald. Zij hebben zichzelf veel pijn bezorgd.",
+                    "html": "De liefde voor geld is namelijk een wortel van alle kwaad. Sommigen zijn daarnaar gaan verlangen en zijn van het geloof afgedwaald. Zij hebben zichzelf veel pijn bezorgd."
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar jij, mens van God, blijf daar weg. Jaag naar gerechtigheid, vroomheid, geloof, liefde, volharding en zachtmoedigheid.",
+                    "html": "Maar jij, mens van God, blijf daar weg. Jaag naar gerechtigheid, vroomheid, geloof, liefde, volharding en zachtmoedigheid."
+                },
+                {
+                    "verse": 12,
+                    "text": "Strijd de goede strijd van het geloof. Grijp het eeuwige leven, waartoe je geroepen bent en waarvan je de goede belijdenis afgelegd hebt voor veel getuigen.",
+                    "html": "Strijd de goede strijd van het geloof. Grijp het eeuwige leven, waartoe je geroepen bent en waarvan je de goede belijdenis afgelegd hebt voor veel getuigen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik draag je dit op voor God, die alles levend maakt, en voor Christus Jezus, die onder Pontius Pilatus de goede belijdenis heeft afgelegd.",
+                    "html": "Ik draag je dit op voor God, die alles levend maakt, en voor Christus Jezus, die onder Pontius Pilatus de goede belijdenis heeft afgelegd."
+                },
+                {
+                    "verse": 14,
+                    "text": "Houd dit gebod zuiver en onberispelijk, tot de verschijning van onze Heere Jezus Christus.",
+                    "html": "Houd dit gebod zuiver en onberispelijk, tot de verschijning van onze Heere Jezus Christus."
+                },
+                {
+                    "verse": 15,
+                    "text": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en enige Heerser, de Koning van de koningen en de Heer van de heren.",
+                    "html": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en enige Heerser, de Koning van de koningen en de Heer van de heren."
+                },
+                {
+                    "verse": 16,
+                    "text": "Alleen Hij heeft onsterfelijkheid en woont in een ontoegankelijk licht. Geen mens heeft Hem gezien of kan Hem zien. Hem zij eer en eeuwige kracht. Amen.",
+                    "html": "Alleen Hij heeft onsterfelijkheid en woont in een ontoegankelijk licht. Geen mens heeft Hem gezien of kan Hem zien. Hem zij eer en eeuwige kracht. Amen."
+                },
+                {
+                    "verse": 17,
+                    "text": "Draag de rijken in deze wereld op niet hoogmoedig te zijn. Laat hen niet hopen op onzekere rijkdom, maar op God, die ons alles rijkelijk geeft om ervan te genieten.",
+                    "html": "Draag de rijken in deze wereld op niet hoogmoedig te zijn. Laat hen niet hopen op onzekere rijkdom, maar op God, die ons alles rijkelijk geeft om ervan te genieten."
+                },
+                {
+                    "verse": 18,
+                    "text": "Laat hen goed doen, rijk worden in goede werken, vrijgevig zijn en graag delen.",
+                    "html": "Laat hen goed doen, rijk worden in goede werken, vrijgevig zijn en graag delen."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zo leggen zij voor zichzelf een schat weg als goed fundament voor de toekomst, om het echte leven te grijpen.",
+                    "html": "Zo leggen zij voor zichzelf een schat weg als goed fundament voor de toekomst, om het echte leven te grijpen."
+                },
+                {
+                    "verse": 20,
+                    "text": "Timotheüs, bewaar wat jou is toevertrouwd. Blijf weg van goddeloos leeg gepraat en van tegenwerpingen uit wat ten onrechte kennis heet.",
+                    "html": "Timotheüs, bewaar wat jou is toevertrouwd. Blijf weg van goddeloos leeg gepraat en van tegenwerpingen uit wat ten onrechte kennis heet."
+                },
+                {
+                    "verse": 21,
+                    "text": "Sommigen hebben dat aangeprezen en zijn van het geloof afgedwaald. De genade zij met jou. Amen.",
+                    "html": "Sommigen hebben dat aangeprezen en zijn van het geloof afgedwaald. De genade zij met jou. Amen."
+                }
+            ]
+        }
+    ]
+}

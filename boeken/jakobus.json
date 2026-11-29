@@ -1,0 +1,638 @@
+{
+    "book": {
+        "slug": "jakobus",
+        "name": "Jakobus",
+        "testament": "NT",
+        "order": 75
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Volharding en wijsheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Beproeving levert volharding op"
+                },
+                {
+                    "verse": 12,
+                    "title": "Waar verleiding vandaan komt"
+                },
+                {
+                    "verse": 19,
+                    "title": "Doe het woord"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Jakobus, dienaar van God en van de Heere Jezus Christus. Aan de twaalf stammen in de verstrooiing: gegroet.",
+                    "html": "Van Jakobus, dienaar van God en van de Heere Jezus Christus. Aan de twaalf stammen in de verstrooiing: gegroet."
+                },
+                {
+                    "verse": 2,
+                    "text": "Broeders, zie het als grote vreugde wanneer je in allerlei beproevingen terechtkomt.",
+                    "html": "Broeders, zie het als grote vreugde wanneer je in allerlei beproevingen terechtkomt."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie weten immers dat de beproeving van jullie geloof volharding oplevert.",
+                    "html": "Jullie weten immers dat de beproeving van jullie geloof volharding oplevert."
+                },
+                {
+                    "verse": 4,
+                    "text": "Laat die volharding haar werk afmaken. Dan zijn jullie volmaakt en heel, en komen jullie in niets tekort.",
+                    "html": "Laat die volharding haar werk afmaken. Dan zijn jullie volmaakt en heel, en komen jullie in niets tekort."
+                },
+                {
+                    "verse": 5,
+                    "text": "Komt iemand van jullie wijsheid tekort, laat hij die dan aan God vragen. Hij geeft aan iedereen royaal en zonder verwijt, en zij zal hem gegeven worden.",
+                    "html": "Komt iemand van jullie wijsheid tekort, laat hij die dan aan God vragen. Hij geeft aan iedereen royaal en zonder verwijt, en zij zal hem gegeven worden."
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar laat hij erom vragen in geloof, zonder te twijfelen. Wie twijfelt, lijkt op een golf van de zee, die door de wind heen en weer gedreven wordt.",
+                    "html": "Maar laat hij erom vragen in geloof, zonder te twijfelen. Wie twijfelt, lijkt op een golf van de zee, die door de wind heen en weer gedreven wordt."
+                },
+                {
+                    "verse": 7,
+                    "text": "Laat zo iemand niet denken dat hij iets van de Heere zal krijgen.",
+                    "html": "Laat zo iemand niet denken dat hij iets van de Heere zal krijgen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Een verdeeld mens is onvast in al zijn wegen.",
+                    "html": "Een verdeeld mens is onvast in al zijn wegen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Laat een gelovige in eenvoudige omstandigheden roemen in zijn hoge plaats.",
+                    "html": "Laat een gelovige in eenvoudige omstandigheden roemen in zijn hoge plaats."
+                },
+                {
+                    "verse": 10,
+                    "text": "En laat de rijke roemen in zijn nederige plaats, want hij zal verdwijnen als een bloem in het gras.",
+                    "html": "En laat de rijke roemen in zijn nederige plaats, want hij zal verdwijnen als een bloem in het gras."
+                },
+                {
+                    "verse": 11,
+                    "text": "De zon komt op met haar hitte en maakt het gras dor. De bloem valt af en haar mooie aanblik verdwijnt. Zo zal ook de rijke verwelken bij alles wat hij onderneemt.",
+                    "html": "De zon komt op met haar hitte en maakt het gras dor. De bloem valt af en haar mooie aanblik verdwijnt. Zo zal ook de rijke verwelken bij alles wat hij onderneemt."
+                },
+                {
+                    "verse": 12,
+                    "text": "Gelukkig is de man die beproeving verdraagt. Als hij de proef doorstaan heeft, krijgt hij de krans van het leven, die de Heere beloofd heeft aan wie Hem liefhebben.",
+                    "html": "Gelukkig is de man die beproeving verdraagt. Als hij de proef doorstaan heeft, krijgt hij de krans van het leven, die de Heere beloofd heeft aan wie Hem liefhebben."
+                },
+                {
+                    "verse": 13,
+                    "text": "Laat niemand die verleid wordt zeggen: Ik word door God verleid. God kan namelijk niet door het kwade verleid worden, en Hij verleidt Zelf niemand.",
+                    "html": "Laat niemand die verleid wordt zeggen: <span class=\"direct-speech\"><i>Ik word door God verleid.</i></span> God kan namelijk niet door het kwade verleid worden, en Hij verleidt Zelf niemand."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ieder wordt verleid doordat zijn eigen begeerte hem meetrekt en lokt.",
+                    "html": "Ieder wordt verleid doordat zijn eigen begeerte hem meetrekt en lokt."
+                },
+                {
+                    "verse": 15,
+                    "text": "Als die begeerte zwanger wordt, baart zij zonde. En als de zonde volgroeid is, baart zij de dood.",
+                    "html": "Als die begeerte zwanger wordt, baart zij zonde. En als de zonde volgroeid is, baart zij de dood."
+                },
+                {
+                    "verse": 16,
+                    "text": "Vergis je niet, mijn geliefden.",
+                    "html": "Vergis je niet, mijn geliefden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Elke goede gave en elk volmaakt geschenk komt van boven, van de Vader van de lichten. Bij Hem is geen verandering of schaduw van omkeer.",
+                    "html": "Elke goede gave en elk volmaakt geschenk komt van boven, van de Vader van de lichten. Bij Hem is geen verandering of schaduw van omkeer."
+                },
+                {
+                    "verse": 18,
+                    "text": "Hij heeft ons naar Zijn wil voortgebracht door het woord van de waarheid. Zo zijn wij een soort eerstelingen van Zijn schepselen.",
+                    "html": "Hij heeft ons naar Zijn wil voortgebracht door het woord van de waarheid. Zo zijn wij een soort eerstelingen van Zijn schepselen."
+                },
+                {
+                    "verse": 19,
+                    "text": "Broeders, jullie zijn geliefd. Weet dit: laat ieder mens snel zijn om te horen, langzaam om te spreken en langzaam tot woede.",
+                    "html": "Broeders, jullie zijn geliefd. Weet dit: laat ieder mens snel zijn om te horen, langzaam om te spreken en langzaam tot woede."
+                },
+                {
+                    "verse": 20,
+                    "text": "De woede van een mens brengt namelijk de gerechtigheid van God niet voort.",
+                    "html": "De woede van een mens brengt namelijk de gerechtigheid van God niet voort."
+                },
+                {
+                    "verse": 21,
+                    "text": "Leg dus alle vuilheid en overvloed van slechtheid af. Ontvang met zachtmoedigheid het woord dat in jullie geplant is en dat jullie ziel kan redden.",
+                    "html": "Leg dus alle vuilheid en overvloed van slechtheid af. Ontvang met zachtmoedigheid het woord dat in jullie geplant is en dat jullie ziel kan redden."
+                },
+                {
+                    "verse": 22,
+                    "text": "Wees daders van het woord en niet alleen hoorders. Anders bedriegen jullie jezelf.",
+                    "html": "Wees daders van het woord en niet alleen hoorders. Anders bedriegen jullie jezelf."
+                },
+                {
+                    "verse": 23,
+                    "text": "Wie het woord hoort en niet doet, lijkt op een man die in de spiegel naar zijn eigen gezicht kijkt.",
+                    "html": "Wie het woord hoort en niet doet, lijkt op een man die in de spiegel naar zijn eigen gezicht kijkt."
+                },
+                {
+                    "verse": 24,
+                    "text": "Hij ziet zichzelf, loopt weg en vergeet meteen hoe hij eruitzag.",
+                    "html": "Hij ziet zichzelf, loopt weg en vergeet meteen hoe hij eruitzag."
+                },
+                {
+                    "verse": 25,
+                    "text": "Maar wie zich verdiept in de volmaakte wet van de vrijheid en daarbij blijft, vergeet niet wat hij hoorde. Hij doet het werk en zal gelukkig zijn in wat hij doet.",
+                    "html": "Maar wie zich verdiept in de volmaakte wet van de vrijheid en daarbij blijft, vergeet niet wat hij hoorde. Hij doet het werk en zal gelukkig zijn in wat hij doet."
+                },
+                {
+                    "verse": 26,
+                    "text": "Denkt iemand van jullie dat hij God dient, maar houdt hij zijn tong niet in toom? Dan bedriegt hij zijn eigen hart en is zijn dienst waardeloos.",
+                    "html": "Denkt iemand van jullie dat hij God dient, maar houdt hij zijn tong niet in toom? Dan bedriegt hij zijn eigen hart en is zijn dienst waardeloos."
+                },
+                {
+                    "verse": 27,
+                    "text": "Zuivere en onbevlekte dienst voor God de Vader is dit: omzien naar wezen en weduwen in hun nood, en jezelf onbesmet bewaren van de wereld.",
+                    "html": "Zuivere en onbevlekte dienst voor God de Vader is dit: omzien naar wezen en weduwen in hun nood, en jezelf onbesmet bewaren van de wereld."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Geloof en werken",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Geen aanzien des persoons"
+                },
+                {
+                    "verse": 14,
+                    "title": "Geloof zonder werken is dood"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, verbind het geloof in onze Heere Jezus Christus, de Heere van de heerlijkheid, niet met het aanzien van personen.",
+                    "html": "Broeders, verbind het geloof in onze Heere Jezus Christus, de Heere van de heerlijkheid, niet met het aanzien van personen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Stel dat er in jullie samenkomst een man binnenkomt met een gouden ring en mooie kleren, en ook een arme man met vuile kleren.",
+                    "html": "Stel dat er in jullie samenkomst een man binnenkomt met een gouden ring en mooie kleren, en ook een arme man met vuile kleren."
+                },
+                {
+                    "verse": 3,
+                    "text": "En jullie kijken op naar de man met de mooie kleren en zeggen: Gaat u hier maar zitten, op een goede plaats. En tegen de arme zeggen jullie: Ga jij daar maar staan, of: Zit hier bij mijn voetenbank.",
+                    "html": "En jullie kijken op naar de man met de mooie kleren en zeggen: <span class=\"direct-speech\"><i>Gaat u hier maar zitten, op een goede plaats.</i></span> En tegen de arme zeggen jullie: <span class=\"direct-speech\"><i>Ga jij daar maar staan,</i></span> of: <span class=\"direct-speech\"><i>Zit hier bij mijn voetenbank.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Maken jullie dan geen onderscheid onder elkaar? Zijn jullie dan geen rechters met kwade overwegingen geworden?",
+                    "html": "Maken jullie dan geen onderscheid onder elkaar? Zijn jullie dan geen rechters met kwade overwegingen geworden?"
+                },
+                {
+                    "verse": 5,
+                    "text": "Luister, mijn geliefden. Heeft God niet de armen in de wereld uitgekozen om rijk te zijn in het geloof en erfgenaam van het Koninkrijk? Dat heeft Hij beloofd aan wie Hem liefhebben.",
+                    "html": "Luister, mijn geliefden. Heeft God niet de armen in de wereld uitgekozen om rijk te zijn in het geloof en erfgenaam van het Koninkrijk? Dat heeft Hij beloofd aan wie Hem liefhebben."
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar jullie hebben de arme onteerd. Zijn het niet de rijken die jullie onderdrukken en voor de rechtbank slepen?",
+                    "html": "Maar jullie hebben de arme onteerd. Zijn het niet de rijken die jullie onderdrukken en voor de rechtbank slepen?"
+                },
+                {
+                    "verse": 7,
+                    "text": "Lasteren zij niet de goede Naam die over jullie is uitgeroepen?",
+                    "html": "Lasteren zij niet de goede Naam die over jullie is uitgeroepen?"
+                },
+                {
+                    "verse": 8,
+                    "text": "Houden jullie je aan de koninklijke wet volgens de Schrift: Heb je naaste lief als jezelf, dan doen jullie goed.",
+                    "html": "Houden jullie je aan de koninklijke wet volgens de Schrift: <span class=\"direct-speech\"><i>Heb je naaste lief als jezelf,</i></span> dan doen jullie goed."
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar kijken jullie naar de persoon, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders.",
+                    "html": "Maar kijken jullie naar de persoon, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders."
+                },
+                {
+                    "verse": 10,
+                    "text": "Wie namelijk de hele wet houdt maar op één punt struikelt, is schuldig aan alles.",
+                    "html": "Wie namelijk de hele wet houdt maar op één punt struikelt, is schuldig aan alles."
+                },
+                {
+                    "verse": 11,
+                    "text": "Hij die gezegd heeft: Je mag geen overspel plegen, heeft ook gezegd: Je mag niet doden. Pleeg je geen overspel maar dood je wel, dan ben je een overtreder van de wet geworden.",
+                    "html": "Hij die gezegd heeft: <span class=\"direct-speech\"><i>Je mag geen overspel plegen,</i></span> heeft ook gezegd: <span class=\"direct-speech\"><i>Je mag niet doden.</i></span> Pleeg je geen overspel maar dood je wel, dan ben je een overtreder van de wet geworden."
+                },
+                {
+                    "verse": 12,
+                    "text": "Spreek en doe dus als mensen die geoordeeld zullen worden door de wet van de vrijheid.",
+                    "html": "Spreek en doe dus als mensen die geoordeeld zullen worden door de wet van de vrijheid."
+                },
+                {
+                    "verse": 13,
+                    "text": "Het oordeel is namelijk onbarmhartig voor wie geen barmhartigheid bewezen heeft. De barmhartigheid triomfeert over het oordeel.",
+                    "html": "Het oordeel is namelijk onbarmhartig voor wie geen barmhartigheid bewezen heeft. De barmhartigheid triomfeert over het oordeel."
+                },
+                {
+                    "verse": 14,
+                    "text": "Broeders, wat heb je eraan als iemand zegt dat hij geloof heeft, maar geen werken? Kan dat geloof hem redden?",
+                    "html": "Broeders, wat heb je eraan als iemand zegt dat hij geloof heeft, maar geen werken? Kan dat geloof hem redden?"
+                },
+                {
+                    "verse": 15,
+                    "text": "Stel dat een broeder of een medegelovige geen kleren heeft en dagelijks voedsel tekortkomt.",
+                    "html": "Stel dat een broeder of een medegelovige geen kleren heeft en dagelijks voedsel tekortkomt."
+                },
+                {
+                    "verse": 16,
+                    "text": "En iemand van jullie zegt tegen hen: Ga in vrede, kleed je warm en eet genoeg, maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?",
+                    "html": "En iemand van jullie zegt tegen hen: <span class=\"direct-speech\"><i>Ga in vrede, kleed je warm en eet genoeg,</i></span> maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zo is ook het geloof op zichzelf dood als het geen werken heeft.",
+                    "html": "Zo is ook het geloof op zichzelf dood als het geen werken heeft."
+                },
+                {
+                    "verse": 18,
+                    "text": "Maar iemand zal zeggen: Jij hebt geloof en ik heb werken. Laat mij je geloof maar eens zien zonder werken, dan laat ik jou uit mijn werken mijn geloof zien.",
+                    "html": "Maar iemand zal zeggen: <span class=\"direct-speech\"><i>Jij hebt geloof en ik heb werken. Laat mij je geloof maar eens zien zonder werken, dan laat ik jou uit mijn werken mijn geloof zien.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Jij gelooft dat God één is. Dat doe je goed. De boze geesten geloven dat ook, en zij beven.",
+                    "html": "Jij gelooft dat God één is. Dat doe je goed. De boze geesten geloven dat ook, en zij beven."
+                },
+                {
+                    "verse": 20,
+                    "text": "Wil je weten, dwaze mens, dat geloof zonder werken nutteloos is?",
+                    "html": "Wil je weten, dwaze mens, dat geloof zonder werken nutteloos is?"
+                },
+                {
+                    "verse": 21,
+                    "text": "Is Abraham, onze voorvader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?",
+                    "html": "Is Abraham, onze voorvader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?"
+                },
+                {
+                    "verse": 22,
+                    "text": "Je ziet dat zijn geloof samenwerkte met zijn werken en dat het geloof door de werken volmaakt werd.",
+                    "html": "Je ziet dat zijn geloof samenwerkte met zijn werken en dat het geloof door de werken volmaakt werd."
+                },
+                {
+                    "verse": 23,
+                    "text": "Zo ging de Schrift in vervulling die zegt: Abraham geloofde God, en het werd hem als gerechtigheid aangerekend. Hij werd zelfs een vriend van God genoemd.",
+                    "html": "Zo ging de Schrift in vervulling die zegt: <span class=\"direct-speech\"><i>Abraham geloofde God, en het werd hem als gerechtigheid aangerekend.</i></span> Hij werd zelfs een vriend van God genoemd."
+                },
+                {
+                    "verse": 24,
+                    "text": "Jullie zien dus dat een mens uit werken rechtvaardig verklaard wordt en niet alleen uit geloof.",
+                    "html": "Jullie zien dus dat een mens uit werken rechtvaardig verklaard wordt en niet alleen uit geloof."
+                },
+                {
+                    "verse": 25,
+                    "text": "Zo is ook Rachab, de hoer, uit werken rechtvaardig verklaard. Zij ontving de boodschappers en liet hen langs een andere weg vertrekken.",
+                    "html": "Zo is ook Rachab, de hoer, uit werken rechtvaardig verklaard. Zij ontving de boodschappers en liet hen langs een andere weg vertrekken."
+                },
+                {
+                    "verse": 26,
+                    "text": "Zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.",
+                    "html": "Zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "De tong en de wijsheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een klein lid met grote macht"
+                },
+                {
+                    "verse": 13,
+                    "title": "Wijsheid van boven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, laat niet velen van jullie leraar worden. Jullie weten dat wij een strenger oordeel zullen krijgen.",
+                    "html": "Broeders, laat niet velen van jullie leraar worden. Jullie weten dat wij een strenger oordeel zullen krijgen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Wij struikelen namelijk allemaal in veel dingen. Wie niet struikelt in zijn woorden, is een volmaakt man en kan ook zijn hele lichaam in toom houden.",
+                    "html": "Wij struikelen namelijk allemaal in veel dingen. Wie niet struikelt in zijn woorden, is een volmaakt man en kan ook zijn hele lichaam in toom houden."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wij leggen paarden een bit in de mond om hen te laten gehoorzamen. Zo sturen wij hun hele lichaam.",
+                    "html": "Wij leggen paarden een bit in de mond om hen te laten gehoorzamen. Zo sturen wij hun hele lichaam."
+                },
+                {
+                    "verse": 4,
+                    "text": "Kijk ook naar de schepen. Ze zijn zo groot en worden door harde wind gedreven, en toch stuurt een heel klein roer ze, waarheen de stuurman maar wil.",
+                    "html": "Kijk ook naar de schepen. Ze zijn zo groot en worden door harde wind gedreven, en toch stuurt een heel klein roer ze, waarheen de stuurman maar wil."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zo is ook de tong een klein lid, en toch schept zij hoog op. Kijk, een klein vuurtje steekt een grote hoop hout aan.",
+                    "html": "Zo is ook de tong een klein lid, en toch schept zij hoog op. Kijk, een klein vuurtje steekt een grote hoop hout aan."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ook de tong is een vuur, een wereld van onrecht. Zij staat tussen onze lichaamsdelen en besmet het hele lichaam. Zij zet ons hele bestaan in vlam en wordt zelf aangestoken door de hel.",
+                    "html": "Ook de tong is een vuur, een wereld van onrecht. Zij staat tussen onze lichaamsdelen en besmet het hele lichaam. Zij zet ons hele bestaan in vlam en wordt zelf aangestoken door de hel."
+                },
+                {
+                    "verse": 7,
+                    "text": "Elke soort wilde dieren, vogels, kruipende dieren en zeedieren wordt getemd en is getemd door de mens.",
+                    "html": "Elke soort wilde dieren, vogels, kruipende dieren en zeedieren wordt getemd en is getemd door de mens."
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar de tong kan geen mens temmen. Zij is een onbedwingbaar kwaad, vol dodelijk gif.",
+                    "html": "Maar de tong kan geen mens temmen. Zij is een onbedwingbaar kwaad, vol dodelijk gif."
+                },
+                {
+                    "verse": 9,
+                    "text": "Met de tong loven wij God de Vader, en met de tong vervloeken wij de mensen, die naar het beeld van God gemaakt zijn.",
+                    "html": "Met de tong loven wij God de Vader, en met de tong vervloeken wij de mensen, die naar het beeld van God gemaakt zijn."
+                },
+                {
+                    "verse": 10,
+                    "text": "Uit dezelfde mond komen zegen en vloek. Broeders, zo hoort het niet te gaan.",
+                    "html": "Uit dezelfde mond komen zegen en vloek. Broeders, zo hoort het niet te gaan."
+                },
+                {
+                    "verse": 11,
+                    "text": "Geeft een bron soms uit dezelfde opening zoet en bitter water?",
+                    "html": "Geeft een bron soms uit dezelfde opening zoet en bitter water?"
+                },
+                {
+                    "verse": 12,
+                    "text": "Broeders, kan een vijgenboom olijven voortbrengen, of een wijnstok vijgen? Zo kan een zoute bron ook geen zoet water geven.",
+                    "html": "Broeders, kan een vijgenboom olijven voortbrengen, of een wijnstok vijgen? Zo kan een zoute bron ook geen zoet water geven."
+                },
+                {
+                    "verse": 13,
+                    "text": "Wie is wijs en verstandig onder jullie? Laat hij het uit zijn goede leven laten zien, met werken in zachtmoedige wijsheid.",
+                    "html": "Wie is wijs en verstandig onder jullie? Laat hij het uit zijn goede leven laten zien, met werken in zachtmoedige wijsheid."
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar hebben jullie bittere afgunst en eigenbelang in je hart, schep dan niet op en lieg niet tegen de waarheid.",
+                    "html": "Maar hebben jullie bittere afgunst en eigenbelang in je hart, schep dan niet op en lieg niet tegen de waarheid."
+                },
+                {
+                    "verse": 15,
+                    "text": "Dat is namelijk niet de wijsheid die van boven komt. Die is aards, ongeestelijk en duivels.",
+                    "html": "Dat is namelijk niet de wijsheid die van boven komt. Die is aards, ongeestelijk en duivels."
+                },
+                {
+                    "verse": 16,
+                    "text": "Waar afgunst en eigenbelang zijn, is wanorde en allerlei kwaad.",
+                    "html": "Waar afgunst en eigenbelang zijn, is wanorde en allerlei kwaad."
+                },
+                {
+                    "verse": 17,
+                    "text": "Maar de wijsheid van boven is allereerst zuiver, en verder vreedzaam, mild en meegaand. Zij is vol barmhartigheid en goede vruchten, onpartijdig en oprecht.",
+                    "html": "Maar de wijsheid van boven is allereerst zuiver, en verder vreedzaam, mild en meegaand. Zij is vol barmhartigheid en goede vruchten, onpartijdig en oprecht."
+                },
+                {
+                    "verse": 18,
+                    "text": "En de vrucht van de gerechtigheid wordt in vrede gezaaid door wie vrede maken.",
+                    "html": "En de vrucht van de gerechtigheid wordt in vrede gezaaid door wie vrede maken."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Onderschik je aan God",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Waar ruzie vandaan komt"
+                },
+                {
+                    "verse": 11,
+                    "title": "Spreek geen kwaad en schep niet op"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Waar komen de ruzies en gevechten onder jullie vandaan? Komen zij niet uit jullie verlangens, die strijd voeren in je lichaam?",
+                    "html": "Waar komen de ruzies en gevechten onder jullie vandaan? Komen zij niet uit jullie verlangens, die strijd voeren in je lichaam?"
+                },
+                {
+                    "verse": 2,
+                    "text": "Jullie begeren en krijgen niets. Jullie zijn jaloers en willen iets hebben, maar krijgen het niet. Jullie vechten en voeren strijd, en toch hebben jullie niets, omdat jullie niet bidden.",
+                    "html": "Jullie begeren en krijgen niets. Jullie zijn jaloers en willen iets hebben, maar krijgen het niet. Jullie vechten en voeren strijd, en toch hebben jullie niets, omdat jullie niet bidden."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie bidden wel en krijgen niets, omdat jullie verkeerd bidden. Jullie willen het opmaken aan je eigen genot.",
+                    "html": "Jullie bidden wel en krijgen niets, omdat jullie verkeerd bidden. Jullie willen het opmaken aan je eigen genot."
+                },
+                {
+                    "verse": 4,
+                    "text": "Overspelige mensen, weten jullie niet dat vriendschap met de wereld vijandschap tegen God is? Wie een vriend van de wereld wil zijn, wordt een vijand van God.",
+                    "html": "Overspelige mensen, weten jullie niet dat vriendschap met de wereld vijandschap tegen God is? Wie een vriend van de wereld wil zijn, wordt een vijand van God."
+                },
+                {
+                    "verse": 5,
+                    "text": "Of denken jullie dat de Schrift voor niets zegt dat de Geest die in ons woont, met jaloezie naar ons verlangt?",
+                    "html": "Of denken jullie dat de Schrift voor niets zegt dat de Geest die in ons woont, met jaloezie naar ons verlangt?"
+                },
+                {
+                    "verse": 6,
+                    "text": "Maar Hij geeft des te meer genade. Daarom zegt de Schrift: God staat tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade.",
+                    "html": "Maar Hij geeft des te meer genade. Daarom zegt de Schrift: <span class=\"direct-speech\"><i>God staat tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Onderschik je dus aan God. Bied weerstand aan de duivel, en hij zal van jullie wegvluchten.",
+                    "html": "Onderschik je dus aan God. Bied weerstand aan de duivel, en hij zal van jullie wegvluchten."
+                },
+                {
+                    "verse": 8,
+                    "text": "Nader tot God, dan zal Hij tot jullie naderen. Was je handen, zondaars, en zuiver je hart, jullie die verdeeld zijn.",
+                    "html": "Nader tot God, dan zal Hij tot jullie naderen. Was je handen, zondaars, en zuiver je hart, jullie die verdeeld zijn."
+                },
+                {
+                    "verse": 9,
+                    "text": "Besef je ellende, treur en huil. Laat jullie lachen veranderen in treuren en jullie blijdschap in somberheid.",
+                    "html": "Besef je ellende, treur en huil. Laat jullie lachen veranderen in treuren en jullie blijdschap in somberheid."
+                },
+                {
+                    "verse": 10,
+                    "text": "Verneder je voor de Heere, dan zal Hij jullie verhogen.",
+                    "html": "Verneder je voor de Heere, dan zal Hij jullie verhogen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Broeders, spreek geen kwaad van elkaar. Wie kwaad spreekt van zijn broeder en hem oordeelt, spreekt kwaad van de wet en oordeelt de wet. En als je de wet oordeelt, ben je geen dader van de wet maar een rechter.",
+                    "html": "Broeders, spreek geen kwaad van elkaar. Wie kwaad spreekt van zijn broeder en hem oordeelt, spreekt kwaad van de wet en oordeelt de wet. En als je de wet oordeelt, ben je geen dader van de wet maar een rechter."
+                },
+                {
+                    "verse": 12,
+                    "text": "Er is één Wetgever, die kan redden en verderven. Maar wie ben jij, dat je een ander oordeelt?",
+                    "html": "Er is één Wetgever, die kan redden en verderven. Maar wie ben jij, dat je een ander oordeelt?"
+                },
+                {
+                    "verse": 13,
+                    "text": "En nu jullie, die zeggen: Vandaag of morgen gaan wij naar die stad. Daar blijven wij een jaar, doen zaken en maken winst.",
+                    "html": "En nu jullie, die zeggen: <span class=\"direct-speech\"><i>Vandaag of morgen gaan wij naar die stad. Daar blijven wij een jaar, doen zaken en maken winst.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Jullie weten niet eens wat er morgen gebeurt. Wat is jullie leven? Het is een damp die even te zien is en daarna verdwijnt.",
+                    "html": "Jullie weten niet eens wat er morgen gebeurt. Wat is jullie leven? Het is een damp die even te zien is en daarna verdwijnt."
+                },
+                {
+                    "verse": 15,
+                    "text": "Zeg liever: Als de Heere het wil en wij leven, dan zullen wij dit of dat doen.",
+                    "html": "Zeg liever: <span class=\"direct-speech\"><i>Als de Heere het wil en wij leven, dan zullen wij dit of dat doen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar nu scheppen jullie op in je hoogmoed. Al zulke opschepperij is kwaad.",
+                    "html": "Maar nu scheppen jullie op in je hoogmoed. Al zulke opschepperij is kwaad."
+                },
+                {
+                    "verse": 17,
+                    "text": "Wie dus weet goed te doen en het niet doet, die zondigt.",
+                    "html": "Wie dus weet goed te doen en het niet doet, die zondigt."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Geduld en gebed",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Waarschuwing aan de rijken"
+                },
+                {
+                    "verse": 7,
+                    "title": "Wees geduldig"
+                },
+                {
+                    "verse": 13,
+                    "title": "Bid voor elkaar"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "En nu jullie, rijken: huil en jammer over de ellende die over jullie komt.",
+                    "html": "En nu jullie, rijken: huil en jammer over de ellende die over jullie komt."
+                },
+                {
+                    "verse": 2,
+                    "text": "Jullie rijkdom is verrot en jullie kleren zijn door motten aangevreten.",
+                    "html": "Jullie rijkdom is verrot en jullie kleren zijn door motten aangevreten."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie goud en zilver is verroest. Die roest zal tegen jullie getuigen en jullie vlees verteren als vuur. Jullie hebben schatten verzameld in de laatste dagen.",
+                    "html": "Jullie goud en zilver is verroest. Die roest zal tegen jullie getuigen en jullie vlees verteren als vuur. Jullie hebben schatten verzameld in de laatste dagen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Kijk, het loon van de arbeiders die jullie akkers gemaaid hebben, roept. Jullie hebben het achtergehouden. Het geschreeuw van de maaiers is gekomen tot de oren van de Heere van de hemelse legers.",
+                    "html": "Kijk, het loon van de arbeiders die jullie akkers gemaaid hebben, roept. Jullie hebben het achtergehouden. Het geschreeuw van de maaiers is gekomen tot de oren van de Heere van de hemelse legers."
+                },
+                {
+                    "verse": 5,
+                    "text": "Jullie hebben op aarde in weelde geleefd en jezelf genot gegund. Jullie hebben je hart vetgemest, en dat op de dag van de slacht.",
+                    "html": "Jullie hebben op aarde in weelde geleefd en jezelf genot gegund. Jullie hebben je hart vetgemest, en dat op de dag van de slacht."
+                },
+                {
+                    "verse": 6,
+                    "text": "Jullie hebben de rechtvaardige veroordeeld en gedood, en hij biedt geen weerstand.",
+                    "html": "Jullie hebben de rechtvaardige veroordeeld en gedood, en hij biedt geen weerstand."
+                },
+                {
+                    "verse": 7,
+                    "text": "Broeders, wees dus geduldig tot de komst van de Heere. Kijk, de boer wacht op de kostbare vrucht van het land. Hij wacht geduldig totdat de vroege en de late regen gevallen zijn.",
+                    "html": "Broeders, wees dus geduldig tot de komst van de Heere. Kijk, de boer wacht op de kostbare vrucht van het land. Hij wacht geduldig totdat de vroege en de late regen gevallen zijn."
+                },
+                {
+                    "verse": 8,
+                    "text": "Wees ook zo geduldig en maak je hart sterk, want de komst van de Heere is dichtbij.",
+                    "html": "Wees ook zo geduldig en maak je hart sterk, want de komst van de Heere is dichtbij."
+                },
+                {
+                    "verse": 9,
+                    "text": "Broeders, mopper niet op elkaar, anders worden jullie geoordeeld. Kijk, de Rechter staat voor de deur.",
+                    "html": "Broeders, mopper niet op elkaar, anders worden jullie geoordeeld. Kijk, de Rechter staat voor de deur."
+                },
+                {
+                    "verse": 10,
+                    "text": "Broeders, neem een voorbeeld aan de profeten die in de Naam van de Heere gesproken hebben. Zij leden en hielden vol.",
+                    "html": "Broeders, neem een voorbeeld aan de profeten die in de Naam van de Heere gesproken hebben. Zij leden en hielden vol."
+                },
+                {
+                    "verse": 11,
+                    "text": "Wij noemen hen gelukkig die volhouden. Jullie hebben gehoord van de volharding van Job en gezien wat de Heere uiteindelijk deed. De Heere is namelijk vol medelijden en barmhartig.",
+                    "html": "Wij noemen hen gelukkig die volhouden. Jullie hebben gehoord van de volharding van Job en gezien wat de Heere uiteindelijk deed. De Heere is namelijk vol medelijden en barmhartig."
+                },
+                {
+                    "verse": 12,
+                    "text": "Broeders, zweer vooral niet, niet bij de hemel en niet bij de aarde, en ook geen andere eed. Laat jullie ja ja zijn en jullie nee nee. Dan vallen jullie niet onder het oordeel.",
+                    "html": "Broeders, zweer vooral niet, niet bij de hemel en niet bij de aarde, en ook geen andere eed. Laat jullie ja ja zijn en jullie nee nee. Dan vallen jullie niet onder het oordeel."
+                },
+                {
+                    "verse": 13,
+                    "text": "Heeft iemand van jullie het moeilijk? Laat hij bidden. Is iemand goedgemutst? Laat hij een psalm zingen.",
+                    "html": "Heeft iemand van jullie het moeilijk? Laat hij bidden. Is iemand goedgemutst? Laat hij een psalm zingen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Is iemand van jullie ziek? Laat hij de oudsten van de gemeenschap roepen. Zij moeten over hem bidden en hem zalven met olie in de Naam van de Heere.",
+                    "html": "Is iemand van jullie ziek? Laat hij de oudsten van de gemeenschap roepen. Zij moeten over hem bidden en hem zalven met olie in de Naam van de Heere."
+                },
+                {
+                    "verse": 15,
+                    "text": "Het gelovige gebed zal de zieke redden en de Heere zal hem oprichten. En heeft hij zonden gedaan, dan worden die hem vergeven.",
+                    "html": "Het gelovige gebed zal de zieke redden en de Heere zal hem oprichten. En heeft hij zonden gedaan, dan worden die hem vergeven."
+                },
+                {
+                    "verse": 16,
+                    "text": "Belijd elkaar je overtredingen en bid voor elkaar, zodat jullie genezen. Het krachtige gebed van een rechtvaardige doet veel.",
+                    "html": "Belijd elkaar je overtredingen en bid voor elkaar, zodat jullie genezen. Het krachtige gebed van een rechtvaardige doet veel."
+                },
+                {
+                    "verse": 17,
+                    "text": "Elia was een mens zoals wij. Hij bad vurig dat het niet zou regenen, en het regende drie jaar en zes maanden niet op de aarde.",
+                    "html": "Elia was een mens zoals wij. Hij bad vurig dat het niet zou regenen, en het regende drie jaar en zes maanden niet op de aarde."
+                },
+                {
+                    "verse": 18,
+                    "text": "Hij bad opnieuw, en de hemel gaf regen en de aarde bracht haar vrucht voort.",
+                    "html": "Hij bad opnieuw, en de hemel gaf regen en de aarde bracht haar vrucht voort."
+                },
+                {
+                    "verse": 19,
+                    "text": "Broeders, als iemand van jullie van de waarheid afdwaalt en een ander brengt hem terug,",
+                    "html": "Broeders, als iemand van jullie van de waarheid afdwaalt en een ander brengt hem terug,"
+                },
+                {
+                    "verse": 20,
+                    "text": "laat hij dan weten: wie een zondaar terugbrengt van zijn dwaalweg, redt zijn ziel van de dood en bedekt een menigte zonden.",
+                    "html": "laat hij dan weten: wie een zondaar terugbrengt van zijn dwaalweg, redt zijn ziel van de dood en bedekt een menigte zonden."
+                }
+            ]
+        }
+    ]
+}

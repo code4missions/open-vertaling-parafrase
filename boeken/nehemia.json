@@ -1,0 +1,2317 @@
+{
+    "book": {
+        "slug": "nehemia",
+        "name": "Nehemia",
+        "testament": "OT",
+        "order": 16
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Nehemia hoort over Jeruzalem",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het bericht uit Jeruzalem"
+                },
+                {
+                    "verse": 5,
+                    "title": "Het gebed van Nehemia"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in de burcht van Susan.",
+                    "html": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in de burcht van Susan."
+                },
+                {
+                    "verse": 2,
+                    "text": "Toen kwam Hanani, een van mijn broers, met een paar mannen uit Juda. Ik vroeg hun naar de Joden die ontkomen waren en uit de ballingschap waren overgebleven, en naar Jeruzalem.",
+                    "html": "Toen kwam Hanani, een van mijn broers, met een paar mannen uit Juda. Ik vroeg hun naar de Joden die ontkomen waren en uit de ballingschap waren overgebleven, en naar Jeruzalem."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zij zeiden tegen mij: De mensen die daar in het gewest uit de ballingschap zijn overgebleven, leven in grote ellende en schande. De muur van Jeruzalem is afgebroken en de poorten zijn verbrand.",
+                    "html": "Zij zeiden tegen mij: <span class=\"direct-speech\"><i>De mensen die daar in het gewest uit de ballingschap zijn overgebleven, leven in grote ellende en schande. De muur van Jeruzalem is afgebroken en de poorten zijn verbrand.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Toen ik dit hoorde, ging ik zitten en huilde. Dagenlang rouwde ik, en ik vastte en bad voor de God van de hemel.",
+                    "html": "Toen ik dit hoorde, ging ik zitten en huilde. Dagenlang rouwde ik, en ik vastte en bad voor de God van de hemel."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik zei: HEERE, God van de hemel, grote en ontzagwekkende God. U houdt zich aan het verbond en blijft trouw aan wie U liefhebben en zich aan uw geboden houden.",
+                    "html": "Ik zei: <span class=\"direct-speech\"><i>HEERE, God van de hemel, grote en ontzagwekkende God. U houdt zich aan het verbond en blijft trouw aan wie U liefhebben en zich aan uw geboden houden.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Laat uw oor luisteren en uw ogen open zijn, en hoor het gebed van uw dienaar. Dag en nacht bid ik voor U voor de Israëlieten, uw dienaren. Ik belijd de zonden van de Israëlieten, die wij tegen U begaan hebben. Ook ik en mijn familie hebben gezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Laat uw oor luisteren en uw ogen open zijn, en hoor het gebed van uw dienaar. Dag en nacht bid ik voor U voor de Israëlieten, uw dienaren. Ik belijd de zonden van de Israëlieten, die wij tegen U begaan hebben. Ook ik en mijn familie hebben gezondigd.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Wij hebben het helemaal bij U verbruid. Wij hebben ons niet gehouden aan de geboden, de voorschriften en de regels die U aan uw dienaar Mozes hebt gegeven.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben het helemaal bij U verbruid. Wij hebben ons niet gehouden aan de geboden, de voorschriften en de regels die U aan uw dienaar Mozes hebt gegeven.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Denk toch aan het woord dat U aan uw dienaar Mozes gegeven hebt. U zei: Als jullie ontrouw worden, zal ik jullie onder de volken verstrooien.",
+                    "html": "<span class=\"direct-speech\"><i>Denk toch aan het woord dat U aan uw dienaar Mozes gegeven hebt. U zei: <span class=\"god-speaks\"><i>Als jullie ontrouw worden, zal ik jullie onder de volken verstrooien.</i></span></i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar als jullie naar mij terugkeren en je aan mijn geboden houden en die doen, dan haal ik jullie terug. Al waren jullie verdreven tot aan het einde van de hemel, ik zal jullie daar weghalen. Ik breng jullie naar de plaats die ik heb uitgekozen om er mijn naam te laten wonen.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Maar als jullie naar mij terugkeren en je aan mijn geboden houden en die doen, dan haal ik jullie terug. Al waren jullie verdreven tot aan het einde van de hemel, ik zal jullie daar weghalen. Ik breng jullie naar de plaats die ik heb uitgekozen om er mijn naam te laten wonen.</i></span></i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij zijn toch uw dienaren en uw volk, dat U verlost hebt met uw grote kracht en uw sterke hand.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn toch uw dienaren en uw volk, dat U verlost hebt met uw grote kracht en uw sterke hand.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "HEERE, laat uw oor toch luisteren naar het gebed van uw dienaar. Luister ook naar het gebed van uw dienaren die graag ontzag voor uw naam hebben. Laat het uw dienaar vandaag lukken en geef hem barmhartigheid bij deze man. Ik was namelijk de schenker van de koning.",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, laat uw oor toch luisteren naar het gebed van uw dienaar. Luister ook naar het gebed van uw dienaren die graag ontzag voor uw naam hebben. Laat het uw dienaar vandaag lukken en geef hem barmhartigheid bij deze man.</i></span> Ik was namelijk de schenker van de koning."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Nehemia gaat naar Jeruzalem",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Nehemia vraagt de koning verlof"
+                },
+                {
+                    "verse": 9,
+                    "title": "De nachtelijke rit om de muur"
+                },
+                {
+                    "verse": 17,
+                    "title": "Het volk begint te bouwen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "In de maand Nisan, in het twintigste jaar van koning Arthahsasta, stond er wijn voor hem. Ik nam de wijn op en gaf die aan de koning. Nooit eerder was ik verdrietig geweest in zijn aanwezigheid.",
+                    "html": "In de maand Nisan, in het twintigste jaar van koning Arthahsasta, stond er wijn voor hem. Ik nam de wijn op en gaf die aan de koning. Nooit eerder was ik verdrietig geweest in zijn aanwezigheid."
+                },
+                {
+                    "verse": 2,
+                    "text": "De koning zei tegen mij: Waarom kijkt u zo verdrietig? U bent toch niet ziek? Dit kan alleen verdriet van het hart zijn. Toen werd ik heel bang.",
+                    "html": "De koning zei tegen mij: <span class=\"direct-speech\"><i>Waarom kijkt u zo verdrietig? U bent toch niet ziek? Dit kan alleen verdriet van het hart zijn.</i></span> Toen werd ik heel bang."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik zei tegen de koning: Lang leve de koning! Hoe zou ik niet verdrietig kijken? De stad waar mijn voorouders begraven liggen, ligt in puin, en haar poorten zijn door vuur verteerd.",
+                    "html": "Ik zei tegen de koning: <span class=\"direct-speech\"><i>Lang leve de koning! Hoe zou ik niet verdrietig kijken? De stad waar mijn voorouders begraven liggen, ligt in puin, en haar poorten zijn door vuur verteerd.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De koning zei tegen mij: Wat wilt u vragen? Toen bad ik tot de God van de hemel.",
+                    "html": "De koning zei tegen mij: <span class=\"direct-speech\"><i>Wat wilt u vragen?</i></span> Toen bad ik tot de God van de hemel."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik zei tegen de koning: Als de koning het goedvindt en als uw dienaar bij u in de gunst staat, stuur mij dan naar Juda. Laat mij de stad herbouwen waar mijn voorouders begraven liggen.",
+                    "html": "Ik zei tegen de koning: <span class=\"direct-speech\"><i>Als de koning het goedvindt en als uw dienaar bij u in de gunst staat, stuur mij dan naar Juda. Laat mij de stad herbouwen waar mijn voorouders begraven liggen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "De koning vroeg mij, terwijl de koningin naast hem zat: Hoe lang duurt uw reis, en wanneer komt u terug? Het beviel de koning mij te sturen, en ik noemde hem een datum.",
+                    "html": "De koning vroeg mij, terwijl de koningin naast hem zat: <span class=\"direct-speech\"><i>Hoe lang duurt uw reis, en wanneer komt u terug?</i></span> Het beviel de koning mij te sturen, en ik noemde hem een datum."
+                },
+                {
+                    "verse": 7,
+                    "text": "Verder zei ik tegen de koning: Als de koning het goedvindt, geef mij dan brieven mee voor de landvoogden aan de overkant van de rivier. Zij moeten mij doorlaten tot ik in Juda kom.",
+                    "html": "Verder zei ik tegen de koning: <span class=\"direct-speech\"><i>Als de koning het goedvindt, geef mij dan brieven mee voor de landvoogden aan de overkant van de rivier. Zij moeten mij doorlaten tot ik in Juda kom.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Geef mij ook een brief voor Asaf, de beheerder van het bos van de koning. Hij moet mij hout geven voor de balken van de poorten van de burcht bij het huis. Ook heb ik hout nodig voor de stadsmuur en voor het huis waar ik zal wonen. De koning gaf ze mij, want de goede hand van mijn God was over mij.",
+                    "html": "<span class=\"direct-speech\"><i>Geef mij ook een brief voor Asaf, de beheerder van het bos van de koning. Hij moet mij hout geven voor de balken van de poorten van de burcht bij het huis. Ook heb ik hout nodig voor de stadsmuur en voor het huis waar ik zal wonen.</i></span> De koning gaf ze mij, want de goede hand van mijn God was over mij."
+                },
+                {
+                    "verse": 9,
+                    "text": "Toen kwam ik bij de landvoogden aan de overkant van de rivier en gaf hun de brieven van de koning. De koning had ook legeraanvoerders en ruiters met mij meegestuurd.",
+                    "html": "Toen kwam ik bij de landvoogden aan de overkant van de rivier en gaf hun de brieven van de koning. De koning had ook legeraanvoerders en ruiters met mij meegestuurd."
+                },
+                {
+                    "verse": 10,
+                    "text": "Sanballat uit Horon en Tobia, de Ammonitische dienaar, hoorden dat. Het beviel hun helemaal niet dat er iemand gekomen was die het goede zocht voor de Israëlieten.",
+                    "html": "Sanballat uit Horon en Tobia, de Ammonitische dienaar, hoorden dat. Het beviel hun helemaal niet dat er iemand gekomen was die het goede zocht voor de Israëlieten."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik kwam in Jeruzalem aan en bleef daar drie dagen.",
+                    "html": "Ik kwam in Jeruzalem aan en bleef daar drie dagen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarna stond ik 's nachts op, met een paar mannen. Ik had niemand verteld wat mijn God mij in het hart gegeven had om voor Jeruzalem te doen. Ik had geen ander dier bij mij dan het dier waarop ik reed.",
+                    "html": "Daarna stond ik &apos;s nachts op, met een paar mannen. Ik had niemand verteld wat mijn God mij in het hart gegeven had om voor Jeruzalem te doen. Ik had geen ander dier bij mij dan het dier waarop ik reed."
+                },
+                {
+                    "verse": 13,
+                    "text": "'s Nachts ging ik door de Dalpoort naar buiten, langs de Drakenbron naar de Mestpoort. Ik bekeek de muren van Jeruzalem, die afgebroken waren, en haar poorten, die door vuur verteerd waren.",
+                    "html": "&apos;s Nachts ging ik door de Dalpoort naar buiten, langs de Drakenbron naar de Mestpoort. Ik bekeek de muren van Jeruzalem, die afgebroken waren, en haar poorten, die door vuur verteerd waren."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik ging verder naar de Bronpoort en naar de vijver van de koning. Daar was geen ruimte voor het dier om onder mij door te gaan.",
+                    "html": "Ik ging verder naar de Bronpoort en naar de vijver van de koning. Daar was geen ruimte voor het dier om onder mij door te gaan."
+                },
+                {
+                    "verse": 15,
+                    "text": "Toen ging ik 's nachts omhoog door het dal en bekeek de muur. Daarna keerde ik om en kwam weer binnen door de Dalpoort.",
+                    "html": "Toen ging ik &apos;s nachts omhoog door het dal en bekeek de muur. Daarna keerde ik om en kwam weer binnen door de Dalpoort."
+                },
+                {
+                    "verse": 16,
+                    "text": "De bestuurders wisten niet waar ik heen was gegaan of wat ik deed. Ik had nog niets verteld aan de Joden, de priesters, de edelen, de bestuurders en de anderen die het werk deden.",
+                    "html": "De bestuurders wisten niet waar ik heen was gegaan of wat ik deed. Ik had nog niets verteld aan de Joden, de priesters, de edelen, de bestuurders en de anderen die het werk deden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Toen zei ik tegen hen: U ziet in wat voor ellende wij zitten. Jeruzalem ligt in puin en haar poorten zijn verbrand. Kom, laten wij de muur van Jeruzalem opbouwen, zodat wij niet langer bespot worden.",
+                    "html": "Toen zei ik tegen hen: <span class=\"direct-speech\"><i>U ziet in wat voor ellende wij zitten. Jeruzalem ligt in puin en haar poorten zijn verbrand. Kom, laten wij de muur van Jeruzalem opbouwen, zodat wij niet langer bespot worden.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik vertelde hun hoe de hand van mijn God goed voor mij geweest was, en wat de koning tegen mij gezegd had. Toen zeiden zij: Laten wij aan de slag gaan en bouwen. En zij pakten het goede werk stevig aan.",
+                    "html": "Ik vertelde hun hoe de hand van mijn God goed voor mij geweest was, en wat de koning tegen mij gezegd had. Toen zeiden zij: <span class=\"direct-speech\"><i>Laten wij aan de slag gaan en bouwen.</i></span> En zij pakten het goede werk stevig aan."
+                },
+                {
+                    "verse": 19,
+                    "text": "Sanballat uit Horon, Tobia, de Ammonitische dienaar, en Gesem de Arabier hoorden dat. Zij bespotten ons en keken op ons neer. Zij zeiden: Wat is dat nu wat u doet? Wilt u tegen de koning in opstand komen?",
+                    "html": "Sanballat uit Horon, Tobia, de Ammonitische dienaar, en Gesem de Arabier hoorden dat. Zij bespotten ons en keken op ons neer. Zij zeiden: <span class=\"direct-speech\"><i>Wat is dat nu wat u doet? Wilt u tegen de koning in opstand komen?</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Ik gaf hun dit antwoord: De God van de hemel zal het ons laten lukken. Wij, zijn dienaren, gaan aan de slag en bouwen. U hebt geen deel, geen recht en geen aandenken in Jeruzalem.",
+                    "html": "Ik gaf hun dit antwoord: <span class=\"direct-speech\"><i>De God van de hemel zal het ons laten lukken. Wij, zijn dienaren, gaan aan de slag en bouwen. U hebt geen deel, geen recht en geen aandenken in Jeruzalem.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Wie aan de muur bouwden",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De poorten aan de noordkant"
+                },
+                {
+                    "verse": 13,
+                    "title": "De zuidkant van de muur"
+                },
+                {
+                    "verse": 22,
+                    "title": "De oostkant en de goudsmeden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Eljasib, de hogepriester, ging met zijn broers, de priesters, aan de slag. Zij bouwden de Schaapspoort, wijdden die en zetten de deuren erin. Zij wijdden de muur tot aan de toren Mea en de toren Hananeël.",
+                    "html": "Eljasib, de hogepriester, ging met zijn broers, de priesters, aan de slag. Zij bouwden de Schaapspoort, wijdden die en zetten de deuren erin. Zij wijdden de muur tot aan de toren Mea en de toren Hananeël."
+                },
+                {
+                    "verse": 2,
+                    "text": "Naast hem bouwden de mannen van Jericho, en daarnaast bouwde Zacchur, de zoon van Imri.",
+                    "html": "Naast hem bouwden de mannen van Jericho, en daarnaast bouwde Zacchur, de zoon van Imri."
+                },
+                {
+                    "verse": 3,
+                    "text": "De Vispoort werd gebouwd door de mensen van Senaä. Zij legden de balken en zetten de deuren erin, met de sloten en de grendels.",
+                    "html": "De Vispoort werd gebouwd door de mensen van Senaä. Zij legden de balken en zetten de deuren erin, met de sloten en de grendels."
+                },
+                {
+                    "verse": 4,
+                    "text": "Naast hen herstelde Meremoth, de zoon van Uria, de zoon van Koz. Daarnaast herstelde Mesullam, de zoon van Berechja, de zoon van Mesezabeël. Daarnaast herstelde Zadok, de zoon van Baëna.",
+                    "html": "Naast hen herstelde Meremoth, de zoon van Uria, de zoon van Koz. Daarnaast herstelde Mesullam, de zoon van Berechja, de zoon van Mesezabeël. Daarnaast herstelde Zadok, de zoon van Baëna."
+                },
+                {
+                    "verse": 5,
+                    "text": "Daarnaast herstelden de mensen van Thekoa. Maar hun vooraanstaande mannen wilden zich niet voor het werk van hun Heere buigen.",
+                    "html": "Daarnaast herstelden de mensen van Thekoa. Maar hun vooraanstaande mannen wilden zich niet voor het werk van hun Heere buigen."
+                },
+                {
+                    "verse": 6,
+                    "text": "De Oude Poort herstelden Jojada, de zoon van Paseah, en Mesullam, de zoon van Besodja. Zij legden de balken en zetten de deuren erin, met de sloten en de grendels.",
+                    "html": "De Oude Poort herstelden Jojada, de zoon van Paseah, en Mesullam, de zoon van Besodja. Zij legden de balken en zetten de deuren erin, met de sloten en de grendels."
+                },
+                {
+                    "verse": 7,
+                    "text": "Daarnaast herstelden Melatja uit Gibeon en Jadon uit Meronoth, met de mannen van Gibeon en Mizpa. Zij werkten tot aan de zetel van de landvoogd aan deze kant van de rivier.",
+                    "html": "Daarnaast herstelden Melatja uit Gibeon en Jadon uit Meronoth, met de mannen van Gibeon en Mizpa. Zij werkten tot aan de zetel van de landvoogd aan deze kant van de rivier."
+                },
+                {
+                    "verse": 8,
+                    "text": "Daarnaast herstelde Uzziël, de zoon van Harhoja, een van de goudsmeden. Daarnaast herstelde Hananja, de zoon van een van de zalfbereiders. Zij herstelden Jeruzalem tot aan de brede muur.",
+                    "html": "Daarnaast herstelde Uzziël, de zoon van Harhoja, een van de goudsmeden. Daarnaast herstelde Hananja, de zoon van een van de zalfbereiders. Zij herstelden Jeruzalem tot aan de brede muur."
+                },
+                {
+                    "verse": 9,
+                    "text": "Daarnaast herstelde Refaja, de zoon van Hur, de leider van de ene helft van Jeruzalem.",
+                    "html": "Daarnaast herstelde Refaja, de zoon van Hur, de leider van de ene helft van Jeruzalem."
+                },
+                {
+                    "verse": 10,
+                    "text": "Daarnaast herstelde Jedaja, de zoon van Harumaf, tegenover zijn eigen huis. Daarnaast herstelde Hattus, de zoon van Hasabneja.",
+                    "html": "Daarnaast herstelde Jedaja, de zoon van Harumaf, tegenover zijn eigen huis. Daarnaast herstelde Hattus, de zoon van Hasabneja."
+                },
+                {
+                    "verse": 11,
+                    "text": "Een tweede stuk herstelden Malchia, de zoon van Harim, en Hassub, de zoon van Pahath-Moab. Zij herstelden ook de Bakoventoren.",
+                    "html": "Een tweede stuk herstelden Malchia, de zoon van Harim, en Hassub, de zoon van Pahath-Moab. Zij herstelden ook de Bakoventoren."
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarnaast herstelde Sallum, de zoon van Lohes, de leider van de andere helft van Jeruzalem, met zijn dochters.",
+                    "html": "Daarnaast herstelde Sallum, de zoon van Lohes, de leider van de andere helft van Jeruzalem, met zijn dochters."
+                },
+                {
+                    "verse": 13,
+                    "text": "De Dalpoort herstelden Hanun en de inwoners van Zanoah. Zij bouwden die en zetten de deuren erin, met de sloten en de grendels. Ook herstelden zij 450 meter muur, tot aan de Mestpoort.",
+                    "html": "De Dalpoort herstelden Hanun en de inwoners van Zanoah. Zij bouwden die en zetten de deuren erin, met de sloten en de grendels. Ook herstelden zij 450 meter muur, tot aan de Mestpoort."
+                },
+                {
+                    "verse": 14,
+                    "text": "De Mestpoort herstelde Malchia, de zoon van Rechab, de leider van het gebied Beth-Cherem. Hij bouwde die en zette de deuren erin, met de sloten en de grendels.",
+                    "html": "De Mestpoort herstelde Malchia, de zoon van Rechab, de leider van het gebied Beth-Cherem. Hij bouwde die en zette de deuren erin, met de sloten en de grendels."
+                },
+                {
+                    "verse": 15,
+                    "text": "De Bronpoort herstelde Sallum, de zoon van Kol-Hoze, de leider van het gebied Mizpa. Hij bouwde die, overdekte hem en zette de deuren erin, met de sloten en de grendels. Ook herstelde hij de muur van de vijver Selah bij de tuin van de koning. Hij werkte tot aan de trappen die van de Stad van David afdalen.",
+                    "html": "De Bronpoort herstelde Sallum, de zoon van Kol-Hoze, de leider van het gebied Mizpa. Hij bouwde die, overdekte hem en zette de deuren erin, met de sloten en de grendels. Ook herstelde hij de muur van de vijver Selah bij de tuin van de koning. Hij werkte tot aan de trappen die van de Stad van David afdalen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Na hem herstelde Nehemia, de zoon van Azbuk, de leider van de ene helft van Beth-Zur. Hij werkte tot tegenover de graven van David, tot aan de gegraven vijver en tot aan het huis van de helden.",
+                    "html": "Na hem herstelde Nehemia, de zoon van Azbuk, de leider van de ene helft van Beth-Zur. Hij werkte tot tegenover de graven van David, tot aan de gegraven vijver en tot aan het huis van de helden."
+                },
+                {
+                    "verse": 17,
+                    "text": "Na hem herstelden de Levieten, met Rehum, de zoon van Bani. Daarnaast herstelde Hasabja, de leider van de ene helft van Kehila, voor zijn eigen gebied.",
+                    "html": "Na hem herstelden de Levieten, met Rehum, de zoon van Bani. Daarnaast herstelde Hasabja, de leider van de ene helft van Kehila, voor zijn eigen gebied."
+                },
+                {
+                    "verse": 18,
+                    "text": "Na hem herstelden hun broers, met Bavai, de zoon van Henadad, de leider van de andere helft van Kehila.",
+                    "html": "Na hem herstelden hun broers, met Bavai, de zoon van Henadad, de leider van de andere helft van Kehila."
+                },
+                {
+                    "verse": 19,
+                    "text": "Daarnaast herstelde Ezer, de zoon van Jesua, de leider van Mizpa, een tweede stuk. Dat lag tegenover de opgang naar het wapenhuis, bij de hoek.",
+                    "html": "Daarnaast herstelde Ezer, de zoon van Jesua, de leider van Mizpa, een tweede stuk. Dat lag tegenover de opgang naar het wapenhuis, bij de hoek."
+                },
+                {
+                    "verse": 20,
+                    "text": "Na hem herstelde Baruch, de zoon van Zabbai, vol vuur een tweede stuk. Dat liep van de hoek tot aan de deur van het huis van Eljasib, de hogepriester.",
+                    "html": "Na hem herstelde Baruch, de zoon van Zabbai, vol vuur een tweede stuk. Dat liep van de hoek tot aan de deur van het huis van Eljasib, de hogepriester."
+                },
+                {
+                    "verse": 21,
+                    "text": "Na hem herstelde Meremoth, de zoon van Uria, de zoon van Koz, een tweede stuk. Dat liep van de deur van het huis van Eljasib tot aan het einde van dat huis.",
+                    "html": "Na hem herstelde Meremoth, de zoon van Uria, de zoon van Koz, een tweede stuk. Dat liep van de deur van het huis van Eljasib tot aan het einde van dat huis."
+                },
+                {
+                    "verse": 22,
+                    "text": "Na hem herstelden de priesters die in de omgeving woonden.",
+                    "html": "Na hem herstelden de priesters die in de omgeving woonden."
+                },
+                {
+                    "verse": 23,
+                    "text": "Daarna herstelden Benjamin en Hassub, tegenover hun eigen huis. Na hen herstelde Azaria, de zoon van Maäseja, de zoon van Hananja, bij zijn eigen huis.",
+                    "html": "Daarna herstelden Benjamin en Hassub, tegenover hun eigen huis. Na hen herstelde Azaria, de zoon van Maäseja, de zoon van Hananja, bij zijn eigen huis."
+                },
+                {
+                    "verse": 24,
+                    "text": "Na hem herstelde Binnuï, de zoon van Henadad, een tweede stuk. Dat liep van het huis van Azaria tot aan de hoek en de bocht.",
+                    "html": "Na hem herstelde Binnuï, de zoon van Henadad, een tweede stuk. Dat liep van het huis van Azaria tot aan de hoek en de bocht."
+                },
+                {
+                    "verse": 25,
+                    "text": "Palal, de zoon van Uzai, werkte tegenover de hoek en de hoge toren. Die toren steekt uit het paleis van de koning naar voren, bij de voorhof van de gevangenis. Na hem werkte Pedaja, de zoon van Paros.",
+                    "html": "Palal, de zoon van Uzai, werkte tegenover de hoek en de hoge toren. Die toren steekt uit het paleis van de koning naar voren, bij de voorhof van de gevangenis. Na hem werkte Pedaja, de zoon van Paros."
+                },
+                {
+                    "verse": 26,
+                    "text": "De tempelknechten die op de Ofel woonden, herstelden tot tegenover de Waterpoort in het oosten en de uitstekende toren.",
+                    "html": "De tempelknechten die op de Ofel woonden, herstelden tot tegenover de Waterpoort in het oosten en de uitstekende toren."
+                },
+                {
+                    "verse": 27,
+                    "text": "Daarna herstelden de mensen van Thekoa een tweede stuk, tegenover de grote uitstekende toren en tot aan de muur van de Ofel.",
+                    "html": "Daarna herstelden de mensen van Thekoa een tweede stuk, tegenover de grote uitstekende toren en tot aan de muur van de Ofel."
+                },
+                {
+                    "verse": 28,
+                    "text": "Boven de Paardenpoort herstelden de priesters, ieder tegenover zijn eigen huis.",
+                    "html": "Boven de Paardenpoort herstelden de priesters, ieder tegenover zijn eigen huis."
+                },
+                {
+                    "verse": 29,
+                    "text": "Daarna herstelde Zadok, de zoon van Immer, tegenover zijn eigen huis. Na hem herstelde Semaja, de zoon van Sechanja, de bewaker van de Oostpoort.",
+                    "html": "Daarna herstelde Zadok, de zoon van Immer, tegenover zijn eigen huis. Na hem herstelde Semaja, de zoon van Sechanja, de bewaker van de Oostpoort."
+                },
+                {
+                    "verse": 30,
+                    "text": "Na hem herstelden Hananja, de zoon van Selemja, en Hanun, de zesde zoon van Zalaf, een tweede stuk. Na hen herstelde Mesullam, de zoon van Berechja, tegenover zijn eigen kamer.",
+                    "html": "Na hem herstelden Hananja, de zoon van Selemja, en Hanun, de zesde zoon van Zalaf, een tweede stuk. Na hen herstelde Mesullam, de zoon van Berechja, tegenover zijn eigen kamer."
+                },
+                {
+                    "verse": 31,
+                    "text": "Na hem herstelde Malchia, de zoon van een goudsmid, tot aan het huis van de tempelknechten en de handelaars. Hij werkte tegenover de Wachtpoort, tot aan de bovenzaal op de hoek.",
+                    "html": "Na hem herstelde Malchia, de zoon van een goudsmid, tot aan het huis van de tempelknechten en de handelaars. Hij werkte tegenover de Wachtpoort, tot aan de bovenzaal op de hoek."
+                },
+                {
+                    "verse": 32,
+                    "text": "Tussen de bovenzaal op de hoek en de Schaapspoort herstelden de goudsmeden en de handelaars.",
+                    "html": "Tussen de bovenzaal op de hoek en de Schaapspoort herstelden de goudsmeden en de handelaars."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Bouwen met het zwaard bij de hand",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De spot van Sanballat"
+                },
+                {
+                    "verse": 7,
+                    "title": "Een samenzwering"
+                },
+                {
+                    "verse": 15,
+                    "title": "Werken met het wapen in de hand"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen Sanballat hoorde dat wij de muur bouwden, werd hij woedend. Hij bespotte de Joden.",
+                    "html": "Toen Sanballat hoorde dat wij de muur bouwden, werd hij woedend. Hij bespotte de Joden."
+                },
+                {
+                    "verse": 2,
+                    "text": "In het bijzijn van zijn broers en het leger van Samaria zei hij: Wat doen die zwakke Joden toch? Laat men hen zomaar begaan? Gaan zij offeren? Denken zij het in één dag af te maken? Maken zij de verbrande stenen uit de puinhopen soms weer levend?",
+                    "html": "In het bijzijn van zijn broers en het leger van Samaria zei hij: <span class=\"direct-speech\"><i>Wat doen die zwakke Joden toch? Laat men hen zomaar begaan? Gaan zij offeren? Denken zij het in één dag af te maken? Maken zij de verbrande stenen uit de puinhopen soms weer levend?</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Tobia de Ammoniet stond naast hem en zei: Laat ze maar bouwen. Als er een vos op springt, breekt hij hun stenen muur al af.",
+                    "html": "Tobia de Ammoniet stond naast hem en zei: <span class=\"direct-speech\"><i>Laat ze maar bouwen. Als er een vos op springt, breekt hij hun stenen muur al af.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hoor, onze God, hoe wij veracht worden. Laat hun spot op hun eigen hoofd terugkomen. Geef hen als buit in een land van ballingschap.",
+                    "html": "Hoor, onze God, hoe wij veracht worden. Laat hun spot op hun eigen hoofd terugkomen. Geef hen als buit in een land van ballingschap."
+                },
+                {
+                    "verse": 5,
+                    "text": "Dek hun schuld niet toe en wis hun zonde niet uit voor U. Zij hebben U getergd, recht tegenover de bouwers.",
+                    "html": "Dek hun schuld niet toe en wis hun zonde niet uit voor U. Zij hebben U getergd, recht tegenover de bouwers."
+                },
+                {
+                    "verse": 6,
+                    "text": "Wij bouwden de muur verder, en de hele muur werd tot op de helft gesloten. Het volk had er hart voor om te werken.",
+                    "html": "Wij bouwden de muur verder, en de hele muur werd tot op de helft gesloten. Het volk had er hart voor om te werken."
+                },
+                {
+                    "verse": 7,
+                    "text": "Sanballat, Tobia, de Arabieren, de Ammonieten en de mensen van Asdod hoorden dat het herstel van de muren van Jeruzalem vorderde. De gaten begonnen dicht te raken, en daar werden zij woedend over.",
+                    "html": "Sanballat, Tobia, de Arabieren, de Ammonieten en de mensen van Asdod hoorden dat het herstel van de muren van Jeruzalem vorderde. De gaten begonnen dicht te raken, en daar werden zij woedend over."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zij spanden allemaal samen om tegen Jeruzalem te gaan strijden en verwarring te stichten.",
+                    "html": "Zij spanden allemaal samen om tegen Jeruzalem te gaan strijden en verwarring te stichten."
+                },
+                {
+                    "verse": 9,
+                    "text": "Maar wij baden tot onze God en zetten dag en nacht wachters tegen hen uit.",
+                    "html": "Maar wij baden tot onze God en zetten dag en nacht wachters tegen hen uit."
+                },
+                {
+                    "verse": 10,
+                    "text": "Toen zei Juda: De kracht van de dragers is op, en er ligt zoveel puin dat wij niet aan de muur kunnen bouwen.",
+                    "html": "Toen zei Juda: <span class=\"direct-speech\"><i>De kracht van de dragers is op, en er ligt zoveel puin dat wij niet aan de muur kunnen bouwen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Onze vijanden hadden gezegd: Zij zullen het niet weten of zien, tot wij bij hen zijn. Dan slaan wij hen dood en leggen wij het werk stil.",
+                    "html": "Onze vijanden hadden gezegd: <span class=\"direct-speech\"><i>Zij zullen het niet weten of zien, tot wij bij hen zijn. Dan slaan wij hen dood en leggen wij het werk stil.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De Joden die bij hen woonden, kwamen wel tien keer bij ons. Zij zeiden dat zij van alle kanten op ons af zouden komen.",
+                    "html": "De Joden die bij hen woonden, kwamen wel tien keer bij ons. Zij zeiden dat zij van alle kanten op ons af zouden komen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de open plaatsen. Ik zette hen per familie op, met hun zwaarden, speren en bogen.",
+                    "html": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de open plaatsen. Ik zette hen per familie op, met hun zwaarden, speren en bogen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik keek toe, stond op en zei tegen de edelen, de bestuurders en de rest van het volk: Wees niet bang voor hen. Denk aan de HEERE, die groot en ontzagwekkend is. Strijd voor uw broers, uw zonen en dochters, uw vrouwen en uw huizen.",
+                    "html": "Ik keek toe, stond op en zei tegen de edelen, de bestuurders en de rest van het volk: <span class=\"direct-speech\"><i>Wees niet bang voor hen. Denk aan de HEERE, die groot en ontzagwekkend is. Strijd voor uw broers, uw zonen en dochters, uw vrouwen en uw huizen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Onze vijanden hoorden dat wij het wisten en dat God hun plan verijdeld had. Toen gingen wij allemaal terug naar de muur, ieder naar zijn werk.",
+                    "html": "Onze vijanden hoorden dat wij het wisten en dat God hun plan verijdeld had. Toen gingen wij allemaal terug naar de muur, ieder naar zijn werk."
+                },
+                {
+                    "verse": 16,
+                    "text": "Vanaf die dag werkte de helft van mijn mannen aan het werk. De andere helft hield de speren, schilden, bogen en pantsers vast. De aanvoerders stonden achter heel het huis van Juda.",
+                    "html": "Vanaf die dag werkte de helft van mijn mannen aan het werk. De andere helft hield de speren, schilden, bogen en pantsers vast. De aanvoerders stonden achter heel het huis van Juda."
+                },
+                {
+                    "verse": 17,
+                    "text": "Wie aan de muur bouwden, wie lasten droegen en wie oplaadden, werkten met één hand. In de andere hand hielden zij hun wapen.",
+                    "html": "Wie aan de muur bouwden, wie lasten droegen en wie oplaadden, werkten met één hand. In de andere hand hielden zij hun wapen."
+                },
+                {
+                    "verse": 18,
+                    "text": "De bouwers hadden allemaal hun zwaard om hun middel gegord terwijl zij bouwden. De man die op de hoorn blies, stond naast mij.",
+                    "html": "De bouwers hadden allemaal hun zwaard om hun middel gegord terwijl zij bouwden. De man die op de hoorn blies, stond naast mij."
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik zei tegen de edelen, de bestuurders en de rest van het volk: Het werk is groot en uitgestrekt. Wij staan ver uit elkaar op de muur.",
+                    "html": "Ik zei tegen de edelen, de bestuurders en de rest van het volk: <span class=\"direct-speech\"><i>Het werk is groot en uitgestrekt. Wij staan ver uit elkaar op de muur.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "Waar u het geluid van de hoorn hoort, moet u zich bij ons verzamelen. Onze God zal voor ons strijden.",
+                    "html": "<span class=\"direct-speech\"><i>Waar u het geluid van de hoorn hoort, moet u zich bij ons verzamelen. Onze God zal voor ons strijden.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Zo werkten wij door, en de helft van hen hield de speren vast, van zonsopgang tot de sterren verschenen.",
+                    "html": "Zo werkten wij door, en de helft van hen hield de speren vast, van zonsopgang tot de sterren verschenen."
+                },
+                {
+                    "verse": 22,
+                    "text": "In die tijd zei ik ook tegen het volk: Laat iedereen met zijn knecht binnen Jeruzalem overnachten. Dan houden zij 's nachts wacht voor ons en werken zij overdag.",
+                    "html": "In die tijd zei ik ook tegen het volk: <span class=\"direct-speech\"><i>Laat iedereen met zijn knecht binnen Jeruzalem overnachten. Dan houden zij 's nachts wacht voor ons en werken zij overdag.</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "Ik, mijn broers, mijn knechten en de wachters achter mij trokken onze kleren niet uit. Ieder hield zijn wapen bij zich, zelfs als hij water ging halen.",
+                    "html": "Ik, mijn broers, mijn knechten en de wachters achter mij trokken onze kleren niet uit. Ieder hield zijn wapen bij zich, zelfs als hij water ging halen."
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Nehemia komt op voor de armen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het geklaag over schulden"
+                },
+                {
+                    "verse": 6,
+                    "title": "De schuld wordt kwijtgescholden"
+                },
+                {
+                    "verse": 14,
+                    "title": "Nehemia neemt geen landvoogdsbrood"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Maar er kwam luid geklaag van het volk en hun vrouwen tegen hun broers, de Joden.",
+                    "html": "Maar er kwam luid geklaag van het volk en hun vrouwen tegen hun broers, de Joden."
+                },
+                {
+                    "verse": 2,
+                    "text": "Sommigen zeiden: Wij zijn met velen, met onze zonen en dochters. Wij moeten graan hebben om te eten en in leven te blijven.",
+                    "html": "Sommigen zeiden: <span class=\"direct-speech\"><i>Wij zijn met velen, met onze zonen en dochters. Wij moeten graan hebben om te eten en in leven te blijven.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Anderen zeiden: Wij verpanden onze akkers, wijngaarden en huizen om in deze hongersnood graan te krijgen.",
+                    "html": "Anderen zeiden: <span class=\"direct-speech\"><i>Wij verpanden onze akkers, wijngaarden en huizen om in deze hongersnood graan te krijgen.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Weer anderen zeiden: Wij hebben geld geleend voor de belasting van de koning, met onze akkers en wijngaarden als onderpand.",
+                    "html": "Weer anderen zeiden: <span class=\"direct-speech\"><i>Wij hebben geld geleend voor de belasting van de koning, met onze akkers en wijngaarden als onderpand.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ons lichaam is toch net zo als dat van onze broers, en onze kinderen zijn als hun kinderen. Toch moeten wij onze zonen en dochters als slaven afstaan. Sommige van onze dochters zijn al slavin, en wij kunnen er niets aan doen. Onze akkers en wijngaarden zijn van anderen.",
+                    "html": "Ons lichaam is toch net zo als dat van onze broers, en onze kinderen zijn als hun kinderen. Toch moeten wij onze zonen en dochters als slaven afstaan. Sommige van onze dochters zijn al slavin, en wij kunnen er niets aan doen. Onze akkers en wijngaarden zijn van anderen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Toen ik hun geklaag en deze woorden hoorde, werd ik heel boos.",
+                    "html": "Toen ik hun geklaag en deze woorden hoorde, werd ik heel boos."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik overwoog het in mijn hart en klaagde daarna de edelen en de bestuurders aan. Ik zei tegen hen: U legt uw eigen broers een schuldlast op. Verder riep ik een grote vergadering tegen hen bijeen.",
+                    "html": "Ik overwoog het in mijn hart en klaagde daarna de edelen en de bestuurders aan. Ik zei tegen hen: <span class=\"direct-speech\"><i>U legt uw eigen broers een schuldlast op.</i></span> Verder riep ik een grote vergadering tegen hen bijeen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik zei tegen hen: Wij hebben onze broers, de Joden, die aan de volken verkocht waren, zoveel mogelijk teruggekocht. Zou u dan uw eigen broers verkopen, zodat zij weer aan ons verkocht worden? Toen zwegen zij en wisten niets te zeggen.",
+                    "html": "Ik zei tegen hen: <span class=\"direct-speech\"><i>Wij hebben onze broers, de Joden, die aan de volken verkocht waren, zoveel mogelijk teruggekocht. Zou u dan uw eigen broers verkopen, zodat zij weer aan ons verkocht worden?</i></span> Toen zwegen zij en wisten niets te zeggen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Verder zei ik: Wat u doet, is niet goed. Zou u niet leven met ontzag voor onze God, om de spot van de volken, onze vijanden?",
+                    "html": "Verder zei ik: <span class=\"direct-speech\"><i>Wat u doet, is niet goed. Zou u niet leven met ontzag voor onze God, om de spot van de volken, onze vijanden?</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ook ik, mijn broers en mijn knechten lenen hun geld en graan. Laten wij deze schuldlast toch loslaten.",
+                    "html": "<span class=\"direct-speech\"><i>Ook ik, mijn broers en mijn knechten lenen hun geld en graan. Laten wij deze schuldlast toch loslaten.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Geef hun vandaag nog hun akkers, wijngaarden, olijfgaarden en huizen terug. Geef ook het honderdste deel terug van het geld, het graan, de nieuwe wijn en de olie die u van hen geëist hebt.",
+                    "html": "<span class=\"direct-speech\"><i>Geef hun vandaag nog hun akkers, wijngaarden, olijfgaarden en huizen terug. Geef ook het honderdste deel terug van het geld, het graan, de nieuwe wijn en de olie die u van hen geëist hebt.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen zeiden zij: Wij geven het terug en eisen niets meer van hen. Wij zullen doen wat u zegt. Ik riep de priesters erbij en liet hen zweren dat zij zich hieraan zouden houden.",
+                    "html": "Toen zeiden zij: <span class=\"direct-speech\"><i>Wij geven het terug en eisen niets meer van hen. Wij zullen doen wat u zegt.</i></span> Ik riep de priesters erbij en liet hen zweren dat zij zich hieraan zouden houden."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ook schudde ik de plooi van mijn kleed uit. Toen zei ik: Wie zich hier niet aan houdt, moge God zo uitschudden uit zijn huis en zijn bezit. Zo moet hij uitgeschud en leeg worden. De hele vergadering zei: Amen. Zij prezen de HEERE, en het volk hield zich eraan.",
+                    "html": "Ook schudde ik de plooi van mijn kleed uit. Toen zei ik: <span class=\"direct-speech\"><i>Wie zich hier niet aan houdt, moge God zo uitschudden uit zijn huis en zijn bezit. Zo moet hij uitgeschud en leeg worden.</i></span> De hele vergadering zei: <span class=\"direct-speech\"><i>Amen.</i></span> Zij prezen de HEERE, en het volk hield zich eraan."
+                },
+                {
+                    "verse": 14,
+                    "text": "Vanaf de dag dat hij mij aanstelde als hun landvoogd in het land Juda, heb ik het brood van de landvoogd niet gegeten. Dat gold ook voor mijn broers. Het ging om twaalf jaar, van het twintigste tot het tweeëndertigste jaar van koning Arthahsasta.",
+                    "html": "Vanaf de dag dat hij mij aanstelde als hun landvoogd in het land Juda, heb ik het brood van de landvoogd niet gegeten. Dat gold ook voor mijn broers. Het ging om twaalf jaar, van het twintigste tot het tweeëndertigste jaar van koning Arthahsasta."
+                },
+                {
+                    "verse": 15,
+                    "text": "De vorige landvoogden hadden het volk zwaar belast. Zij namen brood en wijn van hen, en daarbij ongeveer een halve kilo zilver. Ook hun knechten heersten over het volk. Maar ik deed dat niet, omdat ik ontzag had voor God.",
+                    "html": "De vorige landvoogden hadden het volk zwaar belast. Zij namen brood en wijn van hen, en daarbij ongeveer een halve kilo zilver. Ook hun knechten heersten over het volk. Maar ik deed dat niet, omdat ik ontzag had voor God."
+                },
+                {
+                    "verse": 16,
+                    "text": "Ik heb juist meegewerkt aan het werk aan deze muur. Wij hebben geen land gekocht, en al mijn knechten werkten daar mee.",
+                    "html": "Ik heb juist meegewerkt aan het werk aan deze muur. Wij hebben geen land gekocht, en al mijn knechten werkten daar mee."
+                },
+                {
+                    "verse": 17,
+                    "text": "Aan mijn tafel zaten ook 150 Joden en bestuurders, met de mensen die uit de volken om ons heen naar ons toe kwamen.",
+                    "html": "Aan mijn tafel zaten ook 150 Joden en bestuurders, met de mensen die uit de volken om ons heen naar ons toe kwamen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Per dag werden er een rund en zes uitgelezen schapen klaargemaakt, en ook vogels voor mij. Om de tien dagen was er veel wijn van allerlei soort. Toch vroeg ik het brood van de landvoogd niet, want de lasten voor dit volk waren al zwaar.",
+                    "html": "Per dag werden er een rund en zes uitgelezen schapen klaargemaakt, en ook vogels voor mij. Om de tien dagen was er veel wijn van allerlei soort. Toch vroeg ik het brood van de landvoogd niet, want de lasten voor dit volk waren al zwaar."
+                },
+                {
+                    "verse": 19,
+                    "text": "Denk aan mij ten goede, mijn God, om alles wat ik voor dit volk gedaan heb.",
+                    "html": "Denk aan mij ten goede, mijn God, om alles wat ik voor dit volk gedaan heb."
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "Pogingen om Nehemia te stoppen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De uitnodiging naar het dal Ono"
+                },
+                {
+                    "verse": 10,
+                    "title": "De valse profeet Semaja"
+                },
+                {
+                    "verse": 15,
+                    "title": "De muur is klaar"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Sanballat, Tobia, Gesem de Arabier en onze andere vijanden hoorden dat ik de muur gebouwd had en dat er geen gat meer in zat. De deuren had ik toen nog niet in de poorten gezet.",
+                    "html": "Sanballat, Tobia, Gesem de Arabier en onze andere vijanden hoorden dat ik de muur gebouwd had en dat er geen gat meer in zat. De deuren had ik toen nog niet in de poorten gezet."
+                },
+                {
+                    "verse": 2,
+                    "text": "Toen stuurden Sanballat en Gesem mij dit bericht: Kom, laten wij elkaar ontmoeten in een van de dorpen in het dal Ono. Maar zij wilden mij kwaad doen.",
+                    "html": "Toen stuurden Sanballat en Gesem mij dit bericht: <span class=\"direct-speech\"><i>Kom, laten wij elkaar ontmoeten in een van de dorpen in het dal Ono.</i></span> Maar zij wilden mij kwaad doen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik stuurde boden naar hen toe met dit antwoord: Ik doe een groot werk en kan niet naar beneden komen. Waarom zou het werk stilliggen omdat ik het laat liggen en naar u toe kom?",
+                    "html": "Ik stuurde boden naar hen toe met dit antwoord: <span class=\"direct-speech\"><i>Ik doe een groot werk en kan niet naar beneden komen. Waarom zou het werk stilliggen omdat ik het laat liggen en naar u toe kom?</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Vier keer stuurden zij mij hetzelfde bericht, en ik gaf hun steeds hetzelfde antwoord.",
+                    "html": "Vier keer stuurden zij mij hetzelfde bericht, en ik gaf hun steeds hetzelfde antwoord."
+                },
+                {
+                    "verse": 5,
+                    "text": "De vijfde keer stuurde Sanballat zijn knecht naar mij toe, met een open brief in zijn hand.",
+                    "html": "De vijfde keer stuurde Sanballat zijn knecht naar mij toe, met een open brief in zijn hand."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarin stond: Onder de volken wordt gezegd, en Gasmu zegt het ook, dat u en de Joden in opstand willen komen. Daarom bouwt u de muur, en u wilt hun koning worden.",
+                    "html": "Daarin stond: <span class=\"direct-speech\"><i>Onder de volken wordt gezegd, en Gasmu zegt het ook, dat u en de Joden in opstand willen komen. Daarom bouwt u de muur, en u wilt hun koning worden.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "U zou ook profeten hebben aangesteld om in Jeruzalem over u uit te roepen: Hij is koning in Juda. De koning zal dit zeker horen. Kom daarom, laten wij samen overleggen.",
+                    "html": "<span class=\"direct-speech\"><i>U zou ook profeten hebben aangesteld om in Jeruzalem over u uit te roepen: <span class=\"direct-speech\"><i>Hij is koning in Juda.</i></span> De koning zal dit zeker horen. Kom daarom, laten wij samen overleggen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar ik stuurde hem dit antwoord: Er is niets gebeurd van wat u zegt. U verzint het allemaal zelf.",
+                    "html": "Maar ik stuurde hem dit antwoord: <span class=\"direct-speech\"><i>Er is niets gebeurd van wat u zegt. U verzint het allemaal zelf.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij wilden ons namelijk allemaal bang maken. Zij dachten: Dan laten zij het werk los en komt het niet af. Maar, mijn God, maak mijn handen sterk.",
+                    "html": "Zij wilden ons namelijk allemaal bang maken. Zij dachten: <span class=\"direct-speech\"><i>Dan laten zij het werk los en komt het niet af.</i></span> Maar, mijn God, maak mijn handen sterk."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik ging naar het huis van Semaja, de zoon van Delaja, de zoon van Mehetabeël, die daar opgesloten zat. Hij zei: Laten wij elkaar in het huis van God ontmoeten, midden in de tempel, en de tempeldeuren sluiten. Zij komen namelijk om u te doden, vannacht nog.",
+                    "html": "Ik ging naar het huis van Semaja, de zoon van Delaja, de zoon van Mehetabeël, die daar opgesloten zat. Hij zei: <span class=\"direct-speech\"><i>Laten wij elkaar in het huis van God ontmoeten, midden in de tempel, en de tempeldeuren sluiten. Zij komen namelijk om u te doden, vannacht nog.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Maar ik zei: Zou iemand als ik vluchten? En wie zoals ik zou de tempel in gaan om in leven te blijven? Ik ga er niet in.",
+                    "html": "Maar ik zei: <span class=\"direct-speech\"><i>Zou iemand als ik vluchten? En wie zoals ik zou de tempel in gaan om in leven te blijven? Ik ga er niet in.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik merkte namelijk dat God hem niet gestuurd had. Hij sprak deze profetie tegen mij omdat Tobia en Sanballat hem gehuurd hadden.",
+                    "html": "Ik merkte namelijk dat God hem niet gestuurd had. Hij sprak deze profetie tegen mij omdat Tobia en Sanballat hem gehuurd hadden."
+                },
+                {
+                    "verse": 13,
+                    "text": "Hij was gehuurd om mij bang te maken, zodat ik dat zou doen en zou zondigen. Dan zouden zij mij een slechte naam kunnen geven en mij kunnen honen.",
+                    "html": "Hij was gehuurd om mij bang te maken, zodat ik dat zou doen en zou zondigen. Dan zouden zij mij een slechte naam kunnen geven en mij kunnen honen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Denk aan Tobia en Sanballat, mijn God, om wat zij gedaan hebben. Denk ook aan de profetes Noadja en aan de andere profeten die mij bang wilden maken.",
+                    "html": "Denk aan Tobia en Sanballat, mijn God, om wat zij gedaan hebben. Denk ook aan de profetes Noadja en aan de andere profeten die mij bang wilden maken."
+                },
+                {
+                    "verse": 15,
+                    "text": "De muur was klaar op de vijfentwintigste dag van Elul, in tweeënvijftig dagen.",
+                    "html": "De muur was klaar op de vijfentwintigste dag van Elul, in tweeënvijftig dagen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Toen al onze vijanden dat hoorden, werden alle volken om ons heen bang. Zij kelderden in eigen ogen, want zij begrepen dat dit werk door onze God gedaan was.",
+                    "html": "Toen al onze vijanden dat hoorden, werden alle volken om ons heen bang. Zij kelderden in eigen ogen, want zij begrepen dat dit werk door onze God gedaan was."
+                },
+                {
+                    "verse": 17,
+                    "text": "In die tijd stuurden edelen van Juda ook veel brieven naar Tobia, en er kwamen brieven van Tobia bij hen.",
+                    "html": "In die tijd stuurden edelen van Juda ook veel brieven naar Tobia, en er kwamen brieven van Tobia bij hen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Velen in Juda hadden hem namelijk trouw gezworen, want hij was de schoonzoon van Sechanja, de zoon van Arah. Zijn zoon Johanan was getrouwd met de dochter van Mesullam, de zoon van Berechja.",
+                    "html": "Velen in Juda hadden hem namelijk trouw gezworen, want hij was de schoonzoon van Sechanja, de zoon van Arah. Zijn zoon Johanan was getrouwd met de dochter van Mesullam, de zoon van Berechja."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zij vertelden mij ook wat hij goed deed en brachten mijn woorden aan hem over. Tobia stuurde brieven om mij bang te maken.",
+                    "html": "Zij vertelden mij ook wat hij goed deed en brachten mijn woorden aan hem over. Tobia stuurde brieven om mij bang te maken."
+                }
+            ]
+        },
+        {
+            "chapter": 7,
+            "title": "De lijst van wie waren teruggekomen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De poortwacht van Jeruzalem"
+                },
+                {
+                    "verse": 6,
+                    "title": "De families die terugkeerden"
+                },
+                {
+                    "verse": 39,
+                    "title": "Priesters, Levieten en tempelknechten"
+                },
+                {
+                    "verse": 61,
+                    "title": "Wie hun afkomst niet konden aantonen"
+                },
+                {
+                    "verse": 66,
+                    "title": "De totalen en de gaven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen de muur gebouwd was, zette ik de deuren erin. De poortwachters, de zangers en de Levieten werden aangesteld.",
+                    "html": "Toen de muur gebouwd was, zette ik de deuren erin. De poortwachters, de zangers en de Levieten werden aangesteld."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik gaf de leiding over Jeruzalem aan mijn broer Hanani en aan Hananja, de bevelhebber van de burcht. Hananja was een betrouwbaar man en had meer ontzag voor God dan veel anderen.",
+                    "html": "Ik gaf de leiding over Jeruzalem aan mijn broer Hanani en aan Hananja, de bevelhebber van de burcht. Hananja was een betrouwbaar man en had meer ontzag voor God dan veel anderen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik zei tegen hen: Laat de poorten van Jeruzalem pas opengaan als de zon al warm is. Laat de wachters de deuren sluiten en grendelen terwijl zij er nog staan. Zet ook wachtposten uit van de inwoners van Jeruzalem, ieder op zijn post en tegenover zijn eigen huis.",
+                    "html": "Ik zei tegen hen: <span class=\"direct-speech\"><i>Laat de poorten van Jeruzalem pas opengaan als de zon al warm is. Laat de wachters de deuren sluiten en grendelen terwijl zij er nog staan. Zet ook wachtposten uit van de inwoners van Jeruzalem, ieder op zijn post en tegenover zijn eigen huis.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De stad was ruim en groot, maar er woonden weinig mensen, en de huizen waren nog niet herbouwd.",
+                    "html": "De stad was ruim en groot, maar er woonden weinig mensen, en de huizen waren nog niet herbouwd."
+                },
+                {
+                    "verse": 5,
+                    "text": "Mijn God gaf mij in het hart de edelen, de bestuurders en het volk bijeen te roepen om hen per familie in te schrijven. Ik vond het geslachtsregister van wie het eerst waren teruggekomen. Daarin stond het volgende.",
+                    "html": "Mijn God gaf mij in het hart de edelen, de bestuurders en het volk bijeen te roepen om hen per familie in te schrijven. Ik vond het geslachtsregister van wie het eerst waren teruggekomen. Daarin stond het volgende."
+                },
+                {
+                    "verse": 6,
+                    "text": "Dit zijn de mensen uit het gewest die terugkwamen uit de ballingschap. Nebukadnezar, de koning van Babel, had hen weggevoerd. Zij keerden terug naar Jeruzalem en Juda, ieder naar zijn eigen stad.",
+                    "html": "Dit zijn de mensen uit het gewest die terugkwamen uit de ballingschap. Nebukadnezar, de koning van Babel, had hen weggevoerd. Zij keerden terug naar Jeruzalem en Juda, ieder naar zijn eigen stad."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zij kwamen met Zerubbabel, Jesua, Nehemia, Azaria, Raämja, Nahamani, Mordechai, Bilsan, Mispereth, Bigvai, Nehum en Baëna. Dit is het aantal mannen van het volk van Israël.",
+                    "html": "Zij kwamen met Zerubbabel, Jesua, Nehemia, Azaria, Raämja, Nahamani, Mordechai, Bilsan, Mispereth, Bigvai, Nehum en Baëna. Dit is het aantal mannen van het volk van Israël."
+                },
+                {
+                    "verse": 8,
+                    "text": "De nakomelingen van Parhos: 2.172.",
+                    "html": "De nakomelingen van Parhos: 2.172."
+                },
+                {
+                    "verse": 9,
+                    "text": "De nakomelingen van Sefatja: 372.",
+                    "html": "De nakomelingen van Sefatja: 372."
+                },
+                {
+                    "verse": 10,
+                    "text": "De nakomelingen van Arach: 652.",
+                    "html": "De nakomelingen van Arach: 652."
+                },
+                {
+                    "verse": 11,
+                    "text": "De nakomelingen van Pahath-Moab, via Jesua en Joab: 2.818.",
+                    "html": "De nakomelingen van Pahath-Moab, via Jesua en Joab: 2.818."
+                },
+                {
+                    "verse": 12,
+                    "text": "De nakomelingen van Elam: 1.254.",
+                    "html": "De nakomelingen van Elam: 1.254."
+                },
+                {
+                    "verse": 13,
+                    "text": "De nakomelingen van Zatthu: 845.",
+                    "html": "De nakomelingen van Zatthu: 845."
+                },
+                {
+                    "verse": 14,
+                    "text": "De nakomelingen van Zakkai: 760.",
+                    "html": "De nakomelingen van Zakkai: 760."
+                },
+                {
+                    "verse": 15,
+                    "text": "De nakomelingen van Binnuï: 648.",
+                    "html": "De nakomelingen van Binnuï: 648."
+                },
+                {
+                    "verse": 16,
+                    "text": "De nakomelingen van Bebai: 628.",
+                    "html": "De nakomelingen van Bebai: 628."
+                },
+                {
+                    "verse": 17,
+                    "text": "De nakomelingen van Azgad: 2.322.",
+                    "html": "De nakomelingen van Azgad: 2.322."
+                },
+                {
+                    "verse": 18,
+                    "text": "De nakomelingen van Adonikam: 667.",
+                    "html": "De nakomelingen van Adonikam: 667."
+                },
+                {
+                    "verse": 19,
+                    "text": "De nakomelingen van Bigvai: 2.067.",
+                    "html": "De nakomelingen van Bigvai: 2.067."
+                },
+                {
+                    "verse": 20,
+                    "text": "De nakomelingen van Adin: 655.",
+                    "html": "De nakomelingen van Adin: 655."
+                },
+                {
+                    "verse": 21,
+                    "text": "De nakomelingen van Ater, via Hizkia: 98.",
+                    "html": "De nakomelingen van Ater, via Hizkia: 98."
+                },
+                {
+                    "verse": 22,
+                    "text": "De nakomelingen van Hassum: 328.",
+                    "html": "De nakomelingen van Hassum: 328."
+                },
+                {
+                    "verse": 23,
+                    "text": "De nakomelingen van Bezai: 324.",
+                    "html": "De nakomelingen van Bezai: 324."
+                },
+                {
+                    "verse": 24,
+                    "text": "De nakomelingen van Harif: 112.",
+                    "html": "De nakomelingen van Harif: 112."
+                },
+                {
+                    "verse": 25,
+                    "text": "De mensen uit Gibeon: 95.",
+                    "html": "De mensen uit Gibeon: 95."
+                },
+                {
+                    "verse": 26,
+                    "text": "De mannen uit Bethlehem en Netofa: 188.",
+                    "html": "De mannen uit Bethlehem en Netofa: 188."
+                },
+                {
+                    "verse": 27,
+                    "text": "De mannen uit Anathoth: 128.",
+                    "html": "De mannen uit Anathoth: 128."
+                },
+                {
+                    "verse": 28,
+                    "text": "De mannen uit Beth-Azmaveth: 42.",
+                    "html": "De mannen uit Beth-Azmaveth: 42."
+                },
+                {
+                    "verse": 29,
+                    "text": "De mannen uit Kirjath-Jearim, Cefira en Beëroth: 743.",
+                    "html": "De mannen uit Kirjath-Jearim, Cefira en Beëroth: 743."
+                },
+                {
+                    "verse": 30,
+                    "text": "De mannen uit Rama en Gaba: 620.",
+                    "html": "De mannen uit Rama en Gaba: 620."
+                },
+                {
+                    "verse": 31,
+                    "text": "De mannen uit Michmas: 122.",
+                    "html": "De mannen uit Michmas: 122."
+                },
+                {
+                    "verse": 32,
+                    "text": "De mannen uit Beth-El en Ai: 123.",
+                    "html": "De mannen uit Beth-El en Ai: 123."
+                },
+                {
+                    "verse": 33,
+                    "text": "De mannen uit het andere Nebo: 52.",
+                    "html": "De mannen uit het andere Nebo: 52."
+                },
+                {
+                    "verse": 34,
+                    "text": "De nakomelingen van de andere Elam: 1.254.",
+                    "html": "De nakomelingen van de andere Elam: 1.254."
+                },
+                {
+                    "verse": 35,
+                    "text": "De nakomelingen van Harim: 320.",
+                    "html": "De nakomelingen van Harim: 320."
+                },
+                {
+                    "verse": 36,
+                    "text": "De mensen uit Jericho: 345.",
+                    "html": "De mensen uit Jericho: 345."
+                },
+                {
+                    "verse": 37,
+                    "text": "De mensen uit Lod, Hadid en Ono: 721.",
+                    "html": "De mensen uit Lod, Hadid en Ono: 721."
+                },
+                {
+                    "verse": 38,
+                    "text": "De mensen uit Senaä: 3.930.",
+                    "html": "De mensen uit Senaä: 3.930."
+                },
+                {
+                    "verse": 39,
+                    "text": "De priesters: de nakomelingen van Jedaja, van het huis van Jesua: 973.",
+                    "html": "De priesters: de nakomelingen van Jedaja, van het huis van Jesua: 973."
+                },
+                {
+                    "verse": 40,
+                    "text": "De nakomelingen van Immer: 1.052.",
+                    "html": "De nakomelingen van Immer: 1.052."
+                },
+                {
+                    "verse": 41,
+                    "text": "De nakomelingen van Pashur: 1.247.",
+                    "html": "De nakomelingen van Pashur: 1.247."
+                },
+                {
+                    "verse": 42,
+                    "text": "De nakomelingen van Harim: 1.017.",
+                    "html": "De nakomelingen van Harim: 1.017."
+                },
+                {
+                    "verse": 43,
+                    "text": "De Levieten: de nakomelingen van Jesua, via Kadmiël, uit de familie van Hodeva: 74.",
+                    "html": "De Levieten: de nakomelingen van Jesua, via Kadmiël, uit de familie van Hodeva: 74."
+                },
+                {
+                    "verse": 44,
+                    "text": "De zangers: de nakomelingen van Asaf: 148.",
+                    "html": "De zangers: de nakomelingen van Asaf: 148."
+                },
+                {
+                    "verse": 45,
+                    "text": "De poortwachters: de nakomelingen van Sallum, Ater, Talmon, Akkub, Hatita en Sobai: 138.",
+                    "html": "De poortwachters: de nakomelingen van Sallum, Ater, Talmon, Akkub, Hatita en Sobai: 138."
+                },
+                {
+                    "verse": 46,
+                    "text": "De tempelknechten: de nakomelingen van Ziha, Hasufa en Tabbaoth,",
+                    "html": "De tempelknechten: de nakomelingen van Ziha, Hasufa en Tabbaoth,"
+                },
+                {
+                    "verse": 47,
+                    "text": "van Keros, Sia en Padon,",
+                    "html": "van Keros, Sia en Padon,"
+                },
+                {
+                    "verse": 48,
+                    "text": "van Lebana, Hagaba en Salmai,",
+                    "html": "van Lebana, Hagaba en Salmai,"
+                },
+                {
+                    "verse": 49,
+                    "text": "van Hanan, Giddel en Gahar,",
+                    "html": "van Hanan, Giddel en Gahar,"
+                },
+                {
+                    "verse": 50,
+                    "text": "van Reaja, Rezin en Nekoda,",
+                    "html": "van Reaja, Rezin en Nekoda,"
+                },
+                {
+                    "verse": 51,
+                    "text": "van Gazzam, Uzza en Paseah,",
+                    "html": "van Gazzam, Uzza en Paseah,"
+                },
+                {
+                    "verse": 52,
+                    "text": "van Bezai, de Meünim en de Nefussim,",
+                    "html": "van Bezai, de Meünim en de Nefussim,"
+                },
+                {
+                    "verse": 53,
+                    "text": "van Bakbuk, Hakufa en Harhur,",
+                    "html": "van Bakbuk, Hakufa en Harhur,"
+                },
+                {
+                    "verse": 54,
+                    "text": "van Bazlith, Mehida en Harsa,",
+                    "html": "van Bazlith, Mehida en Harsa,"
+                },
+                {
+                    "verse": 55,
+                    "text": "van Barkos, Sisera en Thamah,",
+                    "html": "van Barkos, Sisera en Thamah,"
+                },
+                {
+                    "verse": 56,
+                    "text": "van Neziah en Hatifa.",
+                    "html": "van Neziah en Hatifa."
+                },
+                {
+                    "verse": 57,
+                    "text": "De nakomelingen van de dienaren van Salomo: de nakomelingen van Sotai, Sofereth en Perida,",
+                    "html": "De nakomelingen van de dienaren van Salomo: de nakomelingen van Sotai, Sofereth en Perida,"
+                },
+                {
+                    "verse": 58,
+                    "text": "van Jaëla, Darkon en Giddel,",
+                    "html": "van Jaëla, Darkon en Giddel,"
+                },
+                {
+                    "verse": 59,
+                    "text": "van Sefatja, Hattil, Pochereth van Zebaïm en Amon.",
+                    "html": "van Sefatja, Hattil, Pochereth van Zebaïm en Amon."
+                },
+                {
+                    "verse": 60,
+                    "text": "Alle tempelknechten en nakomelingen van de dienaren van Salomo waren samen met 392.",
+                    "html": "Alle tempelknechten en nakomelingen van de dienaren van Salomo waren samen met 392."
+                },
+                {
+                    "verse": 61,
+                    "text": "Ook deze mensen kwamen mee, uit Tel-Melah, Tel-Harsa, Cherub, Addon en Immer. Zij konden niet aantonen uit welke familie zij kwamen en of zij uit Israël waren.",
+                    "html": "Ook deze mensen kwamen mee, uit Tel-Melah, Tel-Harsa, Cherub, Addon en Immer. Zij konden niet aantonen uit welke familie zij kwamen en of zij uit Israël waren."
+                },
+                {
+                    "verse": 62,
+                    "text": "Het waren de nakomelingen van Delaja, Tobia en Nekoda: 642.",
+                    "html": "Het waren de nakomelingen van Delaja, Tobia en Nekoda: 642."
+                },
+                {
+                    "verse": 63,
+                    "text": "Ook bij de priesters waren er zulke families: de nakomelingen van Habaja, Koz en Barzillai. Die laatste had een vrouw uit de dochters van Barzillai uit Gilead genomen en was naar hem genoemd.",
+                    "html": "Ook bij de priesters waren er zulke families: de nakomelingen van Habaja, Koz en Barzillai. Die laatste had een vrouw uit de dochters van Barzillai uit Gilead genomen en was naar hem genoemd."
+                },
+                {
+                    "verse": 64,
+                    "text": "Zij zochten hun naam in het register, maar die was niet te vinden. Daarom werden zij als onrein uit het priesterschap geweerd.",
+                    "html": "Zij zochten hun naam in het register, maar die was niet te vinden. Daarom werden zij als onrein uit het priesterschap geweerd."
+                },
+                {
+                    "verse": 65,
+                    "text": "De landvoogd zei tegen hen dat zij niet van de allerheiligste gaven mochten eten. Dat mocht pas als er een priester zou zijn met de urim en de tummim.",
+                    "html": "De landvoogd zei tegen hen dat zij niet van de allerheiligste gaven mochten eten. Dat mocht pas als er een priester zou zijn met de urim en de tummim."
+                },
+                {
+                    "verse": 66,
+                    "text": "De hele vergadering telde samen 42.360 mensen.",
+                    "html": "De hele vergadering telde samen 42.360 mensen."
+                },
+                {
+                    "verse": 67,
+                    "text": "Daar kwamen nog hun slaven en slavinnen bij, 7.337 mensen. Ook hadden zij 245 zangers en zangeressen.",
+                    "html": "Daar kwamen nog hun slaven en slavinnen bij, 7.337 mensen. Ook hadden zij 245 zangers en zangeressen."
+                },
+                {
+                    "verse": 68,
+                    "text": "Zij hadden 736 paarden en 245 muildieren,",
+                    "html": "Zij hadden 736 paarden en 245 muildieren,"
+                },
+                {
+                    "verse": 69,
+                    "text": "435 kamelen en 6.720 ezels.",
+                    "html": "435 kamelen en 6.720 ezels."
+                },
+                {
+                    "verse": 70,
+                    "text": "Een deel van de familiehoofden gaf voor het werk. De landvoogd gaf voor de kas duizend gouden munten, vijftig sprengschalen en 530 priestergewaden.",
+                    "html": "Een deel van de familiehoofden gaf voor het werk. De landvoogd gaf voor de kas duizend gouden munten, vijftig sprengschalen en 530 priestergewaden."
+                },
+                {
+                    "verse": 71,
+                    "text": "Andere familiehoofden gaven voor de kas van het werk 20.000 gouden munten en ongeveer 1,3 ton zilver.",
+                    "html": "Andere familiehoofden gaven voor de kas van het werk 20.000 gouden munten en ongeveer 1,3 ton zilver."
+                },
+                {
+                    "verse": 72,
+                    "text": "De rest van het volk gaf 20.000 gouden munten, ongeveer 1,1 ton zilver en 67 priestergewaden.",
+                    "html": "De rest van het volk gaf 20.000 gouden munten, ongeveer 1,1 ton zilver en 67 priestergewaden."
+                },
+                {
+                    "verse": 73,
+                    "text": "De priesters, de Levieten, de poortwachters, de zangers, een deel van het volk, de tempelknechten en heel Israël woonden in hun steden.",
+                    "html": "De priesters, de Levieten, de poortwachters, de zangers, een deel van het volk, de tempelknechten en heel Israël woonden in hun steden."
+                }
+            ]
+        },
+        {
+            "chapter": 8,
+            "title": "Ezra leest de wet voor",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ezra leest de wet voor"
+                },
+                {
+                    "verse": 9,
+                    "title": "Deze dag is heilig"
+                },
+                {
+                    "verse": 13,
+                    "title": "Het Loofhuttenfeest"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen de zevende maand aanbrak, woonden de Israëlieten in hun steden.",
+                    "html": "Toen de zevende maand aanbrak, woonden de Israëlieten in hun steden."
+                },
+                {
+                    "verse": 2,
+                    "text": "Het hele volk kwam als één man bijeen op het plein voor de Waterpoort. Zij vroegen Ezra, de schriftgeleerde, het boek van de wet van Mozes te halen, die de HEERE aan Israël gegeven had.",
+                    "html": "Het hele volk kwam als één man bijeen op het plein voor de Waterpoort. Zij vroegen Ezra, de schriftgeleerde, het boek van de wet van Mozes te halen, die de HEERE aan Israël gegeven had."
+                },
+                {
+                    "verse": 3,
+                    "text": "De priester Ezra bracht de wet voor de vergadering, mannen en vrouwen en iedereen die het kon begrijpen. Dat was op de eerste dag van de zevende maand.",
+                    "html": "De priester Ezra bracht de wet voor de vergadering, mannen en vrouwen en iedereen die het kon begrijpen. Dat was op de eerste dag van de zevende maand."
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij las eruit voor op het plein voor de Waterpoort, van het ochtendlicht tot de middag. Hij las voor de mannen, de vrouwen en wie het konden begrijpen, en het hele volk luisterde naar het wetboek.",
+                    "html": "Hij las eruit voor op het plein voor de Waterpoort, van het ochtendlicht tot de middag. Hij las voor de mannen, de vrouwen en wie het konden begrijpen, en het hele volk luisterde naar het wetboek."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ezra, de schriftgeleerde, stond op een houten verhoging die daarvoor gemaakt was. Rechts van hem stonden Mattithja, Sema, Anaja, Uria, Hilkia en Maäseja. Links van hem stonden Pedaja, Misaël, Malchia, Hasum, Hasbaddana, Zacharja en Mesullam.",
+                    "html": "Ezra, de schriftgeleerde, stond op een houten verhoging die daarvoor gemaakt was. Rechts van hem stonden Mattithja, Sema, Anaja, Uria, Hilkia en Maäseja. Links van hem stonden Pedaja, Misaël, Malchia, Hasum, Hasbaddana, Zacharja en Mesullam."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ezra opende het boek voor de ogen van het hele volk, want hij stond hoger dan zij. Toen hij het opende, ging het hele volk staan.",
+                    "html": "Ezra opende het boek voor de ogen van het hele volk, want hij stond hoger dan zij. Toen hij het opende, ging het hele volk staan."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ezra prees de HEERE, de grote God. Het hele volk antwoordde: Amen, amen! Zij hieven hun handen op, bogen zich en aanbaden de HEERE met hun gezicht naar de grond.",
+                    "html": "Ezra prees de HEERE, de grote God. Het hele volk antwoordde: <span class=\"direct-speech\"><i>Amen, amen!</i></span> Zij hieven hun handen op, bogen zich en aanbaden de HEERE met hun gezicht naar de grond."
+                },
+                {
+                    "verse": 8,
+                    "text": "Jesua, Bani, Serebja, Jamin, Akkub, Sabbethai, Hodia, Maäseja, Kelita, Azaria, Jozabad, Hanan en Pelaja onderwezen het volk in de wet, met de Levieten. Het volk bleef op zijn plaats staan.",
+                    "html": "Jesua, Bani, Serebja, Jamin, Akkub, Sabbethai, Hodia, Maäseja, Kelita, Azaria, Jozabad, Hanan en Pelaja onderwezen het volk in de wet, met de Levieten. Het volk bleef op zijn plaats staan."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zij lazen duidelijk voor uit het boek, de wet van God. Zij legden de zin uit, zodat men begreep wat er voorgelezen werd.",
+                    "html": "Zij lazen duidelijk voor uit het boek, de wet van God. Zij legden de zin uit, zodat men begreep wat er voorgelezen werd."
+                },
+                {
+                    "verse": 10,
+                    "text": "Nehemia, de landvoogd, en Ezra, de priester en schriftgeleerde, spraken het hele volk toe. De Levieten die het volk onderwezen, deden dat met hen. Zij zeiden: Deze dag is heilig voor de HEERE, uw God. Rouw niet en huil niet. Het hele volk huilde namelijk toen zij de woorden van de wet hoorden.",
+                    "html": "Nehemia, de landvoogd, en Ezra, de priester en schriftgeleerde, spraken het hele volk toe. De Levieten die het volk onderwezen, deden dat met hen. Zij zeiden: <span class=\"direct-speech\"><i>Deze dag is heilig voor de HEERE, uw God. Rouw niet en huil niet.</i></span> Het hele volk huilde namelijk toen zij de woorden van de wet hoorden."
+                },
+                {
+                    "verse": 11,
+                    "text": "Verder zei hij tegen hen: Ga eten wat lekker is en drink wat zoet is. Stuur ook porties naar wie niets klaargemaakt heeft. Deze dag is heilig voor onze HEERE. Wees niet verdrietig, want de vreugde van de HEERE is uw kracht.",
+                    "html": "Verder zei hij tegen hen: <span class=\"direct-speech\"><i>Ga eten wat lekker is en drink wat zoet is. Stuur ook porties naar wie niets klaargemaakt heeft. Deze dag is heilig voor onze HEERE. Wees niet verdrietig, want de vreugde van de HEERE is uw kracht.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De Levieten brachten het hele volk tot rust. Zij zeiden: Wees stil, want deze dag is heilig. Wees niet verdrietig.",
+                    "html": "De Levieten brachten het hele volk tot rust. Zij zeiden: <span class=\"direct-speech\"><i>Wees stil, want deze dag is heilig. Wees niet verdrietig.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Toen ging het hele volk weg om te eten en te drinken, porties te sturen en groot feest te vieren. Zij hadden namelijk begrepen wat men hun bekendgemaakt had.",
+                    "html": "Toen ging het hele volk weg om te eten en te drinken, porties te sturen en groot feest te vieren. Zij hadden namelijk begrepen wat men hun bekendgemaakt had."
+                },
+                {
+                    "verse": 14,
+                    "text": "De volgende dag kwamen de familiehoofden van het hele volk, de priesters en de Levieten bij Ezra, de schriftgeleerde. Zij wilden de woorden van de wet beter begrijpen.",
+                    "html": "De volgende dag kwamen de familiehoofden van het hele volk, de priesters en de Levieten bij Ezra, de schriftgeleerde. Zij wilden de woorden van de wet beter begrijpen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Zij vonden in de wet geschreven wat de HEERE door Mozes bevolen had. De Israëlieten moesten in loofhutten wonen tijdens het feest in de zevende maand.",
+                    "html": "Zij vonden in de wet geschreven wat de HEERE door Mozes bevolen had. De Israëlieten moesten in loofhutten wonen tijdens het feest in de zevende maand."
+                },
+                {
+                    "verse": 16,
+                    "text": "Ook moesten zij het in al hun steden en in Jeruzalem laten omroepen: Ga het bergland in. Haal takken van olijfbomen en andere olieachtige bomen. Haal ook takken van mirten, palmen en andere dichte bomen, om loofhutten te maken, zoals het voorgeschreven is.",
+                    "html": "Ook moesten zij het in al hun steden en in Jeruzalem laten omroepen: <span class=\"direct-speech\"><i>Ga het bergland in. Haal takken van olijfbomen en andere olieachtige bomen. Haal ook takken van mirten, palmen en andere dichte bomen, om loofhutten te maken, zoals het voorgeschreven is.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zo ging het volk eropuit en haalde takken. Zij maakten loofhutten, ieder op zijn dak en in zijn voorhof. Ook kwamen er loofhutten in de voorhoven van het huis van God, op het plein bij de Waterpoort en op het plein bij de Efraïmpoort.",
+                    "html": "Zo ging het volk eropuit en haalde takken. Zij maakten loofhutten, ieder op zijn dak en in zijn voorhof. Ook kwamen er loofhutten in de voorhoven van het huis van God, op het plein bij de Waterpoort en op het plein bij de Efraïmpoort."
+                },
+                {
+                    "verse": 18,
+                    "text": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Sinds de dagen van Jozua, de zoon van Nun, hadden de Israëlieten dat niet meer gedaan. Er was heel grote blijdschap.",
+                    "html": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Sinds de dagen van Jozua, de zoon van Nun, hadden de Israëlieten dat niet meer gedaan. Er was heel grote blijdschap."
+                },
+                {
+                    "verse": 19,
+                    "text": "Elke dag las men voor uit het wetboek van God, van de eerste dag tot de laatste. Zij vierden zeven dagen feest, en op de achtste dag een feestelijke slotdag, zoals het hoort.",
+                    "html": "Elke dag las men voor uit het wetboek van God, van de eerste dag tot de laatste. Zij vierden zeven dagen feest, en op de achtste dag een feestelijke slotdag, zoals het hoort."
+                }
+            ]
+        },
+        {
+            "chapter": 9,
+            "title": "Het volk belijdt zijn zonden",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een dag van vasten"
+                },
+                {
+                    "verse": 5,
+                    "title": "Van de schepping tot de woestijn"
+                },
+                {
+                    "verse": 22,
+                    "title": "Van het land tot de ballingschap"
+                },
+                {
+                    "verse": 32,
+                    "title": "Wij zijn vandaag slaven"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Op de vierentwintigste dag van die maand kwamen de Israëlieten bijeen. Zij vastten, droegen rouwkleren en hadden aarde op hun hoofd.",
+                    "html": "Op de vierentwintigste dag van die maand kwamen de Israëlieten bijeen. Zij vastten, droegen rouwkleren en hadden aarde op hun hoofd."
+                },
+                {
+                    "verse": 2,
+                    "text": "De Israëlieten zonderden zich af van alle vreemdelingen. Zij gingen staan en beleden hun eigen zonden en de zonden van hun voorouders.",
+                    "html": "De Israëlieten zonderden zich af van alle vreemdelingen. Zij gingen staan en beleden hun eigen zonden en de zonden van hun voorouders."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zij stonden op hun plaats en lazen een kwart van de dag uit het wetboek van de HEERE, hun God. Een ander kwart van de dag beleden zij hun zonden en aanbaden zij de HEERE, hun God.",
+                    "html": "Zij stonden op hun plaats en lazen een kwart van de dag uit het wetboek van de HEERE, hun God. Een ander kwart van de dag beleden zij hun zonden en aanbaden zij de HEERE, hun God."
+                },
+                {
+                    "verse": 4,
+                    "text": "Jesua, Bani, Kadmiël, Sebanja, Bunni, Serebja, Bani en Chenani gingen op de verhoging van de Levieten staan. Zij riepen met luide stem tot de HEERE, hun God.",
+                    "html": "Jesua, Bani, Kadmiël, Sebanja, Bunni, Serebja, Bani en Chenani gingen op de verhoging van de Levieten staan. Zij riepen met luide stem tot de HEERE, hun God."
+                },
+                {
+                    "verse": 5,
+                    "text": "De Levieten Jesua, Kadmiël, Bani, Hasabneja, Serebja, Hodia, Sebanja en Petahja zeiden: Sta op en prijs de HEERE, uw God, voor eeuwig. Laat men uw heerlijke naam prijzen, die hoger is dan alle lof en eer.",
+                    "html": "De Levieten Jesua, Kadmiël, Bani, Hasabneja, Serebja, Hodia, Sebanja en Petahja zeiden: <span class=\"direct-speech\"><i>Sta op en prijs de HEERE, uw God, voor eeuwig. Laat men uw heerlijke naam prijzen, die hoger is dan alle lof en eer.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en alles wat daarin leeft. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.",
+                    "html": "<span class=\"direct-speech\"><i>U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en alles wat daarin leeft. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "U bent de HEERE, de God die Abram uitkoos. U leidde hem weg uit Ur van de Chaldeeën en gaf hem de naam Abraham.",
+                    "html": "<span class=\"direct-speech\"><i>U bent de HEERE, de God die Abram uitkoos. U leidde hem weg uit Ur van de Chaldeeën en gaf hem de naam Abraham.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "U vond zijn hart trouw voor U en sloot een verbond met hem. U beloofde het land van de Kanaänieten, de Hethieten, de Amorieten, de Ferezieten, de Jebusieten en de Girgasieten aan zijn nakomelingen te geven. U hebt uw woord waargemaakt, want U bent rechtvaardig.",
+                    "html": "<span class=\"direct-speech\"><i>U vond zijn hart trouw voor U en sloot een verbond met hem. U beloofde het land van de Kanaänieten, de Hethieten, de Amorieten, de Ferezieten, de Jebusieten en de Girgasieten aan zijn nakomelingen te geven. U hebt uw woord waargemaakt, want U bent rechtvaardig.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "U hebt de ellende van onze voorouders in Egypte gezien. U hebt hun roepen bij de Schelfzee gehoord.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt de ellende van onze voorouders in Egypte gezien. U hebt hun roepen bij de Schelfzee gehoord.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "U hebt tekenen en wonderen gedaan aan Farao, aan al zijn dienaren en aan het hele volk van zijn land. U wist namelijk dat zij trots met hen omgingen. Zo hebt U zich een naam gemaakt, zoals het vandaag nog is.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt tekenen en wonderen gedaan aan Farao, aan al zijn dienaren en aan het hele volk van zijn land. U wist namelijk dat zij trots met hen omgingen. Zo hebt U zich een naam gemaakt, zoals het vandaag nog is.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "U hebt de zee voor hen gespleten, zodat zij midden door de zee over droge grond gingen. Hun achtervolgers wierp U in de diepte, als een steen in machtig water.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt de zee voor hen gespleten, zodat zij midden door de zee over droge grond gingen. Hun achtervolgers wierp U in de diepte, als een steen in machtig water.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Overdag leidde U hen met een wolkkolom en 's nachts met een vuurkolom. Zo verlichtte U de weg die zij moesten gaan.",
+                    "html": "<span class=\"direct-speech\"><i>Overdag leidde U hen met een wolkkolom en 's nachts met een vuurkolom. Zo verlichtte U de weg die zij moesten gaan.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "U daalde neer op de berg Sinaï en sprak met hen vanuit de hemel. U gaf hun rechtvaardige regels en betrouwbare wetten, goede voorschriften en geboden.",
+                    "html": "<span class=\"direct-speech\"><i>U daalde neer op de berg Sinaï en sprak met hen vanuit de hemel. U gaf hun rechtvaardige regels en betrouwbare wetten, goede voorschriften en geboden.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "U maakte hun uw heilige sabbat bekend. U gaf hun geboden, voorschriften en een wet, door uw dienaar Mozes.",
+                    "html": "<span class=\"direct-speech\"><i>U maakte hun uw heilige sabbat bekend. U gaf hun geboden, voorschriften en een wet, door uw dienaar Mozes.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "U gaf hun brood uit de hemel voor hun honger en water uit de rots voor hun dorst. U zei dat zij het land in bezit moesten gaan nemen dat U hun met een eed beloofd had.",
+                    "html": "<span class=\"direct-speech\"><i>U gaf hun brood uit de hemel voor hun honger en water uit de rots voor hun dorst. U zei dat zij het land in bezit moesten gaan nemen dat U hun met een eed beloofd had.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar zij en onze voorouders waren trots. Zij waren koppig en luisterden niet naar uw geboden.",
+                    "html": "<span class=\"direct-speech\"><i>Maar zij en onze voorouders waren trots. Zij waren koppig en luisterden niet naar uw geboden.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zij weigerden te luisteren en dachten niet aan de wonderen die U bij hen gedaan had. Zij waren koppig en kozen in hun opstand een leider om terug te gaan naar hun slavernij. Maar U bent een God die vergeeft, genadig en barmhartig, geduldig en vol trouw. U hebt hen toch niet verlaten.",
+                    "html": "<span class=\"direct-speech\"><i>Zij weigerden te luisteren en dachten niet aan de wonderen die U bij hen gedaan had. Zij waren koppig en kozen in hun opstand een leider om terug te gaan naar hun slavernij. Maar U bent een God die vergeeft, genadig en barmhartig, geduldig en vol trouw. U hebt hen toch niet verlaten.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij maakten zelfs een gegoten kalf en zeiden: Dit is uw God, die u uit Egypte geleid heeft. Zo lasterden zij zwaar.",
+                    "html": "<span class=\"direct-speech\"><i>Zij maakten zelfs een gegoten kalf en zeiden: <span class=\"direct-speech\"><i>Dit is uw God, die u uit Egypte geleid heeft.</i></span> Zo lasterden zij zwaar.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Toch hebt U hen door uw grote barmhartigheid niet in de woestijn losgelaten. De wolkkolom week overdag niet van hen om hen te leiden, en de vuurkolom 's nachts niet om hun weg te verlichten.",
+                    "html": "<span class=\"direct-speech\"><i>Toch hebt U hen door uw grote barmhartigheid niet in de woestijn losgelaten. De wolkkolom week overdag niet van hen om hen te leiden, en de vuurkolom 's nachts niet om hun weg te verlichten.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "U gaf uw goede Geest om hen te onderwijzen. U hield uw manna niet bij hun mond weg en gaf hun water voor hun dorst.",
+                    "html": "<span class=\"direct-speech\"><i>U gaf uw goede Geest om hen te onderwijzen. U hield uw manna niet bij hun mond weg en gaf hun water voor hun dorst.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Veertig jaar lang hebt U hen in de woestijn onderhouden. Zij kwamen niets tekort. Hun kleren sleten niet en hun voeten zwollen niet op.",
+                    "html": "<span class=\"direct-speech\"><i>Veertig jaar lang hebt U hen in de woestijn onderhouden. Zij kwamen niets tekort. Hun kleren sleten niet en hun voeten zwollen niet op.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "U gaf hun koninkrijken en volken en verdeelde die als grensgebieden onder hen. Zo namen zij het land van Sihon in bezit, de koning van Hesbon, en het land van Og, de koning van Bazan.",
+                    "html": "<span class=\"direct-speech\"><i>U gaf hun koninkrijken en volken en verdeelde die als grensgebieden onder hen. Zo namen zij het land van Sihon in bezit, de koning van Hesbon, en het land van Og, de koning van Bazan.</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land dat U aan hun voorouders beloofd had.",
+                    "html": "<span class=\"direct-speech\"><i>U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land dat U aan hun voorouders beloofd had.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "De kinderen kwamen daarin en namen dat land in bezit. U bracht de inwoners van het land, de Kanaänieten, voor hen ten onder. U gaf hen in hun macht, met hun koningen en de volken van het land, om met hen te doen wat zij wilden.",
+                    "html": "<span class=\"direct-speech\"><i>De kinderen kwamen daarin en namen dat land in bezit. U bracht de inwoners van het land, de Kanaänieten, voor hen ten onder. U gaf hen in hun macht, met hun koningen en de volken van het land, om met hen te doen wat zij wilden.</i></span>"
+                },
+                {
+                    "verse": 25,
+                    "text": "Zij namen versterkte steden en vruchtbaar land in bezit. Zij kregen huizen vol met goede dingen, uitgehakte putten, wijngaarden, olijfgaarden en veel vruchtbomen. Zij aten, werden verzadigd en vet, en leefden in overvloed door uw grote goedheid.",
+                    "html": "<span class=\"direct-speech\"><i>Zij namen versterkte steden en vruchtbaar land in bezit. Zij kregen huizen vol met goede dingen, uitgehakte putten, wijngaarden, olijfgaarden en veel vruchtbomen. Zij aten, werden verzadigd en vet, en leefden in overvloed door uw grote goedheid.</i></span>"
+                },
+                {
+                    "verse": 26,
+                    "text": "Maar zij werden opstandig en kwamen tegen U in verzet. Zij wierpen uw wet achter hun rug en doodden uw profeten, die hen waarschuwden om bij U terug te komen. Zo lasterden zij zwaar.",
+                    "html": "<span class=\"direct-speech\"><i>Maar zij werden opstandig en kwamen tegen U in verzet. Zij wierpen uw wet achter hun rug en doodden uw profeten, die hen waarschuwden om bij U terug te komen. Zo lasterden zij zwaar.</i></span>"
+                },
+                {
+                    "verse": 27,
+                    "text": "Daarom gaf U hen over aan hun onderdrukkers, die het hun moeilijk maakten. Maar als zij in hun nood tot U riepen, hoorde U hen uit de hemel. In uw grote barmhartigheid gaf U hun redders, die hen uit de macht van hun onderdrukkers bevrijdden.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom gaf U hen over aan hun onderdrukkers, die het hun moeilijk maakten. Maar als zij in hun nood tot U riepen, hoorde U hen uit de hemel. In uw grote barmhartigheid gaf U hun redders, die hen uit de macht van hun onderdrukkers bevrijdden.</i></span>"
+                },
+                {
+                    "verse": 28,
+                    "text": "Zodra zij rust hadden, deden zij weer wat slecht was voor U. Dan liet U hen los in de macht van hun vijanden, die over hen heersten. Als zij zich dan bekeerden en U aanriepen, hoorde U hen uit de hemel. Keer op keer hebt U hen in uw barmhartigheid gered.",
+                    "html": "<span class=\"direct-speech\"><i>Zodra zij rust hadden, deden zij weer wat slecht was voor U. Dan liet U hen los in de macht van hun vijanden, die over hen heersten. Als zij zich dan bekeerden en U aanriepen, hoorde U hen uit de hemel. Keer op keer hebt U hen in uw barmhartigheid gered.</i></span>"
+                },
+                {
+                    "verse": 29,
+                    "text": "U waarschuwde hen om terug te keren naar uw wet. Maar zij waren trots en luisterden niet naar uw geboden. Zij zondigden tegen uw regels, terwijl een mens die ze doet daardoor leeft. Zij trokken hun schouder terug, waren koppig en wilden niet luisteren.",
+                    "html": "<span class=\"direct-speech\"><i>U waarschuwde hen om terug te keren naar uw wet. Maar zij waren trots en luisterden niet naar uw geboden. Zij zondigden tegen uw regels, terwijl een mens die ze doet daardoor leeft. Zij trokken hun schouder terug, waren koppig en wilden niet luisteren.</i></span>"
+                },
+                {
+                    "verse": 30,
+                    "text": "Vele jaren lang hebt U hen verdragen. Door uw Geest waarschuwde U hen, door uw profeten, maar zij wilden niet luisteren. Daarom gaf U hen over aan de volken van de landen.",
+                    "html": "<span class=\"direct-speech\"><i>Vele jaren lang hebt U hen verdragen. Door uw Geest waarschuwde U hen, door uw profeten, maar zij wilden niet luisteren. Daarom gaf U hen over aan de volken van de landen.</i></span>"
+                },
+                {
+                    "verse": 31,
+                    "text": "Maar door uw grote barmhartigheid hebt U hen niet vernietigd en niet losgelaten, want U bent een genadig en barmhartig God.",
+                    "html": "<span class=\"direct-speech\"><i>Maar door uw grote barmhartigheid hebt U hen niet vernietigd en niet losgelaten, want U bent een genadig en barmhartig God.</i></span>"
+                },
+                {
+                    "verse": 32,
+                    "text": "Nu dan, onze God, grote, machtige en ontzagwekkende God, die zich aan het verbond en aan zijn trouw houdt. Laat alle moeite die ons getroffen heeft toch niet gering zijn voor U. Het trof onze koningen, onze leiders, onze priesters, onze profeten, onze voorouders en uw hele volk. Dat duurt van de dagen van de koningen van Assur tot vandaag toe.",
+                    "html": "<span class=\"direct-speech\"><i>Nu dan, onze God, grote, machtige en ontzagwekkende God, die zich aan het verbond en aan zijn trouw houdt. Laat alle moeite die ons getroffen heeft toch niet gering zijn voor U. Het trof onze koningen, onze leiders, onze priesters, onze profeten, onze voorouders en uw hele volk. Dat duurt van de dagen van de koningen van Assur tot vandaag toe.</i></span>"
+                },
+                {
+                    "verse": 33,
+                    "text": "Maar U bent rechtvaardig in alles wat ons overkomen is. U hebt trouw gehandeld, maar wij hebben goddeloos gehandeld.",
+                    "html": "<span class=\"direct-speech\"><i>Maar U bent rechtvaardig in alles wat ons overkomen is. U hebt trouw gehandeld, maar wij hebben goddeloos gehandeld.</i></span>"
+                },
+                {
+                    "verse": 34,
+                    "text": "Onze koningen, onze leiders, onze priesters en onze voorouders hebben uw wet niet gedaan. Zij luisterden niet naar uw geboden en naar uw getuigenissen, waarmee U hen waarschuwde.",
+                    "html": "<span class=\"direct-speech\"><i>Onze koningen, onze leiders, onze priesters en onze voorouders hebben uw wet niet gedaan. Zij luisterden niet naar uw geboden en naar uw getuigenissen, waarmee U hen waarschuwde.</i></span>"
+                },
+                {
+                    "verse": 35,
+                    "text": "Zij hebben U niet gediend in hun eigen koninkrijk, met al het goede dat U hun gaf. Zij deden het niet in dat wijde en vruchtbare land dat U hun gaf, en zij bekeerden zich niet van hun slechte daden.",
+                    "html": "<span class=\"direct-speech\"><i>Zij hebben U niet gediend in hun eigen koninkrijk, met al het goede dat U hun gaf. Zij deden het niet in dat wijde en vruchtbare land dat U hun gaf, en zij bekeerden zich niet van hun slechte daden.</i></span>"
+                },
+                {
+                    "verse": 36,
+                    "text": "Kijk, vandaag zijn wij slaven. In het land dat U onze voorouders gegeven hebt om de vruchten en het goede ervan te eten, daar zijn wij slaven.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, vandaag zijn wij slaven. In het land dat U onze voorouders gegeven hebt om de vruchten en het goede ervan te eten, daar zijn wij slaven.</i></span>"
+                },
+                {
+                    "verse": 37,
+                    "text": "De opbrengst gaat naar de koningen die U vanwege onze zonden over ons hebt gesteld. Zij heersen naar eigen goeddunken over ons lichaam en over ons vee. Zo zitten wij in grote nood.",
+                    "html": "<span class=\"direct-speech\"><i>De opbrengst gaat naar de koningen die U vanwege onze zonden over ons hebt gesteld. Zij heersen naar eigen goeddunken over ons lichaam en over ons vee. Zo zitten wij in grote nood.</i></span>"
+                },
+                {
+                    "verse": 38,
+                    "text": "Om dit alles sluiten wij een vast verbond en schrijven dat op. Onze leiders, onze Levieten en onze priesters verzegelen het.",
+                    "html": "<span class=\"direct-speech\"><i>Om dit alles sluiten wij een vast verbond en schrijven dat op. Onze leiders, onze Levieten en onze priesters verzegelen het.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 10,
+            "title": "Het verbond wordt ondertekend",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie het verbond ondertekenden"
+                },
+                {
+                    "verse": 28,
+                    "title": "Wat zij beloofden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De verzegelaars waren: Nehemia, de landvoogd, de zoon van Hachalja, en Zidkia,",
+                    "html": "De verzegelaars waren: Nehemia, de landvoogd, de zoon van Hachalja, en Zidkia,"
+                },
+                {
+                    "verse": 2,
+                    "text": "Seraja, Azarja, Jeremia,",
+                    "html": "Seraja, Azarja, Jeremia,"
+                },
+                {
+                    "verse": 3,
+                    "text": "Pashur, Amarja, Malchia,",
+                    "html": "Pashur, Amarja, Malchia,"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hattus, Sebanja, Malluch,",
+                    "html": "Hattus, Sebanja, Malluch,"
+                },
+                {
+                    "verse": 5,
+                    "text": "Harim, Meremoth, Obadja,",
+                    "html": "Harim, Meremoth, Obadja,"
+                },
+                {
+                    "verse": 6,
+                    "text": "Daniël, Ginnethon, Baruch,",
+                    "html": "Daniël, Ginnethon, Baruch,"
+                },
+                {
+                    "verse": 7,
+                    "text": "Mesullam, Abia, Mijamin,",
+                    "html": "Mesullam, Abia, Mijamin,"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maäzia, Bilgai en Semaja. Dit waren de priesters.",
+                    "html": "Maäzia, Bilgai en Semaja. Dit waren de priesters."
+                },
+                {
+                    "verse": 9,
+                    "text": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï van de zonen van Henadad, en Kadmiël,",
+                    "html": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï van de zonen van Henadad, en Kadmiël,"
+                },
+                {
+                    "verse": 10,
+                    "text": "en hun broers Sebanja, Hodia, Kelita, Pelaja, Hanan,",
+                    "html": "en hun broers Sebanja, Hodia, Kelita, Pelaja, Hanan,"
+                },
+                {
+                    "verse": 11,
+                    "text": "Micha, Rehob, Hasabja,",
+                    "html": "Micha, Rehob, Hasabja,"
+                },
+                {
+                    "verse": 12,
+                    "text": "Zakkur, Serebja, Sebanja,",
+                    "html": "Zakkur, Serebja, Sebanja,"
+                },
+                {
+                    "verse": 13,
+                    "text": "Hodia, Bani en Beninu.",
+                    "html": "Hodia, Bani en Beninu."
+                },
+                {
+                    "verse": 14,
+                    "text": "De hoofden van het volk waren: Parhos, Pahath-Moab, Elam, Zatthu, Bani,",
+                    "html": "De hoofden van het volk waren: Parhos, Pahath-Moab, Elam, Zatthu, Bani,"
+                },
+                {
+                    "verse": 15,
+                    "text": "Bunni, Azgad, Bebai,",
+                    "html": "Bunni, Azgad, Bebai,"
+                },
+                {
+                    "verse": 16,
+                    "text": "Adonia, Bigvai, Adin,",
+                    "html": "Adonia, Bigvai, Adin,"
+                },
+                {
+                    "verse": 17,
+                    "text": "Ater, Hizkia, Azzur,",
+                    "html": "Ater, Hizkia, Azzur,"
+                },
+                {
+                    "verse": 18,
+                    "text": "Hodia, Hasum, Bezai,",
+                    "html": "Hodia, Hasum, Bezai,"
+                },
+                {
+                    "verse": 19,
+                    "text": "Harif, Anathoth, Nebai,",
+                    "html": "Harif, Anathoth, Nebai,"
+                },
+                {
+                    "verse": 20,
+                    "text": "Magpias, Mesullam, Hezir,",
+                    "html": "Magpias, Mesullam, Hezir,"
+                },
+                {
+                    "verse": 21,
+                    "text": "Mesezabeël, Zadok, Jaddua,",
+                    "html": "Mesezabeël, Zadok, Jaddua,"
+                },
+                {
+                    "verse": 22,
+                    "text": "Pelatja, Hanan, Anaja,",
+                    "html": "Pelatja, Hanan, Anaja,"
+                },
+                {
+                    "verse": 23,
+                    "text": "Hosea, Hananja, Hassub,",
+                    "html": "Hosea, Hananja, Hassub,"
+                },
+                {
+                    "verse": 24,
+                    "text": "Hallohes, Pilha, Sobek,",
+                    "html": "Hallohes, Pilha, Sobek,"
+                },
+                {
+                    "verse": 25,
+                    "text": "Rehum, Hasabna, Maäseja,",
+                    "html": "Rehum, Hasabna, Maäseja,"
+                },
+                {
+                    "verse": 26,
+                    "text": "Ahia, Hanan, Anan,",
+                    "html": "Ahia, Hanan, Anan,"
+                },
+                {
+                    "verse": 27,
+                    "text": "Malluch, Harim en Baäna.",
+                    "html": "Malluch, Harim en Baäna."
+                },
+                {
+                    "verse": 28,
+                    "text": "De rest van het volk sloot zich daarbij aan: de priesters, de Levieten, de poortwachters, de zangers en de tempelknechten. Ook deed iedereen mee die zich van de volken van de landen had afgezonderd voor de wet van God. Hun vrouwen, zonen en dochters deden mee, iedereen die het kon begrijpen.",
+                    "html": "De rest van het volk sloot zich daarbij aan: de priesters, de Levieten, de poortwachters, de zangers en de tempelknechten. Ook deed iedereen mee die zich van de volken van de landen had afgezonderd voor de wet van God. Hun vrouwen, zonen en dochters deden mee, iedereen die het kon begrijpen."
+                },
+                {
+                    "verse": 29,
+                    "text": "Zij sloten zich aan bij hun broers, de vooraanstaanden, en gingen onder eed een verbintenis aan. Zij zouden leven naar de wet van God, die door Mozes, de dienaar van God, gegeven is. Ook zouden zij alle geboden van de HEERE, onze Heere, en zijn regels en voorschriften houden en doen.",
+                    "html": "Zij sloten zich aan bij hun broers, de vooraanstaanden, en gingen onder eed een verbintenis aan. Zij zouden leven naar de wet van God, die door Mozes, de dienaar van God, gegeven is. Ook zouden zij alle geboden van de HEERE, onze Heere, en zijn regels en voorschriften houden en doen."
+                },
+                {
+                    "verse": 30,
+                    "text": "Wij zouden onze dochters niet aan de volken van het land geven en hun dochters niet voor onze zonen nemen.",
+                    "html": "Wij zouden onze dochters niet aan de volken van het land geven en hun dochters niet voor onze zonen nemen."
+                },
+                {
+                    "verse": 31,
+                    "text": "Als de volken van het land op de sabbat waren of graan te koop brengen, kopen wij niets van hen. Dat geldt voor de sabbat en voor elke heilige dag. In het zevende jaar laten wij het land rusten en schelden wij elke schuld kwijt.",
+                    "html": "Als de volken van het land op de sabbat waren of graan te koop brengen, kopen wij niets van hen. Dat geldt voor de sabbat en voor elke heilige dag. In het zevende jaar laten wij het land rusten en schelden wij elke schuld kwijt."
+                },
+                {
+                    "verse": 32,
+                    "text": "Verder legden wij onszelf de verplichting op om elk jaar ongeveer vier gram zilver te geven voor de dienst van het huis van onze God.",
+                    "html": "Verder legden wij onszelf de verplichting op om elk jaar ongeveer vier gram zilver te geven voor de dienst van het huis van onze God."
+                },
+                {
+                    "verse": 33,
+                    "text": "Dat is voor het toonbrood, het dagelijkse graanoffer en het dagelijkse brandoffer. Het is ook voor de sabbatten, de nieuwemaansdagen, de feesten, de heilige gaven en de zondoffers om verzoening te doen over Israël. Zo is het voor al het werk aan het huis van onze God.",
+                    "html": "Dat is voor het toonbrood, het dagelijkse graanoffer en het dagelijkse brandoffer. Het is ook voor de sabbatten, de nieuwemaansdagen, de feesten, de heilige gaven en de zondoffers om verzoening te doen over Israël. Zo is het voor al het werk aan het huis van onze God."
+                },
+                {
+                    "verse": 34,
+                    "text": "Wij wierpen ook het lot onder de priesters, de Levieten en het volk over het brengen van het hout. Dat moest per familie op vaste tijden bij het huis van onze God komen, jaar na jaar. Het werd verbrand op het altaar van de HEERE, onze God, zoals in de wet staat.",
+                    "html": "Wij wierpen ook het lot onder de priesters, de Levieten en het volk over het brengen van het hout. Dat moest per familie op vaste tijden bij het huis van onze God komen, jaar na jaar. Het werd verbrand op het altaar van de HEERE, onze God, zoals in de wet staat."
+                },
+                {
+                    "verse": 35,
+                    "text": "Wij zouden ook jaar na jaar de eerste opbrengst van ons land naar het huis van de HEERE brengen. Datzelfde deden wij met de eerste vruchten van alle bomen.",
+                    "html": "Wij zouden ook jaar na jaar de eerste opbrengst van ons land naar het huis van de HEERE brengen. Datzelfde deden wij met de eerste vruchten van alle bomen."
+                },
+                {
+                    "verse": 36,
+                    "text": "Ook zouden wij onze eerstgeboren zonen en de eerstgeboren dieren brengen, zoals in de wet staat. De eerstgeboren runderen en schapen brengen wij naar het huis van onze God, naar de priesters die daar dienen.",
+                    "html": "Ook zouden wij onze eerstgeboren zonen en de eerstgeboren dieren brengen, zoals in de wet staat. De eerstgeboren runderen en schapen brengen wij naar het huis van onze God, naar de priesters die daar dienen."
+                },
+                {
+                    "verse": 37,
+                    "text": "De eerstelingen van ons deeg en onze hefoffers brengen wij naar de priesters, in de kamers van het huis van onze God. Zo doen wij ook met de vrucht van alle bomen, de nieuwe wijn en de olie. De tienden van ons land brengen wij naar de Levieten. Zij innen die tienden in alle steden waar wij het land bewerken.",
+                    "html": "De eerstelingen van ons deeg en onze hefoffers brengen wij naar de priesters, in de kamers van het huis van onze God. Zo doen wij ook met de vrucht van alle bomen, de nieuwe wijn en de olie. De tienden van ons land brengen wij naar de Levieten. Zij innen die tienden in alle steden waar wij het land bewerken."
+                },
+                {
+                    "verse": 38,
+                    "text": "Een priester, een zoon van Aäron, zal bij de Levieten zijn als zij de tienden innen. De Levieten brengen dan een tiende deel naar het huis van onze God, naar de kamers van het schathuis.",
+                    "html": "Een priester, een zoon van Aäron, zal bij de Levieten zijn als zij de tienden innen. De Levieten brengen dan een tiende deel naar het huis van onze God, naar de kamers van het schathuis."
+                },
+                {
+                    "verse": 39,
+                    "text": "De Israëlieten en de Levieten moeten het hefoffer van graan, nieuwe wijn en olie naar die kamers brengen. Daar liggen namelijk de voorwerpen van het heiligdom, en daar zijn de dienstdoende priesters, de poortwachters en de zangers. Zo zullen wij het huis van onze God niet in de steek laten.",
+                    "html": "De Israëlieten en de Levieten moeten het hefoffer van graan, nieuwe wijn en olie naar die kamers brengen. Daar liggen namelijk de voorwerpen van het heiligdom, en daar zijn de dienstdoende priesters, de poortwachters en de zangers. Zo zullen wij het huis van onze God niet in de steek laten."
+                }
+            ]
+        },
+        {
+            "chapter": 11,
+            "title": "Wie in Jeruzalem gingen wonen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Eén op de tien naar de stad"
+                },
+                {
+                    "verse": 10,
+                    "title": "De priesters en Levieten in de stad"
+                },
+                {
+                    "verse": 25,
+                    "title": "De dorpen van Juda en Benjamin"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De leiders van het volk woonden in Jeruzalem. De rest van het volk wierp het lot. Eén op de tien zou in de heilige stad Jeruzalem wonen, en negen van de tien in de andere steden.",
+                    "html": "De leiders van het volk woonden in Jeruzalem. De rest van het volk wierp het lot. Eén op de tien zou in de heilige stad Jeruzalem wonen, en negen van de tien in de andere steden."
+                },
+                {
+                    "verse": 2,
+                    "text": "Het volk zegende alle mannen die uit zichzelf aanboden in Jeruzalem te gaan wonen.",
+                    "html": "Het volk zegende alle mannen die uit zichzelf aanboden in Jeruzalem te gaan wonen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Dit zijn de hoofden van het gewest die in Jeruzalem woonden. In de steden van Juda woonde ieder op zijn eigen bezit: Israëlieten, priesters, Levieten, tempelknechten en nakomelingen van de dienaren van Salomo.",
+                    "html": "Dit zijn de hoofden van het gewest die in Jeruzalem woonden. In de steden van Juda woonde ieder op zijn eigen bezit: Israëlieten, priesters, Levieten, tempelknechten en nakomelingen van de dienaren van Salomo."
+                },
+                {
+                    "verse": 4,
+                    "text": "In Jeruzalem woonden mensen uit Juda en uit Benjamin. Van Juda: Athaja, de zoon van Uzzia, de zoon van Zacharja, de zoon van Amarja. Die was een zoon van Sefatja, de zoon van Mahalaleël, uit de nakomelingen van Perez.",
+                    "html": "In Jeruzalem woonden mensen uit Juda en uit Benjamin. Van Juda: Athaja, de zoon van Uzzia, de zoon van Zacharja, de zoon van Amarja. Die was een zoon van Sefatja, de zoon van Mahalaleël, uit de nakomelingen van Perez."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ook woonde er Maäseja, de zoon van Baruch, de zoon van Kol-Hoze, de zoon van Hazaja. Die was een zoon van Adaja, de zoon van Jojarib, de zoon van Zacharja, de zoon van Siloni.",
+                    "html": "Ook woonde er Maäseja, de zoon van Baruch, de zoon van Kol-Hoze, de zoon van Hazaja. Die was een zoon van Adaja, de zoon van Jojarib, de zoon van Zacharja, de zoon van Siloni."
+                },
+                {
+                    "verse": 6,
+                    "text": "Alle nakomelingen van Perez die in Jeruzalem woonden, waren 468 dappere mannen.",
+                    "html": "Alle nakomelingen van Perez die in Jeruzalem woonden, waren 468 dappere mannen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Dit zijn de nakomelingen van Benjamin: Sallu, de zoon van Mesullam, de zoon van Joëd, de zoon van Pedaja. Die was een zoon van Kolaja, de zoon van Maäseja, de zoon van Ithiël, de zoon van Jesaja.",
+                    "html": "Dit zijn de nakomelingen van Benjamin: Sallu, de zoon van Mesullam, de zoon van Joëd, de zoon van Pedaja. Die was een zoon van Kolaja, de zoon van Maäseja, de zoon van Ithiël, de zoon van Jesaja."
+                },
+                {
+                    "verse": 8,
+                    "text": "Na hem kwamen Gabbai en Sallai: 928 man.",
+                    "html": "Na hem kwamen Gabbai en Sallai: 928 man."
+                },
+                {
+                    "verse": 9,
+                    "text": "Joël, de zoon van Zichri, was hun opzichter. Juda, de zoon van Senua, was de tweede man over de stad.",
+                    "html": "Joël, de zoon van Zichri, was hun opzichter. Juda, de zoon van Senua, was de tweede man over de stad."
+                },
+                {
+                    "verse": 10,
+                    "text": "Van de priesters: Jedaja, de zoon van Jojarib, en Jachin.",
+                    "html": "Van de priesters: Jedaja, de zoon van Jojarib, en Jachin."
+                },
+                {
+                    "verse": 11,
+                    "text": "Seraja was de leider van het huis van God. Hij was de zoon van Hilkia, de zoon van Mesullam, de zoon van Zadok, de zoon van Merajoth, de zoon van Ahitub.",
+                    "html": "Seraja was de leider van het huis van God. Hij was de zoon van Hilkia, de zoon van Mesullam, de zoon van Zadok, de zoon van Merajoth, de zoon van Ahitub."
+                },
+                {
+                    "verse": 12,
+                    "text": "Hun broers die het werk in het huis deden, waren met 822. Verder Adaja, de zoon van Jeroham, de zoon van Pelalja, de zoon van Amzi. Die was een zoon van Zacharja, de zoon van Pashur, de zoon van Malchia.",
+                    "html": "Hun broers die het werk in het huis deden, waren met 822. Verder Adaja, de zoon van Jeroham, de zoon van Pelalja, de zoon van Amzi. Die was een zoon van Zacharja, de zoon van Pashur, de zoon van Malchia."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zijn broers, familiehoofden, waren met 242. Verder Amassai, de zoon van Azareël, de zoon van Achzai, de zoon van Mesillemoth, de zoon van Immer.",
+                    "html": "Zijn broers, familiehoofden, waren met 242. Verder Amassai, de zoon van Azareël, de zoon van Achzai, de zoon van Mesillemoth, de zoon van Immer."
+                },
+                {
+                    "verse": 14,
+                    "text": "Hun broers, dappere helden, waren met 128. Hun opzichter was Zabdiël, de zoon van Gedolim.",
+                    "html": "Hun broers, dappere helden, waren met 128. Hun opzichter was Zabdiël, de zoon van Gedolim."
+                },
+                {
+                    "verse": 15,
+                    "text": "Van de Levieten: Semaja, de zoon van Hassub, de zoon van Azrikam, de zoon van Hasabja, de zoon van Buni.",
+                    "html": "Van de Levieten: Semaja, de zoon van Hassub, de zoon van Azrikam, de zoon van Hasabja, de zoon van Buni."
+                },
+                {
+                    "verse": 16,
+                    "text": "Sabbethai en Jozabad, hoofden van de Levieten, gingen over het werk buiten het huis van God.",
+                    "html": "Sabbethai en Jozabad, hoofden van de Levieten, gingen over het werk buiten het huis van God."
+                },
+                {
+                    "verse": 17,
+                    "text": "Mattanja was het hoofd dat de dankzegging in het gebed begon. Hij was de zoon van Micha, de zoon van Zabdi, de zoon van Asaf. Bakbukja was de tweede onder zijn broers, en verder Abda, de zoon van Sammua, de zoon van Galal, de zoon van Jeduthun.",
+                    "html": "Mattanja was het hoofd dat de dankzegging in het gebed begon. Hij was de zoon van Micha, de zoon van Zabdi, de zoon van Asaf. Bakbukja was de tweede onder zijn broers, en verder Abda, de zoon van Sammua, de zoon van Galal, de zoon van Jeduthun."
+                },
+                {
+                    "verse": 18,
+                    "text": "Alle Levieten in de heilige stad waren met 284.",
+                    "html": "Alle Levieten in de heilige stad waren met 284."
+                },
+                {
+                    "verse": 19,
+                    "text": "De poortwachters Akkub en Talmon en hun broers, die de poorten bewaakten, waren met 172.",
+                    "html": "De poortwachters Akkub en Talmon en hun broers, die de poorten bewaakten, waren met 172."
+                },
+                {
+                    "verse": 20,
+                    "text": "De rest van Israël, met de priesters en de Levieten, woonde in alle steden van Juda, ieder op zijn erfdeel.",
+                    "html": "De rest van Israël, met de priesters en de Levieten, woonde in alle steden van Juda, ieder op zijn erfdeel."
+                },
+                {
+                    "verse": 21,
+                    "text": "De tempelknechten woonden op de Ofel. Ziha en Gispa gingen over hen.",
+                    "html": "De tempelknechten woonden op de Ofel. Ziha en Gispa gingen over hen."
+                },
+                {
+                    "verse": 22,
+                    "text": "De opzichter van de Levieten in Jeruzalem was Uzzi, de zoon van Bani, de zoon van Hasabja. Die was een zoon van Mattanja, de zoon van Micha. De zangers uit de nakomelingen van Asaf zorgden voor het werk in het huis van God.",
+                    "html": "De opzichter van de Levieten in Jeruzalem was Uzzi, de zoon van Bani, de zoon van Hasabja. Die was een zoon van Mattanja, de zoon van Micha. De zangers uit de nakomelingen van Asaf zorgden voor het werk in het huis van God."
+                },
+                {
+                    "verse": 23,
+                    "text": "Er was namelijk een bevel van de koning over hen. De zangers kregen elke dag hun vaste deel.",
+                    "html": "Er was namelijk een bevel van de koning over hen. De zangers kregen elke dag hun vaste deel."
+                },
+                {
+                    "verse": 24,
+                    "text": "Petahja, de zoon van Mesezabeël, uit de nakomelingen van Zerah, de zoon van Juda, stond de koning terzijde in alles wat het volk betrof.",
+                    "html": "Petahja, de zoon van Mesezabeël, uit de nakomelingen van Zerah, de zoon van Juda, stond de koning terzijde in alles wat het volk betrof."
+                },
+                {
+                    "verse": 25,
+                    "text": "Sommige mensen uit Juda woonden in de dorpen bij hun akkers. Zij woonden in Kirjath-Arba en de plaatsen eromheen, in Dibon en de plaatsen eromheen, en in Jekabzeël en zijn dorpen.",
+                    "html": "Sommige mensen uit Juda woonden in de dorpen bij hun akkers. Zij woonden in Kirjath-Arba en de plaatsen eromheen, in Dibon en de plaatsen eromheen, en in Jekabzeël en zijn dorpen."
+                },
+                {
+                    "verse": 26,
+                    "text": "Ook woonden zij in Jesua, Molada en Beth-Pelet,",
+                    "html": "Ook woonden zij in Jesua, Molada en Beth-Pelet,"
+                },
+                {
+                    "verse": 27,
+                    "text": "in Hazar-Sual, in Berseba en de plaatsen eromheen,",
+                    "html": "in Hazar-Sual, in Berseba en de plaatsen eromheen,"
+                },
+                {
+                    "verse": 28,
+                    "text": "in Ziklag, in Mechona en de plaatsen eromheen,",
+                    "html": "in Ziklag, in Mechona en de plaatsen eromheen,"
+                },
+                {
+                    "verse": 29,
+                    "text": "in En-Rimmon, Zora en Jarmuth,",
+                    "html": "in En-Rimmon, Zora en Jarmuth,"
+                },
+                {
+                    "verse": 30,
+                    "text": "in Zanoah, Adullam en zijn dorpen, in Lachis met zijn akkers en in Azeka met de plaatsen eromheen. Zij woonden dus van Berseba tot aan het dal Hinnom.",
+                    "html": "in Zanoah, Adullam en zijn dorpen, in Lachis met zijn akkers en in Azeka met de plaatsen eromheen. Zij woonden dus van Berseba tot aan het dal Hinnom."
+                },
+                {
+                    "verse": 31,
+                    "text": "De nakomelingen van Benjamin uit Geba woonden in Michmas, Aja, Beth-El en de plaatsen eromheen,",
+                    "html": "De nakomelingen van Benjamin uit Geba woonden in Michmas, Aja, Beth-El en de plaatsen eromheen,"
+                },
+                {
+                    "verse": 32,
+                    "text": "in Anathoth, Nob en Ananja,",
+                    "html": "in Anathoth, Nob en Ananja,"
+                },
+                {
+                    "verse": 33,
+                    "text": "in Hazor, Rama en Gitthaïm,",
+                    "html": "in Hazor, Rama en Gitthaïm,"
+                },
+                {
+                    "verse": 34,
+                    "text": "in Hadid, Zeboïm en Neballat,",
+                    "html": "in Hadid, Zeboïm en Neballat,"
+                },
+                {
+                    "verse": 35,
+                    "text": "en in Lod en Ono, in het dal van de vaklieden.",
+                    "html": "en in Lod en Ono, in het dal van de vaklieden."
+                },
+                {
+                    "verse": 36,
+                    "text": "Van de Levieten woonden sommige groepen uit Juda bij Benjamin.",
+                    "html": "Van de Levieten woonden sommige groepen uit Juda bij Benjamin."
+                }
+            ]
+        },
+        {
+            "chapter": 12,
+            "title": "De inwijding van de muur",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De priesters en Levieten van het eerste uur"
+                },
+                {
+                    "verse": 12,
+                    "title": "De familiehoofden onder Jojakim"
+                },
+                {
+                    "verse": 27,
+                    "title": "De optocht over de muur"
+                },
+                {
+                    "verse": 44,
+                    "title": "De zorg voor de tempeldienst"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Dit zijn de priesters en de Levieten die met Zerubbabel, de zoon van Sealthiël, en met Jesua optrokken: Seraja, Jeremia, Ezra,",
+                    "html": "Dit zijn de priesters en de Levieten die met Zerubbabel, de zoon van Sealthiël, en met Jesua optrokken: Seraja, Jeremia, Ezra,"
+                },
+                {
+                    "verse": 2,
+                    "text": "Amarja, Malluch, Hattus,",
+                    "html": "Amarja, Malluch, Hattus,"
+                },
+                {
+                    "verse": 3,
+                    "text": "Sechanja, Rehum, Meremoth,",
+                    "html": "Sechanja, Rehum, Meremoth,"
+                },
+                {
+                    "verse": 4,
+                    "text": "Iddo, Ginnethoi, Abia,",
+                    "html": "Iddo, Ginnethoi, Abia,"
+                },
+                {
+                    "verse": 5,
+                    "text": "Mijamin, Maädja, Bilga,",
+                    "html": "Mijamin, Maädja, Bilga,"
+                },
+                {
+                    "verse": 6,
+                    "text": "Semaja, Jojarib, Jedaja,",
+                    "html": "Semaja, Jojarib, Jedaja,"
+                },
+                {
+                    "verse": 7,
+                    "text": "Sallu, Amok, Hilkia en Jedaja. Dat waren de hoofden van de priesters en hun broers in de tijd van Jesua.",
+                    "html": "Sallu, Amok, Hilkia en Jedaja. Dat waren de hoofden van de priesters en hun broers in de tijd van Jesua."
+                },
+                {
+                    "verse": 8,
+                    "text": "De Levieten waren Jesua, Binnuï, Kadmiël, Serebja, Juda en Mattanja. Die laatste ging met zijn broers over de dankliederen.",
+                    "html": "De Levieten waren Jesua, Binnuï, Kadmiël, Serebja, Juda en Mattanja. Die laatste ging met zijn broers over de dankliederen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Bakbukja en Unni, hun broers, stonden tegenover hen bij de diensten.",
+                    "html": "Bakbukja en Unni, hun broers, stonden tegenover hen bij de diensten."
+                },
+                {
+                    "verse": 10,
+                    "text": "Jesua kreeg Jojakim, Jojakim kreeg Eljasib, en Eljasib kreeg Jojada.",
+                    "html": "Jesua kreeg Jojakim, Jojakim kreeg Eljasib, en Eljasib kreeg Jojada."
+                },
+                {
+                    "verse": 11,
+                    "text": "Jojada kreeg Jonathan, en Jonathan kreeg Jaddua.",
+                    "html": "Jojada kreeg Jonathan, en Jonathan kreeg Jaddua."
+                },
+                {
+                    "verse": 12,
+                    "text": "In de tijd van Jojakim waren dit de priesters, de familiehoofden. Van Seraja was dat Meraja, van Jeremia Hananja,",
+                    "html": "In de tijd van Jojakim waren dit de priesters, de familiehoofden. Van Seraja was dat Meraja, van Jeremia Hananja,"
+                },
+                {
+                    "verse": 13,
+                    "text": "van Ezra Mesullam, van Amarja Johanan,",
+                    "html": "van Ezra Mesullam, van Amarja Johanan,"
+                },
+                {
+                    "verse": 14,
+                    "text": "van Melichu Jonathan, van Sebanja Jozef,",
+                    "html": "van Melichu Jonathan, van Sebanja Jozef,"
+                },
+                {
+                    "verse": 15,
+                    "text": "van Harim Adna, van Merajoth Helkai,",
+                    "html": "van Harim Adna, van Merajoth Helkai,"
+                },
+                {
+                    "verse": 16,
+                    "text": "van Iddo Zacharia, van Ginnethon Mesullam,",
+                    "html": "van Iddo Zacharia, van Ginnethon Mesullam,"
+                },
+                {
+                    "verse": 17,
+                    "text": "van Abia Zichri, en van Minjamin en Moadja Piltai,",
+                    "html": "van Abia Zichri, en van Minjamin en Moadja Piltai,"
+                },
+                {
+                    "verse": 18,
+                    "text": "van Bilga Sammua, van Semaja Jonathan,",
+                    "html": "van Bilga Sammua, van Semaja Jonathan,"
+                },
+                {
+                    "verse": 19,
+                    "text": "van Jojarib Matthenai, van Jedaja Uzzi,",
+                    "html": "van Jojarib Matthenai, van Jedaja Uzzi,"
+                },
+                {
+                    "verse": 20,
+                    "text": "van Sallai Kallai, van Amok Heber,",
+                    "html": "van Sallai Kallai, van Amok Heber,"
+                },
+                {
+                    "verse": 21,
+                    "text": "van Hilkia Hasabja en van Jedaja Nethaneël.",
+                    "html": "van Hilkia Hasabja en van Jedaja Nethaneël."
+                },
+                {
+                    "verse": 22,
+                    "text": "In de tijd van Eljasib, Jojada, Johanan en Jaddua werden de familiehoofden van de Levieten opgeschreven. Ook de priesters werden opgeschreven, tot de regering van Darius de Pers.",
+                    "html": "In de tijd van Eljasib, Jojada, Johanan en Jaddua werden de familiehoofden van de Levieten opgeschreven. Ook de priesters werden opgeschreven, tot de regering van Darius de Pers."
+                },
+                {
+                    "verse": 23,
+                    "text": "De familiehoofden van de Levieten staan beschreven in het boek van de kronieken, tot de tijd van Johanan, de zoon van Eljasib.",
+                    "html": "De familiehoofden van de Levieten staan beschreven in het boek van de kronieken, tot de tijd van Johanan, de zoon van Eljasib."
+                },
+                {
+                    "verse": 24,
+                    "text": "De hoofden van de Levieten waren Hasabja, Serebja en Jesua, de zoon van Kadmiël. Hun broers stonden tegenover hen om te prijzen en te danken, groep tegenover groep, zoals David, de man van God, het bevolen had.",
+                    "html": "De hoofden van de Levieten waren Hasabja, Serebja en Jesua, de zoon van Kadmiël. Hun broers stonden tegenover hen om te prijzen en te danken, groep tegenover groep, zoals David, de man van God, het bevolen had."
+                },
+                {
+                    "verse": 25,
+                    "text": "Mattanja, Bakbukja, Obadja, Mesullam, Talmon en Akkub waren poortwachters. Zij hielden de wacht bij de voorraadkamers van de poorten.",
+                    "html": "Mattanja, Bakbukja, Obadja, Mesullam, Talmon en Akkub waren poortwachters. Zij hielden de wacht bij de voorraadkamers van de poorten."
+                },
+                {
+                    "verse": 26,
+                    "text": "Zij deden dienst in de tijd van Jojakim, de zoon van Jesua, de zoon van Jozadak. Ook deden zij dat in de tijd van Nehemia, de landvoogd, en van de priester Ezra, de schriftgeleerde.",
+                    "html": "Zij deden dienst in de tijd van Jojakim, de zoon van Jesua, de zoon van Jozadak. Ook deden zij dat in de tijd van Nehemia, de landvoogd, en van de priester Ezra, de schriftgeleerde."
+                },
+                {
+                    "verse": 27,
+                    "text": "Voor de inwijding van de muur van Jeruzalem zochten zij de Levieten uit al hun plaatsen op. Zij brachten hen naar Jeruzalem om de inwijding met vreugde te vieren, met dankliederen en gezang, met cimbalen, luiten en harpen.",
+                    "html": "Voor de inwijding van de muur van Jeruzalem zochten zij de Levieten uit al hun plaatsen op. Zij brachten hen naar Jeruzalem om de inwijding met vreugde te vieren, met dankliederen en gezang, met cimbalen, luiten en harpen."
+                },
+                {
+                    "verse": 28,
+                    "text": "De zangers kwamen bijeen uit de vlakte rond Jeruzalem en uit de dorpen van de Netofathieten.",
+                    "html": "De zangers kwamen bijeen uit de vlakte rond Jeruzalem en uit de dorpen van de Netofathieten."
+                },
+                {
+                    "verse": 29,
+                    "text": "Zij kwamen ook uit Beth-Gilgal en uit de velden van Geba en Azmaveth. De zangers hadden namelijk dorpen voor zichzelf gebouwd rond Jeruzalem.",
+                    "html": "Zij kwamen ook uit Beth-Gilgal en uit de velden van Geba en Azmaveth. De zangers hadden namelijk dorpen voor zichzelf gebouwd rond Jeruzalem."
+                },
+                {
+                    "verse": 30,
+                    "text": "De priesters en de Levieten reinigden zichzelf. Daarna reinigden zij het volk, de poorten en de muur.",
+                    "html": "De priesters en de Levieten reinigden zichzelf. Daarna reinigden zij het volk, de poorten en de muur."
+                },
+                {
+                    "verse": 31,
+                    "text": "Toen liet ik de leiders van Juda de muur op gaan. Ik stelde twee grote dankkoren op die in optocht liepen. Het ene ging rechts over de muur, naar de Mestpoort toe.",
+                    "html": "Toen liet ik de leiders van Juda de muur op gaan. Ik stelde twee grote dankkoren op die in optocht liepen. Het ene ging rechts over de muur, naar de Mestpoort toe."
+                },
+                {
+                    "verse": 32,
+                    "text": "Achter hen liepen Hosaja en de helft van de leiders van Juda.",
+                    "html": "Achter hen liepen Hosaja en de helft van de leiders van Juda."
+                },
+                {
+                    "verse": 33,
+                    "text": "Ook liepen Azarja, Ezra en Mesullam mee,",
+                    "html": "Ook liepen Azarja, Ezra en Mesullam mee,"
+                },
+                {
+                    "verse": 34,
+                    "text": "met Juda, Benjamin, Semaja en Jeremia.",
+                    "html": "met Juda, Benjamin, Semaja en Jeremia."
+                },
+                {
+                    "verse": 35,
+                    "text": "Van de zonen van de priesters liepen er mee met trompetten: Zacharja, de zoon van Jonathan, de zoon van Semaja. Die was een zoon van Mattanja, de zoon van Michaja, de zoon van Zakkur, de zoon van Asaf.",
+                    "html": "Van de zonen van de priesters liepen er mee met trompetten: Zacharja, de zoon van Jonathan, de zoon van Semaja. Die was een zoon van Mattanja, de zoon van Michaja, de zoon van Zakkur, de zoon van Asaf."
+                },
+                {
+                    "verse": 36,
+                    "text": "Zijn broers Semaja, Azareël, Milalai, Gilalai, Maäi, Nethaneël, Juda en Hanani liepen mee. Zij hadden de muziekinstrumenten van David, de man van God, bij zich. Ezra, de schriftgeleerde, liep voor hen uit.",
+                    "html": "Zijn broers Semaja, Azareël, Milalai, Gilalai, Maäi, Nethaneël, Juda en Hanani liepen mee. Zij hadden de muziekinstrumenten van David, de man van God, bij zich. Ezra, de schriftgeleerde, liep voor hen uit."
+                },
+                {
+                    "verse": 37,
+                    "text": "Bij de Bronpoort gingen zij recht vooruit omhoog langs de trappen van de Stad van David. Zij liepen over de opgang van de muur, langs het huis van David, tot aan de Waterpoort in het oosten.",
+                    "html": "Bij de Bronpoort gingen zij recht vooruit omhoog langs de trappen van de Stad van David. Zij liepen over de opgang van de muur, langs het huis van David, tot aan de Waterpoort in het oosten."
+                },
+                {
+                    "verse": 38,
+                    "text": "Het tweede dankkoor liep de andere kant op, en ik liep erachter met de helft van het volk. Wij gingen over de muur, langs de Bakoventoren tot aan de brede muur.",
+                    "html": "Het tweede dankkoor liep de andere kant op, en ik liep erachter met de helft van het volk. Wij gingen over de muur, langs de Bakoventoren tot aan de brede muur."
+                },
+                {
+                    "verse": 39,
+                    "text": "Daarna liepen wij langs de Efraïmpoort, de Oude Poort en de Vispoort, langs de toren Hananeël en de toren Mea, tot aan de Schaapspoort. Bij de Wachtpoort bleven zij staan.",
+                    "html": "Daarna liepen wij langs de Efraïmpoort, de Oude Poort en de Vispoort, langs de toren Hananeël en de toren Mea, tot aan de Schaapspoort. Bij de Wachtpoort bleven zij staan."
+                },
+                {
+                    "verse": 40,
+                    "text": "Daarna stonden de beide dankkoren in het huis van God, en ik ook, met de helft van de bestuurders.",
+                    "html": "Daarna stonden de beide dankkoren in het huis van God, en ik ook, met de helft van de bestuurders."
+                },
+                {
+                    "verse": 41,
+                    "text": "De priesters Eljakim, Maäseja, Minjamin, Michaja, Eljoënai, Zacharja en Hananja stonden er met trompetten.",
+                    "html": "De priesters Eljakim, Maäseja, Minjamin, Michaja, Eljoënai, Zacharja en Hananja stonden er met trompetten."
+                },
+                {
+                    "verse": 42,
+                    "text": "Verder stonden er Maäseja, Semaja, Eleazar, Uzzi, Johanan, Malchia, Elam en Ezer. De zangers lieten zich horen, met Jizrahja als leider.",
+                    "html": "Verder stonden er Maäseja, Semaja, Eleazar, Uzzi, Johanan, Malchia, Elam en Ezer. De zangers lieten zich horen, met Jizrahja als leider."
+                },
+                {
+                    "verse": 43,
+                    "text": "Die dag brachten zij grote offers en waren zij blij, want God had hun grote blijdschap gegeven. Ook de vrouwen en de kinderen waren blij. De vreugde van Jeruzalem was tot in de verte te horen.",
+                    "html": "Die dag brachten zij grote offers en waren zij blij, want God had hun grote blijdschap gegeven. Ook de vrouwen en de kinderen waren blij. De vreugde van Jeruzalem was tot in de verte te horen."
+                },
+                {
+                    "verse": 44,
+                    "text": "Diezelfde dag stelden zij mannen aan over de kamers voor de schatten, de hefoffers, de eerstelingen en de tienden. Zij moesten daarin uit de akkers bij de steden verzamelen wat de wet aan de priesters en de Levieten toewees. Juda was namelijk blij met de priesters en de Levieten die daar hun dienst deden.",
+                    "html": "Diezelfde dag stelden zij mannen aan over de kamers voor de schatten, de hefoffers, de eerstelingen en de tienden. Zij moesten daarin uit de akkers bij de steden verzamelen wat de wet aan de priesters en de Levieten toewees. Juda was namelijk blij met de priesters en de Levieten die daar hun dienst deden."
+                },
+                {
+                    "verse": 45,
+                    "text": "Zij deden de dienst van hun God en de dienst van de reiniging. Dat gold ook voor de zangers en de poortwachters, zoals David en zijn zoon Salomo het bevolen hadden.",
+                    "html": "Zij deden de dienst van hun God en de dienst van de reiniging. Dat gold ook voor de zangers en de poortwachters, zoals David en zijn zoon Salomo het bevolen hadden."
+                },
+                {
+                    "verse": 46,
+                    "text": "Al in de tijd van David en Asaf waren er namelijk leiders van de zangers en van de lof- en dankliederen voor God.",
+                    "html": "Al in de tijd van David en Asaf waren er namelijk leiders van de zangers en van de lof- en dankliederen voor God."
+                },
+                {
+                    "verse": 47,
+                    "text": "Daarom gaf heel Israël in de tijd van Zerubbabel en van Nehemia elke dag de vaste delen voor de zangers en de poortwachters. Zij gaven ook gewijde gaven voor de Levieten, en de Levieten gaven die aan de nakomelingen van Aäron.",
+                    "html": "Daarom gaf heel Israël in de tijd van Zerubbabel en van Nehemia elke dag de vaste delen voor de zangers en de poortwachters. Zij gaven ook gewijde gaven voor de Levieten, en de Levieten gaven die aan de nakomelingen van Aäron."
+                }
+            ]
+        },
+        {
+            "chapter": 13,
+            "title": "Nehemia grijpt in",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Tobia wordt uit de tempel gezet"
+                },
+                {
+                    "verse": 10,
+                    "title": "De tienden voor de Levieten"
+                },
+                {
+                    "verse": 15,
+                    "title": "De sabbat in Jeruzalem"
+                },
+                {
+                    "verse": 23,
+                    "title": "Huwelijken met vreemde vrouwen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de vergadering van God mochten komen.",
+                    "html": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de vergadering van God mochten komen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij waren de Israëlieten namelijk niet met brood en water tegemoetgekomen. Zij hadden zelfs Bileam gehuurd om hen te vervloeken, maar onze God maakte van die vloek een zegen.",
+                    "html": "Zij waren de Israëlieten namelijk niet met brood en water tegemoetgekomen. Zij hadden zelfs Bileam gehuurd om hen te vervloeken, maar onze God maakte van die vloek een zegen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen zij deze wet hoorden, zonderden zij iedereen van vreemde afkomst van Israël af.",
+                    "html": "Toen zij deze wet hoorden, zonderden zij iedereen van vreemde afkomst van Israël af."
+                },
+                {
+                    "verse": 4,
+                    "text": "De priester Eljasib ging over de kamers van het huis van onze God. Hij was al eerder familie van Tobia geworden.",
+                    "html": "De priester Eljasib ging over de kamers van het huis van onze God. Hij was al eerder familie van Tobia geworden."
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij had voor hem een grote kamer ingericht. Daar bracht men eerst het graanoffer, de wierook en het gerei. Ook lagen daar de tienden van graan, nieuwe wijn en olie voor de Levieten, de zangers en de poortwachters, en het hefoffer van de priesters.",
+                    "html": "Hij had voor hem een grote kamer ingericht. Daar bracht men eerst het graanoffer, de wierook en het gerei. Ook lagen daar de tienden van graan, nieuwe wijn en olie voor de Levieten, de zangers en de poortwachters, en het hefoffer van de priesters."
+                },
+                {
+                    "verse": 6,
+                    "text": "Bij dit alles was ik niet in Jeruzalem. In het tweeëndertigste jaar van Arthahsasta, de koning van Babel, was ik naar de koning gegaan. Na een tijd vroeg ik de koning opnieuw verlof.",
+                    "html": "Bij dit alles was ik niet in Jeruzalem. In het tweeëndertigste jaar van Arthahsasta, de koning van Babel, was ik naar de koning gegaan. Na een tijd vroeg ik de koning opnieuw verlof."
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik kwam in Jeruzalem en hoorde van het kwaad dat Eljasib voor Tobia gedaan had. Hij had een kamer voor hem gemaakt in de voorhoven van het huis van God.",
+                    "html": "Ik kwam in Jeruzalem en hoorde van het kwaad dat Eljasib voor Tobia gedaan had. Hij had een kamer voor hem gemaakt in de voorhoven van het huis van God."
+                },
+                {
+                    "verse": 8,
+                    "text": "Dat beviel mij helemaal niet. Ik gooide alle spullen van Tobia de kamer uit.",
+                    "html": "Dat beviel mij helemaal niet. Ik gooide alle spullen van Tobia de kamer uit."
+                },
+                {
+                    "verse": 9,
+                    "text": "Verder gaf ik bevel de kamers te reinigen. Ik bracht het gerei van het huis van God er weer in, met het graanoffer en de wierook.",
+                    "html": "Verder gaf ik bevel de kamers te reinigen. Ik bracht het gerei van het huis van God er weer in, met het graanoffer en de wierook."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ook hoorde ik dat het deel van de Levieten niet gegeven was. Daardoor waren de Levieten en de zangers die het werk deden weggegaan, ieder naar zijn eigen akker.",
+                    "html": "Ook hoorde ik dat het deel van de Levieten niet gegeven was. Daardoor waren de Levieten en de zangers die het werk deden weggegaan, ieder naar zijn eigen akker."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik klaagde de bestuurders aan en zei: Waarom is het huis van God verwaarloosd? Ik riep de Levieten bijeen en zette hen weer op hun plaats.",
+                    "html": "Ik klaagde de bestuurders aan en zei: <span class=\"direct-speech\"><i>Waarom is het huis van God verwaarloosd?</i></span> Ik riep de Levieten bijeen en zette hen weer op hun plaats."
+                },
+                {
+                    "verse": 12,
+                    "text": "Toen bracht heel Juda de tienden van het graan, de nieuwe wijn en de olie naar de voorraadkamers.",
+                    "html": "Toen bracht heel Juda de tienden van het graan, de nieuwe wijn en de olie naar de voorraadkamers."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik stelde als beheerders over de voorraden aan: de priester Selemja, de schrijver Zadok en Pedaja uit de Levieten. Hanan, de zoon van Zakkur, de zoon van Mattanja, stond hen bij. Zij golden als betrouwbaar, en zij moesten de delen aan hun broers uitdelen.",
+                    "html": "Ik stelde als beheerders over de voorraden aan: de priester Selemja, de schrijver Zadok en Pedaja uit de Levieten. Hanan, de zoon van Zakkur, de zoon van Mattanja, stond hen bij. Zij golden als betrouwbaar, en zij moesten de delen aan hun broers uitdelen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Denk aan mij, mijn God, om wat ik hierin gedaan heb. Wis de goede daden niet uit die ik voor het huis van mijn God en zijn diensten gedaan heb.",
+                    "html": "Denk aan mij, mijn God, om wat ik hierin gedaan heb. Wis de goede daden niet uit die ik voor het huis van mijn God en zijn diensten gedaan heb."
+                },
+                {
+                    "verse": 15,
+                    "text": "In die tijd zag ik in Juda mensen op de sabbat de wijnpers treden. Zij haalden ook graanschoven binnen en laadden die op ezels, met wijn, druiven en vijgen. Al die lading brachten zij op de sabbat in Jeruzalem. Ik waarschuwde hen op de dag dat zij die waren verkochten.",
+                    "html": "In die tijd zag ik in Juda mensen op de sabbat de wijnpers treden. Zij haalden ook graanschoven binnen en laadden die op ezels, met wijn, druiven en vijgen. Al die lading brachten zij op de sabbat in Jeruzalem. Ik waarschuwde hen op de dag dat zij die waren verkochten."
+                },
+                {
+                    "verse": 16,
+                    "text": "Er woonden ook mensen uit Tyrus, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem.",
+                    "html": "Er woonden ook mensen uit Tyrus, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem."
+                },
+                {
+                    "verse": 17,
+                    "text": "Ik klaagde de edelen van Juda aan en zei tegen hen: Wat een slechte zaak doet u hier! U ontheiligt de sabbatdag.",
+                    "html": "Ik klaagde de edelen van Juda aan en zei tegen hen: <span class=\"direct-speech\"><i>Wat een slechte zaak doet u hier! U ontheiligt de sabbatdag.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Deden uw voorouders niet hetzelfde? Daarom bracht onze God al dit onheil over ons en over deze stad. En u maakt de brandende toorn over Israël nog groter door de sabbat te ontheiligen.",
+                    "html": "<span class=\"direct-speech\"><i>Deden uw voorouders niet hetzelfde? Daarom bracht onze God al dit onheil over ons en over deze stad. En u maakt de brandende toorn over Israël nog groter door de sabbat te ontheiligen.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Toen het in de poorten van Jeruzalem donker werd, vlak voor de sabbat, gaf ik bevel de deuren te sluiten. Ik beval dat zij pas na de sabbat weer open mochten. Bij de poorten zette ik een paar van mijn mannen neer, zodat er op de sabbat geen lading binnenkwam.",
+                    "html": "Toen het in de poorten van Jeruzalem donker werd, vlak voor de sabbat, gaf ik bevel de deuren te sluiten. Ik beval dat zij pas na de sabbat weer open mochten. Bij de poorten zette ik een paar van mijn mannen neer, zodat er op de sabbat geen lading binnenkwam."
+                },
+                {
+                    "verse": 20,
+                    "text": "Toen overnachtten de handelaars en de verkopers van allerlei koopwaar een paar keer buiten Jeruzalem.",
+                    "html": "Toen overnachtten de handelaars en de verkopers van allerlei koopwaar een paar keer buiten Jeruzalem."
+                },
+                {
+                    "verse": 21,
+                    "text": "Ik waarschuwde hen en zei: Waarom overnacht u tegenover de muur? Als u het weer doet, sla ik de hand aan u. Van toen af kwamen zij niet meer op de sabbat.",
+                    "html": "Ik waarschuwde hen en zei: <span class=\"direct-speech\"><i>Waarom overnacht u tegenover de muur? Als u het weer doet, sla ik de hand aan u.</i></span> Van toen af kwamen zij niet meer op de sabbat."
+                },
+                {
+                    "verse": 22,
+                    "text": "Verder zei ik tegen de Levieten dat zij zich moesten reinigen en de poorten moesten bewaken, om de sabbatdag heilig te houden. Denk ook hierin aan mij, mijn God, en spaar mij naar uw grote trouw.",
+                    "html": "Verder zei ik tegen de Levieten dat zij zich moesten reinigen en de poorten moesten bewaken, om de sabbatdag heilig te houden. Denk ook hierin aan mij, mijn God, en spaar mij naar uw grote trouw."
+                },
+                {
+                    "verse": 23,
+                    "text": "In die tijd zag ik ook Joden die vrouwen uit Asdod, Ammon en Moab bij zich hadden laten wonen.",
+                    "html": "In die tijd zag ik ook Joden die vrouwen uit Asdod, Ammon en Moab bij zich hadden laten wonen."
+                },
+                {
+                    "verse": 24,
+                    "text": "Hun kinderen spraken half de taal van Asdod. Zij konden geen Joods spreken, maar spraken de taal van het ene of het andere volk.",
+                    "html": "Hun kinderen spraken half de taal van Asdod. Zij konden geen Joods spreken, maar spraken de taal van het ene of het andere volk."
+                },
+                {
+                    "verse": 25,
+                    "text": "Ik klaagde hen aan, vervloekte hen en sloeg sommige mannen. Ik trok hun de haren uit en liet hen bij God zweren: Geef uw dochters niet aan hun zonen. Neem hun dochters niet voor uw zonen of voor uzelf.",
+                    "html": "Ik klaagde hen aan, vervloekte hen en sloeg sommige mannen. Ik trok hun de haren uit en liet hen bij God zweren: <span class=\"direct-speech\"><i>Geef uw dochters niet aan hun zonen. Neem hun dochters niet voor uw zonen of voor uzelf.</i></span>"
+                },
+                {
+                    "verse": 26,
+                    "text": "Heeft Salomo, de koning van Israël, daarin niet gezondigd? Onder veel volken was er geen koning zoals hij. God had hem lief en maakte hem koning over heel Israël. Toch brachten de vreemde vrouwen ook hem tot zonde.",
+                    "html": "<span class=\"direct-speech\"><i>Heeft Salomo, de koning van Israël, daarin niet gezondigd? Onder veel volken was er geen koning zoals hij. God had hem lief en maakte hem koning over heel Israël. Toch brachten de vreemde vrouwen ook hem tot zonde.</i></span>"
+                },
+                {
+                    "verse": 27,
+                    "text": "Zouden wij dan naar u luisteren en al dit grote kwaad doen? Zouden wij ontrouw worden aan onze God door vreemde vrouwen bij ons te laten wonen?",
+                    "html": "<span class=\"direct-speech\"><i>Zouden wij dan naar u luisteren en al dit grote kwaad doen? Zouden wij ontrouw worden aan onze God door vreemde vrouwen bij ons te laten wonen?</i></span>"
+                },
+                {
+                    "verse": 28,
+                    "text": "Ook was een van de zonen van Jojada, de zoon van de hogepriester Eljasib, de schoonzoon van Sanballat uit Horon geworden. Daarom joeg ik hem bij mij weg.",
+                    "html": "Ook was een van de zonen van Jojada, de zoon van de hogepriester Eljasib, de schoonzoon van Sanballat uit Horon geworden. Daarom joeg ik hem bij mij weg."
+                },
+                {
+                    "verse": 29,
+                    "text": "Denk aan hen, mijn God, want zij hebben het priesterschap onrein gemaakt, en ook het verbond van het priesterschap en van de Levieten.",
+                    "html": "Denk aan hen, mijn God, want zij hebben het priesterschap onrein gemaakt, en ook het verbond van het priesterschap en van de Levieten."
+                },
+                {
+                    "verse": 30,
+                    "text": "Zo reinigde ik hen van alles wat vreemd was. Ik regelde de diensten van de priesters en de Levieten, ieder op zijn werk.",
+                    "html": "Zo reinigde ik hen van alles wat vreemd was. Ik regelde de diensten van de priesters en de Levieten, ieder op zijn werk."
+                },
+                {
+                    "verse": 31,
+                    "text": "Ook regelde ik het brengen van het hout op vaste tijden en het brengen van de eerstelingen. Denk aan mij ten goede, mijn God.",
+                    "html": "Ook regelde ik het brengen van het hout op vaste tijden en het brengen van de eerstelingen. Denk aan mij ten goede, mijn God."
+                }
+            ]
+        }
+    ]
+}

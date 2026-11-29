@@ -1,0 +1,640 @@
+{
+    "book": {
+        "slug": "estherapocrief",
+        "name": "Esther (apocrief)",
+        "testament": "AP",
+        "order": 47
+    },
+    "chapters": [
+        {
+            "chapter": 10,
+            "title": "Mordechai legt zijn droom uit",
+            "headings": [
+                {
+                    "verse": 4,
+                    "title": "De kleine bron werd een rivier"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 4,
+                    "text": "Mordechai zei: Dit is van God gekomen.",
+                    "html": "Mordechai zei: <span class=\"direct-speech\"><i>Dit is van God gekomen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Want ik denk aan de droom die ik hierover gezien heb, en geen onderdeel daarvan is voorbijgegaan.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik denk aan de droom die ik hierover gezien heb, en geen onderdeel daarvan is voorbijgegaan.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "De kleine bron is een rivier geworden, en er was licht en een zon en veel water. Die rivier is Esther, met wie de koning getrouwd is en die hij koningin gemaakt heeft.",
+                    "html": "<span class=\"direct-speech\"><i>De kleine bron is een rivier geworden, en er was licht en een zon en veel water. Die rivier is Esther, met wie de koning getrouwd is en die hij koningin gemaakt heeft.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "De twee draken zijn ik en Haman.",
+                    "html": "<span class=\"direct-speech\"><i>De twee draken zijn ik en Haman.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "En de volken zijn die samengekomen waren om de naam van de Joden uit te wissen.",
+                    "html": "<span class=\"direct-speech\"><i>En de volken zijn die samengekomen waren om de naam van de Joden uit te wissen.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Mijn volk is het volk van Israël, dat tot God riep en gered werd. De Heere heeft Zijn volk behouden en verlost uit al deze rampen, en God heeft grote tekenen en wonderen gedaan, zoals er onder de volken niet gebeurd zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn volk is het volk van Israël, dat tot God riep en gered werd. De Heere heeft Zijn volk behouden en verlost uit al deze rampen, en God heeft grote tekenen en wonderen gedaan, zoals er onder de volken niet gebeurd zijn.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Daarom heeft Hij twee loten gemaakt: één voor het volk van God en één voor alle volken.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom heeft Hij twee loten gemaakt: één voor het volk van God en één voor alle volken.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "En deze twee loten zijn voor God gekomen op het uur, de tijd en de dag van het oordeel, dat over alle volken is vastgesteld.",
+                    "html": "<span class=\"direct-speech\"><i>En deze twee loten zijn voor God gekomen op het uur, de tijd en de dag van het oordeel, dat over alle volken is vastgesteld.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "God heeft aan Zijn volk gedacht en Zijn erfdeel recht gedaan.",
+                    "html": "<span class=\"direct-speech\"><i>God heeft aan Zijn volk gedacht en Zijn erfdeel recht gedaan.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Daarom zullen deze dagen voor hen feestdagen zijn, in de maand Adar, op de veertiende dag van die maand, met samenkomst, vreugde en blijdschap voor God, door elk geslacht, voor altijd, onder Zijn volk.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zullen deze dagen voor hen feestdagen zijn, in de maand Adar, op de veertiende dag van die maand, met samenkomst, vreugde en blijdschap voor God, door elk geslacht, voor altijd, onder Zijn volk.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 11,
+            "title": "De droom van Mordechai",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Hoe deze brief in Jeruzalem kwam"
+                },
+                {
+                    "verse": 4,
+                    "title": "Twee draken en een kleine bron"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "In het vierde jaar van de regering van Ptolemeüs en Cleopatra brachten Dositheüs, die zei dat hij priester en Leviet was, en zijn zoon Ptolemeüs deze brief over het Purimfeest mee. Zij zeiden dat hij echt was en dat Lysimachus, de zoon van Ptolemeüs, hem in Jeruzalem vertaald had.",
+                    "html": "In het vierde jaar van de regering van Ptolemeüs en Cleopatra brachten Dositheüs, die zei dat hij priester en Leviet was, en zijn zoon Ptolemeüs deze brief over het Purimfeest mee. Zij zeiden dat hij echt was en dat Lysimachus, de zoon van Ptolemeüs, hem in Jeruzalem vertaald had."
+                },
+                {
+                    "verse": 2,
+                    "text": "In het tweede jaar van de regering van Artaxerxes de Grote, op de eerste dag van de maand Nisan, had Mordechai een droom, de zoon van Jaïr, de zoon van Simeï, de zoon van Kis, uit de stam Benjamin. Hij was een Joodse man die in de stad Susan woonde, een aanzienlijk man en een dienaar aan het hof van de koning.",
+                    "html": "In het tweede jaar van de regering van Artaxerxes de Grote, op de eerste dag van de maand Nisan, had Mordechai een droom, de zoon van Jaïr, de zoon van Simeï, de zoon van Kis, uit de stam Benjamin. Hij was een Joodse man die in de stad Susan woonde, een aanzienlijk man en een dienaar aan het hof van de koning."
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij was een van de ballingen die koning Nebukadnezar uit Jeruzalem naar Babel had weggevoerd, samen met Jechonia, de koning van Juda. En dit was zijn droom:",
+                    "html": "Hij was een van de ballingen die koning Nebukadnezar uit Jeruzalem naar Babel had weggevoerd, samen met Jechonia, de koning van Juda. En dit was zijn droom:"
+                },
+                {
+                    "verse": 4,
+                    "text": "Kijk, er was een geluid van rumoer en donderslagen, aardbeving en onrust op de aarde. En kijk, er kwamen twee grote draken tevoorschijn, allebei klaar om te vechten, en hun gebrul werd luid.",
+                    "html": "Kijk, er was een geluid van rumoer en donderslagen, aardbeving en onrust op de aarde. En kijk, er kwamen twee grote draken tevoorschijn, allebei klaar om te vechten, en hun gebrul werd luid."
+                },
+                {
+                    "verse": 5,
+                    "text": "Door hun gebrul maakten alle volken zich klaar voor oorlog, om te strijden tegen het volk van de rechtvaardigen.",
+                    "html": "Door hun gebrul maakten alle volken zich klaar voor oorlog, om te strijden tegen het volk van de rechtvaardigen."
+                },
+                {
+                    "verse": 6,
+                    "text": "En kijk, het was een dag van duisternis en donkerheid, van verdrukking en benauwdheid; er was grote jammer en onrust op de aarde.",
+                    "html": "En kijk, het was een dag van duisternis en donkerheid, van verdrukking en benauwdheid; er was grote jammer en onrust op de aarde."
+                },
+                {
+                    "verse": 7,
+                    "text": "Heel het rechtvaardige volk raakte in verwarring, bang voor hun ondergang, en zij maakten zich klaar om te sterven.",
+                    "html": "Heel het rechtvaardige volk raakte in verwarring, bang voor hun ondergang, en zij maakten zich klaar om te sterven."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zij riepen luid tot God, en uit hun geroep kwam, als uit een kleine bron, een grote rivier met veel water voort.",
+                    "html": "Zij riepen luid tot God, en uit hun geroep kwam, als uit een kleine bron, een grote rivier met veel water voort."
+                },
+                {
+                    "verse": 9,
+                    "text": "Het licht en de zon gingen op, de nederigen werden verhoogd en zij verslonden de aanzienlijken.",
+                    "html": "Het licht en de zon gingen op, de nederigen werden verhoogd en zij verslonden de aanzienlijken."
+                },
+                {
+                    "verse": 10,
+                    "text": "Mordechai, die deze droom gezien had, werd wakker en dacht na over wat God wilde doen. Hij bewaarde die droom in zijn hart en wilde hem op alle manieren begrijpen, tot die nacht toe.",
+                    "html": "Mordechai, die deze droom gezien had, werd wakker en dacht na over wat God wilde doen. Hij bewaarde die droom in zijn hart en wilde hem op alle manieren begrijpen, tot die nacht toe."
+                }
+            ]
+        },
+        {
+            "chapter": 12,
+            "title": "Mordechai ontdekt een samenzwering",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De twee kamerdienaars"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Mordechai rustte op het hof samen met Gabatha en Tharra, de twee kamerdienaars van de koning die het hof bewaakten.",
+                    "html": "Mordechai rustte op het hof samen met Gabatha en Tharra, de twee kamerdienaars van de koning die het hof bewaakten."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hij hoorde hun gesprek, lette op hun zorgen en kwam erachter dat zij van plan waren de hand te slaan aan koning Artaxerxes. Hij waarschuwde de koning voor hen.",
+                    "html": "Hij hoorde hun gesprek, lette op hun zorgen en kwam erachter dat zij van plan waren de hand te slaan aan koning Artaxerxes. Hij waarschuwde de koning voor hen."
+                },
+                {
+                    "verse": 3,
+                    "text": "De koning liet zijn twee kamerdienaars ondervragen, en toen zij bekend hadden, werden zij opgehangen.",
+                    "html": "De koning liet zijn twee kamerdienaars ondervragen, en toen zij bekend hadden, werden zij opgehangen."
+                },
+                {
+                    "verse": 4,
+                    "text": "De koning schreef dit op in zijn kroniek, en ook Mordechai schreef hierover.",
+                    "html": "De koning schreef dit op in zijn kroniek, en ook Mordechai schreef hierover."
+                },
+                {
+                    "verse": 5,
+                    "text": "De koning gaf opdracht dat Mordechai aan zijn hof zou dienen, en hij gaf hem daarvoor geschenken.",
+                    "html": "De koning gaf opdracht dat Mordechai aan zijn hof zou dienen, en hij gaf hem daarvoor geschenken."
+                },
+                {
+                    "verse": 6,
+                    "text": "Haman, de zoon van Ammedatha uit Buga, stond in aanzien bij de koning, en hij zocht Mordechai en zijn volk kwaad te doen, om die twee kamerdienaars.",
+                    "html": "Haman, de zoon van Ammedatha uit Buga, stond in aanzien bij de koning, en hij zocht Mordechai en zijn volk kwaad te doen, om die twee kamerdienaars."
+                }
+            ]
+        },
+        {
+            "chapter": 13,
+            "title": "De brief van Haman en het gebed van Mordechai",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Het bevel tegen de Joden"
+                },
+                {
+                    "verse": 8,
+                    "title": "Mordechai bidt"
+                },
+                {
+                    "verse": 16,
+                    "title": "Spaar Uw volk"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De grote koning Artaxerxes schrijft dit van India tot aan Ethiopië aan de bestuurders van de honderdzevenentwintig provincies en aan de landvoogden die onder hen staan:",
+                    "html": "De grote koning Artaxerxes schrijft dit van India tot aan Ethiopië aan de bestuurders van de honderdzevenentwintig provincies en aan de landvoogden die onder hen staan:"
+                },
+                {
+                    "verse": 2,
+                    "text": "Hoewel ik over veel volken heers en heel de aarde onder mijn macht heb, heb ik mij niet op mijn macht willen laten voorstaan. Ik heb altijd bescheiden en vriendelijk geregeerd, mijn onderdanen een rustig leven willen geven, mijn koninkrijk vreedzaam willen houden, het reizen tot aan de uiterste grenzen veilig willen maken en zo de vrede willen herstellen waar alle mensen naar verlangen.",
+                    "html": "<span class=\"direct-speech\"><i>Hoewel ik over veel volken heers en heel de aarde onder mijn macht heb, heb ik mij niet op mijn macht willen laten voorstaan. Ik heb altijd bescheiden en vriendelijk geregeerd, mijn onderdanen een rustig leven willen geven, mijn koninkrijk vreedzaam willen houden, het reizen tot aan de uiterste grenzen veilig willen maken en zo de vrede willen herstellen waar alle mensen naar verlangen.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Toen ik mijn raadgevers vroeg hoe dat tot een goed einde gebracht kon worden, heeft Haman, die bij ons uitblinkt in verstand, die bewezen heeft onveranderlijk welwillend en standvastig trouw te zijn en die de tweede ereplaats in ons koninkrijk heeft gekregen, ons erop gewezen",
+                    "html": "<span class=\"direct-speech\"><i>Toen ik mijn raadgevers vroeg hoe dat tot een goed einde gebracht kon worden, heeft Haman, die bij ons uitblinkt in verstand, die bewezen heeft onveranderlijk welwillend en standvastig trouw te zijn en die de tweede ereplaats in ons koninkrijk heeft gekregen, ons erop gewezen</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "dat er onder alle volken op de aarde één vijandig volk verspreid leeft, dat in zijn wetten tegen alle volken ingaat, de bevelen van de koningen voortdurend veracht, zodat ons onberispelijke bestuur niet kan worden uitgevoerd.",
+                    "html": "<span class=\"direct-speech\"><i>dat er onder alle volken op de aarde één vijandig volk verspreid leeft, dat in zijn wetten tegen alle volken ingaat, de bevelen van de koningen voortdurend veracht, zodat ons onberispelijke bestuur niet kan worden uitgevoerd.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Omdat wij dan vernomen hebben hoe dit ene volk altijd overhoop ligt met alle andere mensen, zijn gewoonten verandert door een vreemde invoering van wetten, en hoe het als vijand van onze zaak heel slechte dingen doet, zodat ons koninkrijk niet tot bloei komt,",
+                    "html": "<span class=\"direct-speech\"><i>Omdat wij dan vernomen hebben hoe dit ene volk altijd overhoop ligt met alle andere mensen, zijn gewoonten verandert door een vreemde invoering van wetten, en hoe het als vijand van onze zaak heel slechte dingen doet, zodat ons koninkrijk niet tot bloei komt,</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "bevelen wij dat degenen die worden aangewezen in de brieven van Haman, die over onze zaken gaat en voor ons een tweede vader is, allemaal samen met vrouwen en kinderen tot de laatste toe worden omgebracht door het zwaard van hun vijanden, zonder enig medelijden en zonder uitzondering, en wel op de veertiende dag van de twaalfde maand Adar van dit jaar.",
+                    "html": "<span class=\"direct-speech\"><i>bevelen wij dat degenen die worden aangewezen in de brieven van Haman, die over onze zaken gaat en voor ons een tweede vader is, allemaal samen met vrouwen en kinderen tot de laatste toe worden omgebracht door het zwaard van hun vijanden, zonder enig medelijden en zonder uitzondering, en wel op de veertiende dag van de twaalfde maand Adar van dit jaar.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Zo zullen zij die vroeger vijandig gezind waren en dat nog steeds zijn, op één dag met geweld in het graf komen, en laten zij onze zaken voor de toekomst in volmaakte rust en welstand achter.",
+                    "html": "<span class=\"direct-speech\"><i>Zo zullen zij die vroeger vijandig gezind waren en dat nog steeds zijn, op één dag met geweld in het graf komen, en laten zij onze zaken voor de toekomst in volmaakte rust en welstand achter.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar Mordechai bad tot de Heere, terwijl hij dacht aan alle werken van de Heere, en hij zei: Heere, Heere, almachtige Koning, want alles is in Uw macht.",
+                    "html": "Maar Mordechai bad tot de Heere, terwijl hij dacht aan alle werken van de Heere, en hij zei: <span class=\"direct-speech\"><i>Heere, Heere, almachtige Koning, want alles is in Uw macht.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Er is niemand die U kan weerstaan, wanneer U Israël wilt verlossen.",
+                    "html": "<span class=\"direct-speech\"><i>Er is niemand die U kan weerstaan, wanneer U Israël wilt verlossen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "U hebt de hemel en de aarde geschapen en alles wat wonderlijk is onder de hemel.",
+                    "html": "<span class=\"direct-speech\"><i>U hebt de hemel en de aarde geschapen en alles wat wonderlijk is onder de hemel.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "U bent Heere over alles, en niemand kan U, die Heere bent, weerstaan.",
+                    "html": "<span class=\"direct-speech\"><i>U bent Heere over alles, en niemand kan U, die Heere bent, weerstaan.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "U kent alles. U weet, Heere, dat ik niet uit kwaadaardigheid, niet uit hoogmoed en niet uit eerzucht geweigerd heb de hoogmoedige Haman te aanbidden.",
+                    "html": "<span class=\"direct-speech\"><i>U kent alles. U weet, Heere, dat ik niet uit kwaadaardigheid, niet uit hoogmoed en niet uit eerzucht geweigerd heb de hoogmoedige Haman te aanbidden.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Want ik zou bereid geweest zijn zelfs zijn voetzolen te kussen, als dat Israël zou redden.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik zou bereid geweest zijn zelfs zijn voetzolen te kussen, als dat Israël zou redden.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar ik heb dit gedaan om de eer van een mens niet boven de eer van God te stellen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik heb dit gedaan om de eer van een mens niet boven de eer van God te stellen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "En ik zal niemand aanbidden dan U, die mijn Heere bent, en ik doe dat niet uit hoogmoed.",
+                    "html": "<span class=\"direct-speech\"><i>En ik zal niemand aanbidden dan U, die mijn Heere bent, en ik doe dat niet uit hoogmoed.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "En nu, Heere God, Koning en God van Abraham, spaar Uw volk, want zij hebben het op ons gemunt om ons te vernietigen, en zij willen Uw erfdeel uitroeien, dat U vanaf het begin hebt uitgekozen.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, Heere God, Koning en God van Abraham, spaar Uw volk, want zij hebben het op ons gemunt om ons te vernietigen, en zij willen Uw erfdeel uitroeien, dat U vanaf het begin hebt uitgekozen.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Veracht Uw eigendom niet, dat U voor Uzelf uit Egypte hebt verlost.",
+                    "html": "<span class=\"direct-speech\"><i>Veracht Uw eigendom niet, dat U voor Uzelf uit Egypte hebt verlost.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Verhoor mijn gebed, wees Uw erfdeel genadig en keer ons rouwen om in vreugde, zodat wij leven en Uw naam prijzen, Heere. Sluit de mond niet van wie U loven.",
+                    "html": "<span class=\"direct-speech\"><i>Verhoor mijn gebed, wees Uw erfdeel genadig en keer ons rouwen om in vreugde, zodat wij leven en Uw naam prijzen, Heere. Sluit de mond niet van wie U loven.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "En heel Israël riep uit alle macht, want hun dood stond hun voor ogen.",
+                    "html": "En heel Israël riep uit alle macht, want hun dood stond hun voor ogen."
+                }
+            ]
+        },
+        {
+            "chapter": 14,
+            "title": "Het gebed van Esther",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zij legt haar mooie kleren af"
+                },
+                {
+                    "verse": 4,
+                    "title": "U bent alleen onze Koning"
+                },
+                {
+                    "verse": 13,
+                    "title": "Geef mij de juiste woorden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ook koningin Esther nam haar toevlucht tot de Heere, want zij was in doodsangst.",
+                    "html": "Ook koningin Esther nam haar toevlucht tot de Heere, want zij was in doodsangst."
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij legde haar prachtige kleren af en trok kleren van nood en rouw aan. In plaats van dure, geurige zalven deed zij as en vuil op haar hoofd, en zij vernederde haar lichaam diep. Alle plekken waar zij zich vroeger mooi maakte en vrolijk was, bedekte zij met haar uitgetrokken haar.",
+                    "html": "Zij legde haar prachtige kleren af en trok kleren van nood en rouw aan. In plaats van dure, geurige zalven deed zij as en vuil op haar hoofd, en zij vernederde haar lichaam diep. Alle plekken waar zij zich vroeger mooi maakte en vrolijk was, bedekte zij met haar uitgetrokken haar."
+                },
+                {
+                    "verse": 3,
+                    "text": "En zij bad tot de Heere, de God van Israël, en zei:",
+                    "html": "En zij bad tot de Heere, de God van Israël, en zei:"
+                },
+                {
+                    "verse": 4,
+                    "text": "Heere, U bent alleen onze Koning. Help mij, die nu alleen ben en geen helper heb dan U, en mijn gevaar staat voor de deur.",
+                    "html": "<span class=\"direct-speech\"><i>Heere, U bent alleen onze Koning. Help mij, die nu alleen ben en geen helper heb dan U, en mijn gevaar staat voor de deur.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik heb van jongs af in mijn familie gehoord dat U Israël uit alle volken hebt uitgekozen en onze voorouders uit al hun voorgangers, als een eeuwig erfdeel, en dat U alles gehouden hebt wat U hun beloofd had.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb van jongs af in mijn familie gehoord dat U Israël uit alle volken hebt uitgekozen en onze voorouders uit al hun voorgangers, als een eeuwig erfdeel, en dat U alles gehouden hebt wat U hun beloofd had.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Nu hebben wij tegen U gezondigd, en U hebt ons overgegeven in de handen van onze vijanden, omdat wij hun goden vereerd hadden.",
+                    "html": "<span class=\"direct-speech\"><i>Nu hebben wij tegen U gezondigd, en U hebt ons overgegeven in de handen van onze vijanden, omdat wij hun goden vereerd hadden.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "U bent rechtvaardig, Heere. En nu zijn zij er niet tevreden mee dat zij ons in bittere slavernij houden,",
+                    "html": "<span class=\"direct-speech\"><i>U bent rechtvaardig, Heere. En nu zijn zij er niet tevreden mee dat zij ons in bittere slavernij houden,</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "maar zij hebben zich met een handslag verbonden aan hun afgoden,",
+                    "html": "<span class=\"direct-speech\"><i>maar zij hebben zich met een handslag verbonden aan hun afgoden,</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "om het besluit van Uw mond ongedaan te maken, Uw erfdeel uit te roeien, de mond te sluiten van wie U loven, en de eer van Uw huis en van Uw altaar uit te blussen,",
+                    "html": "<span class=\"direct-speech\"><i>om het besluit van Uw mond ongedaan te maken, Uw erfdeel uit te roeien, de mond te sluiten van wie U loven, en de eer van Uw huis en van Uw altaar uit te blussen,</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "en om de mond van de volken te openen tot lof van nietige afgoden en om een sterfelijke koning voor altijd te roemen.",
+                    "html": "<span class=\"direct-speech\"><i>en om de mond van de volken te openen tot lof van nietige afgoden en om een sterfelijke koning voor altijd te roemen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Geef, Heere, Uw scepter niet over aan wie niets zijn, en laat hen niet lachen om onze val. Keer hun plan tegen henzelf en zet hem te kijk die dit tegen ons bedacht heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Geef, Heere, Uw scepter niet over aan wie niets zijn, en laat hen niet lachen om onze val. Keer hun plan tegen henzelf en zet hem te kijk die dit tegen ons bedacht heeft.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Denk aan ons, Heere, en maak Uzelf bekend in de tijd van onze nood. Maak mij sterk, Koning van alle volken en heerser over alle vorsten.",
+                    "html": "<span class=\"direct-speech\"><i>Denk aan ons, Heere, en maak Uzelf bekend in de tijd van onze nood. Maak mij sterk, Koning van alle volken en heerser over alle vorsten.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Geef mij de juiste woorden in mijn mond om te spreken tegenover de leeuw, en keer zijn hart tot haat tegen hem die ons bestrijdt, zodat hij verdwijnt en wie het met hem eens zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Geef mij de juiste woorden in mijn mond om te spreken tegenover de leeuw, en keer zijn hart tot haat tegen hem die ons bestrijdt, zodat hij verdwijnt en wie het met hem eens zijn.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Verlos ons door Uw hand en help mij, die alleen ben en niemand heb dan U, Heere.",
+                    "html": "<span class=\"direct-speech\"><i>Verlos ons door Uw hand en help mij, die alleen ben en niemand heb dan U, Heere.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "U weet alles en U weet dat ik de eer van goddelozen haat, dat ik een afkeer heb van het bed van onbesnedenen en van alle vreemden.",
+                    "html": "<span class=\"direct-speech\"><i>U weet alles en U weet dat ik de eer van goddelozen haat, dat ik een afkeer heb van het bed van onbesnedenen en van alle vreemden.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "U weet dat ik het moet doen en dat ik een afkeer heb van het teken van mijn hoge stand dat op mijn hoofd staat op de dagen dat ik mij moet laten zien. Ik heb er een afkeer van als van een onreine doek, en ik draag het niet wanneer ik alleen ben.",
+                    "html": "<span class=\"direct-speech\"><i>U weet dat ik het moet doen en dat ik een afkeer heb van het teken van mijn hoge stand dat op mijn hoofd staat op de dagen dat ik mij moet laten zien. Ik heb er een afkeer van als van een onreine doek, en ik draag het niet wanneer ik alleen ben.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Uw dienares heeft ook niet gegeten aan de tafel van Haman, geen eer gegeven aan het feest van de koning en niet gedronken van de offerwijn.",
+                    "html": "<span class=\"direct-speech\"><i>Uw dienares heeft ook niet gegeten aan de tafel van Haman, geen eer gegeven aan het feest van de koning en niet gedronken van de offerwijn.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Uw dienares heeft geen vreugde gehad vanaf de dag dat ik hierheen gebracht ben tot nu toe, behalve in U, Heere, God van Abraham.",
+                    "html": "<span class=\"direct-speech\"><i>Uw dienares heeft geen vreugde gehad vanaf de dag dat ik hierheen gebracht ben tot nu toe, behalve in U, Heere, God van Abraham.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Verhoor de stem van wie verlaten zijn, sterke God boven allen. Verlos ons uit de hand van wie kwaad doen, en verlos mij uit mijn angst.",
+                    "html": "<span class=\"direct-speech\"><i>Verhoor de stem van wie verlaten zijn, sterke God boven allen. Verlos ons uit de hand van wie kwaad doen, en verlos mij uit mijn angst.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 15,
+            "title": "Esther voor de koning",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zij trekt haar mooie kleren weer aan"
+                },
+                {
+                    "verse": 6,
+                    "title": "Zij valt flauw voor de troon"
+                },
+                {
+                    "verse": 11,
+                    "title": "Ik zag u aan als een engel van God"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Op de derde dag hield zij op met bidden. Zij legde haar rouwkleren af en trok haar prachtige kleren aan.",
+                    "html": "Op de derde dag hield zij op met bidden. Zij legde haar rouwkleren af en trok haar prachtige kleren aan."
+                },
+                {
+                    "verse": 2,
+                    "text": "Toen zij zich heel mooi had opgemaakt, riep zij de Redder aan, die alles ziet, en zij nam haar twee dienstmeisjes mee.",
+                    "html": "Toen zij zich heel mooi had opgemaakt, riep zij de Redder aan, die alles ziet, en zij nam haar twee dienstmeisjes mee."
+                },
+                {
+                    "verse": 3,
+                    "text": "Op de een leunde zij, alsof zij zich heel deftig hield,",
+                    "html": "Op de een leunde zij, alsof zij zich heel deftig hield,"
+                },
+                {
+                    "verse": 4,
+                    "text": "en de ander volgde haar en droeg de sleep van haar kleed.",
+                    "html": "en de ander volgde haar en droeg de sleep van haar kleed."
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij bloosde in de jeugd van haar schoonheid en haar gezicht stond vrolijk en vriendelijk, maar haar hart was benauwd van angst.",
+                    "html": "Zij bloosde in de jeugd van haar schoonheid en haar gezicht stond vrolijk en vriendelijk, maar haar hart was benauwd van angst."
+                },
+                {
+                    "verse": 6,
+                    "text": "Toen zij alle deuren door was, bleef zij staan voor de koning. Hij zat op zijn koninklijke troon, gekleed in al zijn prachtige kleding, helemaal in goud en kostbare stenen, en hij was heel ontzagwekkend.",
+                    "html": "Toen zij alle deuren door was, bleef zij staan voor de koning. Hij zat op zijn koninklijke troon, gekleed in al zijn prachtige kleding, helemaal in goud en kostbare stenen, en hij was heel ontzagwekkend."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij hief zijn gezicht op, dat schitterde van pracht, en keek haar met hevige woede aan. De koningin zakte ineen, haar kleur veranderde, zij viel flauw en zonk neer op het hoofd van het dienstmeisje dat voor haar liep.",
+                    "html": "Hij hief zijn gezicht op, dat schitterde van pracht, en keek haar met hevige woede aan. De koningin zakte ineen, haar kleur veranderde, zij viel flauw en zonk neer op het hoofd van het dienstmeisje dat voor haar liep."
+                },
+                {
+                    "verse": 8,
+                    "text": "En God keerde het hart van de koning om tot goedheid. Hij schrok, sprong van zijn troon, sloeg zijn armen om haar heen tot zij bijkwam, en troostte haar met woorden van vrede. Hij zei tegen haar: Wat is er, Esther? Ik ben je broer. Houd moed, je zult niet sterven, want dit gebod geldt alleen voor anderen, niet voor ons.",
+                    "html": "En God keerde het hart van de koning om tot goedheid. Hij schrok, sprong van zijn troon, sloeg zijn armen om haar heen tot zij bijkwam, en troostte haar met woorden van vrede. Hij zei tegen haar: <span class=\"direct-speech\"><i>Wat is er, Esther? Ik ben je broer. Houd moed, je zult niet sterven, want dit gebod geldt alleen voor anderen, niet voor ons.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Kom hier. En hij hief zijn gouden scepter op en legde die op haar hals.",
+                    "html": "<span class=\"direct-speech\"><i>Kom hier.</i></span> En hij hief zijn gouden scepter op en legde die op haar hals."
+                },
+                {
+                    "verse": 10,
+                    "text": "Hij omhelsde haar en zei: Spreek tegen mij.",
+                    "html": "Hij omhelsde haar en zei: <span class=\"direct-speech\"><i>Spreek tegen mij.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "En zij zei tegen hem: Ik zag u aan, heer, als een engel van God, en mijn hart raakte in verwarring van ontzag voor uw majesteit.",
+                    "html": "En zij zei tegen hem: <span class=\"direct-speech\"><i>Ik zag u aan, heer, als een engel van God, en mijn hart raakte in verwarring van ontzag voor uw majesteit.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Want u bent wonderlijk, heer, en uw gezicht is vol genade.",
+                    "html": "<span class=\"direct-speech\"><i>Want u bent wonderlijk, heer, en uw gezicht is vol genade.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Terwijl zij dat zei, viel zij opnieuw flauw.",
+                    "html": "Terwijl zij dat zei, viel zij opnieuw flauw."
+                },
+                {
+                    "verse": 14,
+                    "text": "De koning raakte in verwarring, en al zijn dienaren stelden haar gerust.",
+                    "html": "De koning raakte in verwarring, en al zijn dienaren stelden haar gerust."
+                }
+            ]
+        },
+        {
+            "chapter": 16,
+            "title": "De tweede brief van de koning",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie te veel eer krijgt, wordt hoogmoedig"
+                },
+                {
+                    "verse": 10,
+                    "title": "Wat Haman van plan was"
+                },
+                {
+                    "verse": 19,
+                    "title": "Laat de Joden hun eigen wetten volgen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De grote koning Artaxerxes groet de honderdzevenentwintig vorsten die aangesteld zijn over de provincies van India tot Ethiopië, en allen die daar onze zaken behartigen.",
+                    "html": "De grote koning Artaxerxes groet de honderdzevenentwintig vorsten die aangesteld zijn over de provincies van India tot Ethiopië, en allen die daar onze zaken behartigen."
+                },
+                {
+                    "verse": 2,
+                    "text": "Velen die door de grote goedheid van hun weldoeners vaak geëerd zijn, zijn daardoor hoogmoedig geworden.",
+                    "html": "<span class=\"direct-speech\"><i>Velen die door de grote goedheid van hun weldoeners vaak geëerd zijn, zijn daardoor hoogmoedig geworden.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Zij proberen niet alleen onze onderdanen kwaad te doen, maar zij kunnen hun voorspoed niet dragen en leggen zelfs hun eigen weldoeners een val.",
+                    "html": "<span class=\"direct-speech\"><i>Zij proberen niet alleen onze onderdanen kwaad te doen, maar zij kunnen hun voorspoed niet dragen en leggen zelfs hun eigen weldoeners een val.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Zij nemen niet alleen de dankbaarheid weg bij de mensen, maar door de pracht van ongewone rijkdom verheffen zij zich en denken zij te ontkomen aan de wraak van God, die het kwaad haat en altijd alles doorziet.",
+                    "html": "<span class=\"direct-speech\"><i>Zij nemen niet alleen de dankbaarheid weg bij de mensen, maar door de pracht van ongewone rijkdom verheffen zij zich en denken zij te ontkomen aan de wraak van God, die het kwaad haat en altijd alles doorziet.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Vaak gebeurt het ook dat velen die macht gekregen hebben en aan wie de zaken van hun vrienden zijn toevertrouwd, hen door hun raad tot medeplichtigen willen maken aan het vergieten van onschuldig bloed, en zo zichzelf in onherstelbare ellende brengen.",
+                    "html": "<span class=\"direct-speech\"><i>Vaak gebeurt het ook dat velen die macht gekregen hebben en aan wie de zaken van hun vrienden zijn toevertrouwd, hen door hun raad tot medeplichtigen willen maken aan het vergieten van onschuldig bloed, en zo zichzelf in onherstelbare ellende brengen.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Want door hun slechte, leugenachtige aard bedriegen zij met valse praatjes de eerlijke welwillendheid van hun heren.",
+                    "html": "<span class=\"direct-speech\"><i>Want door hun slechte, leugenachtige aard bedriegen zij met valse praatjes de eerlijke welwillendheid van hun heren.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Dat is niet zozeer te zien uit de oude geschiedenissen die wij hebben verteld, maar vooral uit wat ons voor ogen staat, als u onderzoekt wat er aan onrecht gedaan is door de valse streken van mensen die hun macht misbruikt hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Dat is niet zozeer te zien uit de oude geschiedenissen die wij hebben verteld, maar vooral uit wat ons voor ogen staat, als u onderzoekt wat er aan onrecht gedaan is door de valse streken van mensen die hun macht misbruikt hebben.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Daarom moeten wij voor de toekomst zorgen dat wij ons koninkrijk voor alle mensen rustig en vreedzaam besturen,",
+                    "html": "<span class=\"direct-speech\"><i>Daarom moeten wij voor de toekomst zorgen dat wij ons koninkrijk voor alle mensen rustig en vreedzaam besturen,</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "door veranderingen door te voeren en de zaken die ons voorgelegd worden eerlijk en op zichzelf te beoordelen.",
+                    "html": "<span class=\"direct-speech\"><i>door veranderingen door te voeren en de zaken die ons voorgelegd worden eerlijk en op zichzelf te beoordelen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Want Haman, de zoon van Ammedatha, een Macedoniër, die werkelijk geen Perzisch bloed heeft en heel anders is dan wij in onze goedheid, werd bij ons als gast ontvangen. Hij heeft de vriendelijkheid die wij alle volken bewijzen in zo grote mate ervaren dat wij hem zelfs onze vader noemden,",
+                    "html": "<span class=\"direct-speech\"><i>Want Haman, de zoon van Ammedatha, een Macedoniër, die werkelijk geen Perzisch bloed heeft en heel anders is dan wij in onze goedheid, werd bij ons als gast ontvangen. Hij heeft de vriendelijkheid die wij alle volken bewijzen in zo grote mate ervaren dat wij hem zelfs onze vader noemden,</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "dat hij door allen werd vereerd en dat wij hem de tweede man van ons koninkrijk lieten blijven.",
+                    "html": "<span class=\"direct-speech\"><i>dat hij door allen werd vereerd en dat wij hem de tweede man van ons koninkrijk lieten blijven.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Maar hij heeft die hoogmoed niet kunnen dragen en hij nam zich voor ons van ons rijk en ons leven te beroven.",
+                    "html": "<span class=\"direct-speech\"><i>Maar hij heeft die hoogmoed niet kunnen dragen en hij nam zich voor ons van ons rijk en ons leven te beroven.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Hij wilde Mordechai, die ons altijd beschermd heeft en goed gedaan, en Esther, de onberispelijke gezellin van ons koninkrijk, met heel haar volk door veel bedrieglijke listen ten val brengen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij wilde Mordechai, die ons altijd beschermd heeft en goed gedaan, en Esther, de onberispelijke gezellin van ons koninkrijk, met heel haar volk door veel bedrieglijke listen ten val brengen.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Want zo dacht hij ons, als wij eenmaal ontbloot waren, aan te vallen en het rijk van de Perzen aan de Macedoniërs te geven.",
+                    "html": "<span class=\"direct-speech\"><i>Want zo dacht hij ons, als wij eenmaal ontbloot waren, aan te vallen en het rijk van de Perzen aan de Macedoniërs te geven.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Maar wij stellen vast dat de Joden, die deze schurk had overgegeven om uitgeroeid te worden, geen misdadigers zijn, maar dat zij geregeerd worden door heel rechtvaardige wetten,",
+                    "html": "<span class=\"direct-speech\"><i>Maar wij stellen vast dat de Joden, die deze schurk had overgegeven om uitgeroeid te worden, geen misdadigers zijn, maar dat zij geregeerd worden door heel rechtvaardige wetten,</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "en dat zij kinderen zijn van de hoogste, grootste en levende God, die dit koninkrijk voor ons en onze voorouders in zo'n prachtige staat gebracht heeft.",
+                    "html": "<span class=\"direct-speech\"><i>en dat zij kinderen zijn van de hoogste, grootste en levende God, die dit koninkrijk voor ons en onze voorouders in zo'n prachtige staat gebracht heeft.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "U doet er dus goed aan de brieven die door Haman, de zoon van Ammedatha, gestuurd zijn, niet uit te voeren.",
+                    "html": "<span class=\"direct-speech\"><i>U doet er dus goed aan de brieven die door Haman, de zoon van Ammedatha, gestuurd zijn, niet uit te voeren.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Want hij die dit veroorzaakt heeft, is bij de poorten van Susan met heel zijn huis gekruisigd, en hij heeft heel snel het oordeel gekregen dat hij verdiende, van God, die alles regeert.",
+                    "html": "<span class=\"direct-speech\"><i>Want hij die dit veroorzaakt heeft, is bij de poorten van Susan met heel zijn huis gekruisigd, en hij heeft heel snel het oordeel gekregen dat hij verdiende, van God, die alles regeert.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "U zult een afschrift van deze brief op alle plaatsen ophangen, en u zult de Joden toestaan hun eigen wetten vrij te volgen.",
+                    "html": "<span class=\"direct-speech\"><i>U zult een afschrift van deze brief op alle plaatsen ophangen, en u zult de Joden toestaan hun eigen wetten vrij te volgen.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "U zult hen samen helpen, zodat zij zich kunnen wreken op wie hen in de tijd van de verdrukking zullen overvallen, en wel op de dertiende dag van de twaalfde maand, die Adar heet, op diezelfde dag.",
+                    "html": "<span class=\"direct-speech\"><i>U zult hen samen helpen, zodat zij zich kunnen wreken op wie hen in de tijd van de verdrukking zullen overvallen, en wel op de dertiende dag van de twaalfde maand, die Adar heet, op diezelfde dag.</i></span>"
+                },
+                {
+                    "verse": 21,
+                    "text": "Want hun God, die over allen heerst, heeft deze vreugde gebracht in plaats van de ondergang van het uitverkoren volk.",
+                    "html": "<span class=\"direct-speech\"><i>Want hun God, die over allen heerst, heeft deze vreugde gebracht in plaats van de ondergang van het uitverkoren volk.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Viert u dan, naast uw andere bekende feesten, ook deze heerlijke dag met alle vrolijkheid,",
+                    "html": "<span class=\"direct-speech\"><i>Viert u dan, naast uw andere bekende feesten, ook deze heerlijke dag met alle vrolijkheid,</i></span>"
+                },
+                {
+                    "verse": 23,
+                    "text": "zodat het ons nu en later goed gaat, en ook de Perzen die ons goed gezind zijn; maar voor wie ons een val leggen, zij het een teken van ondergang.",
+                    "html": "<span class=\"direct-speech\"><i>zodat het ons nu en later goed gaat, en ook de Perzen die ons goed gezind zijn; maar voor wie ons een val leggen, zij het een teken van ondergang.</i></span>"
+                },
+                {
+                    "verse": 24,
+                    "text": "Maar elke stad of elk land dat zich hier niet aan houdt, zal door zwaard en vuur volledig vernietigd worden, zonder genade. Het zal niet alleen voor mensen ontoegankelijk worden gemaakt, maar ook voor wilde dieren en vogels voor altijd vijandig gebied zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Maar elke stad of elk land dat zich hier niet aan houdt, zal door zwaard en vuur volledig vernietigd worden, zonder genade. Het zal niet alleen voor mensen ontoegankelijk worden gemaakt, maar ook voor wilde dieren en vogels voor altijd vijandig gebied zijn.</i></span>"
+                }
+            ]
+        }
+    ]
+}

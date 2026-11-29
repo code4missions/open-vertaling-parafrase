@@ -1,0 +1,363 @@
+{
+    "book": {
+        "slug": "2petrus",
+        "name": "2 Petrus",
+        "testament": "NT",
+        "order": 77
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Maak je roeping vast",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Voeg bij je geloof"
+                },
+                {
+                    "verse": 12,
+                    "title": "Wij waren ooggetuigen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Simeon Petrus, dienaar en apostel van Jezus Christus. Aan wie hetzelfde kostbare geloof gekregen hebben als wij, door de gerechtigheid van onze God en Redder, Jezus Christus.",
+                    "html": "Van Simeon Petrus, dienaar en apostel van Jezus Christus. Aan wie hetzelfde kostbare geloof gekregen hebben als wij, door de gerechtigheid van onze God en Redder, Jezus Christus."
+                },
+                {
+                    "verse": 2,
+                    "text": "Genade en vrede voor jullie in overvloed, door de kennis van God en van Jezus, onze Heere.",
+                    "html": "Genade en vrede voor jullie in overvloed, door de kennis van God en van Jezus, onze Heere."
+                },
+                {
+                    "verse": 3,
+                    "text": "Zijn goddelijke kracht heeft ons namelijk alles gegeven wat bij leven en vroomheid hoort. Dat kwam door de kennis van Hem die ons geroepen heeft tot heerlijkheid en deugd.",
+                    "html": "Zijn goddelijke kracht heeft ons namelijk alles gegeven wat bij leven en vroomheid hoort. Dat kwam door de kennis van Hem die ons geroepen heeft tot heerlijkheid en deugd."
+                },
+                {
+                    "verse": 4,
+                    "text": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur en ontkomen aan het verderf dat door begeerte in de wereld is.",
+                    "html": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur en ontkomen aan het verderf dat door begeerte in de wereld is."
+                },
+                {
+                    "verse": 5,
+                    "text": "Doe daarom juist je uiterste best. Voeg bij je geloof deugd, en bij de deugd kennis.",
+                    "html": "Doe daarom juist je uiterste best. Voeg bij je geloof deugd, en bij de deugd kennis."
+                },
+                {
+                    "verse": 6,
+                    "text": "Voeg bij de kennis zelfbeheersing, bij de zelfbeheersing volharding en bij de volharding vroomheid.",
+                    "html": "Voeg bij de kennis zelfbeheersing, bij de zelfbeheersing volharding en bij de volharding vroomheid."
+                },
+                {
+                    "verse": 7,
+                    "text": "Voeg bij de vroomheid onderlinge genegenheid, en bij die genegenheid liefde voor iedereen.",
+                    "html": "Voeg bij de vroomheid onderlinge genegenheid, en bij die genegenheid liefde voor iedereen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Zijn die dingen bij jullie en groeien zij, dan laten zij jullie niet nutteloos en zonder vrucht in de kennis van onze Heere Jezus Christus.",
+                    "html": "Zijn die dingen bij jullie en groeien zij, dan laten zij jullie niet nutteloos en zonder vrucht in de kennis van onze Heere Jezus Christus."
+                },
+                {
+                    "verse": 9,
+                    "text": "Wie ze niet heeft, is blind en kortzichtig. Hij is vergeten dat hij van zijn vroegere zonden gereinigd is.",
+                    "html": "Wie ze niet heeft, is blind en kortzichtig. Hij is vergeten dat hij van zijn vroegere zonden gereinigd is."
+                },
+                {
+                    "verse": 10,
+                    "text": "Broeders, doe daarom juist je best om jullie roeping en verkiezing vast te maken. Als jullie dat doen, zullen jullie nooit struikelen.",
+                    "html": "Broeders, doe daarom juist je best om jullie roeping en verkiezing vast te maken. Als jullie dat doen, zullen jullie nooit struikelen."
+                },
+                {
+                    "verse": 11,
+                    "text": "Zo krijgen jullie rijkelijk toegang tot het eeuwige Koninkrijk van onze Heere en Redder Jezus Christus.",
+                    "html": "Zo krijgen jullie rijkelijk toegang tot het eeuwige Koninkrijk van onze Heere en Redder Jezus Christus."
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarom zal ik jullie hier altijd aan blijven herinneren, al weten jullie het en staan jullie vast in de waarheid die er nu is.",
+                    "html": "Daarom zal ik jullie hier altijd aan blijven herinneren, al weten jullie het en staan jullie vast in de waarheid die er nu is."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik vind het goed om jullie wakker te houden met deze herinnering, zolang ik in deze tent van mijn lichaam ben.",
+                    "html": "Ik vind het goed om jullie wakker te houden met deze herinnering, zolang ik in deze tent van mijn lichaam ben."
+                },
+                {
+                    "verse": 14,
+                    "text": "Ik weet namelijk dat ik die tent binnenkort moet afleggen. Dat heeft onze Heere Jezus Christus mij bekendgemaakt.",
+                    "html": "Ik weet namelijk dat ik die tent binnenkort moet afleggen. Dat heeft onze Heere Jezus Christus mij bekendgemaakt."
+                },
+                {
+                    "verse": 15,
+                    "text": "En ik zal mijn best doen dat jullie ook na mijn heengaan deze dingen steeds kunnen blijven herinneren.",
+                    "html": "En ik zal mijn best doen dat jullie ook na mijn heengaan deze dingen steeds kunnen blijven herinneren."
+                },
+                {
+                    "verse": 16,
+                    "text": "Wij hebben geen slim verzonnen verhalen gevolgd toen wij jullie de kracht en de komst van onze Heere Jezus Christus bekendmaakten. Wij hebben Zijn majesteit met eigen ogen gezien.",
+                    "html": "Wij hebben geen slim verzonnen verhalen gevolgd toen wij jullie de kracht en de komst van onze Heere Jezus Christus bekendmaakten. Wij hebben Zijn majesteit met eigen ogen gezien."
+                },
+                {
+                    "verse": 17,
+                    "text": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: Dit is mijn geliefde Zoon, in Hem heb ik vreugde.",
+                    "html": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon, in Hem heb ik vreugde.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Die stem hebben wij zelf uit de hemel gehoord, toen wij met Hem op de heilige berg waren.",
+                    "html": "Die stem hebben wij zelf uit de hemel gehoord, toen wij met Hem op de heilige berg waren."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zo hebben wij het profetische woord, dat heel vast is. Jullie doen er goed aan daarop te letten, als op een licht in een donkere plaats. Let erop totdat de dag aanbreekt en de morgenster opgaat in jullie hart.",
+                    "html": "Zo hebben wij het profetische woord, dat heel vast is. Jullie doen er goed aan daarop te letten, als op een licht in een donkere plaats. Let erop totdat de dag aanbreekt en de morgenster opgaat in jullie hart."
+                },
+                {
+                    "verse": 20,
+                    "text": "Weet dit allereerst: geen profetie van de Schrift laat een eigen uitleg toe.",
+                    "html": "Weet dit allereerst: geen profetie van de Schrift laat een eigen uitleg toe."
+                },
+                {
+                    "verse": 21,
+                    "text": "Profetie is namelijk nooit voortgekomen uit de wil van een mens. Heilige mensen van God hebben gesproken, gedreven door de Heilige Geest.",
+                    "html": "Profetie is namelijk nooit voortgekomen uit de wil van een mens. Heilige mensen van God hebben gesproken, gedreven door de Heilige Geest."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Valse leraars",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "God spaart de goddelozen niet"
+                },
+                {
+                    "verse": 12,
+                    "title": "Hun weg loopt dood"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Er zijn ook valse profeten onder het volk geweest. Zo zullen er ook onder jullie valse leraars komen. Zij voeren stiekem verderfelijke leringen in en verloochenen zelfs de Heere die hen gekocht heeft. Zo brengen zij een snel verderf over zichzelf.",
+                    "html": "Er zijn ook valse profeten onder het volk geweest. Zo zullen er ook onder jullie valse leraars komen. Zij voeren stiekem verderfelijke leringen in en verloochenen zelfs de Heere die hen gekocht heeft. Zo brengen zij een snel verderf over zichzelf."
+                },
+                {
+                    "verse": 2,
+                    "text": "Velen zullen hun losbandigheid volgen. Daardoor zal de weg van de waarheid gelasterd worden.",
+                    "html": "Velen zullen hun losbandigheid volgen. Daardoor zal de weg van de waarheid gelasterd worden."
+                },
+                {
+                    "verse": 3,
+                    "text": "Uit hebzucht zullen zij jullie met verzonnen woorden uitbuiten. Hun oordeel wacht al lang en hun verderf sluimert niet.",
+                    "html": "Uit hebzucht zullen zij jullie met verzonnen woorden uitbuiten. Hun oordeel wacht al lang en hun verderf sluimert niet."
+                },
+                {
+                    "verse": 4,
+                    "text": "God heeft namelijk de engelen die zondigden niet gespaard. Hij wierp hen in de afgrond en gaf hen over aan ketenen van duisternis, om bewaard te worden voor het oordeel.",
+                    "html": "God heeft namelijk de engelen die zondigden niet gespaard. Hij wierp hen in de afgrond en gaf hen over aan ketenen van duisternis, om bewaard te worden voor het oordeel."
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij heeft ook de oude wereld niet gespaard. Hij bewaarde Noach, de prediker van de gerechtigheid, en zeven anderen, toen Hij de vloed over de wereld van de goddelozen bracht.",
+                    "html": "Hij heeft ook de oude wereld niet gespaard. Hij bewaarde Noach, de prediker van de gerechtigheid, en zeven anderen, toen Hij de vloed over de wereld van de goddelozen bracht."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij heeft de steden Sodom en Gomorra tot as verbrand en veroordeeld tot ondergang. Zo stelde Hij ze als voorbeeld voor wie goddeloos zouden leven.",
+                    "html": "Hij heeft de steden Sodom en Gomorra tot as verbrand en veroordeeld tot ondergang. Zo stelde Hij ze als voorbeeld voor wie goddeloos zouden leven."
+                },
+                {
+                    "verse": 7,
+                    "text": "En Hij heeft de rechtvaardige Lot gered, die leed onder het losbandige gedrag van die gemene mensen.",
+                    "html": "En Hij heeft de rechtvaardige Lot gered, die leed onder het losbandige gedrag van die gemene mensen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Deze rechtvaardige man woonde tussen hen in. Dag in dag uit kwelde hij zijn rechtvaardige ziel door wat hij zag en hoorde van hun onrechtvaardige daden.",
+                    "html": "Deze rechtvaardige man woonde tussen hen in. Dag in dag uit kwelde hij zijn rechtvaardige ziel door wat hij zag en hoorde van hun onrechtvaardige daden."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zo weet de Heere de vromen uit de beproeving te redden. En Hij weet de onrechtvaardigen te bewaren tot de dag van het oordeel, om gestraft te worden.",
+                    "html": "Zo weet de Heere de vromen uit de beproeving te redden. En Hij weet de onrechtvaardigen te bewaren tot de dag van het oordeel, om gestraft te worden."
+                },
+                {
+                    "verse": 10,
+                    "text": "Dat geldt vooral voor wie het vlees volgen in onreine begeerte en het gezag minachten. Zij zijn brutaal en eigenzinnig en durven de hemelse machten te lasteren.",
+                    "html": "Dat geldt vooral voor wie het vlees volgen in onreine begeerte en het gezag minachten. Zij zijn brutaal en eigenzinnig en durven de hemelse machten te lasteren."
+                },
+                {
+                    "verse": 11,
+                    "text": "Zelfs engelen, die groter zijn in sterkte en kracht, brengen bij de Heere geen lasterend oordeel tegen hen in.",
+                    "html": "Zelfs engelen, die groter zijn in sterkte en kracht, brengen bij de Heere geen lasterend oordeel tegen hen in."
+                },
+                {
+                    "verse": 12,
+                    "text": "Maar deze mensen lasteren wat zij niet begrijpen. Zij lijken op redeloze dieren, die van nature geboren zijn om gevangen en gedood te worden. Zij zullen in hun eigen verderf omkomen.",
+                    "html": "Maar deze mensen lasteren wat zij niet begrijpen. Zij lijken op redeloze dieren, die van nature geboren zijn om gevangen en gedood te worden. Zij zullen in hun eigen verderf omkomen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zo krijgen zij het loon van hun onrecht. Zij vinden het genot van de dag heerlijk. Zij zijn vlekken en smetten en zwelgen in hun bedrog als zij met jullie aan tafel zitten.",
+                    "html": "Zo krijgen zij het loon van hun onrecht. Zij vinden het genot van de dag heerlijk. Zij zijn vlekken en smetten en zwelgen in hun bedrog als zij met jullie aan tafel zitten."
+                },
+                {
+                    "verse": 14,
+                    "text": "Hun ogen zijn vol overspel en zij stoppen nooit met zondigen. Zij verleiden onvaste zielen en hebben hun hart geoefend in hebzucht. Het zijn vervloekte kinderen.",
+                    "html": "Hun ogen zijn vol overspel en zij stoppen nooit met zondigen. Zij verleiden onvaste zielen en hebben hun hart geoefend in hebzucht. Het zijn vervloekte kinderen."
+                },
+                {
+                    "verse": 15,
+                    "text": "Zij hebben de rechte weg verlaten en zijn verdwaald. Zij volgen de weg van Bileam, de zoon van Beor, die het loon van het onrecht liefhad.",
+                    "html": "Zij hebben de rechte weg verlaten en zijn verdwaald. Zij volgen de weg van Bileam, de zoon van Beor, die het loon van het onrecht liefhad."
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar hij kreeg een terechtwijzing voor zijn overtreding. Een stom lastdier sprak met een mensenstem en hield de waanzin van de profeet tegen.",
+                    "html": "Maar hij kreeg een terechtwijzing voor zijn overtreding. Een stom lastdier sprak met een mensenstem en hield de waanzin van de profeet tegen."
+                },
+                {
+                    "verse": 17,
+                    "text": "Deze mensen zijn bronnen zonder water en wolken die door een wervelwind worden voortgejaagd. Voor hen is de diepste duisternis bewaard.",
+                    "html": "Deze mensen zijn bronnen zonder water en wolken die door een wervelwind worden voortgejaagd. Voor hen is de diepste duisternis bewaard."
+                },
+                {
+                    "verse": 18,
+                    "text": "Zij spreken hoogdravende en lege woorden. Met verlangens van het vlees en met losbandigheid verleiden zij mensen die net ontkomen waren aan wie in dwaling leven.",
+                    "html": "Zij spreken hoogdravende en lege woorden. Met verlangens van het vlees en met losbandigheid verleiden zij mensen die net ontkomen waren aan wie in dwaling leven."
+                },
+                {
+                    "verse": 19,
+                    "text": "Zij beloven hun vrijheid, terwijl zij zelf slaven van het verderf zijn. Waardoor iemand overwonnen is, daarvan is hij ook slaaf geworden.",
+                    "html": "Zij beloven hun vrijheid, terwijl zij zelf slaven van het verderf zijn. Waardoor iemand overwonnen is, daarvan is hij ook slaaf geworden."
+                },
+                {
+                    "verse": 20,
+                    "text": "Zij zijn door de kennis van de Heere en Redder Jezus Christus ontkomen aan de smetten van de wereld. Raken zij daar weer in verstrikt en worden zij erdoor overwonnen, dan is het laatste erger dan het eerste.",
+                    "html": "Zij zijn door de kennis van de Heere en Redder Jezus Christus ontkomen aan de smetten van de wereld. Raken zij daar weer in verstrikt en worden zij erdoor overwonnen, dan is het laatste erger dan het eerste."
+                },
+                {
+                    "verse": 21,
+                    "text": "Het zou beter voor hen zijn als zij de weg van de gerechtigheid nooit gekend hadden. Nu kennen zij die en keren zij zich toch af van het heilige gebod dat hun gegeven is.",
+                    "html": "Het zou beter voor hen zijn als zij de weg van de gerechtigheid nooit gekend hadden. Nu kennen zij die en keren zij zich toch af van het heilige gebod dat hun gegeven is."
+                },
+                {
+                    "verse": 22,
+                    "text": "Voor hen geldt het ware spreekwoord: De hond keert terug naar zijn eigen braaksel, en: De gewassen zeug gaat weer in de modder rollen.",
+                    "html": "Voor hen geldt het ware spreekwoord: <span class=\"direct-speech\"><i>De hond keert terug naar zijn eigen braaksel,</i></span> en: <span class=\"direct-speech\"><i>De gewassen zeug gaat weer in de modder rollen.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Die dag komt zeker",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Spotters in de laatste dagen"
+                },
+                {
+                    "verse": 11,
+                    "title": "Groei in de genade"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Geliefden, dit is al de tweede brief die ik jullie schrijf. In allebei wil ik jullie zuivere denken wakker maken door herinnering.",
+                    "html": "Geliefden, dit is al de tweede brief die ik jullie schrijf. In allebei wil ik jullie zuivere denken wakker maken door herinnering."
+                },
+                {
+                    "verse": 2,
+                    "text": "Denk aan de woorden die de heilige profeten vroeger gesproken hebben, en aan het gebod van de Heere en Redder, doorgegeven door jullie apostelen.",
+                    "html": "Denk aan de woorden die de heilige profeten vroeger gesproken hebben, en aan het gebod van de Heere en Redder, doorgegeven door jullie apostelen."
+                },
+                {
+                    "verse": 3,
+                    "text": "Weet dit allereerst: in de laatste dagen zullen er spotters komen, die hun eigen verlangens volgen.",
+                    "html": "Weet dit allereerst: in de laatste dagen zullen er spotters komen, die hun eigen verlangens volgen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Zij zullen zeggen: Waar blijft de belofte van Zijn komst? Sinds de voorouders gestorven zijn, blijft alles zoals het vanaf het begin van de schepping was.",
+                    "html": "Zij zullen zeggen: <span class=\"direct-speech\"><i>Waar blijft de belofte van Zijn komst? Sinds de voorouders gestorven zijn, blijft alles zoals het vanaf het begin van de schepping was.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij willen niet weten dat de hemel er lang geleden al was door het woord van God. Ook de aarde ontstond zo, uit water en door water.",
+                    "html": "Zij willen niet weten dat de hemel er lang geleden al was door het woord van God. Ook de aarde ontstond zo, uit water en door water."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daardoor is de wereld van toen vergaan, overspoeld door het water.",
+                    "html": "Daardoor is de wereld van toen vergaan, overspoeld door het water."
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar de hemel en de aarde van nu zijn door hetzelfde woord bewaard voor het vuur. Zij worden bewaard tot de dag van het oordeel en van de ondergang van de goddeloze mensen.",
+                    "html": "Maar de hemel en de aarde van nu zijn door hetzelfde woord bewaard voor het vuur. Zij worden bewaard tot de dag van het oordeel en van de ondergang van de goddeloze mensen."
+                },
+                {
+                    "verse": 8,
+                    "text": "Geliefden, vergeet dit ene ding niet: bij de Heere is één dag als duizend jaar en duizend jaar als één dag.",
+                    "html": "Geliefden, vergeet dit ene ding niet: bij de Heere is één dag als duizend jaar en duizend jaar als één dag."
+                },
+                {
+                    "verse": 9,
+                    "text": "De Heere stelt Zijn belofte niet uit, zoals sommigen dat traagheid vinden. Hij heeft geduld met ons. Hij wil niet dat sommigen verloren gaan, maar dat allen tot bekering komen.",
+                    "html": "De Heere stelt Zijn belofte niet uit, zoals sommigen dat traagheid vinden. Hij heeft geduld met ons. Hij wil niet dat sommigen verloren gaan, maar dat allen tot bekering komen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Maar de dag van de Heere komt als een dief in de nacht. Dan zal de hemel met gedruis voorbijgaan en zullen de elementen verbranden en vergaan. De aarde en de werken daarop zullen verbranden.",
+                    "html": "Maar de dag van de Heere komt als een dief in de nacht. Dan zal de hemel met gedruis voorbijgaan en zullen de elementen verbranden en vergaan. De aarde en de werken daarop zullen verbranden."
+                },
+                {
+                    "verse": 11,
+                    "text": "Dit alles vergaat dus. Hoe heilig en vroom moeten jullie dan wel niet leven.",
+                    "html": "Dit alles vergaat dus. Hoe heilig en vroom moeten jullie dan wel niet leven."
+                },
+                {
+                    "verse": 12,
+                    "text": "Verwacht de dag van God en verlang naar Zijn komst. Dan zal de hemel in vuur vergaan en zullen de elementen brandend wegsmelten.",
+                    "html": "Verwacht de dag van God en verlang naar Zijn komst. Dan zal de hemel in vuur vergaan en zullen de elementen brandend wegsmelten."
+                },
+                {
+                    "verse": 13,
+                    "text": "Maar wij verwachten naar Zijn belofte een nieuwe hemel en een nieuwe aarde, waar gerechtigheid woont.",
+                    "html": "Maar wij verwachten naar Zijn belofte een nieuwe hemel en een nieuwe aarde, waar gerechtigheid woont."
+                },
+                {
+                    "verse": 14,
+                    "text": "Geliefden, jullie verwachten dit. Doe daarom je best om onbevlekt en onberispelijk voor Hem gevonden te worden, in vrede.",
+                    "html": "Geliefden, jullie verwachten dit. Doe daarom je best om onbevlekt en onberispelijk voor Hem gevonden te worden, in vrede."
+                },
+                {
+                    "verse": 15,
+                    "text": "Zie het geduld van onze Heere als redding. Zo heeft ook onze geliefde broeder Paulus jullie geschreven, naar de wijsheid die hem gegeven is.",
+                    "html": "Zie het geduld van onze Heere als redding. Zo heeft ook onze geliefde broeder Paulus jullie geschreven, naar de wijsheid die hem gegeven is."
+                },
+                {
+                    "verse": 16,
+                    "text": "Dat doet hij in al zijn brieven, als hij hierover spreekt. Sommige dingen daarin zijn moeilijk te begrijpen. Onwetende en onvaste mensen verdraaien die, net als de andere Schriften, tot hun eigen verderf.",
+                    "html": "Dat doet hij in al zijn brieven, als hij hierover spreekt. Sommige dingen daarin zijn moeilijk te begrijpen. Onwetende en onvaste mensen verdraaien die, net als de andere Schriften, tot hun eigen verderf."
+                },
+                {
+                    "verse": 17,
+                    "text": "Geliefden, jullie weten dit van tevoren. Pas dus op dat jullie niet meegesleept worden door de dwaling van gemene mensen en je vaste grond verliezen.",
+                    "html": "Geliefden, jullie weten dit van tevoren. Pas dus op dat jullie niet meegesleept worden door de dwaling van gemene mensen en je vaste grond verliezen."
+                },
+                {
+                    "verse": 18,
+                    "text": "Groei juist in de genade en de kennis van onze Heere en Redder Jezus Christus. Hem zij de heerlijkheid, nu en tot in eeuwigheid. Amen.",
+                    "html": "Groei juist in de genade en de kennis van onze Heere en Redder Jezus Christus. Hem zij de heerlijkheid, nu en tot in eeuwigheid. Amen."
+                }
+            ]
+        }
+    ]
+}

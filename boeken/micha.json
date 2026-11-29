@@ -1,0 +1,651 @@
+{
+    "book": {
+        "slug": "micha",
+        "name": "Micha",
+        "testament": "OT",
+        "order": 33
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "De HEERE komt uit Zijn plaats",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De bergen smelten onder Hem"
+                },
+                {
+                    "verse": 8,
+                    "title": "Een klacht over de steden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Het woord van de HEERE dat kwam tot Micha uit Moreset. Dat was in de dagen van Jotham, Achaz en Hizkia, koningen van Juda. Dit heeft hij gezien over Samaria en Jeruzalem.",
+                    "html": "Het woord van de HEERE dat kwam tot Micha uit Moreset. Dat was in de dagen van Jotham, Achaz en Hizkia, koningen van Juda. Dit heeft hij gezien over Samaria en Jeruzalem."
+                },
+                {
+                    "verse": 2,
+                    "text": "Hoor, alle volken! Let op, aarde en alles wat daarop is. De Heere HEERE zal getuige tegen jullie zijn, de Heere vanuit Zijn heilige tempel.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor, alle volken! Let op, aarde en alles wat daarop is. De Heere HEERE zal getuige tegen jullie zijn, de Heere vanuit Zijn heilige tempel.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Want kijk, de HEERE gaat uit Zijn plaats. Hij daalt af en loopt over de hoogten van de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>Want kijk, de HEERE gaat uit Zijn plaats. Hij daalt af en loopt over de hoogten van de aarde.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De bergen smelten onder Hem en de dalen scheuren open, als was voor het vuur, als water dat een helling af stort.",
+                    "html": "<span class=\"direct-speech\"><i>De bergen smelten onder Hem en de dalen scheuren open, als was voor het vuur, als water dat een helling af stort.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Dit alles gebeurt om de overtreding van Jakob en om de zonden van het volk van Israël. Wat is het begin van de overtreding van Jakob? Is dat niet Samaria? En wat zijn de offerhoogten van Juda? Is dat niet Jeruzalem?",
+                    "html": "<span class=\"direct-speech\"><i>Dit alles gebeurt om de overtreding van Jakob en om de zonden van het volk van Israël. Wat is het begin van de overtreding van Jakob? Is dat niet Samaria? En wat zijn de offerhoogten van Juda? Is dat niet Jeruzalem?</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarom zal ik Samaria tot een puinhoop in het veld maken, tot een plek om wijnstokken te planten. Ik zal haar stenen het dal in storten en haar fundamenten blootleggen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal ik Samaria tot een puinhoop in het veld maken, tot een plek om wijnstokken te planten. Ik zal haar stenen het dal in storten en haar fundamenten blootleggen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Al haar gesneden beelden zullen verbrijzeld worden. Al haar geschenken zullen met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want zij verzamelde ze van ontrouw en tot ontrouw zullen zij terugkeren.",
+                    "html": "<span class=\"direct-speech\"><i>Al haar gesneden beelden zullen verbrijzeld worden. Al haar geschenken zullen met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want zij verzamelde ze van ontrouw en tot ontrouw zullen zij terugkeren.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Daarom zal ik klagen en jammeren. Ik zal blootsvoets en naakt rondlopen. Ik zal huilen als de jakhalzen en treuren als de struisvogels.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal ik klagen en jammeren. Ik zal blootsvoets en naakt rondlopen. Ik zal huilen als de jakhalzen en treuren als de struisvogels.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. De plaag heeft de poort van mijn volk bereikt, tot aan Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. De plaag heeft de poort van mijn volk bereikt, tot aan Jeruzalem.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Vertel het niet in Gath en huil niet zo luid. Wentel je in het stof in Beth-Afra.",
+                    "html": "<span class=\"direct-speech\"><i>Vertel het niet in Gath en huil niet zo luid. Wentel je in het stof in Beth-Afra.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Trek verder, bewoners van Safir, naakt en beschaamd. De bewoners van Zaänan komen niet naar buiten. In Beth-Haëzel wordt gerouwd; hij neemt zijn steun van jullie weg.",
+                    "html": "<span class=\"direct-speech\"><i>Trek verder, bewoners van Safir, naakt en beschaamd. De bewoners van Zaänan komen niet naar buiten. In Beth-Haëzel wordt gerouwd; hij neemt zijn steun van jullie weg.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De bewoners van Maroth wachten angstig op iets goeds. Maar onheil daalde van de HEERE af, tot aan de poort van Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>De bewoners van Maroth wachten angstig op iets goeds. Maar onheil daalde van de HEERE af, tot aan de poort van Jeruzalem.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Span de paarden voor de wagen, bewoners van Lachis. Daar begon de zonde voor de dochter van Sion. Want bij jullie zijn de overtredingen van Israël gevonden.",
+                    "html": "<span class=\"direct-speech\"><i>Span de paarden voor de wagen, bewoners van Lachis. Daar begon de zonde voor de dochter van Sion. Want bij jullie zijn de overtredingen van Israël gevonden.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Daarom moet je afscheidsgeschenken geven aan Moreset-Gath. De huizen van Achzib zullen de koningen van Israël bedriegen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom moet je afscheidsgeschenken geven aan Moreset-Gath. De huizen van Achzib zullen de koningen van Israël bedriegen.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik zal een veroveraar naar je toe brengen, bewoners van Maresa. De heerlijkheid van Israël zal komen tot aan Adullam.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal een veroveraar naar je toe brengen, bewoners van Maresa. De heerlijkheid van Israël zal komen tot aan Adullam.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Scheer je kaal om je geliefde kinderen. Maak je hoofd zo kaal als een gier, want zij worden van jullie weggevoerd.",
+                    "html": "<span class=\"direct-speech\"><i>Scheer je kaal om je geliefde kinderen. Maak je hoofd zo kaal als een gier, want zij worden van jullie weggevoerd.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Zij begeren akkers en roven ze",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wee wie kwaad bedenken"
+                },
+                {
+                    "verse": 8,
+                    "title": "Ik zal Jakob verzamelen"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wee wie onrecht bedenken en op hun bed kwaad beramen. In het licht van de morgen voeren zij het uit, want zij hebben de macht ervoor.",
+                    "html": "<span class=\"god-speaks\"><i>Wee wie onrecht bedenken en op hun bed kwaad beramen. In het licht van de morgen voeren zij het uit, want zij hebben de macht ervoor.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij begeren akkers en roven ze. Zij begeren huizen en nemen ze mee. Zo doen zij een man geweld aan en zijn gezin, ja iedereen en zijn erfdeel.",
+                    "html": "<span class=\"god-speaks\"><i>Zij begeren akkers en roven ze. Zij begeren huizen en nemen ze mee. Zo doen zij een man geweld aan en zijn gezin, ja iedereen en zijn erfdeel.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Daarom zegt de HEERE dit: kijk, ik bedenk onheil over dit geslacht. Jullie zullen je nek er niet uit kunnen trekken en niet meer rechtop lopen. Want het zal een slechte tijd zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zegt de HEERE dit: kijk, ik bedenk onheil over dit geslacht. Jullie zullen je nek er niet uit kunnen trekken en niet meer rechtop lopen. Want het zal een slechte tijd zijn.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: wij zijn helemaal verwoest. Hij verdeelt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: <span class=\"direct-speech\"><i>wij zijn helemaal verwoest. Hij verdeelt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.</i></span></i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Daarom zul je niemand hebben die het meetlint uitwerpt bij het loten, in de vergadering van de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zul je niemand hebben die het meetlint uitwerpt bij het loten, in de vergadering van de HEERE.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Zij zeggen: jullie moeten niet profeteren. Laat zij niet zo profeteren; over deze dingen komt geen schande over ons.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zeggen: <span class=\"direct-speech\"><i>jullie moeten niet profeteren. Laat zij niet zo profeteren; over deze dingen komt geen schande over ons.</i></span></i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Mag men zo spreken, huis van Jakob? Heeft de Geest van de HEERE geen geduld meer? Zijn dit Zijn daden? Doen mijn woorden geen goed bij wie eerlijk leeft?",
+                    "html": "<span class=\"god-speaks\"><i>Mag men zo spreken, huis van Jakob? Heeft de Geest van de HEERE geen geduld meer? Zijn dit Zijn daden? Doen mijn woorden geen goed bij wie eerlijk leeft?</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar sinds kort staat mijn volk op als een vijand. Jullie stropen de mantel af van mensen die zorgeloos voorbijlopen, terug uit de strijd.",
+                    "html": "<span class=\"god-speaks\"><i>Maar sinds kort staat mijn volk op als een vijand. Jullie stropen de mantel af van mensen die zorgeloos voorbijlopen, terug uit de strijd.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "De vrouwen van mijn volk verjagen jullie uit hun mooie huizen. Hun kinderen nemen jullie mijn pracht voor altijd af.",
+                    "html": "<span class=\"god-speaks\"><i>De vrouwen van mijn volk verjagen jullie uit hun mooie huizen. Hun kinderen nemen jullie mijn pracht voor altijd af.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Sta op en ga weg, want hier is geen rust. Dit land is onrein en het zal jullie te gronde richten, met een zware ondergang.",
+                    "html": "<span class=\"god-speaks\"><i>Sta op en ga weg, want hier is geen rust. Dit land is onrein en het zal jullie te gronde richten, met een zware ondergang.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Stel dat iemand met wind rondloopt en leugens vertelt: ik zal voor je profeteren over wijn en sterke drank. Dan is dat de profeet die dit volk wil.",
+                    "html": "<span class=\"god-speaks\"><i>Stel dat iemand met wind rondloopt en leugens vertelt: <span class=\"direct-speech\"><i>ik zal voor je profeteren over wijn en sterke drank. Dan is dat de profeet die dit volk wil.</i></span></i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen in de kooi, als een kudde in de wei. Het zal er gonzen van de mensen.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen in de kooi, als een kudde in de wei. Het zal er gonzen van de mensen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Wie de bres slaat, trekt voor hen uit. Zij zullen doorbreken, door de poort gaan en naar buiten trekken. Hun koning gaat voor hen uit en de HEERE loopt voorop.",
+                    "html": "<span class=\"god-speaks\"><i>Wie de bres slaat, trekt voor hen uit. Zij zullen doorbreken, door de poort gaan en naar buiten trekken. Hun koning gaat voor hen uit en de HEERE loopt voorop.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Leiders die het recht verdraaien",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Zij eten het vlees van mijn volk"
+                },
+                {
+                    "verse": 9,
+                    "title": "Sion zal als een akker geploegd worden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Toen zei ik: Hoor toch, leiders van Jakob en bestuurders van het volk van Israël! Moeten jullie het recht niet kennen?",
+                    "html": "Toen zei ik: <span class=\"direct-speech\"><i>Hoor toch, leiders van Jakob en bestuurders van het volk van Israël! Moeten jullie het recht niet kennen?</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Zij haten het goede en houden van het kwade. Zij stropen de huid van mijn volk af en het vlees van hun botten.",
+                    "html": "<span class=\"direct-speech\"><i>Zij haten het goede en houden van het kwade. Zij stropen de huid van mijn volk af en het vlees van hun botten.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Ja, zij zijn het die het vlees van mijn volk eten. Zij stropen hun huid af en breken hun botten. Zij hakken hen in stukken als vlees in een pot, als vlees midden in een ketel.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, zij zijn het die het vlees van mijn volk eten. Zij stropen hun huid af en breken hun botten. Zij hakken hen in stukken als vlees in een pot, als vlees midden in een ketel.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Dan zullen zij tot de HEERE roepen, maar Hij zal hen niet antwoorden. Hij zal Zijn gezicht op die tijd voor hen verbergen, omdat zij zulke slechte dingen gedaan hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Dan zullen zij tot de HEERE roepen, maar Hij zal hen niet antwoorden. Hij zal Zijn gezicht op die tijd voor hen verbergen, omdat zij zulke slechte dingen gedaan hebben.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Dit zegt de HEERE over de profeten die mijn volk misleiden. Als zij iets te bijten krijgen, roepen zij: vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog.",
+                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE over de profeten die mijn volk misleiden. Als zij iets te bijten krijgen, roepen zij:</i></span> vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarom wordt het nacht voor jullie, zonder visioen. Het wordt donker voor jullie, zonder waarzegging. De zon zal ondergaan over deze profeten en de dag wordt zwart boven hen.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom wordt het nacht voor jullie, zonder visioen. Het wordt donker voor jullie, zonder waarzegging. De zon zal ondergaan over deze profeten en de dag wordt zwart boven hen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "De zieners zullen beschaamd staan en de waarzeggers rood van schaamte. Zij zullen allemaal hun snor bedekken, want er komt geen antwoord van God.",
+                    "html": "<span class=\"direct-speech\"><i>De zieners zullen beschaamd staan en de waarzeggers rood van schaamte. Zij zullen allemaal hun snor bedekken, want er komt geen antwoord van God.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar ik ben vol kracht door de Geest van de HEERE, vol recht en moed. Zo kan ik Jakob zijn overtreding bekendmaken en Israël zijn zonde.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik ben vol kracht door de Geest van de HEERE, vol recht en moed. Zo kan ik Jakob zijn overtreding bekendmaken en Israël zijn zonde.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Hoor dit toch, leiders van het huis van Jakob en bestuurders van het volk van Israël. Jullie hebben een afkeer van het recht en verdraaien alles wat eerlijk is.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor dit toch, leiders van het huis van Jakob en bestuurders van het volk van Israël. Jullie hebben een afkeer van het recht en verdraaien alles wat eerlijk is.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Jullie bouwen Sion met bloed en Jeruzalem met onrecht.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie bouwen Sion met bloed en Jeruzalem met onrecht.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Haar leiders spreken recht voor geschenken. Haar priesters onderwijzen voor geld en haar profeten waarzeggen voor betaling. Toch steunen zij op de HEERE en zeggen: is de HEERE niet in ons midden? Ons zal geen onheil overkomen.",
+                    "html": "<span class=\"direct-speech\"><i>Haar leiders spreken recht voor geschenken. Haar priesters onderwijzen voor geld en haar profeten waarzeggen voor betaling. Toch steunen zij op de HEERE en zeggen: <span class=\"direct-speech\"><i>is de HEERE niet in ons midden? Ons zal geen onheil overkomen.</i></span></i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Daarom zal Sion om jullie als een akker geploegd worden. Jeruzalem zal een puinhoop worden en de tempelberg een beboste hoogte.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal Sion om jullie als een akker geploegd worden. Jeruzalem zal een puinhoop worden en de tempelberg een beboste hoogte.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Zwaarden omgesmeed tot ploegen",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De berg van het huis van de HEERE"
+                },
+                {
+                    "verse": 9,
+                    "title": "Naar Babel en toch gered"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Aan het einde van de dagen zal de berg van het huis van de HEERE vast staan op de top van de bergen. Hij zal hoger zijn dan de heuvels en de volken zullen ernaartoe stromen.",
+                    "html": "<span class=\"direct-speech\"><i>Aan het einde van de dagen zal de berg van het huis van de HEERE vast staan op de top van de bergen. Hij zal hoger zijn dan de heuvels en de volken zullen ernaartoe stromen.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Veel volken zullen gaan en zeggen: Kom, laten wij opgaan naar de berg van de HEERE en naar het huis van de God van Jakob. Dan zal Hij ons Zijn wegen leren en zullen wij op Zijn paden gaan. Want uit Sion komt de wet en uit Jeruzalem het woord van de HEERE.",
+                    "html": "<span class=\"direct-speech\"><i>Veel volken zullen gaan en zeggen: <span class=\"direct-speech\"><i>Kom, laten wij opgaan naar de berg van de HEERE en naar het huis van de God van Jakob. Dan zal Hij ons Zijn wegen leren en zullen wij op Zijn paden gaan. Want uit Sion komt de wet en uit Jeruzalem het woord van de HEERE.</i></span></i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot ploegen en hun speren tot snoeimessen. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot ploegen en hun speren tot snoeimessen. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ieder zal zitten onder zijn wijnstok en onder zijn vijgenboom, en niemand zal hen opschrikken. Want de mond van de HEERE van de legermachten heeft het gesproken.",
+                    "html": "<span class=\"direct-speech\"><i>Ieder zal zitten onder zijn wijnstok en onder zijn vijgenboom, en niemand zal hen opschrikken. Want de mond van de HEERE van de legermachten heeft het gesproken.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Alle volken gaan hun weg in de naam van hun eigen god. Maar wij zullen onze weg gaan in de naam van de HEERE, onze God, voor eeuwig en altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Alle volken gaan hun weg in de naam van hun eigen god. Maar wij zullen onze weg gaan in de naam van de HEERE, onze God, voor eeuwig en altijd.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Op die dag, zegt de HEERE, zal ik bijeenbrengen wie kreupel was. Ik zal verzamelen wie verdreven was en wie ik geslagen had.",
+                    "html": "<span class=\"direct-speech\"><i>Op die dag, zegt de HEERE, zal ik bijeenbrengen wie kreupel was. Ik zal verzamelen wie verdreven was en wie ik geslagen had.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Ik zal wie kreupel was tot een overblijfsel maken. Wie ver weg verstoten was, maak ik tot een machtig volk. De HEERE zal Koning over hen zijn op de berg Sion, van nu af tot in eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal wie kreupel was tot een overblijfsel maken. Wie ver weg verstoten was, maak ik tot een machtig volk. De HEERE zal Koning over hen zijn op de berg Sion, van nu af tot in eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "En jij, wachttoren van de kudde, heuvel van de dochter van Sion: naar jou zal de vroegere heerschappij terugkomen. Jij krijgt het koningschap van Jeruzalem terug.",
+                    "html": "<span class=\"direct-speech\"><i>En jij, wachttoren van de kudde, heuvel van de dochter van Sion: naar jou zal de vroegere heerschappij terugkomen. Jij krijgt het koningschap van Jeruzalem terug.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Waarom schreeuw je nu zo hard? Is er geen koning bij je? Is je raadsman omgekomen, zodat pijn je overvalt als bij een barende vrouw?",
+                    "html": "<span class=\"direct-speech\"><i>Waarom schreeuw je nu zo hard? Is er geen koning bij je? Is je raadsman omgekomen, zodat pijn je overvalt als bij een barende vrouw?</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Krimp ineen en pers, dochter van Sion, als een barende vrouw. Want nu moet je de stad uit en in het open veld wonen. Je zult tot in Babel komen. Maar daar zul je gered worden; daar zal de HEERE je verlossen uit de hand van je vijanden.",
+                    "html": "<span class=\"direct-speech\"><i>Krimp ineen en pers, dochter van Sion, als een barende vrouw. Want nu moet je de stad uit en in het open veld wonen. Je zult tot in Babel komen. Maar daar zul je gered worden; daar zal de HEERE je verlossen uit de hand van je vijanden.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Nu zijn veel volken tegen je verzameld. Zij zeggen: laat haar ontheiligd worden en laten onze ogen zich verlustigen aan Sion.",
+                    "html": "<span class=\"direct-speech\"><i>Nu zijn veel volken tegen je verzameld. Zij zeggen: <span class=\"direct-speech\"><i>laat haar ontheiligd worden en laten onze ogen zich verlustigen aan Sion.</i></span></i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Maar zij kennen de gedachten van de HEERE niet en begrijpen Zijn plan niet. Hij heeft hen bijeengebracht als schoven op de dorsvloer.",
+                    "html": "<span class=\"direct-speech\"><i>Maar zij kennen de gedachten van de HEERE niet en begrijpen Zijn plan niet. Hij heeft hen bijeengebracht als schoven op de dorsvloer.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Sta op en dors, dochter van Sion. Want ik zal je hoorn van ijzer maken en je hoeven van brons. Je zult veel volken verpletteren. Ik zal hun winst aan de HEERE wijden en hun bezit aan de Heer van heel de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>Sta op en dors, dochter van Sion. Want ik zal je hoorn van ijzer maken en je hoeven van brons. Je zult veel volken verpletteren. Ik zal hun winst aan de HEERE wijden en hun bezit aan de Heer van heel de aarde.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Verzamel je nu in benden, stad van benden. Hij slaat het beleg om ons heen. Met een stok slaan zij de rechter van Israël op de wang.",
+                    "html": "<span class=\"direct-speech\"><i>Verzamel je nu in benden, stad van benden. Hij slaat het beleg om ons heen. Met een stok slaan zij de rechter van Israël op de wang.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 5,
+            "title": "Uit Bethlehem Efratha",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Een Heerser uit Bethlehem"
+                },
+                {
+                    "verse": 6,
+                    "title": "Wat er van Jakob over is"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "En jij, Bethlehem Efratha, ben je te klein om bij de duizenden van Juda te horen? Uit jou zal voor mij Iemand voortkomen die Heerser zal zijn in Israël. Zijn oorsprong ligt in het verre verleden, in de dagen van de eeuwigheid.",
+                    "html": "<span class=\"direct-speech\"><i>En jij, Bethlehem Efratha, ben je te klein om bij de duizenden van Juda te horen? Uit jou zal voor mij Iemand voortkomen die Heerser zal zijn in Israël. Zijn oorsprong ligt in het verre verleden, in de dagen van de eeuwigheid.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn verwanten over zijn, terugkeren bij de Israëlieten.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn verwanten over zijn, terugkeren bij de Israëlieten.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen veilig wonen, want dan zal Hij groot zijn tot aan de einden van de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen veilig wonen, want dan zal Hij groot zijn tot aan de einden van de aarde.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "En Hij zal vrede zijn. Als Assur in ons land komt en onze paleizen betreedt, dan zullen wij zeven herders tegen hem opstellen en acht leiders uit de mensen.",
+                    "html": "<span class=\"direct-speech\"><i>En Hij zal vrede zijn. Als Assur in ons land komt en onze paleizen betreedt, dan zullen wij zeven herders tegen hem opstellen en acht leiders uit de mensen.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Zij zullen het land van Assur met het zwaard weiden en het land van Nimrod bij zijn ingangen. Zo zal Hij ons redden van Assur, als die in ons land komt en onze grens overschrijdt.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zullen het land van Assur met het zwaard weiden en het land van Nimrod bij zijn ingangen. Zo zal Hij ons redden van Assur, als die in ons land komt en onze grens overschrijdt.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Wat er van Jakob over is, zal te midden van veel volken zijn als dauw van de HEERE, als regendruppels op het gras. Die wachten niet op een mens en verwachten niets van mensenkinderen.",
+                    "html": "<span class=\"direct-speech\"><i>Wat er van Jakob over is, zal te midden van veel volken zijn als dauw van de HEERE, als regendruppels op het gras. Die wachten niet op een mens en verwachten niets van mensenkinderen.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Ja, wat er van Jakob over is, zal onder de volken zijn als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, wat er van Jakob over is, zal onder de volken zijn als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Jouw hand zal verheven zijn boven je tegenstanders. Al je vijanden zullen uitgeroeid worden.",
+                    "html": "<span class=\"direct-speech\"><i>Jouw hand zal verheven zijn boven je tegenstanders. Al je vijanden zullen uitgeroeid worden.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Op die dag, zegt de HEERE, zal ik je paarden uit je midden uitroeien. Ik zal je wagens vernietigen.",
+                    "html": "<span class=\"direct-speech\"><i>Op die dag, zegt de HEERE, zal ik je paarden uit je midden uitroeien. Ik zal je wagens vernietigen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik zal de steden van je land uitroeien en al je vestingen afbreken.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal de steden van je land uitroeien en al je vestingen afbreken.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik zal de toverij uit je hand uitroeien. Je zult geen waarzeggers meer hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal de toverij uit je hand uitroeien. Je zult geen waarzeggers meer hebben.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik zal je gesneden beelden en je gedenkstenen uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal je gesneden beelden en je gedenkstenen uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik zal je gewijde palen uit je midden wegrukken en je steden vernietigen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal je gewijde palen uit je midden wegrukken en je steden vernietigen.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "In toorn en woede zal ik wraak nemen op de volken die niet luisteren.",
+                    "html": "<span class=\"direct-speech\"><i>In toorn en woede zal ik wraak nemen op de volken die niet luisteren.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 6,
+            "title": "Wat de HEERE van je vraagt",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Mijn volk, wat heb ik je gedaan?"
+                },
+                {
+                    "verse": 9,
+                    "title": "Zaaien maar niet maaien"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Hoor nu wat de HEERE zegt. Sta op en voer je zaak voor de bergen. Laat de heuvels je stem horen.",
+                    "html": "<span class=\"god-speaks\"><i>Hoor nu wat de HEERE zegt. Sta op en voer je zaak voor de bergen. Laat de heuvels je stem horen.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Hoor, bergen, de rechtszaak van de HEERE, en ook jullie, vaste fundamenten van de aarde. Want de HEERE heeft een rechtszaak met Zijn volk. Hij gaat met Israël in gesprek.",
+                    "html": "<span class=\"god-speaks\"><i>Hoor, bergen, de rechtszaak van de HEERE, en ook jullie, vaste fundamenten van de aarde. Want de HEERE heeft een rechtszaak met Zijn volk. Hij gaat met Israël in gesprek.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Mijn volk, wat heb ik je gedaan? Waarmee heb ik je vermoeid? Getuig tegen mij!",
+                    "html": "<span class=\"god-speaks\"><i>Mijn volk, wat heb ik je gedaan? Waarmee heb ik je vermoeid? Getuig tegen mij!</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik heb je toch uit Egypte geleid en je bevrijd uit het slavenhuis. Ik stuurde Mozes, Aäron en Mirjam voor je uit.",
+                    "html": "<span class=\"god-speaks\"><i>Ik heb je toch uit Egypte geleid en je bevrijd uit het slavenhuis. Ik stuurde Mozes, Aäron en Mirjam voor je uit.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Mijn volk, denk toch aan wat Balak, de koning van Moab, van plan was en wat Bileam, de zoon van Beor, hem antwoordde. Denk aan wat er gebeurde van Sittim tot Gilgal, zodat je de rechtvaardige daden van de HEERE kent.",
+                    "html": "<span class=\"god-speaks\"><i>Mijn volk, denk toch aan wat Balak, de koning van Moab, van plan was en wat Bileam, de zoon van Beor, hem antwoordde. Denk aan wat er gebeurde van Sittim tot Gilgal, zodat je de rechtvaardige daden van de HEERE kent.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Waarmee zal ik de HEERE tegemoet gaan en mij buigen voor de hoge God? Zal ik Hem tegemoet gaan met brandoffers, met eenjarige kalveren?",
+                    "html": "<span class=\"god-speaks\"><i>Waarmee zal ik de HEERE tegemoet gaan en mij buigen voor de hoge God? Zal ik Hem tegemoet gaan met brandoffers, met eenjarige kalveren?</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Zou de HEERE blij zijn met duizenden rammen, met tienduizenden stromen olie? Zal ik mijn eerstgeboren kind geven voor mijn overtreding, mijn eigen kind voor de zonde van mijn ziel?",
+                    "html": "<span class=\"god-speaks\"><i>Zou de HEERE blij zijn met duizenden rammen, met tienduizenden stromen olie? Zal ik mijn eerstgeboren kind geven voor mijn overtreding, mijn eigen kind voor de zonde van mijn ziel?</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Hij heeft je verteld, mens, wat goed is. En wat vraagt de HEERE van je? Alleen dit: recht doen, trouw liefhebben en nederig wandelen met je God.",
+                    "html": "<span class=\"god-speaks\"><i>Hij heeft je verteld, mens, wat goed is. En wat vraagt de HEERE van je? Alleen dit: recht doen, trouw liefhebben en nederig wandelen met je God.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "De stem van de HEERE roept tot de stad, en het is wijsheid om Zijn naam te ontzien. Hoor de stok en wie hem besteld heeft.",
+                    "html": "<span class=\"god-speaks\"><i>De stem van de HEERE roept tot de stad, en het is wijsheid om Zijn naam te ontzien. Hoor de stok en wie hem besteld heeft.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Zijn er nog steeds oneerlijk verkregen schatten in het huis van de goddeloze? En een te kleine korenmaat, die ik verafschuw?",
+                    "html": "<span class=\"god-speaks\"><i>Zijn er nog steeds oneerlijk verkregen schatten in het huis van de goddeloze? En een te kleine korenmaat, die ik verafschuw?</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Zou ik iemand rein verklaren met een oneerlijke weegschaal en met een zak vol valse gewichten?",
+                    "html": "<span class=\"god-speaks\"><i>Zou ik iemand rein verklaren met een oneerlijke weegschaal en met een zak vol valse gewichten?</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Haar rijke mensen zijn vol geweld. Haar bewoners spreken leugens en hun tong is vals in hun mond.",
+                    "html": "<span class=\"god-speaks\"><i>Haar rijke mensen zijn vol geweld. Haar bewoners spreken leugens en hun tong is vals in hun mond.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Daarom zal ook ik je ziek slaan en je verwoesten om je zonden.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zal ook ik je ziek slaan en je verwoesten om je zonden.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Je zult eten, maar niet verzadigd worden. Er zal honger in je binnenste blijven. Je zult opslaan, maar niets bewaren. En wat je bewaart, geef ik over aan het zwaard.",
+                    "html": "<span class=\"god-speaks\"><i>Je zult eten, maar niet verzadigd worden. Er zal honger in je binnenste blijven. Je zult opslaan, maar niets bewaren. En wat je bewaart, geef ik over aan het zwaard.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Je zult zaaien, maar niet maaien. Je zult olijven persen, maar je niet met olie zalven. Je zult druiven persen, maar geen wijn drinken.",
+                    "html": "<span class=\"god-speaks\"><i>Je zult zaaien, maar niet maaien. Je zult olijven persen, maar je niet met olie zalven. Je zult druiven persen, maar geen wijn drinken.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Want jullie houden de regels van Omri en alles wat het huis van Achab deed. Jullie volgen hun plannen. Daarom maak ik je tot een woestenij en je bewoners tot een mikpunt van spot. Zo zullen jullie de smaad van mijn volk dragen.",
+                    "html": "<span class=\"god-speaks\"><i>Want jullie houden de regels van Omri en alles wat het huis van Achab deed. Jullie volgen hun plannen. Daarom maak ik je tot een woestenij en je bewoners tot een mikpunt van spot. Zo zullen jullie de smaad van mijn volk dragen.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 7,
+            "title": "Wie is een God als U?",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Niemand is meer betrouwbaar"
+                },
+                {
+                    "verse": 8,
+                    "title": "Ik zal opstaan"
+                },
+                {
+                    "verse": 14,
+                    "title": "U werpt hun zonden in de diepte van de zee"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ach, het gaat mij als na de zomeroogst, als na de nalezing bij de druivenpluk. Er is geen tros om te eten en ik verlang naar een vroege vijg.",
+                    "html": "<span class=\"direct-speech\"><i>Ach, het gaat mij als na de zomeroogst, als na de nalezing bij de druivenpluk. Er is geen tros om te eten en ik verlang naar een vroege vijg.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "De trouwe mens is verdwenen uit het land. Er is niemand meer eerlijk onder de mensen. Zij loeren allemaal op bloed. Ieder jaagt zijn naaste op met een net.",
+                    "html": "<span class=\"direct-speech\"><i>De trouwe mens is verdwenen uit het land. Er is niemand meer eerlijk onder de mensen. Zij loeren allemaal op bloed. Ieder jaagt zijn naaste op met een net.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "Met beide handen zijn zij goed in het kwaad. De vorst vraagt en de rechter oordeelt voor betaling. De machtige spreekt uit wat hij begeert, en samen draaien zij het krom.",
+                    "html": "<span class=\"direct-speech\"><i>Met beide handen zijn zij goed in het kwaad. De vorst vraagt en de rechter oordeelt voor betaling. De machtige spreekt uit wat hij begeert, en samen draaien zij het krom.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De beste van hen is als een doorn, de eerlijkste erger dan een doornheg. De dag van je wachters komt, de dag van je bezoeking. Dan zal er verwarring zijn.",
+                    "html": "<span class=\"direct-speech\"><i>De beste van hen is als een doorn, de eerlijkste erger dan een doornheg. De dag van je wachters komt, de dag van je bezoeking. Dan zal er verwarring zijn.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Vertrouw je vriend niet en reken niet op een goede kennis. Let op je woorden tegen haar die in je armen ligt.",
+                    "html": "<span class=\"direct-speech\"><i>Vertrouw je vriend niet en reken niet op een goede kennis. Let op je woorden tegen haar die in je armen ligt.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Want de zoon veracht zijn vader, de dochter staat op tegen haar moeder, de schoondochter tegen haar schoonmoeder. Iemands vijanden zijn zijn eigen huisgenoten.",
+                    "html": "<span class=\"direct-speech\"><i>Want de zoon veracht zijn vader, de dochter staat op tegen haar moeder, de schoondochter tegen haar schoonmoeder. Iemands vijanden zijn zijn eigen huisgenoten.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar ik zal uitkijken naar de HEERE. Ik zal wachten op de God die mij redt. Mijn God zal mij horen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik zal uitkijken naar de HEERE. Ik zal wachten op de God die mij redt. Mijn God zal mij horen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Wees niet blij over mij, mijn vijandin. Al ben ik gevallen, ik zal weer opstaan. Al zit ik in het donker, de HEERE zal mijn licht zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Wees niet blij over mij, mijn vijandin. Al ben ik gevallen, ik zal weer opstaan. Al zit ik in het donker, de HEERE zal mijn licht zijn.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Ik zal de toorn van de HEERE dragen, want ik heb tegen Hem gezondigd. Dat duurt tot Hij het voor mij opneemt en mij recht doet. Hij zal mij naar het licht brengen en ik zal Zijn gerechtigheid zien.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal de toorn van de HEERE dragen, want ik heb tegen Hem gezondigd. Dat duurt tot Hij het voor mij opneemt en mij recht doet. Hij zal mij naar het licht brengen en ik zal Zijn gerechtigheid zien.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Mijn vijandin zal het zien en schaamte zal haar bedekken. Zij zei tegen mij: waar is de HEERE, je God? Mijn ogen zullen naar haar kijken. Nu wordt zij vertrapt als modder op straat.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn vijandin zal het zien en schaamte zal haar bedekken. Zij zei tegen mij: <span class=\"direct-speech\"><i>waar is de HEERE, je God? Mijn ogen zullen naar haar kijken. Nu wordt zij vertrapt als modder op straat.</i></span></i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Er komt een dag dat je muren herbouwd worden. Op die dag zal de grens verder weg liggen.",
+                    "html": "<span class=\"direct-speech\"><i>Er komt een dag dat je muren herbouwd worden. Op die dag zal de grens verder weg liggen.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Op die dag zullen zij naar je toe komen, van Assur en de steden van Egypte. Zij komen van Egypte tot aan de rivier, van zee tot zee en van berg tot berg.",
+                    "html": "<span class=\"direct-speech\"><i>Op die dag zullen zij naar je toe komen, van Assur en de steden van Egypte. Zij komen van Egypte tot aan de rivier, van zee tot zee en van berg tot berg.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Maar het land zal een woestenij worden om zijn bewoners, door de vrucht van hun daden.",
+                    "html": "<span class=\"direct-speech\"><i>Maar het land zal een woestenij worden om zijn bewoners, door de vrucht van hun daden.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Weid Uw volk met Uw staf, de kudde van Uw erfdeel. Zij wonen afgezonderd in het bos, midden in een vruchtbaar land. Laat hen weiden in Bazan en Gilead, als in de dagen van vroeger.",
+                    "html": "<span class=\"direct-speech\"><i>Weid Uw volk met Uw staf, de kudde van Uw erfdeel. Zij wonen afgezonderd in het bos, midden in een vruchtbaar land. Laat hen weiden in Bazan en Gilead, als in de dagen van vroeger.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Ik zal hun wonderen laten zien, als in de dagen dat jullie uit Egypte trokken.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal hun wonderen laten zien, als in de dagen dat jullie uit Egypte trokken.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "De volken zullen het zien en beschaamd staan, ondanks al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.",
+                    "html": "<span class=\"direct-speech\"><i>De volken zullen het zien en beschaamd staan, ondanks al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Zij zullen stof likken als een slang, als dieren die over de grond kruipen. Bevend zullen zij uit hun schuilplaatsen komen. Met angst zullen zij naar de HEERE, onze God, komen en ontzag voor U hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zullen stof likken als een slang, als dieren die over de grond kruipen. Bevend zullen zij uit hun schuilplaatsen komen. Met angst zullen zij naar de HEERE, onze God, komen en ontzag voor U hebben.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Wie is een God als U, die schuld vergeeft en voorbijgaat aan de overtreding van wie er van Zijn erfdeel over is? Hij houdt Zijn toorn niet voor altijd vast, want Hij heeft vreugde in trouw.",
+                    "html": "<span class=\"direct-speech\"><i>Wie is een God als U, die schuld vergeeft en voorbijgaat aan de overtreding van wie er van Zijn erfdeel over is? Hij houdt Zijn toorn niet voor altijd vast, want Hij heeft vreugde in trouw.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Hij zal zich weer over ons ontfermen. Hij zal onze schuld vertrappen. Ja, U zult al hun zonden in de diepte van de zee werpen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal zich weer over ons ontfermen. Hij zal onze schuld vertrappen. Ja, U zult al hun zonden in de diepte van de zee werpen.</i></span>"
+                },
+                {
+                    "verse": 20,
+                    "text": "U zult trouw bewijzen aan Jakob en goedheid aan Abraham, zoals U onze vaderen lang geleden gezworen hebt.",
+                    "html": "<span class=\"direct-speech\"><i>U zult trouw bewijzen aan Jakob en goedheid aan Abraham, zoals U onze vaderen lang geleden gezworen hebt.</i></span>"
+                }
+            ]
+        }
+    ]
+}

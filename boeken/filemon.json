@@ -1,0 +1,151 @@
+{
+    "book": {
+        "slug": "filemon",
+        "name": "Filemon",
+        "testament": "NT",
+        "order": 73
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Neem hem aan als mijzelf",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Groet en dank"
+                },
+                {
+                    "verse": 8,
+                    "title": "Een verzoek voor Onesimus"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Paulus, gevangene van Christus Jezus, en van Timotheüs, die bij ons hoort. Aan Filemon, onze geliefde medewerker.",
+                    "html": "Van Paulus, gevangene van Christus Jezus, en van Timotheüs, die bij ons hoort. Aan Filemon, onze geliefde medewerker."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ook aan Appia, onze geliefde, en aan Archippus, onze medestrijder, en aan de gemeenschap die bij jou thuis samenkomt.",
+                    "html": "Ook aan Appia, onze geliefde, en aan Archippus, onze medestrijder, en aan de gemeenschap die bij jou thuis samenkomt."
+                },
+                {
+                    "verse": 3,
+                    "text": "Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.",
+                    "html": "Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik dank mijn God en denk in mijn gebeden altijd aan jou.",
+                    "html": "Ik dank mijn God en denk in mijn gebeden altijd aan jou."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik hoor namelijk van je liefde en van je geloof in de Heere Jezus en voor alle heiligen.",
+                    "html": "Ik hoor namelijk van je liefde en van je geloof in de Heere Jezus en voor alle heiligen."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik bid dat het delen van je geloof krachtig wordt, doordat je al het goede leert kennen dat in ons is door Christus Jezus.",
+                    "html": "Ik bid dat het delen van je geloof krachtig wordt, doordat je al het goede leert kennen dat in ons is door Christus Jezus."
+                },
+                {
+                    "verse": 7,
+                    "text": "Je liefde heeft ons veel vreugde en troost gegeven, broeder. Door jou zijn de harten van de heiligen opgefrist.",
+                    "html": "Je liefde heeft ons veel vreugde en troost gegeven, broeder. Door jou zijn de harten van de heiligen opgefrist."
+                },
+                {
+                    "verse": 8,
+                    "text": "Daarom, al kan ik je in Christus met veel vrijmoedigheid opdragen wat hoort,",
+                    "html": "Daarom, al kan ik je in Christus met veel vrijmoedigheid opdragen wat hoort,"
+                },
+                {
+                    "verse": 9,
+                    "text": "vraag ik het liever met een beroep op de liefde. Ik ben Paulus, een oud man en nu ook een gevangene van Jezus Christus.",
+                    "html": "vraag ik het liever met een beroep op de liefde. Ik ben Paulus, een oud man en nu ook een gevangene van Jezus Christus."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik vraag je iets voor mijn zoon Onesimus. Ik ben zijn vader geworden tijdens mijn gevangenschap.",
+                    "html": "Ik vraag je iets voor mijn zoon Onesimus. Ik ben zijn vader geworden tijdens mijn gevangenschap."
+                },
+                {
+                    "verse": 11,
+                    "text": "Vroeger had je niets aan hem, maar nu is hij zowel voor jou als voor mij heel nuttig. Ik stuur hem naar je terug.",
+                    "html": "Vroeger had je niets aan hem, maar nu is hij zowel voor jou als voor mij heel nuttig. Ik stuur hem naar je terug."
+                },
+                {
+                    "verse": 12,
+                    "text": "Neem hem weer aan. Hij is mijn eigen hart.",
+                    "html": "Neem hem weer aan. Hij is mijn eigen hart."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik had hem graag bij mij gehouden, zodat hij mij namens jou kon dienen tijdens mijn gevangenschap voor het evangelie.",
+                    "html": "Ik had hem graag bij mij gehouden, zodat hij mij namens jou kon dienen tijdens mijn gevangenschap voor het evangelie."
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar ik wilde niets doen zonder jouw goedkeuring. Zo is je goede daad niet gedwongen, maar uit vrije wil.",
+                    "html": "Maar ik wilde niets doen zonder jouw goedkeuring. Zo is je goede daad niet gedwongen, maar uit vrije wil."
+                },
+                {
+                    "verse": 15,
+                    "text": "Misschien is hij juist daarom een korte tijd van je gescheiden geweest: zodat je hem voorgoed terug zou krijgen.",
+                    "html": "Misschien is hij juist daarom een korte tijd van je gescheiden geweest: zodat je hem voorgoed terug zou krijgen."
+                },
+                {
+                    "verse": 16,
+                    "text": "Nu niet meer als slaaf, maar als meer dan een slaaf: als een geliefde broeder. Dat is hij voor mij, en hoeveel te meer voor jou, zowel als mens als in de Heere.",
+                    "html": "Nu niet meer als slaaf, maar als meer dan een slaaf: als een geliefde broeder. Dat is hij voor mij, en hoeveel te meer voor jou, zowel als mens als in de Heere."
+                },
+                {
+                    "verse": 17,
+                    "text": "Als je mij dus als een metgezel ziet, neem hem dan aan alsof hij mijzelf is.",
+                    "html": "Als je mij dus als een metgezel ziet, neem hem dan aan alsof hij mijzelf is."
+                },
+                {
+                    "verse": 18,
+                    "text": "En heeft hij je onrecht gedaan of is hij je iets schuldig, reken dat mij dan aan.",
+                    "html": "En heeft hij je onrecht gedaan of is hij je iets schuldig, reken dat mij dan aan."
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik, Paulus, schrijf dit met mijn eigen hand: ik zal het betalen. Ik zal niet zeggen dat je jezelf aan mij schuldig bent.",
+                    "html": "Ik, Paulus, schrijf dit met mijn eigen hand: ik zal het betalen. Ik zal niet zeggen dat je jezelf aan mij schuldig bent."
+                },
+                {
+                    "verse": 20,
+                    "text": "Ja, broeder, laat mij dit plezier van je hebben in de Heere. Fris mijn hart op in Christus.",
+                    "html": "Ja, broeder, laat mij dit plezier van je hebben in de Heere. Fris mijn hart op in Christus."
+                },
+                {
+                    "verse": 21,
+                    "text": "Ik schrijf je omdat ik op je gehoorzaamheid vertrouw. Ik weet dat je zelfs meer zult doen dan ik zeg.",
+                    "html": "Ik schrijf je omdat ik op je gehoorzaamheid vertrouw. Ik weet dat je zelfs meer zult doen dan ik zeg."
+                },
+                {
+                    "verse": 22,
+                    "text": "Maak tegelijk ook een logeerplek voor mij klaar. Ik hoop namelijk dat ik door jullie gebeden aan jullie teruggegeven word.",
+                    "html": "Maak tegelijk ook een logeerplek voor mij klaar. Ik hoop namelijk dat ik door jullie gebeden aan jullie teruggegeven word."
+                },
+                {
+                    "verse": 23,
+                    "text": "Epafras groet je, mijn medegevangene in Christus Jezus.",
+                    "html": "Epafras groet je, mijn medegevangene in Christus Jezus."
+                },
+                {
+                    "verse": 24,
+                    "text": "Markus, Aristarchus, Demas en Lukas groeten je ook, mijn medewerkers.",
+                    "html": "Markus, Aristarchus, Demas en Lukas groeten je ook, mijn medewerkers."
+                },
+                {
+                    "verse": 25,
+                    "text": "De genade van onze Heere Jezus Christus zij met jullie geest. Amen.",
+                    "html": "De genade van onze Heere Jezus Christus zij met jullie geest. Amen."
+                }
+            ]
+        }
+    ]
+}

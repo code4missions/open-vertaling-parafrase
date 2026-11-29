@@ -1,0 +1,561 @@
+{
+    "book": {
+        "slug": "kolossenzen",
+        "name": "Kolossenzen",
+        "testament": "NT",
+        "order": 67
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Christus is het beeld van God",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Dank en gebed"
+                },
+                {
+                    "verse": 15,
+                    "title": "Alles is door Hem geschapen"
+                },
+                {
+                    "verse": 24,
+                    "title": "Het geheim onder de volken"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Paulus, apostel van Jezus Christus door de wil van God, en van Timotheüs, die bij ons hoort.",
+                    "html": "Van Paulus, apostel van Jezus Christus door de wil van God, en van Timotheüs, die bij ons hoort."
+                },
+                {
+                    "verse": 2,
+                    "text": "Aan de heiligen en gelovigen in Christus in Kolosse. Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.",
+                    "html": "Aan de heiligen en gelovigen in Christus in Kolosse. Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wij danken de God en Vader van onze Heere Jezus Christus, en bidden altijd voor jullie.",
+                    "html": "Wij danken de God en Vader van onze Heere Jezus Christus, en bidden altijd voor jullie."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wij hebben namelijk gehoord van jullie geloof in Christus Jezus en van jullie liefde voor alle heiligen.",
+                    "html": "Wij hebben namelijk gehoord van jullie geloof in Christus Jezus en van jullie liefde voor alle heiligen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Dat komt door de hoop die voor jullie klaarligt in de hemel. Daarover hebben jullie eerder gehoord in het woord van de waarheid, het evangelie.",
+                    "html": "Dat komt door de hoop die voor jullie klaarligt in de hemel. Daarover hebben jullie eerder gehoord in het woord van de waarheid, het evangelie."
+                },
+                {
+                    "verse": 6,
+                    "text": "Dat evangelie is bij jullie gekomen, zoals in de hele wereld. Het draagt vrucht en groeit, ook bij jullie, vanaf de dag dat jullie het hoorden en de genade van God echt leerden kennen.",
+                    "html": "Dat evangelie is bij jullie gekomen, zoals in de hele wereld. Het draagt vrucht en groeit, ook bij jullie, vanaf de dag dat jullie het hoorden en de genade van God echt leerden kennen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Zo hebben jullie het geleerd van Epafras, onze geliefde mededienaar. Hij is een trouwe dienaar van Christus voor jullie.",
+                    "html": "Zo hebben jullie het geleerd van Epafras, onze geliefde mededienaar. Hij is een trouwe dienaar van Christus voor jullie."
+                },
+                {
+                    "verse": 8,
+                    "text": "Hij heeft ons ook verteld van jullie liefde in de Geest.",
+                    "html": "Hij heeft ons ook verteld van jullie liefde in de Geest."
+                },
+                {
+                    "verse": 9,
+                    "text": "Daarom bidden wij vanaf die dag steeds voor jullie. Wij vragen dat jullie vervuld worden met de kennis van Zijn wil, in alle wijsheid en geestelijk inzicht.",
+                    "html": "Daarom bidden wij vanaf die dag steeds voor jullie. Wij vragen dat jullie vervuld worden met de kennis van Zijn wil, in alle wijsheid en geestelijk inzicht."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zo kunnen jullie leven zoals het de Heere past en Hem in alles behagen. Dan dragen jullie vrucht in elk goed werk en groeien jullie in de kennis van God.",
+                    "html": "Zo kunnen jullie leven zoals het de Heere past en Hem in alles behagen. Dan dragen jullie vrucht in elk goed werk en groeien jullie in de kennis van God."
+                },
+                {
+                    "verse": 11,
+                    "text": "Dan worden jullie met alle kracht gesterkt, naar de sterkte van Zijn heerlijkheid, tot alle volharding en geduld, met blijdschap.",
+                    "html": "Dan worden jullie met alle kracht gesterkt, naar de sterkte van Zijn heerlijkheid, tot alle volharding en geduld, met blijdschap."
+                },
+                {
+                    "verse": 12,
+                    "text": "Dank de Vader, die jullie geschikt gemaakt heeft om te delen in de erfenis van de heiligen in het licht.",
+                    "html": "Dank de Vader, die jullie geschikt gemaakt heeft om te delen in de erfenis van de heiligen in het licht."
+                },
+                {
+                    "verse": 13,
+                    "text": "Hij heeft ons weggehaald uit de macht van de duisternis en overgebracht in het Koninkrijk van de Zoon van Zijn liefde.",
+                    "html": "Hij heeft ons weggehaald uit de macht van de duisternis en overgebracht in het Koninkrijk van de Zoon van Zijn liefde."
+                },
+                {
+                    "verse": 14,
+                    "text": "In Hem hebben wij de verlossing door Zijn bloed: de vergeving van de zonden.",
+                    "html": "In Hem hebben wij de verlossing door Zijn bloed: de vergeving van de zonden."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij is het beeld van de onzichtbare God, de eerstgeborene van heel de schepping.",
+                    "html": "Hij is het beeld van de onzichtbare God, de eerstgeborene van heel de schepping."
+                },
+                {
+                    "verse": 16,
+                    "text": "In Hem is namelijk alles geschapen, in de hemel en op de aarde, het zichtbare en het onzichtbare. Tronen, heerschappijen, overheden en machten: alles is door Hem en voor Hem geschapen.",
+                    "html": "In Hem is namelijk alles geschapen, in de hemel en op de aarde, het zichtbare en het onzichtbare. Tronen, heerschappijen, overheden en machten: alles is door Hem en voor Hem geschapen."
+                },
+                {
+                    "verse": 17,
+                    "text": "Hij is er vóór alles, en alles bestaat samen in Hem.",
+                    "html": "Hij is er vóór alles, en alles bestaat samen in Hem."
+                },
+                {
+                    "verse": 18,
+                    "text": "Hij is het Hoofd van het lichaam, de gemeenschap van gelovigen. Hij is het begin, de eerstgeborene uit de doden, zodat Hij in alles de eerste is.",
+                    "html": "Hij is het Hoofd van het lichaam, de gemeenschap van gelovigen. Hij is het begin, de eerstgeborene uit de doden, zodat Hij in alles de eerste is."
+                },
+                {
+                    "verse": 19,
+                    "text": "Het was namelijk het welbehagen van de Vader dat heel de volheid in Hem zou wonen.",
+                    "html": "Het was namelijk het welbehagen van de Vader dat heel de volheid in Hem zou wonen."
+                },
+                {
+                    "verse": 20,
+                    "text": "Door Hem wilde God alles met Hemzelf verzoenen en vrede maken door het bloed van Zijn kruis. Dat geldt voor wat op de aarde is en wat in de hemel is.",
+                    "html": "Door Hem wilde God alles met Hemzelf verzoenen en vrede maken door het bloed van Zijn kruis. Dat geldt voor wat op de aarde is en wat in de hemel is."
+                },
+                {
+                    "verse": 21,
+                    "text": "Ook jullie waren vroeger vreemd en vijandig in jullie denken en in jullie slechte daden. Maar nu heeft Hij jullie verzoend.",
+                    "html": "Ook jullie waren vroeger vreemd en vijandig in jullie denken en in jullie slechte daden. Maar nu heeft Hij jullie verzoend."
+                },
+                {
+                    "verse": 22,
+                    "text": "Dat deed Hij in Zijn lichaam van vlees, door de dood. Zo wilde Hij jullie heilig, onberispelijk en onbeschuldigd voor Zijn ogen stellen.",
+                    "html": "Dat deed Hij in Zijn lichaam van vlees, door de dood. Zo wilde Hij jullie heilig, onberispelijk en onbeschuldigd voor Zijn ogen stellen."
+                },
+                {
+                    "verse": 23,
+                    "text": "Dan moeten jullie wel in het geloof blijven, gegrond en vast. Laat je niet wegdrijven van de hoop van het evangelie dat jullie gehoord hebben. Dat is onder heel de schepping onder de hemel verkondigd, en ik, Paulus, ben er dienaar van geworden.",
+                    "html": "Dan moeten jullie wel in het geloof blijven, gegrond en vast. Laat je niet wegdrijven van de hoop van het evangelie dat jullie gehoord hebben. Dat is onder heel de schepping onder de hemel verkondigd, en ik, Paulus, ben er dienaar van geworden."
+                },
+                {
+                    "verse": 24,
+                    "text": "Nu ben ik blij in mijn lijden voor jullie. In mijn lichaam vul ik aan wat nog ontbreekt aan de verdrukkingen van Christus, voor Zijn lichaam: de gemeenschap van gelovigen.",
+                    "html": "Nu ben ik blij in mijn lijden voor jullie. In mijn lichaam vul ik aan wat nog ontbreekt aan de verdrukkingen van Christus, voor Zijn lichaam: de gemeenschap van gelovigen."
+                },
+                {
+                    "verse": 25,
+                    "text": "Daarvan ben ik dienaar geworden, door de opdracht die God mij voor jullie gegeven heeft: het woord van God helemaal bekendmaken.",
+                    "html": "Daarvan ben ik dienaar geworden, door de opdracht die God mij voor jullie gegeven heeft: het woord van God helemaal bekendmaken."
+                },
+                {
+                    "verse": 26,
+                    "text": "Dat is het geheim dat eeuwen en generaties lang verborgen was, maar nu bekendgemaakt is aan Zijn heiligen.",
+                    "html": "Dat is het geheim dat eeuwen en generaties lang verborgen was, maar nu bekendgemaakt is aan Zijn heiligen."
+                },
+                {
+                    "verse": 27,
+                    "text": "God wilde hun laten weten hoe rijk en heerlijk dit geheim onder de volken is. Dat geheim is Christus onder jullie, de hoop op de heerlijkheid.",
+                    "html": "God wilde hun laten weten hoe rijk en heerlijk dit geheim onder de volken is. Dat geheim is Christus onder jullie, de hoop op de heerlijkheid."
+                },
+                {
+                    "verse": 28,
+                    "text": "Hem verkondigen wij. Wij waarschuwen ieder mens en onderwijzen ieder mens met alle wijsheid, om ieder mens volwassen te maken in Christus Jezus.",
+                    "html": "Hem verkondigen wij. Wij waarschuwen ieder mens en onderwijzen ieder mens met alle wijsheid, om ieder mens volwassen te maken in Christus Jezus."
+                },
+                {
+                    "verse": 29,
+                    "text": "Daarvoor zwoeg ik ook en strijd ik, naar Zijn werking die met kracht in mij werkt.",
+                    "html": "Daarvoor zwoeg ik ook en strijd ik, naar Zijn werking die met kracht in mij werkt."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Geworteld in Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Laat je niet meeslepen"
+                },
+                {
+                    "verse": 11,
+                    "title": "Aan het kruis genageld"
+                },
+                {
+                    "verse": 16,
+                    "title": "Geen schaduw meer"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Ik wil dat jullie weten hoe zwaar ik strijd voor jullie en voor de mensen in Laodicea. Ik strijd ook voor allen die mij nooit persoonlijk gezien hebben.",
+                    "html": "Ik wil dat jullie weten hoe zwaar ik strijd voor jullie en voor de mensen in Laodicea. Ik strijd ook voor allen die mij nooit persoonlijk gezien hebben."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik wil dat hun hart bemoedigd wordt en dat zij samengevoegd worden in de liefde. Dan krijgen zij de rijkdom van volle zekerheid en inzicht, en kennen zij het geheim van God: Christus.",
+                    "html": "Ik wil dat hun hart bemoedigd wordt en dat zij samengevoegd worden in de liefde. Dan krijgen zij de rijkdom van volle zekerheid en inzicht, en kennen zij het geheim van God: Christus."
+                },
+                {
+                    "verse": 3,
+                    "text": "In Hem liggen alle schatten van wijsheid en kennis verborgen.",
+                    "html": "In Hem liggen alle schatten van wijsheid en kennis verborgen."
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik zeg dit zodat niemand jullie misleidt met mooie praatjes.",
+                    "html": "Ik zeg dit zodat niemand jullie misleidt met mooie praatjes."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik ben wel met mijn lichaam ver weg, maar met mijn geest bij jullie. Ik ben blij als ik zie hoe ordelijk jullie leven en hoe vast jullie geloof in Christus is.",
+                    "html": "Ik ben wel met mijn lichaam ver weg, maar met mijn geest bij jullie. Ik ben blij als ik zie hoe ordelijk jullie leven en hoe vast jullie geloof in Christus is."
+                },
+                {
+                    "verse": 6,
+                    "text": "Jullie hebben Christus Jezus als Heere aangenomen. Leef dan ook in Hem.",
+                    "html": "Jullie hebben Christus Jezus als Heere aangenomen. Leef dan ook in Hem."
+                },
+                {
+                    "verse": 7,
+                    "text": "Wees geworteld en opgebouwd in Hem en vast in het geloof, zoals jullie geleerd hebben. Doe dat met overvloedige dankbaarheid.",
+                    "html": "Wees geworteld en opgebouwd in Hem en vast in het geloof, zoals jullie geleerd hebben. Doe dat met overvloedige dankbaarheid."
+                },
+                {
+                    "verse": 8,
+                    "text": "Pas op dat niemand jullie meesleept met filosofie en lege verleiding. Dat komt uit de overlevering van mensen en de grondregels van de wereld, niet uit Christus.",
+                    "html": "Pas op dat niemand jullie meesleept met filosofie en lege verleiding. Dat komt uit de overlevering van mensen en de grondregels van de wereld, niet uit Christus."
+                },
+                {
+                    "verse": 9,
+                    "text": "In Hem woont namelijk heel de volheid van de Godheid lichamelijk.",
+                    "html": "In Hem woont namelijk heel de volheid van de Godheid lichamelijk."
+                },
+                {
+                    "verse": 10,
+                    "text": "En jullie zijn vol gemaakt in Hem. Hij is het Hoofd van alle overheid en macht.",
+                    "html": "En jullie zijn vol gemaakt in Hem. Hij is het Hoofd van alle overheid en macht."
+                },
+                {
+                    "verse": 11,
+                    "text": "In Hem zijn jullie ook besneden, maar niet met een besnijdenis door mensenhanden. Het lichaam van het vlees is uitgetrokken, in de besnijdenis van Christus.",
+                    "html": "In Hem zijn jullie ook besneden, maar niet met een besnijdenis door mensenhanden. Het lichaam van het vlees is uitgetrokken, in de besnijdenis van Christus."
+                },
+                {
+                    "verse": 12,
+                    "text": "Jullie zijn met Hem begraven in de doop. Daarin zijn jullie ook met Hem opgewekt, door het geloof in de werking van God, die Hem uit de doden opgewekt heeft.",
+                    "html": "Jullie zijn met Hem begraven in de doop. Daarin zijn jullie ook met Hem opgewekt, door het geloof in de werking van God, die Hem uit de doden opgewekt heeft."
+                },
+                {
+                    "verse": 13,
+                    "text": "Jullie waren dood door jullie overtredingen en door jullie onbesneden vlees. Toch heeft Hij jullie samen met Christus levend gemaakt en al jullie overtredingen vergeven.",
+                    "html": "Jullie waren dood door jullie overtredingen en door jullie onbesneden vlees. Toch heeft Hij jullie samen met Christus levend gemaakt en al jullie overtredingen vergeven."
+                },
+                {
+                    "verse": 14,
+                    "text": "Hij heeft de schuldbrief uitgewist die met zijn regels tegen ons was. Hij heeft die weggenomen en aan het kruis genageld.",
+                    "html": "Hij heeft de schuldbrief uitgewist die met zijn regels tegen ons was. Hij heeft die weggenomen en aan het kruis genageld."
+                },
+                {
+                    "verse": 15,
+                    "text": "Hij heeft de overheden en machten ontwapend. Hij heeft ze openlijk tentoongesteld en in Christus over hen getriomfeerd.",
+                    "html": "Hij heeft de overheden en machten ontwapend. Hij heeft ze openlijk tentoongesteld en in Christus over hen getriomfeerd."
+                },
+                {
+                    "verse": 16,
+                    "text": "Laat dus niemand over jullie oordelen om eten of drinken, of om een feestdag, een nieuwe maan of een sabbat.",
+                    "html": "Laat dus niemand over jullie oordelen om eten of drinken, of om een feestdag, een nieuwe maan of een sabbat."
+                },
+                {
+                    "verse": 17,
+                    "text": "Dat alles is een schaduw van wat komen zou, maar het lichaam is van Christus.",
+                    "html": "Dat alles is een schaduw van wat komen zou, maar het lichaam is van Christus."
+                },
+                {
+                    "verse": 18,
+                    "text": "Laat niemand jullie de prijs ontnemen met gespeelde nederigheid en verering van engelen. Zo iemand gaat op in wat hij gezien heeft en is zonder reden opgeblazen door zijn eigen denken.",
+                    "html": "Laat niemand jullie de prijs ontnemen met gespeelde nederigheid en verering van engelen. Zo iemand gaat op in wat hij gezien heeft en is zonder reden opgeblazen door zijn eigen denken."
+                },
+                {
+                    "verse": 19,
+                    "text": "Hij houdt zich niet vast aan het Hoofd. Uit dat Hoofd wordt het hele lichaam gevoed en samengevoegd door gewrichten en banden, en groeit het met de groei van God.",
+                    "html": "Hij houdt zich niet vast aan het Hoofd. Uit dat Hoofd wordt het hele lichaam gevoed en samengevoegd door gewrichten en banden, en groeit het met de groei van God."
+                },
+                {
+                    "verse": 20,
+                    "text": "Jullie zijn met Christus gestorven aan de grondregels van de wereld. Waarom laten jullie je dan regels opleggen, alsof jullie nog in de wereld leven?",
+                    "html": "Jullie zijn met Christus gestorven aan de grondregels van de wereld. Waarom laten jullie je dan regels opleggen, alsof jullie nog in de wereld leven?"
+                },
+                {
+                    "verse": 21,
+                    "text": "Die regels zeggen: Pak niet aan, proef niet, raak niet aan.",
+                    "html": "Die regels zeggen: <span class=\"direct-speech\"><i>Pak niet aan, proef niet, raak niet aan.</i></span>"
+                },
+                {
+                    "verse": 22,
+                    "text": "Dat gaat allemaal over dingen die door gebruik vergaan. Het zijn geboden en leringen van mensen.",
+                    "html": "Dat gaat allemaal over dingen die door gebruik vergaan. Het zijn geboden en leringen van mensen."
+                },
+                {
+                    "verse": 23,
+                    "text": "Zulke regels lijken wijs, met eigenwillige vroomheid, nederigheid en hard zijn voor het lichaam. Maar zij hebben geen enkele waarde en dienen alleen het vlees.",
+                    "html": "Zulke regels lijken wijs, met eigenwillige vroomheid, nederigheid en hard zijn voor het lichaam. Maar zij hebben geen enkele waarde en dienen alleen het vlees."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Zoek de dingen die boven zijn",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Doe de oude mens uit"
+                },
+                {
+                    "verse": 12,
+                    "title": "Trek de liefde aan"
+                },
+                {
+                    "verse": 18,
+                    "title": "In huis en werk"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Jullie zijn met Christus opgewekt. Zoek dan de dingen die boven zijn, waar Christus is, aan de rechterhand van God.",
+                    "html": "Jullie zijn met Christus opgewekt. Zoek dan de dingen die boven zijn, waar Christus is, aan de rechterhand van God."
+                },
+                {
+                    "verse": 2,
+                    "text": "Denk aan de dingen die boven zijn, niet aan die op de aarde.",
+                    "html": "Denk aan de dingen die boven zijn, niet aan die op de aarde."
+                },
+                {
+                    "verse": 3,
+                    "text": "Jullie zijn namelijk gestorven, en jullie leven is met Christus verborgen in God.",
+                    "html": "Jullie zijn namelijk gestorven, en jullie leven is met Christus verborgen in God."
+                },
+                {
+                    "verse": 4,
+                    "text": "Als Christus verschijnt, die ons leven is, dan zullen ook jullie met Hem verschijnen in heerlijkheid.",
+                    "html": "Als Christus verschijnt, die ons leven is, dan zullen ook jullie met Hem verschijnen in heerlijkheid."
+                },
+                {
+                    "verse": 5,
+                    "text": "Dood dus wat aards in jullie is: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst.",
+                    "html": "Dood dus wat aards in jullie is: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst."
+                },
+                {
+                    "verse": 6,
+                    "text": "Daarom komt de toorn van God over de ongehoorzame mensen.",
+                    "html": "Daarom komt de toorn van God over de ongehoorzame mensen."
+                },
+                {
+                    "verse": 7,
+                    "text": "Vroeger leefden jullie daar ook in, toen jullie daarin thuis waren.",
+                    "html": "Vroeger leefden jullie daar ook in, toen jullie daarin thuis waren."
+                },
+                {
+                    "verse": 8,
+                    "text": "Maar leg dit nu allemaal af: drift, woede, kwaadaardigheid, laster en vuile taal uit je mond.",
+                    "html": "Maar leg dit nu allemaal af: drift, woede, kwaadaardigheid, laster en vuile taal uit je mond."
+                },
+                {
+                    "verse": 9,
+                    "text": "Lieg niet tegen elkaar. Jullie hebben immers de oude mens met zijn daden uitgetrokken.",
+                    "html": "Lieg niet tegen elkaar. Jullie hebben immers de oude mens met zijn daden uitgetrokken."
+                },
+                {
+                    "verse": 10,
+                    "text": "En jullie hebben de nieuwe mens aangetrokken, die vernieuwd wordt tot kennis, naar het beeld van zijn Schepper.",
+                    "html": "En jullie hebben de nieuwe mens aangetrokken, die vernieuwd wordt tot kennis, naar het beeld van zijn Schepper."
+                },
+                {
+                    "verse": 11,
+                    "text": "Daarin is geen Griek of Jood, besnedene of onbesnedene, barbaar, Scyth, slaaf of vrije. Christus is alles en in allen.",
+                    "html": "Daarin is geen Griek of Jood, besnedene of onbesnedene, barbaar, Scyth, slaaf of vrije. Christus is alles en in allen."
+                },
+                {
+                    "verse": 12,
+                    "text": "Trek dus aan, als uitverkorenen van God, heilig en geliefd: innige barmhartigheid, goedheid, nederigheid, zachtmoedigheid en geduld.",
+                    "html": "Trek dus aan, als uitverkorenen van God, heilig en geliefd: innige barmhartigheid, goedheid, nederigheid, zachtmoedigheid en geduld."
+                },
+                {
+                    "verse": 13,
+                    "text": "Verdraag elkaar en vergeef elkaar, als iemand iets tegen een ander heeft. Zoals Christus jullie vergeven heeft, zo moeten jullie ook doen.",
+                    "html": "Verdraag elkaar en vergeef elkaar, als iemand iets tegen een ander heeft. Zoals Christus jullie vergeven heeft, zo moeten jullie ook doen."
+                },
+                {
+                    "verse": 14,
+                    "text": "En trek boven dit alles de liefde aan, die de band van de volmaaktheid is.",
+                    "html": "En trek boven dit alles de liefde aan, die de band van de volmaaktheid is."
+                },
+                {
+                    "verse": 15,
+                    "text": "Laat de vrede van Christus heersen in jullie hart. Daartoe zijn jullie ook geroepen, in één lichaam. En wees dankbaar.",
+                    "html": "Laat de vrede van Christus heersen in jullie hart. Daartoe zijn jullie ook geroepen, in één lichaam. En wees dankbaar."
+                },
+                {
+                    "verse": 16,
+                    "text": "Laat het woord van Christus rijk in jullie wonen. Onderwijs en vermaan elkaar met alle wijsheid, met psalmen, lofzangen en geestelijke liederen. Zing in jullie hart voor de Heere, met dankbaarheid.",
+                    "html": "Laat het woord van Christus rijk in jullie wonen. Onderwijs en vermaan elkaar met alle wijsheid, met psalmen, lofzangen en geestelijke liederen. Zing in jullie hart voor de Heere, met dankbaarheid."
+                },
+                {
+                    "verse": 17,
+                    "text": "Wat jullie ook doen in woorden of daden, doe het allemaal in de Naam van de Heere Jezus. Dank daarbij God de Vader door Hem.",
+                    "html": "Wat jullie ook doen in woorden of daden, doe het allemaal in de Naam van de Heere Jezus. Dank daarbij God de Vader door Hem."
+                },
+                {
+                    "verse": 18,
+                    "text": "Vrouwen, onderschik je aan je eigen man, zoals het past in de Heere.",
+                    "html": "Vrouwen, onderschik je aan je eigen man, zoals het past in de Heere."
+                },
+                {
+                    "verse": 19,
+                    "text": "Mannen, heb je vrouw lief en wees niet hard tegen haar.",
+                    "html": "Mannen, heb je vrouw lief en wees niet hard tegen haar."
+                },
+                {
+                    "verse": 20,
+                    "text": "Kinderen, wees je ouders in alles gehoorzaam, want dat is goed in de ogen van de Heere.",
+                    "html": "Kinderen, wees je ouders in alles gehoorzaam, want dat is goed in de ogen van de Heere."
+                },
+                {
+                    "verse": 21,
+                    "text": "Vaders, treiter je kinderen niet, zodat zij niet moedeloos worden.",
+                    "html": "Vaders, treiter je kinderen niet, zodat zij niet moedeloos worden."
+                },
+                {
+                    "verse": 22,
+                    "text": "Slaven, wees in alles gehoorzaam aan je aardse heren. Doe dat niet alleen als zij kijken, om mensen te behagen, maar met een eerlijk hart, in ontzag voor God.",
+                    "html": "Slaven, wees in alles gehoorzaam aan je aardse heren. Doe dat niet alleen als zij kijken, om mensen te behagen, maar met een eerlijk hart, in ontzag voor God."
+                },
+                {
+                    "verse": 23,
+                    "text": "Wat jullie ook doen, doe het van harte, alsof jullie het voor de Heere doen en niet voor mensen.",
+                    "html": "Wat jullie ook doen, doe het van harte, alsof jullie het voor de Heere doen en niet voor mensen."
+                },
+                {
+                    "verse": 24,
+                    "text": "Jullie weten dat jullie van de Heere de erfenis als beloning krijgen. Jullie dienen namelijk Christus als Heere.",
+                    "html": "Jullie weten dat jullie van de Heere de erfenis als beloning krijgen. Jullie dienen namelijk Christus als Heere."
+                },
+                {
+                    "verse": 25,
+                    "text": "Wie onrecht doet, zal dat onrecht terugkrijgen. God kijkt namelijk niet naar de persoon.",
+                    "html": "Wie onrecht doet, zal dat onrecht terugkrijgen. God kijkt namelijk niet naar de persoon."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Bid en groet",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Volhard in het gebed"
+                },
+                {
+                    "verse": 7,
+                    "title": "Boodschappers en groeten"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Heren, geef je slaven wat rechtvaardig en eerlijk is. Jullie weten dat ook jullie een Heere hebben in de hemel.",
+                    "html": "Heren, geef je slaven wat rechtvaardig en eerlijk is. Jullie weten dat ook jullie een Heere hebben in de hemel."
+                },
+                {
+                    "verse": 2,
+                    "text": "Houd vol in het gebed en blijf daarin waken, met dank.",
+                    "html": "Houd vol in het gebed en blijf daarin waken, met dank."
+                },
+                {
+                    "verse": 3,
+                    "text": "Bid ook voor ons, dat God een deur opent voor het woord. Dan kunnen wij het geheim van Christus verkondigen, waarvoor ik gevangen zit.",
+                    "html": "Bid ook voor ons, dat God een deur opent voor het woord. Dan kunnen wij het geheim van Christus verkondigen, waarvoor ik gevangen zit."
+                },
+                {
+                    "verse": 4,
+                    "text": "Bid dat ik het bekend kan maken zoals ik het moet zeggen.",
+                    "html": "Bid dat ik het bekend kan maken zoals ik het moet zeggen."
+                },
+                {
+                    "verse": 5,
+                    "text": "Leef met wijsheid tegenover wie buiten staan en maak goed gebruik van de tijd.",
+                    "html": "Leef met wijsheid tegenover wie buiten staan en maak goed gebruik van de tijd."
+                },
+                {
+                    "verse": 6,
+                    "text": "Laat jullie woorden altijd vriendelijk zijn, met zout gekruid. Dan weten jullie hoe je ieder moet antwoorden.",
+                    "html": "Laat jullie woorden altijd vriendelijk zijn, met zout gekruid. Dan weten jullie hoe je ieder moet antwoorden."
+                },
+                {
+                    "verse": 7,
+                    "text": "Tychikus zal jullie alles over mij vertellen. Hij is een geliefde broeder, een trouwe dienaar en mededienaar in de Heere.",
+                    "html": "Tychikus zal jullie alles over mij vertellen. Hij is een geliefde broeder, een trouwe dienaar en mededienaar in de Heere."
+                },
+                {
+                    "verse": 8,
+                    "text": "Ik stuur hem juist daarvoor naar jullie toe: om te weten hoe het met jullie gaat en om jullie hart te bemoedigen.",
+                    "html": "Ik stuur hem juist daarvoor naar jullie toe: om te weten hoe het met jullie gaat en om jullie hart te bemoedigen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Hij komt met Onesimus, de trouwe en geliefde broeder, die een van jullie is. Zij zullen jullie alles vertellen wat hier gebeurt.",
+                    "html": "Hij komt met Onesimus, de trouwe en geliefde broeder, die een van jullie is. Zij zullen jullie alles vertellen wat hier gebeurt."
+                },
+                {
+                    "verse": 10,
+                    "text": "Aristarchus, mijn medegevangene, groet jullie. Ook Markus, de neef van Barnabas, over wie jullie instructies gekregen hebben. Ontvang hem als hij bij jullie komt.",
+                    "html": "Aristarchus, mijn medegevangene, groet jullie. Ook Markus, de neef van Barnabas, over wie jullie instructies gekregen hebben. Ontvang hem als hij bij jullie komt."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ook Jezus, die Justus heet, groet jullie. Zij komen uit de besnijdenis. Alleen zij zijn mijn medewerkers voor het Koninkrijk van God geweest, en zij waren een troost voor mij.",
+                    "html": "Ook Jezus, die Justus heet, groet jullie. Zij komen uit de besnijdenis. Alleen zij zijn mijn medewerkers voor het Koninkrijk van God geweest, en zij waren een troost voor mij."
+                },
+                {
+                    "verse": 12,
+                    "text": "Epafras groet jullie, die een van jullie is, een dienaar van Christus. Hij strijdt altijd voor jullie in zijn gebeden, zodat jullie volwassen en vol overtuiging staan in alles wat God wil.",
+                    "html": "Epafras groet jullie, die een van jullie is, een dienaar van Christus. Hij strijdt altijd voor jullie in zijn gebeden, zodat jullie volwassen en vol overtuiging staan in alles wat God wil."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik kan van hem getuigen dat hij zich enorm inzet voor jullie en voor de mensen in Laodicea en Hiërapolis.",
+                    "html": "Ik kan van hem getuigen dat hij zich enorm inzet voor jullie en voor de mensen in Laodicea en Hiërapolis."
+                },
+                {
+                    "verse": 14,
+                    "text": "Lukas, de geliefde arts, groet jullie, en ook Demas.",
+                    "html": "Lukas, de geliefde arts, groet jullie, en ook Demas."
+                },
+                {
+                    "verse": 15,
+                    "text": "Groet de gelovigen in Laodicea, en Nymfas en de gemeenschap die bij hem thuis samenkomt.",
+                    "html": "Groet de gelovigen in Laodicea, en Nymfas en de gemeenschap die bij hem thuis samenkomt."
+                },
+                {
+                    "verse": 16,
+                    "text": "Laat deze brief, als hij bij jullie voorgelezen is, ook voorlezen in de gemeenschap van Laodicea. En lees zelf ook de brief die uit Laodicea komt.",
+                    "html": "Laat deze brief, als hij bij jullie voorgelezen is, ook voorlezen in de gemeenschap van Laodicea. En lees zelf ook de brief die uit Laodicea komt."
+                },
+                {
+                    "verse": 17,
+                    "text": "Zeg tegen Archippus: Let op de dienst die je in de Heere gekregen hebt, en maak die af.",
+                    "html": "Zeg tegen Archippus: <span class=\"direct-speech\"><i>Let op de dienst die je in de Heere gekregen hebt, en maak die af.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Deze groet schrijf ik, Paulus, met mijn eigen hand. Denk aan mijn boeien. De genade zij met jullie. Amen.",
+                    "html": "Deze groet schrijf ik, Paulus, met mijn eigen hand. Denk aan mijn boeien. De genade zij met jullie. Amen."
+                }
+            ]
+        }
+    ]
+}

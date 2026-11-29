@@ -1,0 +1,602 @@
+{
+    "book": {
+        "slug": "filippenzen",
+        "name": "Filippenzen",
+        "testament": "NT",
+        "order": 66
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "Leven is Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Dank en gebed"
+                },
+                {
+                    "verse": 12,
+                    "title": "Christus wordt verkondigd"
+                },
+                {
+                    "verse": 19,
+                    "title": "Sterven is winst"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Van Paulus en Timotheüs, dienaren van Jezus Christus. Aan alle heiligen in Christus Jezus in Filippi, met de opzieners en de dienaren.",
+                    "html": "Van Paulus en Timotheüs, dienaren van Jezus Christus. Aan alle heiligen in Christus Jezus in Filippi, met de opzieners en de dienaren."
+                },
+                {
+                    "verse": 2,
+                    "text": "Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.",
+                    "html": "Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus."
+                },
+                {
+                    "verse": 3,
+                    "text": "Ik dank mijn God telkens als ik aan jullie denk.",
+                    "html": "Ik dank mijn God telkens als ik aan jullie denk."
+                },
+                {
+                    "verse": 4,
+                    "text": "In al mijn gebeden bid ik altijd met blijdschap voor jullie allemaal.",
+                    "html": "In al mijn gebeden bid ik altijd met blijdschap voor jullie allemaal."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik dank God voor jullie deelname aan het evangelie, vanaf de eerste dag tot nu toe.",
+                    "html": "Ik dank God voor jullie deelname aan het evangelie, vanaf de eerste dag tot nu toe."
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik ben ervan overtuigd dat God een goed werk in jullie begonnen is. Hij zal het afmaken tot op de dag van Jezus Christus.",
+                    "html": "Ik ben ervan overtuigd dat God een goed werk in jullie begonnen is. Hij zal het afmaken tot op de dag van Jezus Christus."
+                },
+                {
+                    "verse": 7,
+                    "text": "Het is ook terecht dat ik zo over jullie denk. Ik draag jullie in mijn hart. Jullie delen allemaal in de genade die ik kreeg, zowel in mijn gevangenschap als bij mijn verdediging van het evangelie.",
+                    "html": "Het is ook terecht dat ik zo over jullie denk. Ik draag jullie in mijn hart. Jullie delen allemaal in de genade die ik kreeg, zowel in mijn gevangenschap als bij mijn verdediging van het evangelie."
+                },
+                {
+                    "verse": 8,
+                    "text": "God is mijn getuige hoezeer ik naar jullie allemaal verlang, met de warmte van Jezus Christus.",
+                    "html": "God is mijn getuige hoezeer ik naar jullie allemaal verlang, met de warmte van Jezus Christus."
+                },
+                {
+                    "verse": 9,
+                    "text": "En dit bid ik: dat jullie liefde steeds meer overvloeit in kennis en fijn aanvoelen.",
+                    "html": "En dit bid ik: dat jullie liefde steeds meer overvloeit in kennis en fijn aanvoelen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Dan kunnen jullie toetsen waar het op aankomt. Zo zijn jullie zuiver en zonder aanstoot op de dag van Christus.",
+                    "html": "Dan kunnen jullie toetsen waar het op aankomt. Zo zijn jullie zuiver en zonder aanstoot op de dag van Christus."
+                },
+                {
+                    "verse": 11,
+                    "text": "En dan zijn jullie vol van de vrucht van gerechtigheid, die door Jezus Christus komt, tot eer en lof van God.",
+                    "html": "En dan zijn jullie vol van de vrucht van gerechtigheid, die door Jezus Christus komt, tot eer en lof van God."
+                },
+                {
+                    "verse": 12,
+                    "text": "Broeders, ik wil dat jullie weten dat wat mij overkomen is, juist geholpen heeft om het evangelie verder te brengen.",
+                    "html": "Broeders, ik wil dat jullie weten dat wat mij overkomen is, juist geholpen heeft om het evangelie verder te brengen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Zo is in heel het hoofdkwartier en bij alle anderen bekend geworden dat ik gevangen zit om Christus.",
+                    "html": "Zo is in heel het hoofdkwartier en bij alle anderen bekend geworden dat ik gevangen zit om Christus."
+                },
+                {
+                    "verse": 14,
+                    "text": "En de meeste gelovigen hebben door mijn gevangenschap vertrouwen gekregen in de Heere. Zij durven het woord nu nog vrijmoediger te spreken.",
+                    "html": "En de meeste gelovigen hebben door mijn gevangenschap vertrouwen gekregen in de Heere. Zij durven het woord nu nog vrijmoediger te spreken."
+                },
+                {
+                    "verse": 15,
+                    "text": "Sommigen verkondigen Christus wel uit afgunst en ruzie, maar anderen doen het met goede wil.",
+                    "html": "Sommigen verkondigen Christus wel uit afgunst en ruzie, maar anderen doen het met goede wil."
+                },
+                {
+                    "verse": 16,
+                    "text": "De laatsten doen het uit liefde. Zij weten dat ik hier lig om het evangelie te verdedigen.",
+                    "html": "De laatsten doen het uit liefde. Zij weten dat ik hier lig om het evangelie te verdedigen."
+                },
+                {
+                    "verse": 17,
+                    "text": "De eersten verkondigen Christus uit eigenbelang, niet zuiver. Zij denken mijn gevangenschap zwaarder te maken.",
+                    "html": "De eersten verkondigen Christus uit eigenbelang, niet zuiver. Zij denken mijn gevangenschap zwaarder te maken."
+                },
+                {
+                    "verse": 18,
+                    "text": "Wat dan nog? Christus wordt hoe dan ook verkondigd, met bijbedoelingen of in waarheid. Daarover ben ik blij, en ik zal blij blijven.",
+                    "html": "Wat dan nog? Christus wordt hoe dan ook verkondigd, met bijbedoelingen of in waarheid. Daarover ben ik blij, en ik zal blij blijven."
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik weet namelijk dat dit uitloopt op mijn redding, door jullie gebed en door de hulp van de Geest van Jezus Christus.",
+                    "html": "Ik weet namelijk dat dit uitloopt op mijn redding, door jullie gebed en door de hulp van de Geest van Jezus Christus."
+                },
+                {
+                    "verse": 20,
+                    "text": "Ik verwacht en hoop vurig dat ik nergens beschaamd word. Ik hoop dat Christus met alle vrijmoedigheid groot gemaakt wordt in mijn lichaam, nu net als altijd, door leven of door sterven.",
+                    "html": "Ik verwacht en hoop vurig dat ik nergens beschaamd word. Ik hoop dat Christus met alle vrijmoedigheid groot gemaakt wordt in mijn lichaam, nu net als altijd, door leven of door sterven."
+                },
+                {
+                    "verse": 21,
+                    "text": "Voor mij is leven Christus en sterven winst.",
+                    "html": "Voor mij is leven Christus en sterven winst."
+                },
+                {
+                    "verse": 22,
+                    "text": "Maar als ik in het vlees blijf leven, levert mijn werk vrucht op. Wat ik kiezen moet, weet ik niet.",
+                    "html": "Maar als ik in het vlees blijf leven, levert mijn werk vrucht op. Wat ik kiezen moet, weet ik niet."
+                },
+                {
+                    "verse": 23,
+                    "text": "Ik word van twee kanten gedrongen. Ik verlang ernaar heen te gaan en bij Christus te zijn, want dat is verreweg het beste.",
+                    "html": "Ik word van twee kanten gedrongen. Ik verlang ernaar heen te gaan en bij Christus te zijn, want dat is verreweg het beste."
+                },
+                {
+                    "verse": 24,
+                    "text": "Maar in het vlees blijven is nodiger voor jullie.",
+                    "html": "Maar in het vlees blijven is nodiger voor jullie."
+                },
+                {
+                    "verse": 25,
+                    "text": "Daarvan ben ik overtuigd: ik zal blijven en bij jullie allemaal blijven, om jullie geloof vooruit te helpen en blij te maken.",
+                    "html": "Daarvan ben ik overtuigd: ik zal blijven en bij jullie allemaal blijven, om jullie geloof vooruit te helpen en blij te maken."
+                },
+                {
+                    "verse": 26,
+                    "text": "Zo zal jullie roem in Christus Jezus overvloeien om mij, als ik weer bij jullie ben.",
+                    "html": "Zo zal jullie roem in Christus Jezus overvloeien om mij, als ik weer bij jullie ben."
+                },
+                {
+                    "verse": 27,
+                    "text": "Leef alleen zoals het past bij het evangelie van Christus. Dan hoor ik van jullie, of ik nu kom of afwezig ben, dat jullie vast staan in één geest. En dat jullie eensgezind samen strijden voor het geloof van het evangelie.",
+                    "html": "Leef alleen zoals het past bij het evangelie van Christus. Dan hoor ik van jullie, of ik nu kom of afwezig ben, dat jullie vast staan in één geest. En dat jullie eensgezind samen strijden voor het geloof van het evangelie."
+                },
+                {
+                    "verse": 28,
+                    "text": "Laat je door de tegenstanders nergens bang maken. Dat is voor hen een teken van ondergang en voor jullie van redding, en dat komt van God.",
+                    "html": "Laat je door de tegenstanders nergens bang maken. Dat is voor hen een teken van ondergang en voor jullie van redding, en dat komt van God."
+                },
+                {
+                    "verse": 29,
+                    "text": "Jullie hebben namelijk als gunst gekregen om voor Christus niet alleen in Hem te geloven, maar ook voor Hem te lijden.",
+                    "html": "Jullie hebben namelijk als gunst gekregen om voor Christus niet alleen in Hem te geloven, maar ook voor Hem te lijden."
+                },
+                {
+                    "verse": 30,
+                    "text": "Jullie voeren dezelfde strijd die jullie bij mij gezien hebben en nu over mij horen.",
+                    "html": "Jullie voeren dezelfde strijd die jullie bij mij gezien hebben en nu over mij horen."
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "Denk zoals Christus",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Hij werd gehoorzaam tot de dood"
+                },
+                {
+                    "verse": 12,
+                    "title": "Schijn als lichten in de wereld"
+                },
+                {
+                    "verse": 19,
+                    "title": "Timotheüs en Epafroditus"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Is er dan bemoediging in Christus, troost van de liefde, gemeenschap van de Geest, warmte en barmhartigheid?",
+                    "html": "Is er dan bemoediging in Christus, troost van de liefde, gemeenschap van de Geest, warmte en barmhartigheid?"
+                },
+                {
+                    "verse": 2,
+                    "text": "Maak mijn blijdschap dan compleet. Wees eensgezind, heb dezelfde liefde, wees één van ziel en van gedachten.",
+                    "html": "Maak mijn blijdschap dan compleet. Wees eensgezind, heb dezelfde liefde, wees één van ziel en van gedachten."
+                },
+                {
+                    "verse": 3,
+                    "text": "Doe niets uit eigenbelang of om lege eer. Wees nederig en beschouw de ander als belangrijker dan jezelf.",
+                    "html": "Doe niets uit eigenbelang of om lege eer. Wees nederig en beschouw de ander als belangrijker dan jezelf."
+                },
+                {
+                    "verse": 4,
+                    "text": "Laat ieder niet alleen op zijn eigen belang letten, maar ook op dat van de ander.",
+                    "html": "Laat ieder niet alleen op zijn eigen belang letten, maar ook op dat van de ander."
+                },
+                {
+                    "verse": 5,
+                    "text": "Laat onder jullie de gezindheid heersen die ook in Christus Jezus was.",
+                    "html": "Laat onder jullie de gezindheid heersen die ook in Christus Jezus was."
+                },
+                {
+                    "verse": 6,
+                    "text": "Hij was in de gestalte van God, maar Hij vond het gelijk zijn aan God geen roof.",
+                    "html": "Hij was in de gestalte van God, maar Hij vond het gelijk zijn aan God geen roof."
+                },
+                {
+                    "verse": 7,
+                    "text": "Hij legde Zijn heerlijkheid af en nam de gestalte van een dienaar aan. Hij werd aan mensen gelijk.",
+                    "html": "Hij legde Zijn heerlijkheid af en nam de gestalte van een dienaar aan. Hij werd aan mensen gelijk."
+                },
+                {
+                    "verse": 8,
+                    "text": "Hij is als mens verschenen en werd klein. Hij werd gehoorzaam tot de dood, ja, tot de dood aan het kruis.",
+                    "html": "Hij is als mens verschenen en werd klein. Hij werd gehoorzaam tot de dood, ja, tot de dood aan het kruis."
+                },
+                {
+                    "verse": 9,
+                    "text": "Daarom heeft God Hem ook enorm verhoogd en Hem een Naam gegeven boven alle namen.",
+                    "html": "Daarom heeft God Hem ook enorm verhoogd en Hem een Naam gegeven boven alle namen."
+                },
+                {
+                    "verse": 10,
+                    "text": "Zo zal in de Naam van Jezus elke knie zich buigen, in de hemel, op de aarde en onder de aarde.",
+                    "html": "Zo zal in de Naam van Jezus elke knie zich buigen, in de hemel, op de aarde en onder de aarde."
+                },
+                {
+                    "verse": 11,
+                    "text": "En elke tong zal belijden dat Jezus Christus de Heere is, tot eer van God de Vader.",
+                    "html": "En elke tong zal belijden dat Jezus Christus de Heere is, tot eer van God de Vader."
+                },
+                {
+                    "verse": 12,
+                    "text": "Mijn geliefden, jullie zijn altijd gehoorzaam geweest. Werk daarom nu aan je eigen redding, met vrees en beven. Doe dat niet alleen als ik erbij ben, maar juist nu ik weg ben.",
+                    "html": "Mijn geliefden, jullie zijn altijd gehoorzaam geweest. Werk daarom nu aan je eigen redding, met vrees en beven. Doe dat niet alleen als ik erbij ben, maar juist nu ik weg ben."
+                },
+                {
+                    "verse": 13,
+                    "text": "God is het namelijk die in jullie werkt, zowel het willen als het doen, naar Zijn welbehagen.",
+                    "html": "God is het namelijk die in jullie werkt, zowel het willen als het doen, naar Zijn welbehagen."
+                },
+                {
+                    "verse": 14,
+                    "text": "Doe alles zonder mopperen en tegenspreken.",
+                    "html": "Doe alles zonder mopperen en tegenspreken."
+                },
+                {
+                    "verse": 15,
+                    "text": "Dan zijn jullie onberispelijk en zuiver, kinderen van God zonder smet, te midden van een verdraaid en ontspoord geslacht. Daartussen schijnen jullie als lichten in de wereld.",
+                    "html": "Dan zijn jullie onberispelijk en zuiver, kinderen van God zonder smet, te midden van een verdraaid en ontspoord geslacht. Daartussen schijnen jullie als lichten in de wereld."
+                },
+                {
+                    "verse": 16,
+                    "text": "Houd het woord van het leven vast. Dan kan ik op de dag van Christus roemen dat ik niet voor niets gelopen en gewerkt heb.",
+                    "html": "Houd het woord van het leven vast. Dan kan ik op de dag van Christus roemen dat ik niet voor niets gelopen en gewerkt heb."
+                },
+                {
+                    "verse": 17,
+                    "text": "Word ik als drankoffer uitgegoten over het offer en de dienst van jullie geloof? Dan ben ik blij en deel ik die blijdschap met jullie allemaal.",
+                    "html": "Word ik als drankoffer uitgegoten over het offer en de dienst van jullie geloof? Dan ben ik blij en deel ik die blijdschap met jullie allemaal."
+                },
+                {
+                    "verse": 18,
+                    "text": "Wees daarom ook zelf blij en deel die blijdschap met mij.",
+                    "html": "Wees daarom ook zelf blij en deel die blijdschap met mij."
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik hoop in de Heere Jezus dat ik Timotheüs snel naar jullie kan sturen. Dan word ik ook bemoedigd als ik hoor hoe het met jullie gaat.",
+                    "html": "Ik hoop in de Heere Jezus dat ik Timotheüs snel naar jullie kan sturen. Dan word ik ook bemoedigd als ik hoor hoe het met jullie gaat."
+                },
+                {
+                    "verse": 20,
+                    "text": "Ik heb niemand anders die zo met jullie meeleeft en die zich echt om jullie bekommert.",
+                    "html": "Ik heb niemand anders die zo met jullie meeleeft en die zich echt om jullie bekommert."
+                },
+                {
+                    "verse": 21,
+                    "text": "Zij zoeken allemaal hun eigen belang, niet dat van Jezus Christus.",
+                    "html": "Zij zoeken allemaal hun eigen belang, niet dat van Jezus Christus."
+                },
+                {
+                    "verse": 22,
+                    "text": "Jullie weten hoe hij zich bewezen heeft. Hij heeft met mij het evangelie gediend als een kind met zijn vader.",
+                    "html": "Jullie weten hoe hij zich bewezen heeft. Hij heeft met mij het evangelie gediend als een kind met zijn vader."
+                },
+                {
+                    "verse": 23,
+                    "text": "Ik hoop hem meteen te sturen, zodra ik weet hoe het met mij afloopt.",
+                    "html": "Ik hoop hem meteen te sturen, zodra ik weet hoe het met mij afloopt."
+                },
+                {
+                    "verse": 24,
+                    "text": "Ik vertrouw erop in de Heere dat ik ook zelf snel bij jullie kom.",
+                    "html": "Ik vertrouw erop in de Heere dat ik ook zelf snel bij jullie kom."
+                },
+                {
+                    "verse": 25,
+                    "text": "Toch vond ik het nodig Epafroditus naar jullie toe te sturen. Hij is mijn broeder, medewerker en medestrijder, en jullie gezant die mij hielp in mijn nood.",
+                    "html": "Toch vond ik het nodig Epafroditus naar jullie toe te sturen. Hij is mijn broeder, medewerker en medestrijder, en jullie gezant die mij hielp in mijn nood."
+                },
+                {
+                    "verse": 26,
+                    "text": "Hij verlangde namelijk naar jullie allemaal en zat er erg mee dat jullie gehoord hadden dat hij ziek was.",
+                    "html": "Hij verlangde namelijk naar jullie allemaal en zat er erg mee dat jullie gehoord hadden dat hij ziek was."
+                },
+                {
+                    "verse": 27,
+                    "text": "Hij is ook ziek geweest, bijna tot de dood. Maar God is barmhartig voor hem geweest, en niet alleen over hem maar ook over mij, zodat ik geen verdriet op verdriet zou krijgen.",
+                    "html": "Hij is ook ziek geweest, bijna tot de dood. Maar God is barmhartig voor hem geweest, en niet alleen over hem maar ook over mij, zodat ik geen verdriet op verdriet zou krijgen."
+                },
+                {
+                    "verse": 28,
+                    "text": "Daarom stuur ik hem des te sneller. Dan kunnen jullie hem weer zien en blij zijn, en ben ik minder bedroefd.",
+                    "html": "Daarom stuur ik hem des te sneller. Dan kunnen jullie hem weer zien en blij zijn, en ben ik minder bedroefd."
+                },
+                {
+                    "verse": 29,
+                    "text": "Ontvang hem dus in de Heere, met alle blijdschap, en houd zulke mensen in ere.",
+                    "html": "Ontvang hem dus in de Heere, met alle blijdschap, en houd zulke mensen in ere."
+                },
+                {
+                    "verse": 30,
+                    "text": "Om het werk van Christus is hij bijna gestorven. Hij waagde zijn leven om aan te vullen wat jullie mij niet konden geven.",
+                    "html": "Om het werk van Christus is hij bijna gestorven. Hij waagde zijn leven om aan te vullen wat jullie mij niet konden geven."
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Jagen naar de prijs",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Alles schade om Christus"
+                },
+                {
+                    "verse": 12,
+                    "title": "Ik jaag naar het doel"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Broeders, wees verder blij in de Heere. Ik vind het niet vervelend om jullie hetzelfde te schrijven, en voor jullie is het veilig.",
+                    "html": "Broeders, wees verder blij in de Heere. Ik vind het niet vervelend om jullie hetzelfde te schrijven, en voor jullie is het veilig."
+                },
+                {
+                    "verse": 2,
+                    "text": "Pas op voor de honden, pas op voor de slechte werkers, pas op voor de versnijdenis.",
+                    "html": "Pas op voor de honden, pas op voor de slechte werkers, pas op voor de versnijdenis."
+                },
+                {
+                    "verse": 3,
+                    "text": "Wij zijn namelijk de besnijdenis: wij dienen God in de Geest, roemen in Christus Jezus en vertrouwen niet op het vlees.",
+                    "html": "Wij zijn namelijk de besnijdenis: wij dienen God in de Geest, roemen in Christus Jezus en vertrouwen niet op het vlees."
+                },
+                {
+                    "verse": 4,
+                    "text": "Toch zou ik ook op het vlees kunnen vertrouwen. Denkt iemand anders dat hij dat kan, ik nog meer.",
+                    "html": "Toch zou ik ook op het vlees kunnen vertrouwen. Denkt iemand anders dat hij dat kan, ik nog meer."
+                },
+                {
+                    "verse": 5,
+                    "text": "Ik ben besneden op de achtste dag, uit het volk Israël, uit de stam Benjamin, een Hebreeër uit de Hebreeën. Naar de wet was ik een farizeeër.",
+                    "html": "Ik ben besneden op de achtste dag, uit het volk Israël, uit de stam Benjamin, een Hebreeër uit de Hebreeën. Naar de wet was ik een farizeeër."
+                },
+                {
+                    "verse": 6,
+                    "text": "In mijn ijver vervolgde ik de gemeenschap van gelovigen. Naar de gerechtigheid van de wet was ik onberispelijk.",
+                    "html": "In mijn ijver vervolgde ik de gemeenschap van gelovigen. Naar de gerechtigheid van de wet was ik onberispelijk."
+                },
+                {
+                    "verse": 7,
+                    "text": "Maar wat winst voor mij was, ben ik om Christus als verlies gaan zien.",
+                    "html": "Maar wat winst voor mij was, ben ik om Christus als verlies gaan zien."
+                },
+                {
+                    "verse": 8,
+                    "text": "Sterker nog, ik beschouw alles als verlies, omdat het kennen van Christus Jezus, mijn Heere, alles overtreft. Om Hem heb ik alles prijsgegeven en zie ik het als vuilnis, om Christus te winnen.",
+                    "html": "Sterker nog, ik beschouw alles als verlies, omdat het kennen van Christus Jezus, mijn Heere, alles overtreft. Om Hem heb ik alles prijsgegeven en zie ik het als vuilnis, om Christus te winnen."
+                },
+                {
+                    "verse": 9,
+                    "text": "Zo wil ik in Hem gevonden worden. Niet met mijn eigen gerechtigheid uit de wet, maar met de gerechtigheid door het geloof in Christus, die uit God is door het geloof.",
+                    "html": "Zo wil ik in Hem gevonden worden. Niet met mijn eigen gerechtigheid uit de wet, maar met de gerechtigheid door het geloof in Christus, die uit God is door het geloof."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik wil Hem kennen en de kracht van Zijn opstanding, en delen in Zijn lijden, en zo aan Zijn dood gelijk worden.",
+                    "html": "Ik wil Hem kennen en de kracht van Zijn opstanding, en delen in Zijn lijden, en zo aan Zijn dood gelijk worden."
+                },
+                {
+                    "verse": 11,
+                    "text": "Zo hoop ik te komen tot de opstanding uit de doden.",
+                    "html": "Zo hoop ik te komen tot de opstanding uit de doden."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik heb het nog niet bereikt en ben nog niet volmaakt. Maar ik jaag ernaar, om het te grijpen, want daartoe heeft Christus Jezus mij gegrepen.",
+                    "html": "Ik heb het nog niet bereikt en ben nog niet volmaakt. Maar ik jaag ernaar, om het te grijpen, want daartoe heeft Christus Jezus mij gegrepen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Broeders, ik denk niet dat ik het zelf al gegrepen heb.",
+                    "html": "Broeders, ik denk niet dat ik het zelf al gegrepen heb."
+                },
+                {
+                    "verse": 14,
+                    "text": "Eén ding doe ik: ik vergeet wat achter mij ligt en strek mij uit naar wat voor mij ligt. Ik jaag naar het doel, naar de prijs van de hemelse roeping van God in Christus Jezus.",
+                    "html": "Eén ding doe ik: ik vergeet wat achter mij ligt en strek mij uit naar wat voor mij ligt. Ik jaag naar het doel, naar de prijs van de hemelse roeping van God in Christus Jezus."
+                },
+                {
+                    "verse": 15,
+                    "text": "Laten wij die volwassen zijn zo denken. Denken jullie ergens anders over, dan zal God jullie ook dat duidelijk maken.",
+                    "html": "Laten wij die volwassen zijn zo denken. Denken jullie ergens anders over, dan zal God jullie ook dat duidelijk maken."
+                },
+                {
+                    "verse": 16,
+                    "text": "Maar laten wij ons wel houden aan wat wij al bereikt hebben en hetzelfde spoor volgen.",
+                    "html": "Maar laten wij ons wel houden aan wat wij al bereikt hebben en hetzelfde spoor volgen."
+                },
+                {
+                    "verse": 17,
+                    "text": "Broeders, volg samen mijn voorbeeld. Let op wie zo leven als jullie het bij ons gezien hebben.",
+                    "html": "Broeders, volg samen mijn voorbeeld. Let op wie zo leven als jullie het bij ons gezien hebben."
+                },
+                {
+                    "verse": 18,
+                    "text": "Velen leven namelijk anders. Ik heb jullie vaak over hen gesproken en zeg het nu huilend: zij zijn vijanden van het kruis van Christus.",
+                    "html": "Velen leven namelijk anders. Ik heb jullie vaak over hen gesproken en zeg het nu huilend: zij zijn vijanden van het kruis van Christus."
+                },
+                {
+                    "verse": 19,
+                    "text": "Hun einde is de ondergang, hun god is hun buik en hun eer ligt in hun schande. Zij denken alleen aan aardse dingen.",
+                    "html": "Hun einde is de ondergang, hun god is hun buik en hun eer ligt in hun schande. Zij denken alleen aan aardse dingen."
+                },
+                {
+                    "verse": 20,
+                    "text": "Maar wij horen thuis in de hemel. Daaruit verwachten wij ook de Redder, de Heere Jezus Christus.",
+                    "html": "Maar wij horen thuis in de hemel. Daaruit verwachten wij ook de Redder, de Heere Jezus Christus."
+                },
+                {
+                    "verse": 21,
+                    "text": "Hij zal ons vernederde lichaam veranderen en gelijk maken aan Zijn verheerlijkte lichaam. Dat doet Hij met de kracht waarmee Hij alles aan Hem kan onderwerpen.",
+                    "html": "Hij zal ons vernederde lichaam veranderen en gelijk maken aan Zijn verheerlijkte lichaam. Dat doet Hij met de kracht waarmee Hij alles aan Hem kan onderwerpen."
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "title": "Blijdschap en vrede",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wees altijd blij"
+                },
+                {
+                    "verse": 10,
+                    "title": "Tevreden in alle omstandigheden"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Mijn geliefden, naar wie ik zo verlang, jullie zijn mijn blijdschap en mijn kroon. Sta dus vast in de Heere.",
+                    "html": "Mijn geliefden, naar wie ik zo verlang, jullie zijn mijn blijdschap en mijn kroon. Sta dus vast in de Heere."
+                },
+                {
+                    "verse": 2,
+                    "text": "Ik vraag Euodia en ik vraag Syntyche dringend om eensgezind te zijn in de Heere.",
+                    "html": "Ik vraag Euodia en ik vraag Syntyche dringend om eensgezind te zijn in de Heere."
+                },
+                {
+                    "verse": 3,
+                    "text": "En ik vraag ook jou, trouwe metgezel: help deze vrouwen. Zij hebben samen met mij gestreden voor het evangelie, net als Clemens en mijn andere medewerkers. Hun namen staan in het boek van het leven.",
+                    "html": "En ik vraag ook jou, trouwe metgezel: help deze vrouwen. Zij hebben samen met mij gestreden voor het evangelie, net als Clemens en mijn andere medewerkers. Hun namen staan in het boek van het leven."
+                },
+                {
+                    "verse": 4,
+                    "text": "Wees altijd blij in de Heere. Ik zeg het nog eens: wees blij.",
+                    "html": "Wees altijd blij in de Heere. Ik zeg het nog eens: wees blij."
+                },
+                {
+                    "verse": 5,
+                    "text": "Laat alle mensen jullie mildheid kennen. De Heere is nabij.",
+                    "html": "Laat alle mensen jullie mildheid kennen. De Heere is nabij."
+                },
+                {
+                    "verse": 6,
+                    "text": "Maak je nergens zorgen over. Laat in alles je verlangens bij God bekend worden, door bidden en smeken, met dank.",
+                    "html": "Maak je nergens zorgen over. Laat in alles je verlangens bij God bekend worden, door bidden en smeken, met dank."
+                },
+                {
+                    "verse": 7,
+                    "text": "En de vrede van God, die alle verstand te boven gaat, zal jullie hart en gedachten bewaren in Christus Jezus.",
+                    "html": "En de vrede van God, die alle verstand te boven gaat, zal jullie hart en gedachten bewaren in Christus Jezus."
+                },
+                {
+                    "verse": 8,
+                    "text": "Broeders, denk verder aan alles wat waar is, wat eerbaar is, wat rechtvaardig is en wat rein is. Denk aan alles wat lieflijk is en goed klinkt, aan wat deugd is en lof verdient.",
+                    "html": "Broeders, denk verder aan alles wat waar is, wat eerbaar is, wat rechtvaardig is en wat rein is. Denk aan alles wat lieflijk is en goed klinkt, aan wat deugd is en lof verdient."
+                },
+                {
+                    "verse": 9,
+                    "text": "Doe wat jullie geleerd, ontvangen en gehoord hebben, en wat jullie bij mij gezien hebben. Dan zal de God van de vrede met jullie zijn.",
+                    "html": "Doe wat jullie geleerd, ontvangen en gehoord hebben, en wat jullie bij mij gezien hebben. Dan zal de God van de vrede met jullie zijn."
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik was erg blij in de Heere dat jullie zorg voor mij weer opgebloeid is. Jullie dachten wel aan mij, maar hadden de gelegenheid niet.",
+                    "html": "Ik was erg blij in de Heere dat jullie zorg voor mij weer opgebloeid is. Jullie dachten wel aan mij, maar hadden de gelegenheid niet."
+                },
+                {
+                    "verse": 11,
+                    "text": "Ik zeg dit niet omdat ik gebrek heb. Ik heb namelijk geleerd tevreden te zijn met wat ik heb.",
+                    "html": "Ik zeg dit niet omdat ik gebrek heb. Ik heb namelijk geleerd tevreden te zijn met wat ik heb."
+                },
+                {
+                    "verse": 12,
+                    "text": "Ik weet wat weinig hebben is en ik weet wat overvloed is. Overal en in alles heb ik geleerd om verzadigd te zijn en honger te lijden, om overvloed te hebben en tekort te komen.",
+                    "html": "Ik weet wat weinig hebben is en ik weet wat overvloed is. Overal en in alles heb ik geleerd om verzadigd te zijn en honger te lijden, om overvloed te hebben en tekort te komen."
+                },
+                {
+                    "verse": 13,
+                    "text": "Ik kan alles aan door Christus, die mij kracht geeft.",
+                    "html": "Ik kan alles aan door Christus, die mij kracht geeft."
+                },
+                {
+                    "verse": 14,
+                    "text": "Toch hebben jullie er goed aan gedaan om te delen in mijn moeite.",
+                    "html": "Toch hebben jullie er goed aan gedaan om te delen in mijn moeite."
+                },
+                {
+                    "verse": 15,
+                    "text": "Filippenzen, jullie weten het nog van het begin van het evangelie. Toen ik uit Macedonië vertrok, rekende geen enkele gemeenschap met mij af, alleen jullie.",
+                    "html": "Filippenzen, jullie weten het nog van het begin van het evangelie. Toen ik uit Macedonië vertrok, rekende geen enkele gemeenschap met mij af, alleen jullie."
+                },
+                {
+                    "verse": 16,
+                    "text": "Zelfs in Tessalonica hebben jullie mij een paar keer gestuurd wat ik nodig had.",
+                    "html": "Zelfs in Tessalonica hebben jullie mij een paar keer gestuurd wat ik nodig had."
+                },
+                {
+                    "verse": 17,
+                    "text": "Ik zoek niet de gave zelf. Ik zoek de vrucht die op jullie rekening rijkelijk toeneemt.",
+                    "html": "Ik zoek niet de gave zelf. Ik zoek de vrucht die op jullie rekening rijkelijk toeneemt."
+                },
+                {
+                    "verse": 18,
+                    "text": "Ik heb alles ontvangen en heb overvloed. Ik heb genoeg sinds ik van Epafroditus kreeg wat jullie stuurden: een aangename geur, een offer waar God blij mee is.",
+                    "html": "Ik heb alles ontvangen en heb overvloed. Ik heb genoeg sinds ik van Epafroditus kreeg wat jullie stuurden: een aangename geur, een offer waar God blij mee is."
+                },
+                {
+                    "verse": 19,
+                    "text": "Mijn God zal alles geven wat jullie nodig hebben, naar Zijn rijkdom in heerlijkheid, door Christus Jezus.",
+                    "html": "Mijn God zal alles geven wat jullie nodig hebben, naar Zijn rijkdom in heerlijkheid, door Christus Jezus."
+                },
+                {
+                    "verse": 20,
+                    "text": "Onze God en Vader zij de heerlijkheid tot in alle eeuwigheid. Amen.",
+                    "html": "Onze God en Vader zij de heerlijkheid tot in alle eeuwigheid. Amen."
+                },
+                {
+                    "verse": 21,
+                    "text": "Groet alle heiligen in Christus Jezus. De gelovigen die bij mij zijn, groeten jullie.",
+                    "html": "Groet alle heiligen in Christus Jezus. De gelovigen die bij mij zijn, groeten jullie."
+                },
+                {
+                    "verse": 22,
+                    "text": "Alle heiligen groeten jullie, vooral die uit het huis van de keizer.",
+                    "html": "Alle heiligen groeten jullie, vooral die uit het huis van de keizer."
+                },
+                {
+                    "verse": 23,
+                    "text": "De genade van onze Heere Jezus Christus zij met jullie allemaal. Amen.",
+                    "html": "De genade van onze Heere Jezus Christus zij met jullie allemaal. Amen."
+                }
+            ]
+        }
+    ]
+}

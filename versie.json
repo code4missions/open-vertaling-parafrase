@@ -1,0 +1,12 @@
+{
+    "edition": "opv",
+    "name": "OpenVertaling parafrase",
+    "version": "1.0.6",
+    "publishedAt": "2026-11-30T20:30:00Z",
+    "message": "Eindredactie van de parafrase (proef): taalfouten en de huisregels voor de aanspreking (je en jullie voor mensen) en de hoofdletter van Farizeeën en Sadduceeën.",
+    "license": "publiek domein",
+    "source": "https://openvertaling.nl",
+    "books": 82,
+    "chapters": 1370,
+    "verses": 37235
+}

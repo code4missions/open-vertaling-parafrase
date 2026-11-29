@@ -1,0 +1,293 @@
+{
+    "book": {
+        "slug": "nahum",
+        "name": "Nahum",
+        "testament": "OT",
+        "order": 34
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "title": "De HEERE is goed in de dag van benauwdheid",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Wie kan standhouden voor Zijn toorn?"
+                },
+                {
+                    "verse": 9,
+                    "title": "Ik zal je juk breken"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De last over Ninevé. Het boek met het visioen van Nahum uit Elkos.",
+                    "html": "De last over Ninevé. Het boek met het visioen van Nahum uit Elkos."
+                },
+                {
+                    "verse": 2,
+                    "text": "De HEERE is een hartstochtelijke God die wraak neemt. De HEERE neemt wraak en is vol woede. De HEERE neemt wraak op Zijn tegenstanders. Hij houdt Zijn toorn vast tegen Zijn vijanden.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is een hartstochtelijke God die wraak neemt. De HEERE neemt wraak en is vol woede. De HEERE neemt wraak op Zijn tegenstanders. Hij houdt Zijn toorn vast tegen Zijn vijanden.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "De HEERE is geduldig, maar Hij is groot van kracht. Hij laat de schuldige zeker niet vrijuit gaan. De weg van de HEERE gaat door wervelwind en storm. De wolken zijn het stof van Zijn voeten.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is geduldig, maar Hij is groot van kracht. Hij laat de schuldige zeker niet vrijuit gaan. De weg van de HEERE gaat door wervelwind en storm. De wolken zijn het stof van Zijn voeten.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Hij bestraft de zee en legt haar droog. Hij laat alle rivieren opdrogen. Bazan en de Karmel verwelken en de bloesem van de Libanon verdort.",
+                    "html": "<span class=\"direct-speech\"><i>Hij bestraft de zee en legt haar droog. Hij laat alle rivieren opdrogen. Bazan en de Karmel verwelken en de bloesem van de Libanon verdort.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "De bergen beven voor Hem en de heuvels smelten. De aarde rijst op voor Zijn gezicht, de wereld en iedereen die daarin woont.",
+                    "html": "<span class=\"direct-speech\"><i>De bergen beven voor Hem en de heuvels smelten. De aarde rijst op voor Zijn gezicht, de wereld en iedereen die daarin woont.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Wie kan standhouden voor Zijn woede? Wie kan het uithouden voor de gloed van Zijn toorn? Zijn woede is uitgegoten als vuur en de rotsen worden door Hem verbrijzeld.",
+                    "html": "<span class=\"direct-speech\"><i>Wie kan standhouden voor Zijn woede? Wie kan het uithouden voor de gloed van Zijn toorn? Zijn woede is uitgegoten als vuur en de rotsen worden door Hem verbrijzeld.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "De HEERE is goed. Hij is een vesting op de dag van benauwdheid. Hij kent wie op Hem vertrouwen.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is goed. Hij is een vesting op de dag van benauwdheid. Hij kent wie op Hem vertrouwen.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Met een alles meesleurende vloed zal Hij een einde maken aan haar plaats. Duisternis zal Zijn vijanden achtervolgen.",
+                    "html": "<span class=\"direct-speech\"><i>Met een alles meesleurende vloed zal Hij een einde maken aan haar plaats. Duisternis zal Zijn vijanden achtervolgen.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Wat bedenken jullie tegen de HEERE? Hij zal er zelf een einde aan maken. De nood zal geen tweede keer opkomen.",
+                    "html": "<span class=\"direct-speech\"><i>Wat bedenken jullie tegen de HEERE? Hij zal er zelf een einde aan maken. De nood zal geen tweede keer opkomen.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij zijn verstrengeld als doornen en dronken van de wijn. Toch worden zij helemaal verteerd als droge stoppels.",
+                    "html": "<span class=\"direct-speech\"><i>Zij zijn verstrengeld als doornen en dronken van de wijn. Toch worden zij helemaal verteerd als droge stoppels.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Uit jou is iemand gekomen die kwaad bedenkt tegen de HEERE, een raadsman van het kwaad.",
+                    "html": "<span class=\"direct-speech\"><i>Uit jou is iemand gekomen die kwaad bedenkt tegen de HEERE, een raadsman van het kwaad.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij afgesneden en verdwijnen zij. Ik heb je vernederd, maar ik zal je niet meer vernederen.",
+                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij afgesneden en verdwijnen zij. Ik heb je vernederd, maar ik zal je niet meer vernederen.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Nu zal ik zijn juk van je breken en je ketenen verscheuren.",
+                    "html": "<span class=\"direct-speech\"><i>Nu zal ik zijn juk van je breken en je ketenen verscheuren.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar over jou heeft de HEERE bevolen dat je naam niet meer voortgezet wordt. Uit het huis van je god zal ik de gesneden en gegoten beelden weghalen. Ik zal daar je graf maken, want je bent te licht bevonden.",
+                    "html": "<span class=\"direct-speech\"><i>Maar over jou heeft de HEERE bevolen dat je naam niet meer voortgezet wordt. Uit het huis van je god zal ik de gesneden en gegoten beelden weghalen. Ik zal daar je graf maken, want je bent te licht bevonden.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Kijk, op de bergen komen de voeten van hem die goed nieuws brengt en vrede laat horen. Vier je feesten, Juda, en kom je beloften na. Want de man van het kwaad zal niet meer door je heen trekken; hij is helemaal uitgeroeid.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, op de bergen komen de voeten van hem die goed nieuws brengt en vrede laat horen. Vier je feesten, Juda, en kom je beloften na. Want de man van het kwaad zal niet meer door je heen trekken; hij is helemaal uitgeroeid.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "title": "De aanval op Ninevé",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "De wagens razen door de straten"
+                },
+                {
+                    "verse": 8,
+                    "title": "Waar is nu het hol van de leeuwen?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "De verwoester trekt tegen je op. Bewaak de vesting, kijk uit over de weg, maak je heupen sterk en verzamel al je kracht.",
+                    "html": "<span class=\"direct-speech\"><i>De verwoester trekt tegen je op. Bewaak de vesting, kijk uit over de weg, maak je heupen sterk en verzamel al je kracht.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Want de HEERE herstelt de trots van Jakob, net als de trots van Israël. Plunderaars hebben hen leeggeplunderd en hun wijnranken vernield.",
+                    "html": "<span class=\"direct-speech\"><i>Want de HEERE herstelt de trots van Jakob, net als de trots van Israël. Plunderaars hebben hen leeggeplunderd en hun wijnranken vernield.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "De schilden van zijn helden zijn rood geverfd en de soldaten zijn in scharlaken gekleed. De wagens glanzen als vuur op de dag dat hij zich klaarmaakt. De speren worden geheven.",
+                    "html": "<span class=\"direct-speech\"><i>De schilden van zijn helden zijn rood geverfd en de soldaten zijn in scharlaken gekleed. De wagens glanzen als vuur op de dag dat hij zich klaarmaakt. De speren worden geheven.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "De wagens razen door de straten. Zij jagen heen en weer over de pleinen. Zij zien eruit als fakkels en schieten heen en weer als de bliksem.",
+                    "html": "<span class=\"direct-speech\"><i>De wagens razen door de straten. Zij jagen heen en weer over de pleinen. Zij zien eruit als fakkels en schieten heen en weer als de bliksem.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Hij denkt aan zijn beste mannen, maar zij struikelen onderweg. Zij haasten zich naar de muur en het stormdak wordt opgesteld.",
+                    "html": "<span class=\"direct-speech\"><i>Hij denkt aan zijn beste mannen, maar zij struikelen onderweg. Zij haasten zich naar de muur en het stormdak wordt opgesteld.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "De sluizen van de rivieren worden geopend en het paleis smelt weg.",
+                    "html": "<span class=\"direct-speech\"><i>De sluizen van de rivieren worden geopend en het paleis smelt weg.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Het is besloten: zij wordt ontkleed en weggevoerd. Haar slavinnen kreunen als duiven en slaan zich op de borst.",
+                    "html": "<span class=\"direct-speech\"><i>Het is besloten: zij wordt ontkleed en weggevoerd. Haar slavinnen kreunen als duiven en slaan zich op de borst.</i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ninevé was als een vijver vol water, van oudsher. Maar nu vluchten zij weg. Blijf staan, blijf staan! roept men, maar niemand kijkt om.",
+                    "html": "<span class=\"direct-speech\"><i>Ninevé was als een vijver vol water, van oudsher. Maar nu vluchten zij weg. <span class=\"direct-speech\"><i>Blijf staan, blijf staan! roept men, maar niemand kijkt om.</i></span></i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Roof zilver, roof goud! Er komt geen einde aan de voorraad, aan de pracht van allerlei kostbaarheden.",
+                    "html": "<span class=\"direct-speech\"><i>Roof zilver, roof goud! Er komt geen einde aan de voorraad, aan de pracht van allerlei kostbaarheden.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten verbleken.",
+                    "html": "<span class=\"direct-speech\"><i>Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten verbleken.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de leeuwin en de welp, en niemand joeg hen schrik aan.",
+                    "html": "<span class=\"direct-speech\"><i>Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de leeuwin en de welp, en niemand joeg hen schrik aan.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "De leeuw roofde genoeg voor zijn welpen en wurgde voor zijn leeuwinnen. Hij vulde zijn holen met prooi en zijn legers met buit.",
+                    "html": "<span class=\"direct-speech\"><i>De leeuw roofde genoeg voor zijn welpen en wurgde voor zijn leeuwinnen. Hij vulde zijn holen met prooi en zijn legers met buit.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Kijk, ik keer mij tegen jou, zegt de HEERE van de legermachten. Ik zal haar wagens in rook laten opgaan. Het zwaard zal je jonge leeuwen verteren. Ik zal je buit van de aarde wegnemen. De stem van je gezanten zal niet meer gehoord worden.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, ik keer mij tegen jou, zegt de HEERE van de legermachten. Ik zal haar wagens in rook laten opgaan. Het zwaard zal je jonge leeuwen verteren. Ik zal je buit van de aarde wegnemen. De stem van je gezanten zal niet meer gehoord worden.</i></span>"
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "title": "Wee de stad vol bloed",
+            "headings": [
+                {
+                    "verse": 1,
+                    "title": "Ik keer mij tegen jou"
+                },
+                {
+                    "verse": 8,
+                    "title": "Ben jij beter dan No?"
+                }
+            ],
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Wee de stad vol bloed, helemaal vol leugen en geweld. De roof houdt niet op.",
+                    "html": "<span class=\"direct-speech\"><i>Wee de stad vol bloed, helemaal vol leugen en geweld. De roof houdt niet op.</i></span>"
+                },
+                {
+                    "verse": 2,
+                    "text": "Er klinkt gekletter van zwepen en gedreun van wielen. Paarden stampen en wagens springen op.",
+                    "html": "<span class=\"direct-speech\"><i>Er klinkt gekletter van zwepen en gedreun van wielen. Paarden stampen en wagens springen op.</i></span>"
+                },
+                {
+                    "verse": 3,
+                    "text": "De ruiter valt aan met flitsend zwaard en blinkende speer. Er zijn veel doden en grote hopen lijken. Ja, de lichamen zijn niet te tellen; men struikelt erover.",
+                    "html": "<span class=\"direct-speech\"><i>De ruiter valt aan met flitsend zwaard en blinkende speer. Er zijn veel doden en grote hopen lijken. Ja, de lichamen zijn niet te tellen; men struikelt erover.</i></span>"
+                },
+                {
+                    "verse": 4,
+                    "text": "Dat komt door de vele ontrouw van de verleidelijke stad, meesteres in toverij. Zij verkocht volken door haar ontrouw en stammen door haar toverij.",
+                    "html": "<span class=\"direct-speech\"><i>Dat komt door de vele ontrouw van de verleidelijke stad, meesteres in toverij. Zij verkocht volken door haar ontrouw en stammen door haar toverij.</i></span>"
+                },
+                {
+                    "verse": 5,
+                    "text": "Kijk, ik keer mij tegen jou, zegt de HEERE van de legermachten. Ik zal je rokken optillen tot over je gezicht. Ik zal de volken je naaktheid laten zien en de koninkrijken je schande.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, ik keer mij tegen jou, zegt de HEERE van de legermachten. Ik zal je rokken optillen tot over je gezicht. Ik zal de volken je naaktheid laten zien en de koninkrijken je schande.</i></span>"
+                },
+                {
+                    "verse": 6,
+                    "text": "Ik zal vuil op je gooien en je te schande maken. Ik zal je tot een schouwspel maken.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal vuil op je gooien en je te schande maken. Ik zal je tot een schouwspel maken.</i></span>"
+                },
+                {
+                    "verse": 7,
+                    "text": "Iedereen die je ziet, zal van je wegvluchten en zeggen: Ninevé is verwoest. Wie zal medelijden met haar hebben? Waar zal ik troosters voor je zoeken?",
+                    "html": "<span class=\"direct-speech\"><i>Iedereen die je ziet, zal van je wegvluchten en zeggen: <span class=\"direct-speech\"><i>Ninevé is verwoest. Wie zal medelijden met haar hebben? Waar zal ik troosters voor je zoeken?</i></span></i></span>"
+                },
+                {
+                    "verse": 8,
+                    "text": "Ben jij beter dan No, de stad vol mensen aan de rivieren? Zij lag omringd door water; de zee was haar wal en het water haar muur.",
+                    "html": "<span class=\"direct-speech\"><i>Ben jij beter dan No, de stad vol mensen aan de rivieren? Zij lag omringd door water; de zee was haar wal en het water haar muur.</i></span>"
+                },
+                {
+                    "verse": 9,
+                    "text": "Ethiopië en Egypte waren haar kracht, zonder einde. Put en Libië hielpen haar.",
+                    "html": "<span class=\"direct-speech\"><i>Ethiopië en Egypte waren haar kracht, zonder einde. Put en Libië hielpen haar.</i></span>"
+                },
+                {
+                    "verse": 10,
+                    "text": "Toch ging zij in ballingschap, weggevoerd als gevangene. Haar kinderen werden op elke straathoek verpletterd. Over haar aanzienlijken wierp men het lot en al haar groten werden in boeien geslagen.",
+                    "html": "<span class=\"direct-speech\"><i>Toch ging zij in ballingschap, weggevoerd als gevangene. Haar kinderen werden op elke straathoek verpletterd. Over haar aanzienlijken wierp men het lot en al haar groten werden in boeien geslagen.</i></span>"
+                },
+                {
+                    "verse": 11,
+                    "text": "Ook jij zult dronken worden; je zult je verbergen. Ook jij zult een schuilplaats zoeken voor de vijand.",
+                    "html": "<span class=\"direct-speech\"><i>Ook jij zult dronken worden; je zult je verbergen. Ook jij zult een schuilplaats zoeken voor de vijand.</i></span>"
+                },
+                {
+                    "verse": 12,
+                    "text": "Al je vestingen zijn als vijgenbomen met de eerste vruchten. Als men eraan schudt, vallen zij in de mond van wie ze eten wil.",
+                    "html": "<span class=\"direct-speech\"><i>Al je vestingen zijn als vijgenbomen met de eerste vruchten. Als men eraan schudt, vallen zij in de mond van wie ze eten wil.</i></span>"
+                },
+                {
+                    "verse": 13,
+                    "text": "Kijk, je volk in je midden is krachteloos geworden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, je volk in je midden is krachteloos geworden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.</i></span>"
+                },
+                {
+                    "verse": 14,
+                    "text": "Schep water in voor het beleg. Versterk je vestingen. Ga in de klei en trap het leem. Pak de steenvorm op.",
+                    "html": "<span class=\"direct-speech\"><i>Schep water in voor het beleg. Versterk je vestingen. Ga in de klei en trap het leem. Pak de steenvorm op.</i></span>"
+                },
+                {
+                    "verse": 15,
+                    "text": "Daar zal het vuur je verteren. Het zwaard zal je uitroeien en je opeten als jonge sprinkhanen. Vermeerder je dan als jonge sprinkhanen, vermeerder je als sprinkhanen.",
+                    "html": "<span class=\"direct-speech\"><i>Daar zal het vuur je verteren. Het zwaard zal je uitroeien en je opeten als jonge sprinkhanen. Vermeerder je dan als jonge sprinkhanen, vermeerder je als sprinkhanen.</i></span>"
+                },
+                {
+                    "verse": 16,
+                    "text": "Je hebt meer handelaars dan er sterren aan de hemel zijn. De sprinkhaan vervelt en vliegt weg.",
+                    "html": "<span class=\"direct-speech\"><i>Je hebt meer handelaars dan er sterren aan de hemel zijn. De sprinkhaan vervelt en vliegt weg.</i></span>"
+                },
+                {
+                    "verse": 17,
+                    "text": "Je wachters zijn als sprinkhanen en je ambtenaren als zwermen sprinkhanen. Zij strijken op koude dagen neer op de muren. Als de zon opkomt, vliegen zij weg en niemand weet waar zij gebleven zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Je wachters zijn als sprinkhanen en je ambtenaren als zwermen sprinkhanen. Zij strijken op koude dagen neer op de muren. Als de zon opkomt, vliegen zij weg en niemand weet waar zij gebleven zijn.</i></span>"
+                },
+                {
+                    "verse": 18,
+                    "text": "Je herders slapen, koning van Assur. Je machtige mannen liggen neer. Je volk is verspreid over de bergen en niemand brengt hen bijeen.",
+                    "html": "<span class=\"direct-speech\"><i>Je herders slapen, koning van Assur. Je machtige mannen liggen neer. Je volk is verspreid over de bergen en niemand brengt hen bijeen.</i></span>"
+                },
+                {
+                    "verse": 19,
+                    "text": "Er is geen genezing voor je wond; je verwonding is dodelijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?",
+                    "html": "<span class=\"direct-speech\"><i>Er is geen genezing voor je wond; je verwonding is dodelijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?</i></span>"
+                }
+            ]
+        }
+    ]
+}

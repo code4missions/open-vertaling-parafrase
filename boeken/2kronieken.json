@@ -145,8 +145,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Salomo stuurde een bericht naar Huram, de koning van Tyrus: U hebt mijn vader David cederhout gestuurd voor een paleis om in te wonen. Doe met mij hetzelfde.",
-                    "html": "Salomo stuurde een bericht naar Huram, de koning van Tyrus: <span class=\"direct-speech\"><i>U hebt mijn vader David cederhout gestuurd voor een paleis om in te wonen. Doe met mij hetzelfde.</i></span>"
+                    "text": "Salomo stuurde een bericht naar Huram, de koning van Tyrus: Je hebt mijn vader David cederhout gestuurd voor een paleis om in te wonen. Doe met mij hetzelfde.",
+                    "html": "Salomo stuurde een bericht naar Huram, de koning van Tyrus: <span class=\"direct-speech\"><i>Je hebt mijn vader David cederhout gestuurd voor een paleis om in te wonen. Doe met mij hetzelfde.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -1105,8 +1105,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Ik geloofde het niet, tot ik kwam en het met eigen ogen zag. En kijk, nog niet de helft van uw grote wijsheid is mij verteld. U bent nog veel meer dan de verhalen zeggen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik geloofde het niet, tot ik kwam en het met eigen ogen zag. En kijk, nog niet de helft van uw grote wijsheid is mij verteld. U bent nog veel meer dan de verhalen zeggen.</i></span>"
+                    "text": "Ik geloofde het niet, tot ik kwam en het met eigen ogen zag. En kijk, nog niet de helft van je grote wijsheid is mij verteld. Je bent nog veel meer dan de verhalen zeggen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik geloofde het niet, tot ik kwam en het met eigen ogen zag. En kijk, nog niet de helft van je grote wijsheid is mij verteld. Je bent nog veel meer dan de verhalen zeggen.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1115,8 +1115,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Geprezen zij de HEERE, uw God, die u graag op zijn troon gezet heeft als koning voor Hem. Uw God houdt van Israël en wil het voor altijd laten bestaan. Daarom heeft Hij u koning over hen gemaakt, om recht en gerechtigheid te doen.",
-                    "html": "<span class=\"direct-speech\"><i>Geprezen zij de HEERE, uw God, die u graag op zijn troon gezet heeft als koning voor Hem. Uw God houdt van Israël en wil het voor altijd laten bestaan. Daarom heeft Hij u koning over hen gemaakt, om recht en gerechtigheid te doen.</i></span>"
+                    "text": "Geprezen zij de HEERE, je God, die je graag op zijn troon gezet heeft als koning voor Hem. Je God houdt van Israël en wil het voor altijd laten bestaan. Daarom heeft Hij je koning over hen gemaakt, om recht en gerechtigheid te doen.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen zij de HEERE, je God, die je graag op zijn troon gezet heeft als koning voor Hem. Je God houdt van Israël en wil het voor altijd laten bestaan. Daarom heeft Hij je koning over hen gemaakt, om recht en gerechtigheid te doen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -4642,18 +4642,18 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Maar tegen de koning van Juda, die u stuurde om de HEERE te raadplegen, moet u dit zeggen. De HEERE, de God van Israël, zegt over de woorden die je gehoord hebt:",
-                    "html": "<span class=\"god-speaks\"><i>Maar tegen de koning van Juda, die u stuurde om de HEERE te raadplegen, moet u dit zeggen. De HEERE, de God van Israël, zegt over de woorden die je gehoord hebt:</i></span>"
+                    "text": "Maar tegen de koning van Juda, die u stuurde om de HEERE te raadplegen, moet u dit zeggen. De HEERE, de God van Israël, zegt over de woorden die u gehoord hebt:",
+                    "html": "<span class=\"god-speaks\"><i>Maar tegen de koning van Juda, die u stuurde om de HEERE te raadplegen, moet u dit zeggen. De HEERE, de God van Israël, zegt over de woorden die u gehoord hebt:</i></span>"
                 },
                 {
                     "verse": 27,
-                    "text": "Je hart is week geworden en je hebt je voor God vernederd toen je zijn woorden tegen deze plaats en haar inwoners hoorde. Je hebt je voor mij vernederd, je kleren gescheurd en voor mij gehuild. Daarom heb ik je gehoord, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Je hart is week geworden en je hebt je voor God vernederd toen je zijn woorden tegen deze plaats en haar inwoners hoorde. Je hebt je voor mij vernederd, je kleren gescheurd en voor mij gehuild. Daarom heb ik je gehoord, zegt de HEERE.</i></span>"
+                    "text": "Uw hart is week geworden en u hebt zich voor God vernederd toen u zijn woorden tegen deze plaats en haar inwoners hoorde. U hebt zich voor mij vernederd, uw kleren gescheurd en voor mij gehuild. Daarom heb ik u gehoord, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Uw hart is week geworden en u hebt zich voor God vernederd toen u zijn woorden tegen deze plaats en haar inwoners hoorde. U hebt zich voor mij vernederd, uw kleren gescheurd en voor mij gehuild. Daarom heb ik u gehoord, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 28,
-                    "text": "Kijk, ik zal je bij je voorouders brengen, en je zult in vrede in je graf komen. Je ogen zullen al het onheil niet zien dat ik over deze plaats en haar inwoners breng. Zij brachten dit antwoord bij de koning.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal je bij je voorouders brengen, en je zult in vrede in je graf komen. Je ogen zullen al het onheil niet zien dat ik over deze plaats en haar inwoners breng.</i></span> Zij brachten dit antwoord bij de koning."
+                    "text": "Kijk, ik zal u bij uw voorouders brengen, en u zult in vrede in uw graf komen. Uw ogen zullen al het onheil niet zien dat ik over deze plaats en haar inwoners breng. Zij brachten dit antwoord bij de koning.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal u bij uw voorouders brengen, en u zult in vrede in uw graf komen. Uw ogen zullen al het onheil niet zien dat ik over deze plaats en haar inwoners breng.</i></span> Zij brachten dit antwoord bij de koning."
                 },
                 {
                     "verse": 29,

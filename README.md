@@ -50,8 +50,8 @@ hoofdstukken en verzen. Wie de tekst overneemt, kan aan `version` zien of er iet
             "verses": [
                 {
                     "verse": 16,
-                    "text": "Want zo liet God zien dat Hij van de wereld hield: Hij gaf Zijn enige Zoon. …",
-                    "html": "<span class=\"god-speaks\"><i>Want zo liet God zien dat Hij van de wereld hield: …</i></span>"
+                    "text": "Want God had de wereld zo lief dat Hij Zijn enige Zoon gaf. …",
+                    "html": "<span class=\"god-speaks\"><i>Want God had de wereld zo lief dat Hij Zijn enige Zoon gaf. …</i></span>"
                 }
             ]
         }

@@ -1,5 +1,10 @@
 [
     {
+        "version": "1.0.12",
+        "publishedAt": "2026-11-30T18:02:37Z",
+        "message": "Tegen de avond op alle plaatsen waar de Statenvertaling \"tussen de twee avonden\" heeft; nieuwe kopjes in Genesis 3 en Openbaring 8, 9 en 16 (revisievoorstellen 68 tot en met 73)."
+    },
+    {
         "version": "1.0.11",
         "publishedAt": "2026-11-29T18:44:59Z",
         "message": "Johannes 3:16: \"Want God had de wereld zo lief dat Hij Zijn enige Zoon gaf\", dichter bij \"alzo lief ... dat\" van de Statenvertaling (naar een voorstel van een lezer)."
@@ -7,37 +12,37 @@
     {
         "version": "1.0.10",
         "publishedAt": "2026-11-30T23:59:00Z",
-        "message": "Aanspreking in de parafrase: een profeet spreekt een koning aan met u, ook waar hij woorden van God overbrengt (2 Kon. 20:5, 2 Kron. 34:26, Jes. 39:4)."
+        "message": "Aanspreking in OpenWoord: een profeet spreekt een koning aan met u, ook waar hij woorden van God overbrengt (2 Kon. 20:5, 2 Kron. 34:26, Jes. 39:4)."
     },
     {
         "version": "1.0.9",
         "publishedAt": "2026-11-30T23:58:00Z",
-        "message": "Aanspreking in de parafrase: mensen onderling je en jullie; u blijft tegenover gezag en ouderen, en U voor God en Jezus."
+        "message": "Aanspreking in OpenWoord: mensen onderling je en jullie; u blijft tegenover gezag en ouderen, en U voor God en Jezus."
     },
     {
         "version": "1.0.8",
         "publishedAt": "2026-11-30T23:50:00Z",
-        "message": "Aanspreking in de parafrase: mensen onderling je en jullie; u blijft tegenover gezag en ouderen, en U voor God en Jezus."
+        "message": "Aanspreking in OpenWoord: mensen onderling je en jullie; u blijft tegenover gezag en ouderen, en U voor God en Jezus."
     },
     {
         "version": "1.0.7",
         "publishedAt": "2026-11-30T23:30:00Z",
-        "message": "Farizeeën en Sadduceeën met een hoofdletter, zoals in de Open Vertaling."
+        "message": "Farizeeën en Sadduceeën met een hoofdletter, zoals in de OpenVertaling."
     },
     {
         "version": "1.0.6",
         "publishedAt": "2026-11-30T20:30:00Z",
-        "message": "Eindredactie van de parafrase (proef): taalfouten en de huisregels voor de aanspreking (je en jullie voor mensen) en de hoofdletter van Farizeeën en Sadduceeën."
+        "message": "Eindredactie van OpenWoord (proef): taalfouten en de huisregels voor de aanspreking (je en jullie voor mensen) en de hoofdletter van Farizeeën en Sadduceeën."
     },
     {
         "version": "1.0.5",
         "publishedAt": "2026-11-30T17:00:00Z",
-        "message": "Namen van dezelfde persoon of plaats met één spelling (Jozua, Mattanja, Thola, Zerah, Asahel en andere), ook in de kanttekeningen en de parafrase; de aanroep o JAHWEH van de legermachten; Handelingen 21:24, 24:8 en 25:11."
+        "message": "Namen van dezelfde persoon of plaats met één spelling (Jozua, Mattanja, Thola, Zerah, Asahel en andere), ook in de kanttekeningen en OpenWoord; de aanroep o JAHWEH van de legermachten; Handelingen 21:24, 24:8 en 25:11."
     },
     {
         "version": "1.0.4",
         "publishedAt": "2026-11-30T16:00:00Z",
-        "message": "Namen met een streepje krijgen na het streepje een hoofdletter (Kirjath-Jearim, Beth-Horon, Ber-Seba), in de bijbeltekst, de kanttekeningen en de parafrase; overal Beth-El."
+        "message": "Namen met een streepje krijgen na het streepje een hoofdletter (Kirjath-Jearim, Beth-Horon, Ber-Seba), in de bijbeltekst, de kanttekeningen en OpenWoord; overal Beth-El."
     },
     {
         "version": "1.0.3",
@@ -57,6 +62,6 @@
     {
         "version": "1.0.0",
         "publishedAt": "2026-11-23T12:40:12Z",
-        "message": "Eerste genummerde versie: de OpenVertaling parafrase zoals die op dit moment gepubliceerd is."
+        "message": "Eerste genummerde versie: OpenWoord zoals het op dit moment gepubliceerd is."
     }
 ]

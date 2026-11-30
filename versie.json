@@ -1,9 +1,9 @@
 {
     "edition": "opv",
-    "name": "OpenVertaling parafrase",
-    "version": "1.0.11",
-    "publishedAt": "2026-11-29T18:44:59Z",
-    "message": "Johannes 3:16: \"Want God had de wereld zo lief dat Hij Zijn enige Zoon gaf\", dichter bij \"alzo lief ... dat\" van de Statenvertaling (naar een voorstel van een lezer).",
+    "name": "OpenWoord",
+    "version": "1.0.12",
+    "publishedAt": "2026-11-30T18:02:37Z",
+    "message": "Tegen de avond op alle plaatsen waar de Statenvertaling \"tussen de twee avonden\" heeft; nieuwe kopjes in Genesis 3 en Openbaring 8, 9 en 16 (revisievoorstellen 68 tot en met 73).",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

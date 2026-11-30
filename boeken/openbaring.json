@@ -806,7 +806,23 @@
                 },
                 {
                     "verse": 7,
-                    "title": "Vier bazuinen klinken"
+                    "title": "De eerste bazuin: hagel en vuur"
+                },
+                {
+                    "verse": 8,
+                    "title": "De tweede bazuin: een brandende berg"
+                },
+                {
+                    "verse": 10,
+                    "title": "De derde bazuin: de ster Alsem"
+                },
+                {
+                    "verse": 12,
+                    "title": "De vierde bazuin: duisternis"
+                },
+                {
+                    "verse": 13,
+                    "title": "De aankondiging van de drie weeën"
                 }
             ],
             "verses": [
@@ -883,11 +899,11 @@
             "headings": [
                 {
                     "verse": 1,
-                    "title": "Sprinkhanen uit de afgrond"
+                    "title": "De vijfde bazuin: sprinkhanen uit de afgrond"
                 },
                 {
                     "verse": 13,
-                    "title": "De ruiters van de Eufraat"
+                    "title": "De zesde bazuin: de ruiters van de Eufraat"
                 }
             ],
             "verses": [
@@ -1578,11 +1594,35 @@
             "headings": [
                 {
                     "verse": 1,
-                    "title": "De eerste vier schalen"
+                    "title": "De opdracht aan de zeven engelen"
+                },
+                {
+                    "verse": 2,
+                    "title": "De eerste schaal: zweren"
+                },
+                {
+                    "verse": 3,
+                    "title": "De tweede schaal: de zee wordt bloed"
+                },
+                {
+                    "verse": 4,
+                    "title": "De derde schaal: de rivieren worden bloed"
+                },
+                {
+                    "verse": 8,
+                    "title": "De vierde schaal: de hitte van de zon"
                 },
                 {
                     "verse": 10,
-                    "title": "De laatste drie schalen"
+                    "title": "De vijfde schaal: duisternis"
+                },
+                {
+                    "verse": 12,
+                    "title": "De zesde schaal: de Eufraat droogt op"
+                },
+                {
+                    "verse": 17,
+                    "title": "De zevende schaal: het is gebeurd"
                 }
             ],
             "verses": [

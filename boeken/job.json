@@ -1502,8 +1502,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Je zult vertrouwen, want er is hoop. Je zult om je heen kijken en gerust gaan slapen.",
-                    "html": "<span class=\"direct-speech\"><i>Je zult vertrouwen, want er is hoop. Je zult om je heen kijken en gerust gaan slapen.</i></span>"
+                    "text": "Je zult vertrouwen, want er is hoop. Je zult graven en gerust gaan slapen.",
+                    "html": "<span class=\"direct-speech\"><i>Je zult vertrouwen, want er is hoop. Je zult graven en gerust gaan slapen.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -3705,8 +3705,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Voor zilver is er een mijn, en er is een plaats waar men goud wint.",
-                    "html": "<span class=\"direct-speech\"><i>Voor zilver is er een mijn, en er is een plaats waar men goud wint.</i></span>"
+                    "text": "Voor zilver is er een mijn, en er is een plaats voor het goud dat men smelt.",
+                    "html": "<span class=\"direct-speech\"><i>Voor zilver is er een mijn, en er is een plaats voor het goud dat men smelt.</i></span>"
                 },
                 {
                     "verse": 2,

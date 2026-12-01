@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Song">
+<title type="main">Hooglied</title>
+<chapter osisID="Song.1">
+<title type="main" canonical="false">Het lied van de liefde</title>
+<title canonical="false">Trek mij mee</title>
+<verse osisID="Song.1.1">Het Hooglied, dat van Salomo is.</verse>
+<verse osisID="Song.1.2">Laat hij mij kussen met de kussen van zijn mond! Want jouw liefde is beter dan wijn.</verse>
+<verse osisID="Song.1.3">Je oliën geuren heerlijk. Je naam is als uitgegoten olie. Daarom houden de meisjes van je.</verse>
+<verse osisID="Song.1.4">Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. Terecht houden zij van je.</verse>
+<verse osisID="Song.1.5">Ik ben donker en toch mooi, meisjes van Jeruzalem, als de tenten van Kedar, als de gordijnen van Salomo.</verse>
+<verse osisID="Song.1.6">Kijk mij niet aan omdat ik donker ben, want de zon heeft mij verbrand. De zonen van mijn moeder waren kwaad op mij. Zij zetten mij bij de wijngaarden. Mijn eigen wijngaard heb ik niet bewaakt.</verse>
+<verse osisID="Song.1.7">Vertel mij, jij van wie ik zoveel houd, waar je weidt en waar je de kudde in de middag laat rusten. Waarom zou ik rondlopen met een sluier bij de kudden van je vrienden?</verse>
+<verse osisID="Song.1.8">Als je het niet weet, mooiste van alle vrouwen, ga dan in de sporen van de schapen. Laat je geiten weiden bij de tenten van de herders.</verse>
+<title canonical="false">Mijn liefste</title>
+<verse osisID="Song.1.9">Mijn vriendin, ik vergelijk je met een merrie voor de wagens van Farao.</verse>
+<verse osisID="Song.1.10">Je wangen staan mooi tussen de kettinkjes, je hals in de snoeren van parels.</verse>
+<verse osisID="Song.1.11">Wij zullen gouden kettinkjes voor je maken, met zilveren stipjes.</verse>
+<verse osisID="Song.1.12">Zolang de koning aan zijn tafel zit, geeft mijn nardus haar geur.</verse>
+<verse osisID="Song.1.13">Mijn liefste is voor mij een bundeltje mirre, dat tussen mijn borsten rust.</verse>
+<verse osisID="Song.1.14">Mijn liefste is voor mij een tros hennabloemen uit de wijngaarden van En-Gedi.</verse>
+<verse osisID="Song.1.15">Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duiven.</verse>
+<verse osisID="Song.1.16">Kijk, jij bent mooi, mijn liefste, echt heerlijk. Ons bed is groen.</verse>
+<verse osisID="Song.1.17">De balken van ons huis zijn ceders, onze zoldering is van cipressen.</verse>
+</chapter>
+<chapter osisID="Song.2">
+<title type="main" canonical="false">Een lelie tussen de distels</title>
+<title canonical="false">Ik ben ziek van liefde</title>
+<verse osisID="Song.2.1">Ik ben een roos van Saron, een lelie van de dalen.</verse>
+<verse osisID="Song.2.2">Als een lelie tussen de distels, zo is mijn vriendin tussen de meisjes.</verse>
+<verse osisID="Song.2.3">Als een appelboom tussen de bomen van het bos, zo is mijn liefste tussen de jongens. Ik zit graag in zijn schaduw, en zijn vrucht is zoet voor mijn mond.</verse>
+<verse osisID="Song.2.4">Hij bracht mij in het wijnhuis, en zijn vlag boven mij is liefde.</verse>
+<verse osisID="Song.2.5">Houd mij overeind met rozijnenkoeken, verkwik mij met appels, want ik ben ziek van liefde.</verse>
+<verse osisID="Song.2.6">Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.</verse>
+<verse osisID="Song.2.7">Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.</verse>
+<title canonical="false">De stem van mijn liefste</title>
+<verse osisID="Song.2.8">Dat is de stem van mijn liefste! Kijk, daar komt hij, springend over de bergen, huppelend over de heuvels.</verse>
+<verse osisID="Song.2.9">Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en tuurt door de traliën.</verse>
+<verse osisID="Song.2.10">Mijn liefste antwoordt en zegt tegen mij: Sta op, mijn vriendin, mijn mooiste, en kom mee!</verse>
+<verse osisID="Song.2.11">Want kijk, de winter is voorbij en de regentijd is over.</verse>
+<verse osisID="Song.2.12">De bloemen komen tevoorschijn in het land, de tijd van zingen breekt aan, en in ons land klinkt de tortelduif.</verse>
+<verse osisID="Song.2.13">De vijgenboom geeft zijn eerste vijgen, en de bloeiende wijnstokken geuren. Sta op, mijn vriendin, mijn mooiste, en kom mee!</verse>
+<verse osisID="Song.2.14">Mijn duif in de kloven van de rots, in de schuilhoek van de steile wand, laat mij je gezicht zien en je stem horen. Want je stem is zoet en je gezicht is mooi.</verse>
+<verse osisID="Song.2.15">Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden staan in bloei.</verse>
+<verse osisID="Song.2.16">Mijn liefste is van mij en ik ben van hem. Hij weidt tussen de lelies.</verse>
+<verse osisID="Song.2.17">Tot de dag aanbreekt en de schaduwen vluchten: kom terug, mijn liefste, als een gazelle of een jong hert op de bergen van Bether.</verse>
+</chapter>
+<chapter osisID="Song.3">
+<title type="main" canonical="false">Ik zocht hem van wie ik houd</title>
+<title canonical="false">Zoeken in de nacht</title>
+<verse osisID="Song.3.1">In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.</verse>
+<verse osisID="Song.3.2">Ik sta op en ga de stad rond, door de wijken en de straten. Ik zoek hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.</verse>
+<verse osisID="Song.3.3">De wachters die de stad rondgingen, vonden mij. Ik vroeg hun of zij hem gezien hadden van wie ik zoveel houd.</verse>
+<verse osisID="Song.3.4">Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan. Zo bracht ik hem in het huis van mijn moeder, in de kamer van wie mij gebaard heeft.</verse>
+<verse osisID="Song.3.5">Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.</verse>
+<title canonical="false">De draagstoel van Salomo</title>
+<verse osisID="Song.3.6">Wie komt daar uit de woestijn omhoog, als zuilen van rook, geurend van mirre en wierook, van alle poeders van de koopman?</verse>
+<verse osisID="Song.3.7">Kijk, dat is de draagstoel van Salomo. Zestig helden uit Israël staan eromheen.</verse>
+<verse osisID="Song.3.8">Zij dragen allemaal een zwaard en zijn geoefend voor de strijd. Ieder heeft zijn zwaard op de heup vanwege de schrik van de nacht.</verse>
+<verse osisID="Song.3.9">Koning Salomo heeft voor zichzelf een draagkoets gemaakt van hout uit de Libanon.</verse>
+<verse osisID="Song.3.10">De stijlen maakte hij van zilver, de bodem van goud en de zitting van purper. Van binnen was zij bekleed met liefde van de meisjes van Jeruzalem.</verse>
+<verse osisID="Song.3.11">Kom naar buiten, meisjes van Sion, en kijk naar koning Salomo. Hij draagt de kroon waarmee zijn moeder hem kroonde op zijn bruiloftsdag, op de dag dat zijn hart blij was.</verse>
+</chapter>
+<chapter osisID="Song.4">
+<title type="main" canonical="false">Je bent helemaal mooi</title>
+<title canonical="false">Mijn vriendin is mooi</title>
+<verse osisID="Song.4.1">Kijk, je bent mooi, mijn vriendin, kijk, je bent mooi. Je ogen zijn duiven achter je sluier. Je haar is als een kudde geiten die van de berg Gilead afdaalt.</verse>
+<verse osisID="Song.4.2">Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</verse>
+<verse osisID="Song.4.3">Je lippen zijn als een scharlaken draad, en je mond is lieflijk. Je slapen achter je sluier zijn als een halve granaatappel.</verse>
+<verse osisID="Song.4.4">Je hals is als de toren van David, gebouwd met rijen stenen. Er hangen duizend schilden aan, allemaal schilden van helden.</verse>
+<verse osisID="Song.4.5">Je borsten zijn als twee jongen, een tweeling van een gazelle, die tussen de lelies weiden.</verse>
+<verse osisID="Song.4.6">Tot de dag aanbreekt en de schaduwen vluchten, zal ik naar de berg van de mirre gaan, naar de heuvel van de wierook.</verse>
+<verse osisID="Song.4.7">Je bent helemaal mooi, mijn vriendin, er is geen gebrek aan jou.</verse>
+<title canonical="false">Een afgesloten tuin</title>
+<verse osisID="Song.4.8">Kom met mij mee van de Libanon, mijn bruid, kom met mij mee van de Libanon. Kijk uit vanaf de top van de Amana, vanaf de top van de Senir en de Hermon. Kijk vanaf de holen van de leeuwen en de bergen van de luipaarden.</verse>
+<verse osisID="Song.4.9">Je hebt mijn hart gestolen, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één steen van je halsketting.</verse>
+<verse osisID="Song.4.10">Wat is jouw liefde mooi, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.</verse>
+<verse osisID="Song.4.11">Je lippen druppen van honing, mijn bruid. Honing en melk liggen onder je tong, en de geur van je kleren is als de geur van de Libanon.</verse>
+<verse osisID="Song.4.12">Je bent een afgesloten tuin, mijn bruid, een afgesloten bron, een verzegelde put.</verse>
+<verse osisID="Song.4.13">Wat uit jou opkomt, is een paradijs van granaatappels met de beste vruchten, met hennabloemen en nardus,</verse>
+<verse osisID="Song.4.14">met nardus en saffraan, kalmoes en kaneel, met allerlei geurige bomen, mirre en aloë, met de fijnste specerijen.</verse>
+<verse osisID="Song.4.15">Jij bent een bron in de tuinen, een put met stromend water dat van de Libanon komt.</verse>
+<verse osisID="Song.4.16">Word wakker, noordenwind, en kom, zuidenwind! Waai door mijn tuin, zodat de geuren naar buiten stromen. Laat mijn liefste in zijn tuin komen en van zijn beste vruchten eten.</verse>
+</chapter>
+<chapter osisID="Song.5">
+<title type="main" canonical="false">Ik sliep, maar mijn hart was wakker</title>
+<title canonical="false">Doe open, mijn liefste</title>
+<verse osisID="Song.5.1">Ik ben in mijn tuin gekomen, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken van liefde!</verse>
+<verse osisID="Song.5.2">Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste: Doe open, mijn liefste, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.</verse>
+<verse osisID="Song.5.3">Ik heb mijn kleed al uitgedaan, moet ik het weer aantrekken? Ik heb mijn voeten al gewassen, moet ik ze weer vuil maken?</verse>
+<verse osisID="Song.5.4">Mijn liefste stak zijn hand door de opening van de deur, en mijn hart ging naar hem uit.</verse>
+<verse osisID="Song.5.5">Ik stond op om mijn liefste open te doen. Mijn handen dropen van mirre, mijn vingers van vloeiende mirre, op de greep van de grendel.</verse>
+<verse osisID="Song.5.6">Ik deed open voor mijn liefste, maar hij was weg. Hij was al doorgelopen. Mijn ziel bezweek toen hij sprak. Ik zocht hem, maar ik vond hem niet. Ik riep hem, maar hij antwoordde niet.</verse>
+<verse osisID="Song.5.7">De wachters die de stad rondgingen, vonden mij. Zij sloegen mij en verwondden mij. De wachters op de muren namen mij mijn sluier af.</verse>
+<verse osisID="Song.5.8">Ik bezweer jullie, meisjes van Jeruzalem: als jullie mijn liefste vinden, zeg hem dan dat ik ziek ben van liefde.</verse>
+<title canonical="false">Wat heeft jouw liefste meer?</title>
+<verse osisID="Song.5.9">Wat heeft jouw liefste meer dan een ander, mooiste van alle vrouwen? Wat heeft jouw liefste meer dan een ander, dat je ons zo bezweert?</verse>
+<verse osisID="Song.5.10">Mijn liefste is stralend en rood, hij valt op tussen tienduizend.</verse>
+<verse osisID="Song.5.11">Zijn hoofd is van het zuiverste goud. Zijn haren zijn gekruld en zwart als een raaf.</verse>
+<verse osisID="Song.5.12">Zijn ogen zijn als duiven bij waterstromen, gewassen in melk, gevat als edelstenen.</verse>
+<verse osisID="Song.5.13">Zijn wangen zijn als een bed van specerijen, als torentjes van geurige kruiden. Zijn lippen zijn lelies die druipen van vloeiende mirre.</verse>
+<verse osisID="Song.5.14">Zijn handen zijn als gouden staven, bezet met turkoois. Zijn buik is als glanzend ivoor, bedekt met saffieren.</verse>
+<verse osisID="Song.5.15">Zijn benen zijn als marmeren pilaren op voetstukken van zuiver goud. Zijn gestalte is als de Libanon, uitgelezen als de ceders.</verse>
+<verse osisID="Song.5.16">Zijn mond is enkel zoetheid, en alles aan hem is begeerlijk. Zo is mijn liefste, zo is mijn vriend, meisjes van Jeruzalem.</verse>
+</chapter>
+<chapter osisID="Song.6">
+<title type="main" canonical="false">Waar is jouw liefste heen gegaan?</title>
+<title canonical="false">Mijn liefste is naar zijn tuin</title>
+<verse osisID="Song.6.1">Waar is jouw liefste heen gegaan, mooiste van alle vrouwen? Welke kant is hij op, dan zoeken wij hem met jou?</verse>
+<verse osisID="Song.6.2">Mijn liefste is naar zijn tuin gegaan, naar de bedden met specerijen, om te weiden in de tuinen en lelies te plukken.</verse>
+<verse osisID="Song.6.3">Ik ben van mijn liefste en mijn liefste is van mij. Hij weidt tussen de lelies.</verse>
+<title canonical="false">Mooi als de dageraad</title>
+<verse osisID="Song.6.4">Je bent mooi, mijn vriendin, als Thirza, lieflijk als Jeruzalem, ontzagwekkend als een leger met vaandels.</verse>
+<verse osisID="Song.6.5">Wend je ogen van mij af, want zij overweldigen mij. Je haar is als een kudde geiten die van Gilead afdaalt.</verse>
+<verse osisID="Song.6.6">Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</verse>
+<verse osisID="Song.6.7">Je slapen achter je sluier zijn als een halve granaatappel.</verse>
+<verse osisID="Song.6.8">Er zijn zestig koninginnen en tachtig bijvrouwen, en meisjes zonder getal.</verse>
+<verse osisID="Song.6.9">Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de lieveling van wie haar gebaard heeft. De meisjes zagen haar en prezen haar gelukkig. De koninginnen en de bijvrouwen roemden haar.</verse>
+<verse osisID="Song.6.10">Wie is zij, die opkomt als de dageraad, mooi als de maan, zuiver als de zon, ontzagwekkend als een leger met vaandels?</verse>
+<verse osisID="Song.6.11">Ik ging naar de notentuin om te kijken naar het groen in het dal. Ik wilde zien of de wijnstok bloeide en de granaatbomen uitliepen.</verse>
+<verse osisID="Song.6.12">Voordat ik het wist, bracht mijn verlangen mij op de wagens van mijn volk.</verse>
+<verse osisID="Song.6.13">Kom terug, kom terug, Sulammit! Kom terug, kom terug, zodat wij naar je kunnen kijken. Waarom kijken jullie naar de Sulammit, als naar een dans van twee koren?</verse>
+</chapter>
+<chapter osisID="Song.7">
+<title type="main" canonical="false">Hoe mooi zijn je voeten</title>
+<title canonical="false">Van hoofd tot voeten</title>
+<verse osisID="Song.7.1">Hoe mooi zijn je voeten in je sandalen, dochter van een edelman! De rondingen van je heupen zijn als sieraden, werk van een kunstenaar.</verse>
+<verse osisID="Song.7.2">Je navel is als een ronde schaal waarin de wijn niet ontbreekt. Je buik is als een berg tarwe, omzoomd met lelies.</verse>
+<verse osisID="Song.7.3">Je borsten zijn als twee jongen, een tweeling van een gazelle.</verse>
+<verse osisID="Song.7.4">Je hals is als een toren van ivoor. Je ogen zijn als de vijvers van Hesbon bij de poort van Bath-Rabbim. Je neus is als de toren van de Libanon, die naar Damaskus kijkt.</verse>
+<verse osisID="Song.7.5">Je hoofd rijst op als de Karmel, en je haar glanst als purper. Een koning ligt gevangen in die lokken.</verse>
+<verse osisID="Song.7.6">Wat ben je mooi en wat ben je lieflijk, liefde vol verrukking!</verse>
+<verse osisID="Song.7.7">Je gestalte lijkt op een palmboom, en je borsten op de trossen.</verse>
+<verse osisID="Song.7.8">Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Laat je borsten dan zijn als druiventrossen en de geur van je adem als appels.</verse>
+<verse osisID="Song.7.9">Je mond is als goede wijn die zacht naar binnen gaat en de lippen van slapers doet spreken.</verse>
+<title canonical="false">Ik ben van mijn liefste</title>
+<verse osisID="Song.7.10">Ik ben van mijn liefste, en zijn verlangen gaat naar mij uit.</verse>
+<verse osisID="Song.7.11">Kom, mijn liefste, laten wij het veld in gaan en overnachten tussen de hennabloemen.</verse>
+<verse osisID="Song.7.12">Laten wij vroeg naar de wijngaarden gaan en kijken of de wijnstok bloeit, of de knoppen zich openen en de granaatbomen uitlopen. Daar zal ik jou mijn liefde geven.</verse>
+<verse osisID="Song.7.13">De liefdesappels geuren, en bij onze deuren liggen allerlei kostbare vruchten, nieuwe en oude. Die heb ik voor jou bewaard, mijn liefste.</verse>
+</chapter>
+<chapter osisID="Song.8">
+<title type="main" canonical="false">Sterk als de dood is de liefde</title>
+<title canonical="false">Zet mij als een zegel op je hart</title>
+<verse osisID="Song.8.1">Was jij maar mijn broer, gevoed aan de borsten van mijn moeder! Dan zou ik je op straat kussen als ik je vond, en niemand zou mij daarom verachten.</verse>
+<verse osisID="Song.8.2">Ik zou je meenemen naar het huis van mijn moeder, die mij heeft grootgebracht. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.</verse>
+<verse osisID="Song.8.3">Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.</verse>
+<verse osisID="Song.8.4">Ik bezweer jullie, meisjes van Jeruzalem: maak de liefde niet wakker voordat zij het zelf wil.</verse>
+<verse osisID="Song.8.5">Wie komt daar omhoog uit de woestijn, leunend op haar liefste? Onder de appelboom heb ik je gewekt. Daar heeft je moeder je gebaard, daar kreeg zij weeën om jou.</verse>
+<verse osisID="Song.8.6">Zet mij als een zegel op je hart, als een zegel op je arm. Want de liefde is sterk als de dood, en de hartstocht hard als het graf. Haar vonken zijn vurige vonken, een vlam van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Song.8.7">Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem alleen maar uitlachen.</verse>
+<title canonical="false">Ons kleine zusje</title>
+<verse osisID="Song.8.8">Wij hebben een klein zusje, dat nog geen borsten heeft. Wat zullen wij met haar doen op de dag dat men om haar komt vragen?</verse>
+<verse osisID="Song.8.9">Is zij een muur, dan bouwen wij een zilveren kanteel op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.</verse>
+<verse osisID="Song.8.10">Ik ben een muur, en mijn borsten zijn als torens. Zo werd ik in zijn ogen iemand die vrede vindt.</verse>
+<verse osisID="Song.8.11">Salomo had een wijngaard in Baäl-Hamon. Hij gaf die wijngaard aan wachters, en ieder moest voor de opbrengst duizend zilverstukken betalen.</verse>
+<verse osisID="Song.8.12">Mijn eigen wijngaard heb ik voor mij. De duizend zilverstukken zijn voor jou, Salomo, en tweehonderd voor wie zijn vruchten bewaken.</verse>
+<verse osisID="Song.8.13">Jij die in de tuinen woont, de vrienden luisteren naar je stem. Laat mij die horen!</verse>
+<verse osisID="Song.8.14">Kom snel, mijn liefste, en wees als een gazelle of een jong hert op de bergen vol specerijen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

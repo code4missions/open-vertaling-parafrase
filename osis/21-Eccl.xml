@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Eccl">
+<title type="main">Prediker</title>
+<chapter osisID="Eccl.1">
+<title type="main" canonical="false">Er is niets nieuws onder de zon</title>
+<title canonical="false">Alles gaat zijn gang</title>
+<verse osisID="Eccl.1.1">De woorden van de Prediker, de zoon van David, koning in Jeruzalem.</verse>
+<verse osisID="Eccl.1.2">Lucht en leegte, zegt de Prediker. Lucht en leegte, alles is leeg.</verse>
+<verse osisID="Eccl.1.3">Wat levert het een mens op dat hij zwoegt onder de zon?</verse>
+<verse osisID="Eccl.1.4">Het ene geslacht gaat, het volgende komt, maar de aarde blijft altijd bestaan.</verse>
+<verse osisID="Eccl.1.5">De zon komt op en de zon gaat onder. Zij hijgt terug naar de plaats waar zij opkomt.</verse>
+<verse osisID="Eccl.1.6">De wind gaat naar het zuiden en draait naar het noorden. Rond en rond gaat hij, en steeds keert de wind op zijn baan terug.</verse>
+<verse osisID="Eccl.1.7">Alle beken lopen naar de zee, maar de zee raakt niet vol. Naar de plaats waar de beken heen gaan, gaan zij telkens weer.</verse>
+<verse osisID="Eccl.1.8">Alle dingen zijn zo vermoeiend dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol.</verse>
+<verse osisID="Eccl.1.9">Wat geweest is, zal er weer zijn. Wat gedaan is, zal weer gedaan worden. Er is niets nieuws onder de zon.</verse>
+<verse osisID="Eccl.1.10">Is er iets waarvan men kan zeggen: Kijk, dit is nieuw? Het was er al in de eeuwen voor ons.</verse>
+<verse osisID="Eccl.1.11">Aan wat vroeger was, denkt niemand meer. En aan wat later komt, zal ook niemand meer denken bij wie daarna leven.</verse>
+<title canonical="false">Wat de Prediker onderzocht</title>
+<verse osisID="Eccl.1.12">Ik, de Prediker, was koning over Israël in Jeruzalem.</verse>
+<verse osisID="Eccl.1.13">Ik zette mij erop om met wijsheid alles te onderzoeken wat er onder de hemel gebeurt. Dat is een zware bezigheid die God de mensen gegeven heeft om zich mee bezig te houden.</verse>
+<verse osisID="Eccl.1.14">Ik zag alles wat er onder de zon gebeurt. En kijk, het was allemaal lucht en najagen van wind.</verse>
+<verse osisID="Eccl.1.15">Wat krom is, kun je niet recht maken, en wat ontbreekt, kun je niet meetellen.</verse>
+<verse osisID="Eccl.1.16">Ik zei bij mijzelf: Kijk, ik heb meer wijsheid verzameld dan iedereen die voor mij in Jeruzalem was. Mijn hart heeft veel wijsheid en kennis gezien.</verse>
+<verse osisID="Eccl.1.17">Ik zette mij erop om wijsheid en kennis te leren kennen, en ook onzin en dwaasheid. Ik merkte dat ook dat najagen van wind is.</verse>
+<verse osisID="Eccl.1.18">Want bij veel wijsheid is veel verdriet, en wie kennis vermeerdert, vermeerdert pijn.</verse>
+</chapter>
+<chapter osisID="Eccl.2">
+<title type="main" canonical="false">De Prediker probeert alles uit</title>
+<title canonical="false">Genot en grote werken</title>
+<verse osisID="Eccl.2.1">Ik zei bij mijzelf: Kom, ik zal je op de proef stellen met plezier. Geniet van het goede. Maar kijk, ook dat was leegte.</verse>
+<verse osisID="Eccl.2.2">Over het lachen zei ik: Onzin. En over de vreugde: Wat schiet je ermee op?</verse>
+<verse osisID="Eccl.2.3">Ik probeerde mijn lichaam met wijn op te vrolijken, terwijl mijn hart zich toch door wijsheid liet leiden. Ik hield vast aan de dwaasheid tot ik zou zien wat goed is voor mensen onder de hemel, al de dagen van hun leven.</verse>
+<verse osisID="Eccl.2.4">Ik pakte grote dingen aan. Ik bouwde huizen voor mijzelf en plantte wijngaarden.</verse>
+<verse osisID="Eccl.2.5">Ik legde tuinen en parken aan en plantte er allerlei vruchtbomen in.</verse>
+<verse osisID="Eccl.2.6">Ik maakte waterbekkens om er een bos met jonge bomen mee te besproeien.</verse>
+<verse osisID="Eccl.2.7">Ik kocht slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was.</verse>
+<verse osisID="Eccl.2.8">Ik verzamelde zilver en goud, en de schatten van koningen en gewesten. Ik nam zangers en zangeressen in dienst, en alles waar mensen van genieten: vrouwen in overvloed.</verse>
+<verse osisID="Eccl.2.9">Zo werd ik groot, groter dan iedereen die voor mij in Jeruzalem was. Ook bleef mijn wijsheid bij mij.</verse>
+<verse osisID="Eccl.2.10">Alles wat mijn ogen verlangden, heb ik mij gegeven. Ik hield mijn hart van geen enkel plezier af. Mijn hart genoot van al mijn werk, en dat was mijn deel van al mijn zwoegen.</verse>
+<verse osisID="Eccl.2.11">Toen keek ik naar alles wat mijn handen gemaakt hadden en naar het werk waaraan ik gezwoegd had. Kijk, het was allemaal lucht en najagen van wind, en er is geen winst onder de zon.</verse>
+<title canonical="false">De wijze en de dwaas sterven allebei</title>
+<verse osisID="Eccl.2.12">Daarna keek ik naar wijsheid en naar onzin en dwaasheid. Wat kan de man doen die na de koning komt? Hij doet wat al lang gedaan is.</verse>
+<verse osisID="Eccl.2.13">Toen zag ik dat wijsheid meer oplevert dan dwaasheid, zoals licht meer oplevert dan duisternis.</verse>
+<verse osisID="Eccl.2.14">De wijze heeft zijn ogen in zijn hoofd, maar de dwaas loopt in het donker. Toch merkte ik dat hun beiden hetzelfde overkomt.</verse>
+<verse osisID="Eccl.2.15">Daarom zei ik bij mijzelf: Wat de dwaas overkomt, overkomt ook mij. Waarom ben ik dan zo wijs geweest? En ik dacht dat ook dat leegte was.</verse>
+<verse osisID="Eccl.2.16">Want aan de wijze wordt niet langer gedacht dan aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?</verse>
+<verse osisID="Eccl.2.17">Daarom kreeg ik een hekel aan het leven, want het werk dat onder de zon gedaan wordt, vond ik slecht. Het is allemaal lucht en najagen van wind.</verse>
+<verse osisID="Eccl.2.18">Ik kreeg ook een hekel aan al mijn gezwoeg onder de zon, omdat ik het moet achterlaten aan de mens die na mij komt.</verse>
+<verse osisID="Eccl.2.19">En wie weet of die wijs zal zijn of dwaas? Toch krijgt hij de macht over alles waarvoor ik gezwoegd en wijs gehandeld heb onder de zon. Ook dat is leegte.</verse>
+<verse osisID="Eccl.2.20">Daarom liet ik mijn hart wanhopen over al het werk waarvoor ik gezwoegd had onder de zon.</verse>
+<verse osisID="Eccl.2.21">Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij zijn deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad.</verse>
+<verse osisID="Eccl.2.22">Wat houdt een mens over van al zijn gezwoeg en van de onrust in zijn hart waarmee hij zwoegt onder de zon?</verse>
+<verse osisID="Eccl.2.23">Al zijn dagen zijn vol pijn en zijn bezigheid is verdriet. Zelfs &apos;s nachts komt zijn hart niet tot rust. Ook dat is leegte.</verse>
+<title canonical="false">Eten, drinken en genieten</title>
+<verse osisID="Eccl.2.24">Er is voor een mens niets beters dan eten en drinken en van het goede genieten bij zijn werk. Ook dat, zag ik, komt uit de hand van God.</verse>
+<verse osisID="Eccl.2.25">Want wie kan eten en wie kan genieten zonder Hem?</verse>
+<verse osisID="Eccl.2.26">Aan de mens die Hem bevalt, geeft Hij wijsheid, kennis en vreugde. Maar de zondaar geeft Hij de taak om te verzamelen en op te stapelen, en dat gaat naar wie God bevalt. Ook dat is leegte en najagen van wind.</verse>
+</chapter>
+<chapter osisID="Eccl.3">
+<title type="main" canonical="false">Alles heeft zijn tijd</title>
+<title canonical="false">Voor alles is er een tijd</title>
+<verse osisID="Eccl.3.1">Alles heeft zijn tijd, en elk voornemen onder de hemel heeft zijn uur.</verse>
+<verse osisID="Eccl.3.2">Er is een tijd om geboren te worden en een tijd om te sterven, een tijd om te planten en een tijd om te oogsten.</verse>
+<verse osisID="Eccl.3.3">Een tijd om te doden en een tijd om te genezen, een tijd om af te breken en een tijd om op te bouwen.</verse>
+<verse osisID="Eccl.3.4">Een tijd om te huilen en een tijd om te lachen, een tijd om te rouwen en een tijd om te dansen.</verse>
+<verse osisID="Eccl.3.5">Een tijd om stenen weg te gooien en een tijd om stenen te verzamelen. Een tijd om te omhelzen en een tijd om dat niet te doen.</verse>
+<verse osisID="Eccl.3.6">Een tijd om te zoeken en een tijd om te verliezen, een tijd om te bewaren en een tijd om weg te gooien.</verse>
+<verse osisID="Eccl.3.7">Een tijd om te scheuren en een tijd om te naaien, een tijd om te zwijgen en een tijd om te spreken.</verse>
+<verse osisID="Eccl.3.8">Een tijd om lief te hebben en een tijd om te haten, een tijd van oorlog en een tijd van vrede.</verse>
+<title canonical="false">God heeft alles mooi gemaakt op zijn tijd</title>
+<verse osisID="Eccl.3.9">Wat levert het een werker op waarvoor hij zwoegt?</verse>
+<verse osisID="Eccl.3.10">Ik heb de bezigheid gezien die God de mensen gegeven heeft om zich mee bezig te houden.</verse>
+<verse osisID="Eccl.3.11">Hij heeft alles mooi gemaakt op zijn tijd. Ook heeft Hij de eeuwigheid in hun hart gelegd, maar zonder dat een mens het werk van God kan doorgronden, van begin tot eind.</verse>
+<verse osisID="Eccl.3.12">Ik heb gemerkt dat er voor hen niets beters is dan blij te zijn en goed te doen in hun leven.</verse>
+<verse osisID="Eccl.3.13">Ook dat ieder mens eet en drinkt en geniet van al zijn werk. Dat is een gave van God.</verse>
+<verse osisID="Eccl.3.14">Ik weet dat alles wat God doet, voor altijd blijft. Er valt niets aan toe te voegen en niets van af te doen. God doet dat, zodat de mensen ontzag voor Hem hebben.</verse>
+<verse osisID="Eccl.3.15">Wat er is, was er al. Wat komen zal, is er allang geweest. En God zoekt weer op wat voorbij is.</verse>
+<title canonical="false">Mens en dier</title>
+<verse osisID="Eccl.3.16">Verder zag ik onder de zon: op de plaats van het recht was onrecht, en op de plaats van de gerechtigheid was onrecht.</verse>
+<verse osisID="Eccl.3.17">Ik zei bij mijzelf: God zal de rechtvaardige en de goddeloze oordelen, want er is een tijd voor elk voornemen en voor elk werk.</verse>
+<verse osisID="Eccl.3.18">Ik zei bij mijzelf over de mensen: God stelt hen op de proef, zodat zij zien dat zij op zichzelf niet meer zijn dan dieren.</verse>
+<verse osisID="Eccl.3.19">Want wat de mensen overkomt, overkomt ook de dieren. Hun overkomt hetzelfde. Zoals de een sterft, zo sterft de ander. Zij hebben allemaal dezelfde adem, en de mens is niet meer dan het dier. Alles is leegte.</verse>
+<verse osisID="Eccl.3.20">Zij gaan allemaal naar één plaats. Zij komen allemaal uit het stof en keren allemaal terug tot stof.</verse>
+<verse osisID="Eccl.3.21">Wie weet of de adem van de mensen omhoog gaat en de adem van de dieren omlaag, de aarde in?</verse>
+<verse osisID="Eccl.3.22">Zo zag ik dat er niets beters is dan dat een mens geniet van zijn werk, want dat is zijn deel. Wie zal hem laten zien wat er na hem gebeurt?</verse>
+</chapter>
+<chapter osisID="Eccl.4">
+<title type="main" canonical="false">Twee zijn beter dan één</title>
+<title canonical="false">Onderdrukking en afgunst</title>
+<verse osisID="Eccl.4.1">Daarna keek ik naar alle onderdrukking die er onder de zon gebeurt. Kijk, daar waren de tranen van wie onderdrukt worden, en niemand troostte hen. Hun onderdrukkers hadden de macht, en zij hadden geen trooster.</verse>
+<verse osisID="Eccl.4.2">Daarom prees ik de doden, die al gestorven zijn, gelukkiger dan de levenden, die nu nog leven.</verse>
+<verse osisID="Eccl.4.3">Maar beter dan die beiden is wie er nog niet is en het slechte werk niet gezien heeft dat onder de zon gebeurt.</verse>
+<verse osisID="Eccl.4.4">Verder zag ik dat al het zwoegen en alle bekwaamheid in het werk voortkomen uit afgunst tussen mensen. Ook dat is leegte en najagen van wind.</verse>
+<verse osisID="Eccl.4.5">De dwaas vouwt zijn handen en eet zijn eigen vlees op.</verse>
+<verse osisID="Eccl.4.6">Beter een hand vol rust, dan twee vuisten vol gezwoeg en najagen van wind.</verse>
+<verse osisID="Eccl.4.7">Ik keek opnieuw en zag leegte onder de zon.</verse>
+<verse osisID="Eccl.4.8">Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Voor wie zwoeg ik dan, en onthoud ik mijzelf het goede? Ook dat is leegte en een zware bezigheid.</verse>
+<title canonical="false">Twee zijn beter dan één</title>
+<verse osisID="Eccl.4.9">Twee zijn beter dan één, want samen krijgen zij een goede beloning voor hun werk.</verse>
+<verse osisID="Eccl.4.10">Als zij vallen, helpt de een de ander overeind. Maar wee de een die valt zonder een tweede om hem op te helpen.</verse>
+<verse osisID="Eccl.4.11">Ook als er twee bij elkaar liggen, hebben zij het warm. Maar hoe wordt iemand alleen warm?</verse>
+<verse osisID="Eccl.4.12">Als iemand de een overweldigt, houden de twee samen stand. Een driedubbel snoer breekt niet zo snel.</verse>
+<title canonical="false">Een arme wijze jongen</title>
+<verse osisID="Eccl.4.13">Beter een arme en wijze jongen, dan een oude en dwaze koning die zich niet meer laat waarschuwen.</verse>
+<verse osisID="Eccl.4.14">Want de een komt uit de gevangenis en wordt koning, terwijl de ander in zijn koninkrijk geboren werd en arm wordt.</verse>
+<verse osisID="Eccl.4.15">Ik zag iedereen die onder de zon leeft, meelopen met die jongen, de tweede, die zijn plaats zou innemen.</verse>
+<verse osisID="Eccl.4.16">Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en najagen van wind.</verse>
+<verse osisID="Eccl.4.17">Let op je voeten als je naar het huis van God gaat. Kom liever dichtbij om te luisteren dan om als dwazen een offer te brengen. Zij weten niet eens dat zij kwaad doen.</verse>
+</chapter>
+<chapter osisID="Eccl.5">
+<title type="main" canonical="false">Beloften en bezit</title>
+<title canonical="false">Laat je woorden weinig zijn</title>
+<verse osisID="Eccl.5.1">Wees niet te snel met je mond en laat je hart geen woord haasten voor God. Want God is in de hemel en jij bent op de aarde. Laat je woorden daarom weinig zijn.</verse>
+<verse osisID="Eccl.5.2">Want zoals een droom komt door veel bezigheid, zo komen dwaze woorden door veel praten.</verse>
+<verse osisID="Eccl.5.3">Als je God iets belooft, stel het dan niet uit om het te betalen. Hij houdt niet van dwazen. Betaal wat je belooft.</verse>
+<verse osisID="Eccl.5.4">Het is beter niets te beloven dan iets te beloven en het niet te betalen.</verse>
+<verse osisID="Eccl.5.5">Laat je mond je niet tot zonde brengen. Zeg niet tegen de bode: Het was een vergissing. Waarom zou God boos worden om jouw woorden en het werk van je handen vernietigen?</verse>
+<verse osisID="Eccl.5.6">Want bij veel dromen en veel woorden is veel leegte. Heb daarom ontzag voor God.</verse>
+<verse osisID="Eccl.5.7">Als je in een gewest ziet dat armen onderdrukt worden en dat recht en gerechtigheid geroofd worden, verbaas je dan niet. Want boven de hoge staat een hogere, en boven hen staan er nog hogeren.</verse>
+<verse osisID="Eccl.5.8">Voor iedereen geldt de opbrengst van het land. Zelfs een koning wordt door de akker gediend.</verse>
+<title canonical="false">Wie van geld houdt</title>
+<verse osisID="Eccl.5.9">Wie van geld houdt, krijgt nooit genoeg geld. Wie van rijkdom houdt, krijgt nooit genoeg opbrengst. Ook dat is leegte.</verse>
+<verse osisID="Eccl.5.10">Als het bezit toeneemt, nemen ook de eters toe. Wat heeft de eigenaar er dan aan, behalve dat zijn ogen ernaar kijken?</verse>
+<verse osisID="Eccl.5.11">De slaap van een arbeider is zoet, of hij nu weinig of veel gegeten heeft. Maar de overvloed van een rijke laat hem niet slapen.</verse>
+<verse osisID="Eccl.5.12">Er is een pijnlijk kwaad dat ik zag onder de zon: rijkdom die de eigenaar bewaart tot zijn eigen schade.</verse>
+<verse osisID="Eccl.5.13">Of die rijkdom gaat verloren door een tegenslag, en als hij een zoon krijgt, heeft hij niets meer in zijn hand.</verse>
+<verse osisID="Eccl.5.14">Zoals hij uit de buik van zijn moeder kwam, zo gaat hij naakt weer terug. Van zijn gezwoeg neemt hij niets mee in zijn hand.</verse>
+<verse osisID="Eccl.5.15">Ook dat is een pijnlijk kwaad: precies zoals hij kwam, gaat hij weg. Wat levert het hem op dat hij voor de wind gezwoegd heeft?</verse>
+<verse osisID="Eccl.5.16">Al zijn dagen at hij in het donker, met veel verdriet, ziekte en woede.</verse>
+<verse osisID="Eccl.5.17">Kijk, dit is wat ik goed en mooi vond: eten en drinken en genieten van al het werk waaraan je zwoegt onder de zon. Doe dat al de dagen van je leven die God je geeft. Dat is je deel.</verse>
+<verse osisID="Eccl.5.18">God geeft een mens soms rijkdom en bezit. Geeft Hij hem ook de macht om ervan te eten en zijn deel te nemen, dan is dat een gave van God.</verse>
+<verse osisID="Eccl.5.19">Zo iemand denkt niet veel aan de dagen van zijn leven, want God antwoordt hem met vreugde in zijn hart.</verse>
+</chapter>
+<chapter osisID="Eccl.6">
+<title type="main" canonical="false">Rijkdom zonder genot</title>
+<title canonical="false">Wie niet van zijn bezit kan genieten</title>
+<verse osisID="Eccl.6.1">Er is een kwaad dat ik zag onder de zon, en het komt veel voor bij de mensen.</verse>
+<verse osisID="Eccl.6.2">God geeft een man rijkdom, bezit en eer, zodat hem niets ontbreekt van alles wat hij verlangt. Maar God geeft hem niet de macht om ervan te eten, en een vreemde eet het op. Dat is leegte en een pijnlijk kwaad.</verse>
+<verse osisID="Eccl.6.3">Stel dat een man honderd kinderen krijgt en vele jaren leeft, zodat zijn dagen talrijk worden. Maar hij geniet niet van het goede en krijgt geen begrafenis. Dan zeg ik dat een doodgeboren kind beter af is.</verse>
+<verse osisID="Eccl.6.4">Want dat kind komt in leegte en gaat in duisternis weg, en in duisternis blijft zijn naam bedekt.</verse>
+<verse osisID="Eccl.6.5">Het heeft de zon niet gezien en niets geweten. Het heeft meer rust dan die man.</verse>
+<verse osisID="Eccl.6.6">Al leefde die man tweeduizend jaar zonder het goede te zien, gaan zij niet allebei naar één plaats?</verse>
+<title canonical="false">Wie weet wat goed is?</title>
+<verse osisID="Eccl.6.7">Al het zwoegen van een mens is voor zijn mond, en toch raakt zijn verlangen niet vervuld.</verse>
+<verse osisID="Eccl.6.8">Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme eraan die weet hoe je onder de levenden moet leven?</verse>
+<verse osisID="Eccl.6.9">Beter is wat je ogen zien dan wat je verlangen najaagt. Ook dat is leegte en najagen van wind.</verse>
+<verse osisID="Eccl.6.10">Wat er is, is allang bij name genoemd. Het is bekend wat een mens is: hij kan niet procederen met wie sterker is dan hij.</verse>
+<verse osisID="Eccl.6.11">Hoe meer woorden, hoe meer leegte. Wat heeft een mens daaraan?</verse>
+<verse osisID="Eccl.6.12">Want wie weet wat goed is voor een mens in dit leven, in de weinige dagen van zijn leegte, die hij doorbrengt als een schaduw? Wie vertelt een mens wat er na hem komt onder de zon?</verse>
+</chapter>
+<chapter osisID="Eccl.7">
+<title type="main" canonical="false">Beter een goede naam</title>
+<title canonical="false">Beter dan het huis van de vreugde</title>
+<verse osisID="Eccl.7.1">Beter een goede naam dan goede olie, en de dag van je sterven beter dan de dag van je geboorte.</verse>
+<verse osisID="Eccl.7.2">Beter naar een rouwhuis gaan dan naar een feesthuis. Daar zie je het einde van ieder mens, en wie leeft, neemt dat ter harte.</verse>
+<verse osisID="Eccl.7.3">Verdriet is beter dan lachen, want door een bedroefd gezicht wordt het hart beter.</verse>
+<verse osisID="Eccl.7.4">Het hart van wijzen is in het rouwhuis, maar het hart van dwazen in het huis van de vreugde.</verse>
+<verse osisID="Eccl.7.5">Het is beter naar de terechtwijzing van een wijze te luisteren dan naar het lied van dwazen.</verse>
+<verse osisID="Eccl.7.6">Want zoals doorns knetteren onder een pot, zo is het lachen van een dwaas. Ook dat is leegte.</verse>
+<verse osisID="Eccl.7.7">Afpersing maakt zelfs een wijze dol, en omkoping bederft het hart.</verse>
+<verse osisID="Eccl.7.8">Het einde van een zaak is beter dan het begin. Geduldig zijn is beter dan hoogmoedig zijn.</verse>
+<verse osisID="Eccl.7.9">Word niet snel kwaad van geest, want woede rust in de boezem van dwazen.</verse>
+<verse osisID="Eccl.7.10">Zeg niet: Hoe komt het dat vroeger alles beter was? Die vraag stel je niet uit wijsheid.</verse>
+<verse osisID="Eccl.7.11">Wijsheid is goed, net als een erfdeel, en zij geeft voordeel aan wie de zon zien.</verse>
+<verse osisID="Eccl.7.12">Want wijsheid geeft schaduw en geld geeft schaduw, maar het voordeel van kennis is dat wijsheid haar bezitter in leven houdt.</verse>
+<verse osisID="Eccl.7.13">Kijk naar het werk van God. Wie kan recht maken wat Hij krom gemaakt heeft?</verse>
+<verse osisID="Eccl.7.14">Geniet van het goede op de goede dag, en kijk goed op de dag van tegenspoed. God heeft de een naast de ander gemaakt, zodat een mens niet ontdekt wat er na hem komt.</verse>
+<title canonical="false">Er is geen mens die niet zondigt</title>
+<verse osisID="Eccl.7.15">Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt ondanks zijn rechtvaardigheid, en een goddeloze die lang leeft ondanks zijn slechtheid.</verse>
+<verse osisID="Eccl.7.16">Wees niet al te rechtvaardig en houd jezelf niet al te wijs. Waarom zou je jezelf verwoesten?</verse>
+<verse osisID="Eccl.7.17">Wees ook niet al te goddeloos en wees geen dwaas. Waarom zou je sterven voor je tijd?</verse>
+<verse osisID="Eccl.7.18">Het is goed dat je aan het ene vasthoudt en het andere niet loslaat. Wie ontzag heeft voor God, ontkomt aan allebei.</verse>
+<verse osisID="Eccl.7.19">Wijsheid maakt een wijze sterker dan tien machthebbers in een stad.</verse>
+<verse osisID="Eccl.7.20">Er is werkelijk geen mens op aarde die alleen maar goed doet en nooit zondigt.</verse>
+<verse osisID="Eccl.7.21">Let ook niet op alles wat men zegt, anders hoor je nog dat je knecht je vervloekt.</verse>
+<verse osisID="Eccl.7.22">Want je hart weet zelf hoe vaak jij anderen vervloekt hebt.</verse>
+<verse osisID="Eccl.7.23">Dit alles heb ik met wijsheid onderzocht. Ik zei: Ik zal wijs worden, maar zij bleef ver van mij.</verse>
+<verse osisID="Eccl.7.24">Wat ver weg is en heel diep, wie zal dat vinden?</verse>
+<verse osisID="Eccl.7.25">Ik zette mij ertoe om wijsheid en samenhang te zoeken en te onderzoeken. Ook wilde ik leren hoe dom de goddeloosheid is en hoe dwaas de onzin.</verse>
+<verse osisID="Eccl.7.26">Ik vond iets bitterder dan de dood: de vrouw wier hart een net en een fuik is en wier handen boeien zijn. Wie God bevalt, ontkomt aan haar, maar de zondaar wordt door haar gevangen.</verse>
+<verse osisID="Eccl.7.27">Kijk, dit heb ik gevonden, zegt de Prediker: het ene bij het andere gelegd om de samenhang te vinden.</verse>
+<verse osisID="Eccl.7.28">Wat mijn ziel nog zoekt, heb ik niet gevonden. Eén man uit duizend heb ik gevonden, maar onder al die vrouwen niet één.</verse>
+<verse osisID="Eccl.7.29">Kijk, alleen dit heb ik gevonden: God heeft de mens recht gemaakt, maar zij hebben allerlei streken bedacht.</verse>
+</chapter>
+<chapter osisID="Eccl.8">
+<title type="main" canonical="false">Wie is als de wijze?</title>
+<title canonical="false">Het bevel van de koning</title>
+<verse osisID="Eccl.8.1">Wie is als de wijze? Wie kent de uitleg van de dingen? De wijsheid van een mens laat zijn gezicht stralen en verzacht zijn strenge blik.</verse>
+<verse osisID="Eccl.8.2">Houd je aan het bevel van de koning, vanwege de eed die je bij God gezworen hebt.</verse>
+<verse osisID="Eccl.8.3">Ga niet overhaast bij hem weg en blijf niet bij een slechte zaak staan. Hij doet immers alles wat hij wil.</verse>
+<verse osisID="Eccl.8.4">Waar het woord van de koning is, is macht. Wie zegt er tegen hem: Wat doet u daar?</verse>
+<verse osisID="Eccl.8.5">Wie het gebod bewaart, krijgt geen kwaad te zien. Het hart van een wijze kent tijd en manier.</verse>
+<verse osisID="Eccl.8.6">Want voor elk voornemen is er een tijd en een manier, en het kwaad van een mens drukt zwaar op hem.</verse>
+<verse osisID="Eccl.8.7">Hij weet immers niet wat er komen gaat. Wie kan hem vertellen wanneer het gebeurt?</verse>
+<verse osisID="Eccl.8.8">Geen mens heeft macht over de adem om die vast te houden, en niemand heeft macht over de dag van zijn dood. In die strijd is geen verlof, en goddeloosheid redt haar meester niet.</verse>
+<verse osisID="Eccl.8.9">Dit alles heb ik gezien toen ik mijn hart richtte op alles wat er onder de zon gebeurt. Soms heeft de ene mens macht over de andere, tot diens schade.</verse>
+<title canonical="false">Het oordeel laat op zich wachten</title>
+<verse osisID="Eccl.8.10">Ook zag ik goddelozen begraven worden en tot rust komen. Maar wie goed deden, moesten weg uit de heilige plaats en werden vergeten in de stad. Ook dat is leegte.</verse>
+<verse osisID="Eccl.8.11">Omdat het vonnis over een slechte daad niet snel wordt uitgevoerd, is het hart van de mensen vol plannen om kwaad te doen.</verse>
+<verse osisID="Eccl.8.12">Een zondaar doet soms honderd keer kwaad en leeft toch lang. Toch weet ik dat het goed zal gaan met wie ontzag voor God hebben.</verse>
+<verse osisID="Eccl.8.13">Maar het zal de goddeloze niet goed gaan. Hij zal zijn dagen niet verlengen, maar zijn als een schaduw, omdat hij geen ontzag heeft voor God.</verse>
+<verse osisID="Eccl.8.14">Er is nog een leegte die op aarde gebeurt: er zijn rechtvaardigen die krijgen wat goddelozen verdienen, en goddelozen die krijgen wat rechtvaardigen verdienen. Ik zeg dat ook dat leegte is.</verse>
+<verse osisID="Eccl.8.15">Daarom prees ik de vreugde, want een mens heeft onder de zon niets beters dan eten, drinken en blij zijn. Dat gaat met hem mee bij zijn werk, de dagen van zijn leven die God hem geeft onder de zon.</verse>
+<verse osisID="Eccl.8.16">Ik zette mijn hart erop om wijsheid te leren kennen. Ik keek naar de bezigheid die op aarde gebeurt, waarbij mensen dag en nacht de slaap niet in hun ogen krijgen.</verse>
+<verse osisID="Eccl.8.17">Toen zag ik heel het werk van God. Een mens kan niet doorgronden wat er onder de zon gebeurt. Hoe hij ook zwoegt om het te zoeken, hij vindt het niet. En al zegt een wijze dat hij het weet, hij kan het toch niet doorgronden.</verse>
+</chapter>
+<chapter osisID="Eccl.9">
+<title type="main" canonical="false">Hetzelfde lot voor iedereen</title>
+<title canonical="false">Iedereen overkomt hetzelfde</title>
+<verse osisID="Eccl.9.1">Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Ook liefde en haat kent de mens niet van wat voor hem ligt.</verse>
+<verse osisID="Eccl.9.2">Iedereen overkomt hetzelfde: de rechtvaardige en de goddeloze, de goede en de reine en de onreine. Wie offert en wie niet offert, de goede en de zondaar, wie zweert en wie bang is voor een eed.</verse>
+<verse osisID="Eccl.9.3">Dit is een kwaad bij alles wat onder de zon gebeurt: iedereen overkomt hetzelfde. Het hart van de mensen is vol boosheid, en hun leven zit vol onzinnigheid. Daarna gaan zij naar de doden.</verse>
+<verse osisID="Eccl.9.4">Wie nog bij de levenden hoort, heeft hoop. Want een levende hond is beter dan een dode leeuw.</verse>
+<verse osisID="Eccl.9.5">De levenden weten dat zij zullen sterven, maar de doden weten helemaal niets. Zij krijgen geen loon meer, en hun naam raakt vergeten.</verse>
+<verse osisID="Eccl.9.6">Hun liefde, hun haat en hun jaloezie zijn al verdwenen. Zij hebben geen deel meer aan alles wat onder de zon gebeurt.</verse>
+<title canonical="false">Geniet van het leven</title>
+<verse osisID="Eccl.9.7">Ga dan, eet je brood met vreugde en drink je wijn met een blij hart. Want God heeft al een behagen in je werk.</verse>
+<verse osisID="Eccl.9.8">Laat je kleren altijd wit zijn en laat op je hoofd de olie niet ontbreken.</verse>
+<verse osisID="Eccl.9.9">Geniet van het leven met de vrouw van wie je houdt. Doe dat al de dagen van je lege leven die God je onder de zon geeft. Dat is je deel in dit leven en in je werk.</verse>
+<verse osisID="Eccl.9.10">Alles wat je hand vindt om te doen, doe dat met je kracht. Want in het graf waar je heen gaat, is geen werk, geen plan, geen kennis en geen wijsheid.</verse>
+<verse osisID="Eccl.9.11">Ik keek opnieuw onder de zon. De snelste wint de wedloop niet en de held wint de strijd niet. De wijze heeft niet altijd eten, de verstandige niet altijd rijkdom en de kundige niet altijd gunst. Tijd en toeval overkomen hen allemaal.</verse>
+<verse osisID="Eccl.9.12">Ook weet de mens zijn tijd niet. Zoals vissen gevangen worden in een dodelijk net en vogels in een strik, zo worden ook mensen verstrikt. Dat gebeurt op een kwade tijd die plotseling over hen komt.</verse>
+<title canonical="false">Wijsheid is beter dan kracht</title>
+<verse osisID="Eccl.9.13">Ook dit heb ik onder de zon aan wijsheid gezien, en het maakte diepe indruk op mij.</verse>
+<verse osisID="Eccl.9.14">Er was een kleine stad met weinig inwoners. Een grote koning trok ertegen op, omsingelde haar en bouwde grote belegeringswerken.</verse>
+<verse osisID="Eccl.9.15">In die stad woonde een arme wijze man. Hij redde de stad door zijn wijsheid, maar niemand dacht meer aan die arme man.</verse>
+<verse osisID="Eccl.9.16">Toen zei ik: Wijsheid is beter dan kracht. Toch veracht men de wijsheid van een arme en luistert men niet naar zijn woorden.</verse>
+<verse osisID="Eccl.9.17">Rustig gesproken woorden van wijzen kun je beter horen dan het geschreeuw van een heerser over dwazen.</verse>
+<verse osisID="Eccl.9.18">Wijsheid is beter dan wapens, maar één zondaar bederft veel goeds.</verse>
+</chapter>
+<chapter osisID="Eccl.10">
+<title type="main" canonical="false">Een beetje dwaasheid</title>
+<title canonical="false">Een dode vlieg in de zalf</title>
+<verse osisID="Eccl.10.1">Een dode vlieg laat de zalf van de zalfmaker stinken en gisten. Zo doet een beetje dwaasheid met iemand die kostbaar is door wijsheid en eer.</verse>
+<verse osisID="Eccl.10.2">Het hart van een wijze wijst hem naar rechts, maar het hart van een dwaas naar links.</verse>
+<verse osisID="Eccl.10.3">Zelfs als een dwaas over de weg loopt, ontbreekt hem verstand. Tegen iedereen laat hij merken dat hij dwaas is.</verse>
+<verse osisID="Eccl.10.4">Als de woede van een heerser tegen je opkomt, verlaat dan je plaats niet. Kalmte voorkomt grote fouten.</verse>
+<verse osisID="Eccl.10.5">Er is nog een kwaad dat ik onder de zon zag, een misgreep die van een machthebber uitgaat.</verse>
+<verse osisID="Eccl.10.6">Een dwaas krijgt een hoge plaats, maar rijken zitten in de laagte.</verse>
+<verse osisID="Eccl.10.7">Ik heb knechten te paard gezien en vorsten die als knechten te voet gingen.</verse>
+<title canonical="false">Wie een kuil graaft</title>
+<verse osisID="Eccl.10.8">Wie een kuil graaft, valt erin. Wie een muur doorbreekt, wordt door een slang gebeten.</verse>
+<verse osisID="Eccl.10.9">Wie stenen wegdraagt, doet zichzelf pijn. Wie hout klooft, loopt gevaar.</verse>
+<verse osisID="Eccl.10.10">Wordt het ijzer stomp en slijpt hij de snede niet, dan moet hij meer kracht gebruiken. Wijsheid heeft het voordeel dat zij iets goed maakt.</verse>
+<verse osisID="Eccl.10.11">Als de slang al gebeten heeft voordat er bezworen is, heeft de beste slangenbezweerder er niets meer aan.</verse>
+<verse osisID="Eccl.10.12">De woorden uit de mond van een wijze zijn aangenaam, maar de lippen van een dwaas verslinden hemzelf.</verse>
+<verse osisID="Eccl.10.13">Zijn eerste woorden zijn dwaasheid, en zijn laatste woorden zijn kwaadaardige waanzin.</verse>
+<verse osisID="Eccl.10.14">Een dwaas maakt veel woorden. Toch weet geen mens wat er gebeuren zal. Wie vertelt hem wat er na hem komt?</verse>
+<verse osisID="Eccl.10.15">Het gezwoeg van dwazen maakt hen moe, want zij weten niet eens de weg naar de stad.</verse>
+<title canonical="false">Wee jou, land</title>
+<verse osisID="Eccl.10.16">Wee jou, land, waarvan de koning een kind is en de vorsten al in de ochtend eten!</verse>
+<verse osisID="Eccl.10.17">Gelukkig ben jij, land, waarvan de koning een zoon van edelen is. Daar eten de vorsten op tijd, om sterk te zijn en niet om te drinken.</verse>
+<verse osisID="Eccl.10.18">Door grote luiheid zakt het dak in, en door slappe handen gaat het huis lekken.</verse>
+<verse osisID="Eccl.10.19">Men houdt maaltijden om te lachen, en wijn maakt het leven blij. Geld geeft antwoord op alles.</verse>
+<verse osisID="Eccl.10.20">Vervloek de koning niet, zelfs niet in je gedachten. Vervloek een rijke niet in je slaapkamer. Want een vogel van de hemel zou het geluid meenemen en een gevleugelde zou het woord doorvertellen.</verse>
+</chapter>
+<chapter osisID="Eccl.11">
+<title type="main" canonical="false">Werp je brood uit op het water</title>
+<title canonical="false">Zaai je zaad</title>
+<verse osisID="Eccl.11.1">Werp je brood uit op het water, want na vele dagen zul je het terugvinden.</verse>
+<verse osisID="Eccl.11.2">Geef een deel aan zeven, ja, ook aan acht. Want je weet niet welk kwaad er op de aarde komt.</verse>
+<verse osisID="Eccl.11.3">Als de wolken vol zijn, storten zij regen uit op de aarde. En valt een boom naar het zuiden of naar het noorden, dan blijft hij liggen waar hij valt.</verse>
+<verse osisID="Eccl.11.4">Wie op de wind let, zal niet zaaien. Wie naar de wolken kijkt, zal niet maaien.</verse>
+<verse osisID="Eccl.11.5">Je weet niet welke weg de wind gaat, en niet hoe de botjes groeien in de buik van een zwangere vrouw. Zo ken je ook het werk van God niet, die alles maakt.</verse>
+<verse osisID="Eccl.11.6">Zaai je zaad in de ochtend en laat je hand tegen de avond niet rusten. Want je weet niet wat lukt, dit of dat, of dat het allebei goed is.</verse>
+<title canonical="false">Wees blij in je jeugd</title>
+<verse osisID="Eccl.11.7">Het licht is zoet, en het is goed voor de ogen om de zon te zien.</verse>
+<verse osisID="Eccl.11.8">Leeft een mens veel jaren, laat hij dan in die alle blij zijn. Maar laat hij ook denken aan de dagen van de duisternis, want die zullen talrijk zijn. Alles wat komt, is leegte.</verse>
+<verse osisID="Eccl.11.9">Wees blij, jongeman, in je jeugd, en laat je hart plezier hebben in je jonge dagen. Ga de wegen van je hart en volg wat je ogen zien. Maar weet dat God je over dit alles zal oordelen.</verse>
+<verse osisID="Eccl.11.10">Doe daarom de ergernis weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte.</verse>
+</chapter>
+<chapter osisID="Eccl.12">
+<title type="main" canonical="false">Denk aan je Schepper</title>
+<title canonical="false">Voordat de slechte dagen komen</title>
+<verse osisID="Eccl.12.1">Denk aan je Schepper in de dagen van je jeugd. Doe dat voordat de slechte dagen komen en de jaren waarvan je zegt: Ik vind er niets meer aan.</verse>
+<verse osisID="Eccl.12.2">Doe dat voordat de zon, het licht, de maan en de sterren donker worden en de wolken terugkomen na de regen.</verse>
+<verse osisID="Eccl.12.3">Dan beven de wachters van het huis en krommen de sterke mannen zich. De maalsters houden op, want zij zijn te weinig geworden. Wie door de vensters kijken, zien niets meer.</verse>
+<verse osisID="Eccl.12.4">De deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen klinken gedempt.</verse>
+<verse osisID="Eccl.12.5">Men wordt bang voor de hoogte en ziet gevaren op de weg. De amandelboom bloeit, de sprinkhaan sleept zich voort en de lust vergaat. Want de mens gaat naar zijn eeuwige huis, en op straat lopen de rouwklagers.</verse>
+<verse osisID="Eccl.12.6">Denk aan Hem voordat het zilveren koord losraakt en de gouden schaal breekt. Denk aan Hem voordat de kruik bij de bron stukvalt en het rad bij de put in stukken breekt.</verse>
+<verse osisID="Eccl.12.7">Dan keert het stof terug naar de aarde, zoals het was, en keert de geest terug naar God, die hem gegeven heeft.</verse>
+<verse osisID="Eccl.12.8">De Prediker zegt: Leegte van de leegtes, alles is leegte!</verse>
+<title canonical="false">Het slot van de zaak</title>
+<verse osisID="Eccl.12.9">De Prediker was wijs. Daarom leerde hij het volk ook kennis. Hij lette op, deed onderzoek en zette veel spreuken op orde.</verse>
+<verse osisID="Eccl.12.10">De Prediker zocht naar mooie woorden, en wat hij opschreef is eerlijk: woorden van waarheid.</verse>
+<verse osisID="Eccl.12.11">De woorden van wijzen zijn als prikkels, als spijkers die diep zijn ingeslagen. Zij komen van de verzamelaars en zijn gegeven door de ene Herder.</verse>
+<verse osisID="Eccl.12.12">En verder, mijn zoon, wees gewaarschuwd. Aan het maken van veel boeken komt geen einde, en veel lezen maakt je lichaam moe.</verse>
+<verse osisID="Eccl.12.13">Het slot van alles wat gehoord is: heb ontzag voor God en houd je aan Zijn geboden. Dat geldt voor ieder mens.</verse>
+<verse osisID="Eccl.12.14">Want God zal elk werk beoordelen, ook alles wat verborgen is, goed of kwaad.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

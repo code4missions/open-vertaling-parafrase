@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Bar">
+<title type="main">Baruch</title>
+<chapter osisID="Bar.1">
+<title type="main" canonical="false">De brief uit Babel</title>
+<title canonical="false">Baruch leest het boek voor</title>
+<verse osisID="Bar.1.1">Dit zijn de woorden van het boek dat Baruch geschreven heeft in Babylonië, de zoon van Neria, de zoon van Mahaseja, de zoon van Zedekia, de zoon van Asadia, de zoon van Chelkia.</verse>
+<verse osisID="Bar.1.2">Het was in het vijfde jaar, op de zevende dag van de maand, in de tijd dat de Chaldeeën Jeruzalem hadden ingenomen en met vuur verbrand.</verse>
+<verse osisID="Bar.1.3">Baruch las de woorden van dit boek voor aan Jechonia, de zoon van Jojakim, de koning van Juda,</verse>
+<verse osisID="Bar.1.4">en aan heel het volk dat naar de voorlezing kwam, aan de machthebbers en de zonen van de koningen, aan de oudsten en aan heel het volk, van klein tot groot, aan allen die in Babylonië woonden bij de rivier de Sud.</verse>
+<verse osisID="Bar.1.5">Zij huilden, vastten en baden tot de Heere.</verse>
+<verse osisID="Bar.1.6">Zij zamelden geld in, ieder naar wat hij kon.</verse>
+<verse osisID="Bar.1.7">Zij stuurden het naar Jeruzalem, naar de priester Jojakim, de zoon van Chelkia, de zoon van Salom, en naar de priesters en naar heel het volk dat bij hem in Jeruzalem gevonden werd.</verse>
+<verse osisID="Bar.1.8">Dat was toen hij de voorwerpen van het huis van de Heere had ontvangen die uit de tempel waren weggevoerd, om ze terug te brengen naar het land Juda, op de tiende dag van de maand Sivan: de zilveren voorwerpen die Zedekia had laten maken, de zoon van Josia, de koning van Juda,</verse>
+<verse osisID="Bar.1.9">nadat Nebukadnezar, de koning van Babel, uit Jeruzalem had weggevoerd: Jechonia, de leiders, de gevangenen, de machthebbers en het volk van het land, en hen naar Babel had gebracht.</verse>
+<title canonical="false">Koop offers en bid voor ons</title>
+<verse osisID="Bar.1.10">Zij zeiden: Kijk, wij sturen u geld. Koop daarvoor brandoffer, zondoffer en wierook, maak een graanoffer klaar en offer dat op het altaar van de Heere, onze God.</verse>
+<verse osisID="Bar.1.11">Bid voor het leven van Nebukadnezar, de koning van Babel, en voor het leven van Belsazar, zijn zoon, zodat hun dagen mogen zijn als de dagen van de hemel boven de aarde.</verse>
+<verse osisID="Bar.1.12">Dan zal de Heere ons kracht geven en onze ogen verlichten. Wij zullen leven in de schaduw van Nebukadnezar, de koning van Babel, en in de schaduw van Belsazar, zijn zoon, en wij zullen hen vele dagen dienen en genade bij hen vinden.</verse>
+<verse osisID="Bar.1.13">Bid ook voor ons tot de Heere, onze God, want wij hebben tegen de Heere, onze God, gezondigd, en de toorn en de woede van de Heere zijn tot op deze dag niet van ons weggekeerd.</verse>
+<verse osisID="Bar.1.14">En u zult dit boek dat wij u gestuurd hebben in het huis van de Heere openlijk voorlezen, op de feestdag en op de daarvoor bestemde dagen.</verse>
+<title canonical="false">Bij de Heere is gerechtigheid</title>
+<verse osisID="Bar.1.15">En zeg dan: Bij de Heere, onze God, is gerechtigheid, maar bij ons is schaamte op het gezicht, zoals het vandaag gaat met de mannen van Juda en de inwoners van Jeruzalem,</verse>
+<verse osisID="Bar.1.16">met onze koningen, onze leiders, onze priesters, onze profeten en onze voorouders,</verse>
+<verse osisID="Bar.1.17">om de zonden die wij tegenover de Heere begaan hebben.</verse>
+<verse osisID="Bar.1.18">Wij zijn Hem ongehoorzaam geweest en hebben niet geluisterd naar de stem van de Heere, onze God, om te leven naar de geboden van de Heere die Hij ons gegeven had.</verse>
+<verse osisID="Bar.1.19">Vanaf de dag dat de Heere onze voorouders uit Egypte geleid heeft tot op vandaag zijn wij ongehoorzaam geweest aan de Heere, onze God, en wij waren er snel bij om niet naar Zijn stem te luisteren.</verse>
+<verse osisID="Bar.1.20">Daarom kleven ons de ellende en de vloek aan die de Heere door Zijn dienaar Mozes bepaald had op de dag dat Hij onze voorouders uit Egypte leidde om ons een land te geven dat overvloeide van melk en honing, zoals het vandaag is.</verse>
+<verse osisID="Bar.1.21">Wij hebben niet geluisterd naar de stem van de Heere, onze God, naar alle woorden van de profeten die Hij naar ons gestuurd heeft.</verse>
+<verse osisID="Bar.1.22">Maar ieder van ons ging door met de gedachten van zijn slechte hart, om andere goden te offeren en kwaad te doen voor de ogen van de Heere, onze God.</verse>
+</chapter>
+<chapter osisID="Bar.2">
+<title type="main" canonical="false">Wij hebben gezondigd</title>
+<title canonical="false">Wat de Heere gezegd had, is gebeurd</title>
+<verse osisID="Bar.2.1">De Heere heeft Zijn woord waargemaakt dat Hij gesproken had over ons, over onze rechters die Israël rechtspraken, over onze koningen, over onze leiders en over de mannen van Israël en Juda:</verse>
+<verse osisID="Bar.2.2">dat Hij over ons grote ellende zou brengen, zoals Hij nergens onder de hemel gedaan heeft en zoals Hij met Jeruzalem gedaan heeft, volgens wat geschreven staat in de wet van Mozes,</verse>
+<verse osisID="Bar.2.3">zodat wij het vlees van onze eigen zoon en van onze eigen dochter zouden eten.</verse>
+<verse osisID="Bar.2.4">Hij heeft hen overgegeven om slaven te zijn in alle koninkrijken om ons heen, tot een schande en een verwoesting onder alle volken om ons heen, waaronder de Heere hen verstrooid heeft.</verse>
+<verse osisID="Bar.2.5">Zij kwamen onderaan te staan en niet bovenaan, omdat wij gezondigd hebben tegen de Heere, onze God, en niet naar Zijn stem geluisterd hebben.</verse>
+<verse osisID="Bar.2.6">Bij de Heere, onze God, is de gerechtigheid, maar bij ons en onze voorouders de schaamte op het gezicht, zoals deze dag zelf laat zien.</verse>
+<verse osisID="Bar.2.7">Alles wat de Heere over ons gesproken heeft, dat kwaad is over ons gekomen.</verse>
+<verse osisID="Bar.2.8">En wij hebben het gezicht van de Heere niet gezocht, zodat ieder van ons zich zou afkeren van de gedachten van zijn slechte hart.</verse>
+<verse osisID="Bar.2.9">De Heere was waakzaam in het straffen en heeft dat over ons gebracht, want de Heere is rechtvaardig in alles wat Hij ons geboden heeft.</verse>
+<verse osisID="Bar.2.10">Maar wij luisterden niet naar Zijn stem om te leven naar de geboden van de Heere die Hij ons gegeven had.</verse>
+<title canonical="false">Laat Uw toorn zich van ons afkeren</title>
+<verse osisID="Bar.2.11">En nu, Heere, God van Israël, U hebt Uw volk uit Egypte geleid met sterke hand, met tekenen en wonderen, met grote kracht en met opgeheven arm, en U hebt Zich een naam gemaakt, zoals deze dag laat zien.</verse>
+<verse osisID="Bar.2.12">Wij hebben gezondigd, wij zijn goddeloos geweest, wij hebben onrecht gedaan, Heere, onze God, tegen al Uw voorschriften.</verse>
+<verse osisID="Bar.2.13">Laat Uw toorn zich van ons afkeren, want wij zijn met weinigen overgebleven onder de volken waarheen U ons verstrooid hebt.</verse>
+<verse osisID="Bar.2.14">Verhoor, Heere, ons gebed en onze smeekbede, en haal ons hieruit om Uzelf, en geef ons genade bij hen die ons weggevoerd hebben,</verse>
+<verse osisID="Bar.2.15">zodat heel de aarde weet dat U de Heere, onze God, bent en dat Israël en zijn nageslacht naar Uw naam genoemd worden.</verse>
+<verse osisID="Bar.2.16">Heere, kijk neer uit Uw heilige huis en denk aan ons. Neig, Heere, Uw oor en hoor.</verse>
+<verse osisID="Bar.2.17">Open Uw ogen, Heere, en zie. Want de doden in het graf, uit wie de geest is weggenomen, zullen de Heere geen eer en gerechtigheid geven,</verse>
+<verse osisID="Bar.2.18">maar de ziel die diep bedroefd is, de geest die gebogen en zwak voortgaat, de ogen die bezwijken en de ziel die honger heeft, die zullen U, Heere, eer en gerechtigheid geven.</verse>
+<verse osisID="Bar.2.19">Want wij storten ons ellendige gebed niet voor U uit op grond van de gerechtigheid van onze voorouders en onze koningen.</verse>
+<verse osisID="Bar.2.20">Want U hebt Uw toorn en woede over ons gebracht, zoals U gesproken hebt door Uw dienaren, de profeten, toen U zei:</verse>
+<title canonical="false">Wat de profeten hebben gezegd</title>
+<verse osisID="Bar.2.21">Dit zegt de Heere: buig je schouder om de koning van Babylonië te dienen, dan zullen jullie blijven wonen in het land dat Ik jullie voorouders gegeven heb.</verse>
+<verse osisID="Bar.2.22">En als jullie niet naar de stem van de Heere luisteren om de koning van Babylonië te dienen,</verse>
+<verse osisID="Bar.2.23">dan zal Ik ervoor zorgen dat uit de steden van Juda en buiten Jeruzalem de stem van vreugde en blijdschap ophoudt, de stem van bruidegom en bruid, en dat het hele land zonder bewoners komt te liggen.</verse>
+<verse osisID="Bar.2.24">Maar wij hebben niet naar Uw stem geluisterd om de koning van Babylonië te dienen. Daarom hebt U Uw woorden waargemaakt die U gesproken had door Uw dienaren, de profeten: dat de botten van onze koningen en de botten van onze voorouders uit hun graf gehaald zouden worden.</verse>
+<verse osisID="Bar.2.25">Kijk, zij liggen weggegooid in de hitte van de dag en de kou van de nacht. Zij zijn gestorven onder zware ellende, door honger, door het zwaard en door wegvoering.</verse>
+<verse osisID="Bar.2.26">U hebt het huis waarin Uw naam werd aangeroepen gemaakt zoals het vandaag is, om de slechtheid van het huis van Israël en het huis van Juda.</verse>
+<title canonical="false">Zij zullen tot inkeer komen</title>
+<verse osisID="Bar.2.27">U hebt met ons gedaan, Heere, onze God, naar al Uw redelijkheid en al Uw grote barmhartigheid,</verse>
+<verse osisID="Bar.2.28">zoals U gesproken hebt door Uw dienaar Mozes, op de dag dat U hem opdroeg Uw wet op te schrijven voor de Israëlieten, toen U zei:</verse>
+<verse osisID="Bar.2.29">Als jullie niet naar Mijn stem luisteren, dan zal deze grote menigte werkelijk veranderen in een klein groepje onder de volken waarheen Ik hen zal verstrooien.</verse>
+<verse osisID="Bar.2.30">Want Ik weet dat zij niet naar Mij zullen luisteren, omdat het een koppig volk is.</verse>
+<verse osisID="Bar.2.31">Maar zij zullen tot inkeer komen in het land van hun ballingschap, en zij zullen erkennen dat Ik de Heere, hun God, ben. Ik zal hun een hart geven en oren die horen.</verse>
+<verse osisID="Bar.2.32">Zij zullen Mij prijzen in het land van hun ballingschap en aan Mijn naam denken.</verse>
+<verse osisID="Bar.2.33">Zij zullen zich bekeren van hun koppigheid en van hun slechte daden, want zij zullen denken aan de weg van hun voorouders, die gezondigd hebben tegenover de Heere.</verse>
+<verse osisID="Bar.2.34">En Ik zal hen laten terugkeren naar het land dat Ik hun voorouders Abraham, Izak en Jakob gezworen heb. Zij zullen daarover heersen, Ik zal hen talrijk maken en zij zullen niet minder worden.</verse>
+<verse osisID="Bar.2.35">En Ik zal met hen een eeuwig verbond bevestigen: dat Ik hun God zal zijn en zij Mijn volk zullen zijn. En Ik zal Mijn volk Israël niet meer verdrijven uit het land dat Ik hun gegeven heb.</verse>
+</chapter>
+<chapter osisID="Bar.3">
+<title type="main" canonical="false">Waar is de wijsheid te vinden?</title>
+<title canonical="false">Een ziel in nood roept tot U</title>
+<verse osisID="Bar.3.1">Almachtige Heere, God van Israël, een ziel in nood en een angstige geest roept tot U.</verse>
+<verse osisID="Bar.3.2">Luister, Heere, en wees genadig, want wij hebben tegen U gezondigd.</verse>
+<verse osisID="Bar.3.3">Want U troont in alle eeuwen, en wij vergaan in alle eeuwen.</verse>
+<verse osisID="Bar.3.4">Almachtige Heere, God van Israël, luister toch naar het gebed van de gestorvenen van Israël en van de kinderen die tegen U gezondigd hebben, die niet geluisterd hebben naar de stem van de Heere, hun God. Daarom kleeft deze ellende ons aan.</verse>
+<verse osisID="Bar.3.5">Denk niet aan het onrecht van onze voorouders, maar denk in deze tijd aan Uw hand en aan Uw naam.</verse>
+<verse osisID="Bar.3.6">Want U bent de Heere, onze God, en wij zullen U prijzen, Heere.</verse>
+<verse osisID="Bar.3.7">Want daarom hebt U ontzag voor U in ons hart gelegd, zodat wij Uw naam zouden aanroepen. En wij zullen U prijzen in ons ballingschapsland, en wij hebben ons al het onrecht van onze voorouders aangetrokken, die tegen U gezondigd hebben.</verse>
+<verse osisID="Bar.3.8">Kijk, wij zijn vandaag in ballingschap, waarheen U ons verstrooid hebt, tot spot, tot vloek en tot schuld voor al het onrecht van onze voorouders, die van de Heere, onze God, zijn afgeweken.</verse>
+<title canonical="false">Luister, Israël, naar de geboden van het leven</title>
+<verse osisID="Bar.3.9">Luister, Israël, naar de geboden van het leven. Laat ze je ter ore komen, zodat je wijsheid leert kennen.</verse>
+<verse osisID="Bar.3.10">Hoe komt het, Israël, dat je in het land van de vijanden bent?</verse>
+<verse osisID="Bar.3.11">Je bent oud geworden in een vreemd land. Je bent onrein geworden onder de doden. Je wordt gerekend bij wie in het graf liggen.</verse>
+<verse osisID="Bar.3.12">Je hebt de bron van de wijsheid verlaten.</verse>
+<verse osisID="Bar.3.13">Als je de weg van God gegaan was, had je voor altijd in vrede gewoond.</verse>
+<verse osisID="Bar.3.14">Leer waar de wijsheid is, waar de kracht is, waar het inzicht is, zodat je meteen ook weet waar een lang en gelukkig leven is, waar het licht van de ogen is, en vrede.</verse>
+<title canonical="false">Wie heeft haar plaats gevonden?</title>
+<verse osisID="Bar.3.15">Wie heeft haar plaats gevonden, en wie is haar schatkamers binnengegaan?</verse>
+<verse osisID="Bar.3.16">Waar zijn de leiders van de volken, en zij die heersen over de wilde dieren op aarde,</verse>
+<verse osisID="Bar.3.17">die spelen met de vogels van de hemel, die zilver oppotten als schat, en goud waarop de mensen vertrouwen, en aan hun bezit komt geen eind?</verse>
+<verse osisID="Bar.3.18">Want wie het zilver bewerken en zich er zorgen om maken, van wie het werk niet te doorgronden is:</verse>
+<verse osisID="Bar.3.19">zij zijn verdwenen en in het graf afgedaald, en anderen zijn in hun plaats opgestaan.</verse>
+<verse osisID="Bar.3.20">De volgende generaties hebben het licht gezien en op de aarde gewoond, maar de weg van de kennis hebben zij niet gekend.</verse>
+<verse osisID="Bar.3.21">Zij hebben haar paden niet begrepen en haar niet aangenomen; hun kinderen zijn ver van haar weggebleven.</verse>
+<verse osisID="Bar.3.22">Zij is niet gehoord in Kanaän en niet gezien in Theman.</verse>
+<verse osisID="Bar.3.23">De nakomelingen van Hagar zoeken wel naar kennis op aarde, en de kooplieden van Merran en Theman, de dichters en andere onderzoekers van kennis, maar de weg van de wijsheid hebben zij niet gekend en aan haar paden hebben zij niet gedacht.</verse>
+<title canonical="false">Hij die alles weet, kent haar</title>
+<verse osisID="Bar.3.24">Israël, hoe groot is het huis van God, en hoe uitgestrekt de plaats waar Hij woont.</verse>
+<verse osisID="Bar.3.25">Zij is groot en zonder eind, hoog en niet te meten.</verse>
+<verse osisID="Bar.3.26">Daar waren de reuzen, beroemde mannen die er vanaf het begin geweest zijn. Zij waren groot van lichaam en ervaren in de oorlog.</verse>
+<verse osisID="Bar.3.27">Hen heeft de Heere niet uitgekozen en hun heeft Hij de weg van de kennis niet laten begrijpen.</verse>
+<verse osisID="Bar.3.28">Zij zijn omgekomen omdat zij geen kennis hadden; zij zijn omgekomen door hun onbezonnenheid.</verse>
+<verse osisID="Bar.3.29">Wie is naar de hemel opgestegen en heeft haar gepakt en uit de wolken naar beneden gebracht?</verse>
+<verse osisID="Bar.3.30">Wie is over de zee getrokken en heeft haar gevonden en zal haar brengen voor het beste goud?</verse>
+<verse osisID="Bar.3.31">Er is niemand die haar weg kent of haar pad bedenkt.</verse>
+<verse osisID="Bar.3.32">Maar Hij die alles weet, kent haar. Hij heeft haar gevonden door Zijn inzicht, Hij die de aarde voor altijd heeft klaargemaakt en haar gevuld heeft met viervoetige dieren.</verse>
+<verse osisID="Bar.3.33">Hij stuurt het licht en het gaat. Hij roept het, en het gehoorzaamt Hem bevend.</verse>
+<verse osisID="Bar.3.34">De sterren schijnen op hun wachtposten en zijn blij.</verse>
+<verse osisID="Bar.3.35">Hij heeft geroepen en zij hebben gezegd: Wij zijn er. Zij hebben met vreugde geschenen voor Hem die hen gemaakt heeft.</verse>
+<verse osisID="Bar.3.36">Dit is onze God, en geen ander is met Hem te vergelijken.</verse>
+<verse osisID="Bar.3.37">Hij heeft de hele weg van de kennis gevonden en Hij heeft die gegeven aan Jakob, Zijn dienaar, en aan Israël, van wie Hij hield. Daarna is zij op aarde gezien en heeft zij onder de mensen geleefd.</verse>
+</chapter>
+<chapter osisID="Bar.4">
+<title type="main" canonical="false">Houd moed, Jeruzalem</title>
+<title canonical="false">De wijsheid is het boek van Gods geboden</title>
+<verse osisID="Bar.4.1">Deze wijsheid is het boek van de geboden van God, de wet die voor altijd bestaat. Voor allen die zich eraan houden is zij leven, maar wie haar verlaten, zullen sterven.</verse>
+<verse osisID="Bar.4.2">Keer terug, Jakob, en neem haar aan. Ga in de richting van haar licht.</verse>
+<verse osisID="Bar.4.3">Geef je eer niet aan een ander, en wat goed voor je is niet aan een vreemd volk.</verse>
+<verse osisID="Bar.4.4">Gelukkig zijn wij, Israël, want wat God goeddunkt, is ons bekend.</verse>
+<verse osisID="Bar.4.5">Houd moed, mijn volk, jij die de herinnering van Israël draagt.</verse>
+<verse osisID="Bar.4.6">Jullie zijn aan de volken verkocht, maar niet tot ondergang. Omdat jullie God boos gemaakt hebben, zijn jullie aan de vijanden overgegeven.</verse>
+<verse osisID="Bar.4.7">Want jullie hebben Hem die jullie gemaakt heeft tot toorn gebracht, toen jullie aan demonen offerden en niet aan God.</verse>
+<verse osisID="Bar.4.8">Jullie zijn de eeuwige God vergeten die jullie verwekt heeft, en jullie hebben Jeruzalem verdriet gedaan, die jullie gevoed heeft.</verse>
+<title canonical="false">Jeruzalem spreekt tot haar buren</title>
+<verse osisID="Bar.4.9">Want zij heeft de toorn gezien die van God over jullie zou komen, en zij heeft gezegd: Luister, buren van Sion, want God heeft groot leed over mij gebracht.</verse>
+<verse osisID="Bar.4.10">Want ik heb de gevangenschap gezien van mijn zonen en dochters, die de Eeuwige over hen gebracht heeft.</verse>
+<verse osisID="Bar.4.11">Want ik heb hen met vreugde opgevoed, maar ik heb hen weggestuurd met tranen en rouw.</verse>
+<verse osisID="Bar.4.12">Laat niemand blij zijn om mij, die weduwe ben en door velen verlaten. Ik ben een woestijn geworden, om de zonden van mijn kinderen, omdat zij van de wet van God zijn afgeweken.</verse>
+<verse osisID="Bar.4.13">Zij hebben Zijn regels niet gekend, zij zijn de weg van de geboden van God niet gegaan en niet de paden van Zijn rechtvaardige leiding.</verse>
+<verse osisID="Bar.4.14">Kom, buren van Sion, en denk aan de gevangenschap van mijn zonen en dochters, die de Eeuwige over hen gebracht heeft.</verse>
+<verse osisID="Bar.4.15">Want Hij heeft over hen een volk van ver gebracht, een brutaal volk met een andere taal.</verse>
+<verse osisID="Bar.4.16">Want zij hadden geen ontzag voor de oude mens en geen medelijden met het kind, en zij hebben de eenzame vrouw van haar dochters beroofd.</verse>
+<verse osisID="Bar.4.17">En ik? Hoe zou ik jullie kunnen helpen?</verse>
+<verse osisID="Bar.4.18">Maar Hij die dit kwaad over jullie gebracht heeft, zal jullie verlossen uit de hand van jullie vijanden.</verse>
+<verse osisID="Bar.4.19">Ga, kinderen, ga. Ik ben verwoest achtergebleven.</verse>
+<verse osisID="Bar.4.20">Ik heb het kleed van de vrede uitgetrokken en het rouwkleed van mijn smeken aangetrokken. Ik zal mijn leven lang tot de Eeuwige roepen.</verse>
+<title canonical="false">Houd moed, kinderen</title>
+<verse osisID="Bar.4.21">Houd moed, kinderen, roep tot God, en Hij zal jullie verlossen uit de macht en uit de hand van de vijanden.</verse>
+<verse osisID="Bar.4.22">Want ik heb nu van de Eeuwige jullie verlossing gehoopt, en van de Heilige is mij vreugde toegekomen, om de barmhartigheid die snel naar jullie zal komen van onze eeuwige Redder.</verse>
+<verse osisID="Bar.4.23">Ik heb jullie weggestuurd met rouw en tranen, maar God zal jullie aan mij teruggeven met blijdschap en vreugde, voor altijd.</verse>
+<verse osisID="Bar.4.24">Want zoals de buurvrouwen van Sion nu jullie gevangenschap gezien hebben, zo zullen zij spoedig jullie verlossing zien door onze God, die over jullie zal komen met grote heerlijkheid en met de glans van de Eeuwige.</verse>
+<verse osisID="Bar.4.25">Kinderen, verdraag geduldig de toorn die van God over jullie is gekomen. Want jullie vijand heeft jullie zwaar vervolgd, maar jullie zullen spoedig zijn ondergang zien en jullie zullen op hun nek staan.</verse>
+<verse osisID="Bar.4.26">Mijn tere kinderen zijn over ruwe wegen gegaan. Zij zijn weggerukt als een kudde die door vijanden geroofd is.</verse>
+<verse osisID="Bar.4.27">Houd moed, kinderen, en roep tot God, want Hij die dit over jullie gebracht heeft, zal aan jullie denken.</verse>
+<verse osisID="Bar.4.28">Want zoals jullie erop uit waren om van God af te dwalen, doe zo tienmaal meer je best om terug te keren en Hem te zoeken.</verse>
+<verse osisID="Bar.4.29">Want Hij die dit kwaad over jullie gebracht heeft, zal over jullie een eeuwige vreugde brengen met jullie verlossing.</verse>
+<title canonical="false">Houd moed, Jeruzalem</title>
+<verse osisID="Bar.4.30">Houd moed, Jeruzalem, want Hij die jou genoemd heeft, zal je troosten.</verse>
+<verse osisID="Bar.4.31">Ongelukkig zijn zij die jou kwaad gedaan hebben en die zich verheugd hebben over jouw val.</verse>
+<verse osisID="Bar.4.32">Ongelukkig zijn de steden waar jouw kinderen slaven waren; ongelukkig de stad die jouw kinderen ontvangen heeft.</verse>
+<verse osisID="Bar.4.33">Want zoals zij zich verheugd heeft over jouw val en vrolijk geweest is over jouw ongeluk, zo zal zij treuren over haar eigen verwoesting.</verse>
+<verse osisID="Bar.4.34">En Ik zal van haar wegnemen de menigte van het volk waarover zij zich verheugt, en haar roem zal in rouw veranderen.</verse>
+<verse osisID="Bar.4.35">Want er zal een vuur van de Eeuwige over haar komen, vele dagen lang, en zij zal lange tijd door demonen bewoond worden.</verse>
+<verse osisID="Bar.4.36">Kijk om je heen, Jeruzalem, naar het oosten, en zie de vreugde die van God naar je toe komt.</verse>
+<verse osisID="Bar.4.37">Kijk, je kinderen die je weggestuurd hebt, komen eraan. Zij komen bijeen van oost tot west, door het woord van de Heilige, en zij verheugen zich over de heerlijkheid van God.</verse>
+</chapter>
+<chapter osisID="Bar.5">
+<title type="main" canonical="false">Trek het kleed van je rouw uit</title>
+<title canonical="false">Doe de mantel van Gods heerlijkheid aan</title>
+<verse osisID="Bar.5.1">Jeruzalem, trek het kleed van je rouw en je verdriet uit, en doe de pracht aan die God je voor altijd geeft.</verse>
+<verse osisID="Bar.5.2">Sla de mantel van de gerechtigheid om die God je gegeven heeft, en zet op je hoofd de tulband van de heerlijkheid van de Eeuwige.</verse>
+<verse osisID="Bar.5.3">Want God zal je pracht laten zien aan elk volk onder de hemel.</verse>
+<verse osisID="Bar.5.4">Want God zal je naam voor altijd noemen: vrede van de gerechtigheid en heerlijkheid, lof van godsvrucht.</verse>
+<title canonical="false">Je kinderen komen terug</title>
+<verse osisID="Bar.5.5">Sta op, Jeruzalem, ga op de hoogte staan en kijk om je heen naar het oosten. Zie je kinderen bijeen, van west tot oost, door het woord van de Heilige, blij dat God weer aan hen gedacht heeft.</verse>
+<verse osisID="Bar.5.6">Want zij zijn bij je weggegaan, te voet weggeleid door de vijanden, maar God brengt hen bij je terug, gedragen in eer, als kinderen van het koninkrijk.</verse>
+<verse osisID="Bar.5.7">Want God heeft besloten alle hoge bergen en de eeuwige duinen aan de zee laag te maken en alle dalen te vullen tot een vlakke aarde, zodat Israël veilig kan gaan in de heerlijkheid van God.</verse>
+<verse osisID="Bar.5.8">En de bossen en alle geurige bomen zullen Israël schaduw geven, op bevel van God.</verse>
+<verse osisID="Bar.5.9">Want God zal Israël met vreugde uitleiden, door het licht van Zijn heerlijkheid, met barmhartigheid en gerechtigheid die van Hem komen.</verse>
+</chapter>
+<chapter osisID="Bar.6">
+<title type="main" canonical="false">De brief van Jeremia over de afgoden</title>
+<title canonical="false">Jullie zullen hun goden zien dragen</title>
+<verse osisID="Bar.6.1">Om de zonden waarmee jullie tegen God gezondigd hebben, zullen jullie door Nebukadnezar, de koning van de Babyloniërs, als gevangenen naar Babel weggevoerd worden.</verse>
+<verse osisID="Bar.6.2">Als jullie in Babylonië gekomen zijn, zullen jullie daar vele jaren en lange tijd blijven, tot zeven geslachten toe, maar daarna zal Ik jullie daarvandaan weer in vrede uitleiden.</verse>
+<verse osisID="Bar.6.3">Maar nu zullen jullie in Babylonië op de schouders zilveren, gouden en houten goden zien dragen, die de volken angst aanjagen.</verse>
+<verse osisID="Bar.6.4">Pas dus goed op dat jullie niet op een of andere manier worden als die vreemden en dat er geen angst voor hen over jullie komt.</verse>
+<verse osisID="Bar.6.5">Als jullie zien dat een menigte voor en achter hen loopt en ze aanbidt, zeg dan in jezelf: U moet men aanbidden, Heere.</verse>
+<verse osisID="Bar.6.6">Want Mijn engel is bij jullie, en Hij zal jullie zielen onderzoeken.</verse>
+<title canonical="false">Zij kunnen niet spreken</title>
+<verse osisID="Bar.6.7">Want hun tong is door de handwerksman fijn uitgesneden en zij zijn rondom versierd met goud en zilver, maar zij zijn bedrieglijk en kunnen niet spreken.</verse>
+<verse osisID="Bar.6.8">Alsof het om een meisje gaat dat graag mooi is, nemen zij goud en maken kronen voor de hoofden van hun goden.</verse>
+<verse osisID="Bar.6.9">Soms halen de priesters het goud en het zilver van hun goden af en gebruiken het voor zichzelf.</verse>
+<verse osisID="Bar.6.10">Zij geven er ook van aan de hoeren onder hun dak. Zij versieren de zilveren, gouden en houten goden met kleren als waren het mensen.</verse>
+<verse osisID="Bar.6.11">Maar die kunnen zichzelf niet beschermen tegen roest en motten.</verse>
+<verse osisID="Bar.6.12">Wanneer zij een purperen kleed dragen, veegt men hun gezicht af vanwege het stof van het huis, dat dik op hen ligt.</verse>
+<verse osisID="Bar.6.13">Hij houdt een scepter als een mens die rechter van het land is, maar hij kan niemand doden die tegen hem zondigt.</verse>
+<verse osisID="Bar.6.14">Hij heeft ook een zwaard in zijn rechterhand en een bijl, maar hij zal zichzelf niet redden van oorlog en rovers. Daaraan is te zien dat zij geen goden zijn.</verse>
+<verse osisID="Bar.6.15">Wees dus niet bang voor hen. Want zoals een gebarsten pot van een mens nergens toe dient, zo zijn ook hun goden.</verse>
+<verse osisID="Bar.6.16">Als zij in hun huizen zijn neergezet, zitten hun ogen vol stof van de voeten van wie er binnenkomen.</verse>
+<verse osisID="Bar.6.17">En zoals de zalen rondom bewaakt worden voor iemand die zich aan de koning vergrepen heeft en ter dood geleid wordt, zo beveiligen de priesters hun tempels met deuren, sloten en grendels, zodat rovers hen niet beroven.</verse>
+<verse osisID="Bar.6.18">Zij steken lampen voor hen aan, meer dan voor zichzelf, terwijl die goden er niets van kunnen zien. Want zij zijn als een van de balken van het huis.</verse>
+<verse osisID="Bar.6.19">Men zegt dat hun hart wordt aangevreten door de kruipende dieren van de aarde, en wanneer die hen en hun kleren opeten, voelen zij het niet.</verse>
+<verse osisID="Bar.6.20">Hun gezicht is zwart geworden van de rook die uit het huis komt.</verse>
+<verse osisID="Bar.6.21">Op hun lichaam en op hun hoofd vliegen nachtuilen, zwaluwen en andere vogels, en ook de katten lopen erop.</verse>
+<verse osisID="Bar.6.22">Daaraan kunnen jullie weten dat zij geen goden zijn. Wees dus niet bang voor hen.</verse>
+<title canonical="false">Zij kunnen zichzelf niet redden</title>
+<verse osisID="Bar.6.23">Want als niemand de aanslag afwist van het goud dat om hen heen hangt als versiering, zullen zij niet glanzen. En zij voelden het ook niet toen zij gegoten werden.</verse>
+<verse osisID="Bar.6.24">Zij zijn voor veel geld gekocht, terwijl er geen adem in hen is.</verse>
+<verse osisID="Bar.6.25">Omdat zij geen voeten hebben, draagt men hen op de schouders, en zo laat men de mensen hun oneer zien.</verse>
+<verse osisID="Bar.6.26">Wie hen dienen, staan ook voor schut, want als zij toevallig op de grond vallen, staan zij niet uit zichzelf weer op. Als iemand hen overeind zet, bewegen zij niet, en als men hen neerlegt, richten zij zich niet op. Maar men zet hun gaven voor hen neer als voor doden.</verse>
+<verse osisID="Bar.6.27">Hun priesters verkopen hun offers en verbrassen die. Ook hun vrouwen leggen er iets van in het zout, en zij delen niets uit aan de armen en de zieken.</verse>
+<verse osisID="Bar.6.28">Vrouwen die ongesteld zijn en vrouwen die net bevallen zijn, raken hun offers aan. Zie daaraan dus dat zij geen goden zijn, en wees niet bang voor hen.</verse>
+<verse osisID="Bar.6.29">Want waarom zouden zij goden heten? Omdat vrouwen offers neerzetten voor de zilveren, gouden en houten goden,</verse>
+<verse osisID="Bar.6.30">en omdat de priesters in hun tempels zitten met gescheurde kleren, met kaalgeschoren hoofd en baard en met ongedekt hoofd?</verse>
+<verse osisID="Bar.6.31">Zij brullen en roepen voor hun goden, zoals sommigen doen bij een maaltijd voor een dode.</verse>
+<verse osisID="Bar.6.32">Hun priesters nemen van hun kleren en kleden daarmee hun vrouwen en kinderen.</verse>
+<verse osisID="Bar.6.33">En of zij nu kwaad of goed van iemand ondervinden, zij kunnen het niet vergelden. Zij kunnen geen koning aanstellen of afzetten.</verse>
+<verse osisID="Bar.6.34">Zo kunnen zij ook geen rijkdom of geld geven. Als iemand hun iets belooft en het niet nakomt, eisen zij het niet op.</verse>
+<verse osisID="Bar.6.35">Zij zullen geen mens van de dood redden en geen zwakke bevrijden van een sterke.</verse>
+<verse osisID="Bar.6.36">Zij zullen een blinde niet weer laten zien en niemand die in nood zit eruit helpen.</verse>
+<verse osisID="Bar.6.37">Zij ontfermen zich niet over de weduwe en doen de wees geen goed.</verse>
+<verse osisID="Bar.6.38">Sommige zijn van hout, sommige verguld en sommige verzilverd, en zij zijn als de stenen die men uit de bergen hakt. Maar wie hen dienen, zullen beschaamd staan.</verse>
+<verse osisID="Bar.6.39">Hoe zal men hen dan voor goden houden of goden noemen?</verse>
+<title canonical="false">Wat de Chaldeeën zelf doen</title>
+<verse osisID="Bar.6.40">Bovendien onteren de Chaldeeën zichzelf: wanneer zij iemand zien die stom is en niet kan spreken, brengen zij hem bij Bel</verse>
+<verse osisID="Bar.6.41">en vragen zij of hij mag spreken, alsof die god het zou kunnen begrijpen. En hoewel zij het tegendeel merken, kunnen zij het niet laten, want zij hebben geen verstand.</verse>
+<verse osisID="Bar.6.42">De vrouwen, omgord met biezenbanden, zitten langs de wegen om reukwerk van zemelen te offeren.</verse>
+<verse osisID="Bar.6.43">En wanneer een van hen door een voorbijganger wordt meegenomen en met hem slaapt, verwijt zij dat aan haar buurvrouw, dat die het niet waard geacht is zoals zij, en dat haar biezenband niet gebroken is.</verse>
+<verse osisID="Bar.6.44">Alles wat bij hen gebeurt, is leugen. Hoe zal men hen dan voor goden houden of goden noemen?</verse>
+<verse osisID="Bar.6.45">Zij zijn gemaakt door handwerkslieden en goudsmeden, en zij worden niets anders dan wat de makers willen dat zij zijn.</verse>
+<verse osisID="Bar.6.46">En zij die hen gemaakt hebben, leven zelf niet lang. Hoe zouden dan de dingen die zij gemaakt hebben goden zijn?</verse>
+<verse osisID="Bar.6.47">Want zij hebben leugens en schande nagelaten aan hun nakomelingen.</verse>
+<verse osisID="Bar.6.48">Want wanneer er oorlog of ander onheil over hen komt, overleggen de priesters onder elkaar hoe zij zich samen met hun goden kunnen verbergen.</verse>
+<verse osisID="Bar.6.49">Hoe kan men dan niet begrijpen dat het geen goden zijn, als zij zichzelf niet kunnen redden van oorlog of ander onheil?</verse>
+<verse osisID="Bar.6.50">Want omdat zij niet meer zijn dan houten, vergulde en verzilverde goden, zal het later aan alle volken bekend worden dat zij leugens zijn. Alle koningen zal duidelijk worden dat zij geen goden zijn, maar werk van mensenhanden, en dat er geen werk van God in hen is.</verse>
+<verse osisID="Bar.6.51">Waaraan zal men dan weten dat zij geen goden zijn?</verse>
+<title canonical="false">Zon, maan en wolken gehoorzamen wel</title>
+<verse osisID="Bar.6.52">Want zij kunnen geen koning over het land aanstellen en geen regen aan de mensen geven.</verse>
+<verse osisID="Bar.6.53">Zij spreken geen recht onder hen en beschermen niemand tegen onrecht, want zij zijn machteloos. Zij zijn als kraaien die tussen hemel en aarde zweven.</verse>
+<verse osisID="Bar.6.54">Want ook als er brand uitbreekt in het huis van deze houten, vergulde en verzilverde goden, zullen hun priesters wel kunnen vluchten en ontkomen, maar zij zullen als balken middenin verbranden.</verse>
+<verse osisID="Bar.6.55">Zij bieden geen weerstand aan een koning of aan vijanden. Hoe kan men dan denken of aannemen dat zij goden zijn?</verse>
+<verse osisID="Bar.6.56">De houten, verzilverde en vergulde goden kunnen zichzelf niet beschermen tegen dieven of rovers.</verse>
+<verse osisID="Bar.6.57">Want wie sterker zijn, halen het goud, het zilver en de kleding van hen af en gaan ermee weg, en zij kunnen zichzelf niet helpen.</verse>
+<verse osisID="Bar.6.58">Daarom is een koning die zijn eigen dapperheid toont veel beter, of een pot die in huis van nut is en die de eigenaar gebruikt, dan die versierde goden; of ook een deur in huis die bewaart wat erin is, dan die versierde goden; en een houten zuil in het koninklijk paleis is beter dan die versierde goden.</verse>
+<verse osisID="Bar.6.59">Want de zon, de maan en de sterren, die schijnen wanneer zij uitgestuurd worden voor hun taak, zijn gehoorzaam.</verse>
+<verse osisID="Bar.6.60">Zo is ook de bliksem goed te zien wanneer hij flitst, en zo waait ook de wind in alle landen.</verse>
+<verse osisID="Bar.6.61">En de wolken doen wat hun bevolen is, wanneer God hun opdraagt over heel de wereld te drijven.</verse>
+<verse osisID="Bar.6.62">En het vuur doet wat bevolen is, wanneer het van boven gestuurd wordt om de bergen en de bossen te verteren. Maar deze goden zijn daar niet mee te vergelijken, niet in vorm en niet in kracht.</verse>
+<verse osisID="Bar.6.63">Daarom moet men niet denken of zeggen dat zij goden zijn, want zij zijn niet bij machte mensen te straffen of goed te doen.</verse>
+<verse osisID="Bar.6.64">Als jullie dan weten dat zij geen goden zijn, wees dan niet bang voor hen.</verse>
+<verse osisID="Bar.6.65">Want zij kunnen koningen niet vervloeken en niet zegenen.</verse>
+<verse osisID="Bar.6.66">Zij kunnen ook geen tekenen aan de hemel laten zien onder de volken. Zij kunnen niet schijnen als de zon en niet licht geven als de maan.</verse>
+<verse osisID="Bar.6.67">De wilde dieren zijn beter dan zij, want die kunnen zichzelf helpen door in een hol te vluchten.</verse>
+<verse osisID="Bar.6.68">Op geen enkele manier blijkt ons dus dat zij goden zijn.</verse>
+<verse osisID="Bar.6.69">Want zoals een vogelverschrikker in een komkommerveld niets kan bewaken, zo zijn ook hun houten, vergulde en verzilverde goden. Op dezelfde manier zijn zij als de doornstruik in een tuin, waar allerlei vogels op zitten.</verse>
+<verse osisID="Bar.6.70">Net zo zijn hun houten, vergulde en verzilverde goden als een dode die in het donker is neergegooid.</verse>
+<verse osisID="Bar.6.71">Men kan ook aan het scharlaken en purper dat zij dragen zien dat zij geen goden zijn, want dat rot weg. Zij zullen zelf uiteindelijk door de wormen opgegeten worden en zij zullen een spot worden in het land.</verse>
+<verse osisID="Bar.6.72">Zo is dan de rechtvaardige mens beter af, die geen afgoden heeft, want hij blijft ver van de spot.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

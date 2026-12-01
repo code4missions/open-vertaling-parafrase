@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Sus">
+<title type="main">Susanna</title>
+<chapter osisID="Sus.1">
+<title type="main" canonical="false">Susanna en de twee rechters</title>
+<title canonical="false">Twee rechters uit het volk</title>
+<verse osisID="Sus.1.1">Er woonde in Babel een man die Jojakim heette.</verse>
+<verse osisID="Sus.1.2">Hij trouwde met een vrouw die Susanna heette, een dochter van Chelkias. Zij was heel mooi en had ontzag voor de Heere.</verse>
+<verse osisID="Sus.1.3">Want haar ouders waren rechtvaardig en hadden hun dochter onderwezen volgens de wet van Mozes.</verse>
+<verse osisID="Sus.1.4">Jojakim was heel rijk. Hij had een tuin naast zijn huis, en de Joden kwamen bij hem samen, omdat hij de aanzienlijkste van hen allen was.</verse>
+<verse osisID="Sus.1.5">In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten en rechters die het volk leken te leiden.</verse>
+<verse osisID="Sus.1.6">Zij waren voortdurend in het huis van Jojakim, en iedereen die een rechtszaak had, kwam bij hen.</verse>
+<title canonical="false">Zij loeren op haar in de tuin</title>
+<verse osisID="Sus.1.7">Als het volk &apos;s middags vertrokken was, ging Susanna wandelen in de tuin van haar man.</verse>
+<verse osisID="Sus.1.8">De twee oudsten zagen haar elke dag de tuin in gaan en wandelen, en zij ontbrandden in begeerte naar haar.</verse>
+<verse osisID="Sus.1.9">Zij verdraaiden hun eigen verstand en wendden hun ogen af, zodat zij niet naar de hemel keken en niet aan rechtvaardige oordelen dachten.</verse>
+<verse osisID="Sus.1.10">Zij waren allebei op haar ontbrand, maar zij vertelden elkaar hun pijn niet,</verse>
+<verse osisID="Sus.1.11">omdat zij zich schaamden om hun begeerte te vertellen en dat zij met haar wilden slapen.</verse>
+<verse osisID="Sus.1.12">Elke dag loerden zij op de kans om haar te zien.</verse>
+<verse osisID="Sus.1.13">Zij zeiden tegen elkaar: Kom, laten wij naar huis gaan, want het is etenstijd.</verse>
+<verse osisID="Sus.1.14">Zij gingen naar buiten en namen afscheid, maar zij keerden om en kwamen op hetzelfde moment weer samen. Toen zij elkaar naar de reden vroegen, bekenden zij elkaar hun begeerte. Toen spraken zij samen een geschikt moment af waarop zij haar alleen zouden kunnen treffen.</verse>
+<title canonical="false">In de tuin</title>
+<verse osisID="Sus.1.15">Toen zij een goede dag hadden uitgekozen, kwam Susanna zoals zij dagelijks gewend was, alleen met twee dienstmeisjes, en zij wilde zich in de tuin wassen, want het was erg warm.</verse>
+<verse osisID="Sus.1.16">Er was daar niemand behalve de twee oudsten, die zich verstopt hadden en op haar loerden.</verse>
+<verse osisID="Sus.1.17">Zij zei tegen haar dienstmeisjes: Haal zalf en zeep voor mij en sluit de deuren van de tuin, zodat ik mij kan wassen.</verse>
+<verse osisID="Sus.1.18">Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat haar opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden.</verse>
+<verse osisID="Sus.1.19">Toen de dienstmeisjes weg waren, stonden de twee oudsten op, liepen naar haar toe en zeiden:</verse>
+<verse osisID="Sus.1.20">Kijk, de deuren van de tuin zijn dicht en niemand ziet ons, en wij branden van verlangen naar je. Doe daarom wat wij willen en slaap met ons.</verse>
+<verse osisID="Sus.1.21">Maar als je dat niet doet, zullen wij tegen je getuigen dat er een jongeman bij je was en dat je daarom je dienstmeisjes hebt weggestuurd.</verse>
+<verse osisID="Sus.1.22">Susanna zuchtte diep en zei: Ik zit van alle kanten klem. Want als ik dat doe, ben ik des doods; en als ik het niet doe, ontkom ik niet aan jullie handen.</verse>
+<verse osisID="Sus.1.23">Maar het is beter voor mij om het niet te doen en in jullie handen te vallen, dan te zondigen tegen de Heere.</verse>
+<verse osisID="Sus.1.24">En Susanna riep met luide stem, en de twee oudsten schreeuwden tegen haar in.</verse>
+<verse osisID="Sus.1.25">Een van hen rende weg en deed de deuren van de tuin open.</verse>
+<verse osisID="Sus.1.26">Toen de mensen van het huis het geschreeuw in de tuin hoorden, renden zij door de zijdeur naar binnen om te zien wat haar overkomen was.</verse>
+<verse osisID="Sus.1.27">Toen de oudsten hun verhaal deden, schaamden de knechten zich diep, want zoiets was nooit eerder over Susanna gezegd.</verse>
+<title canonical="false">Ter dood veroordeeld</title>
+<verse osisID="Sus.1.28">De volgende dag kwam het volk bijeen in het huis van haar man Jojakim, en ook de twee oudsten kwamen, vol kwade plannen tegen Susanna om haar te laten doden.</verse>
+<verse osisID="Sus.1.29">Zij zeiden tegen het volk: Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim. En zij lieten haar halen.</verse>
+<verse osisID="Sus.1.30">Zij kwam met haar ouders, haar kinderen en heel haar familie.</verse>
+<verse osisID="Sus.1.31">Susanna was heel fijn en mooi van gezicht.</verse>
+<verse osisID="Sus.1.32">Daarom gaven die schurken bevel dat zij haar gezicht moest ontbloten, want zij was gesluierd, zodat zij zich aan haar schoonheid konden verzadigen.</verse>
+<verse osisID="Sus.1.33">Wie bij haar waren en allen die haar zagen, huilden.</verse>
+<verse osisID="Sus.1.34">De twee oudsten stonden op midden in het volk en legden hun handen op haar hoofd.</verse>
+<verse osisID="Sus.1.35">Maar zij huilde en keek omhoog naar de hemel, want haar hart vertrouwde op de Heere.</verse>
+<verse osisID="Sus.1.36">De oudsten zeiden: Toen wij alleen in de tuin wandelden, kwam zij binnen met twee dienstmeisjes, deed de deuren van de tuin dicht en stuurde de meisjes weg.</verse>
+<verse osisID="Sus.1.37">Er kwam een jongeman naar haar toe, die zich verstopt had, en hij ging bij haar liggen.</verse>
+<verse osisID="Sus.1.38">Maar wij waren in de hoek van de tuin, en toen wij die schande zagen, renden wij naar haar toe.</verse>
+<verse osisID="Sus.1.39">Wij zagen hen bij elkaar, maar wij konden die jongeman niet vastgrijpen, omdat hij sterker was dan wij. Hij deed de deuren open en sprong naar buiten.</verse>
+<verse osisID="Sus.1.40">Maar haar grepen wij vast en wij vroegen haar wie die jongeman was, en zij wilde het ons niet zeggen. Dit getuigen wij.</verse>
+<verse osisID="Sus.1.41">De vergadering geloofde hen, omdat zij oudsten en rechters van het volk waren, en zij veroordeelden haar ter dood.</verse>
+<verse osisID="Sus.1.42">Maar Susanna riep met luide stem: Eeuwige God, U die de verborgen dingen kent en alles weet voordat het gebeurt,</verse>
+<verse osisID="Sus.1.43">U weet dat zij leugens tegen mij getuigen. En kijk, ik moet sterven, terwijl ik niets gedaan heb van wat zij vals tegen mij getuigen.</verse>
+<verse osisID="Sus.1.44">En God hoorde haar stem.</verse>
+<title canonical="false">Daniël onderbreekt de gang naar de dood</title>
+<verse osisID="Sus.1.45">Toen men haar wegvoerde om te sterven, wekte God de heilige geest op van een jongeman die Daniël heette.</verse>
+<verse osisID="Sus.1.46">Hij riep met luide stem: Ik ben vrij van dit bloed.</verse>
+<verse osisID="Sus.1.47">Heel het volk draaide zich naar hem om en zei: Wat zijn dat voor woorden die jij gesproken hebt?</verse>
+<verse osisID="Sus.1.48">Maar hij ging midden tussen hen staan en zei: Zijn jullie zo dwaas, Israëlieten, dat jullie een dochter van Israël veroordelen voordat jullie de zaak onderzocht hebben en de waarheid kennen?</verse>
+<verse osisID="Sus.1.49">Ga terug naar de rechtszitting, want zij hebben vals tegen haar getuigd.</verse>
+<verse osisID="Sus.1.50">Heel het volk keerde haastig terug, en de oudsten zeiden tegen hem: Kom hier en ga in ons midden zitten en leg het ons uit, want God heeft jou het rechtersambt gegeven.</verse>
+<verse osisID="Sus.1.51">Daniël zei tegen hen: Zet die twee ver uit elkaar, dan zal ik hen ondervragen.</verse>
+<verse osisID="Sus.1.52">Toen de een van de ander gescheiden was, riep hij er een bij zich en zei tegen hem: Jij bent oud geworden in slechte dagen. Nu komen je zonden over je die je vroeger gedaan hebt,</verse>
+<verse osisID="Sus.1.53">toen je onrechtvaardige vonnissen velde, de onschuldige veroordeelde en de schuldige liet gaan, terwijl de Heere zegt: je zult de onschuldige en de rechtvaardige niet doden.</verse>
+<title canonical="false">Onder welke boom?</title>
+<verse osisID="Sus.1.54">Vooruit dan, als je hen gezien hebt, zeg dan onder welke boom je hen bij elkaar hebt zien zijn. En hij zei: Onder een mastiekboom.</verse>
+<verse osisID="Sus.1.55">Toen zei Daniël: Heel goed. Je hebt tegen je eigen hoofd gelogen, want de engel van de Heere zal nu bevel van God krijgen en je middendoor klieven.</verse>
+<verse osisID="Sus.1.56">Toen hij hem had laten weggaan, gaf hij bevel de ander voor te brengen, en hij zei tegen hem: Jij nakomeling van Kanaän en niet van Juda, de schoonheid heeft je bedrogen en de begeerte heeft je hart verdraaid.</verse>
+<verse osisID="Sus.1.57">Zo hebben jullie het met de dochters van Israël gedaan, en die gingen uit angst met jullie mee. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.</verse>
+<verse osisID="Sus.1.58">Zeg mij nu: onder welke boom heb je hen betrapt terwijl zij bij elkaar waren? En hij zei: Onder een eik.</verse>
+<verse osisID="Sus.1.59">Toen zei Daniël tegen hem: Heel goed. Ook jij hebt tegen je eigen hoofd gelogen, want de engel van God, die het zwaard heeft, staat klaar om je middendoor te houwen en jullie uit te roeien.</verse>
+<verse osisID="Sus.1.60">En heel de vergadering riep met luide stem en zij prezen God, die een Redder is van wie op Hem hopen.</verse>
+<verse osisID="Sus.1.61">Zij kwamen in opstand tegen de twee oudsten, omdat Daniël hen uit hun eigen mond van vals getuigenis had ontmaskerd.</verse>
+<verse osisID="Sus.1.62">Zij deden met hen naar de wet van Mozes, zoals zij hun naaste kwaad hadden willen doen, en zij doodden hen. Zo werd die dag onschuldig bloed gered.</verse>
+<verse osisID="Sus.1.63">Chelkias en zijn vrouw prezen God om hun dochter Susanna, samen met haar man Jojakim en heel haar familie, omdat er niets oneerlijks bij haar was gevonden.</verse>
+<verse osisID="Sus.1.64">En Daniël werd groot voor het volk, vanaf die dag en daarna.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

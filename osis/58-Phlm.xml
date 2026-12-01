@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Phlm">
+<title type="main">Filemon</title>
+<chapter osisID="Phlm.1">
+<title type="main" canonical="false">Neem hem aan als mijzelf</title>
+<title canonical="false">Groet en dank</title>
+<verse osisID="Phlm.1.1">Van Paulus, gevangene van Christus Jezus, en van Timotheüs, die bij ons hoort. Aan Filemon, onze geliefde medewerker.</verse>
+<verse osisID="Phlm.1.2">Ook aan Appia, onze geliefde, en aan Archippus, onze medestrijder, en aan de gemeenschap die bij jou thuis samenkomt.</verse>
+<verse osisID="Phlm.1.3">Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="Phlm.1.4">Ik dank mijn God en denk in mijn gebeden altijd aan jou.</verse>
+<verse osisID="Phlm.1.5">Ik hoor namelijk van je liefde en van je geloof in de Heere Jezus en voor alle heiligen.</verse>
+<verse osisID="Phlm.1.6">Ik bid dat het delen van je geloof krachtig wordt, doordat je al het goede leert kennen dat in ons is door Christus Jezus.</verse>
+<verse osisID="Phlm.1.7">Je liefde heeft ons veel vreugde en troost gegeven, broeder. Door jou zijn de harten van de heiligen opgefrist.</verse>
+<title canonical="false">Een verzoek voor Onesimus</title>
+<verse osisID="Phlm.1.8">Daarom, al kan ik je in Christus met veel vrijmoedigheid opdragen wat hoort,</verse>
+<verse osisID="Phlm.1.9">vraag ik het liever met een beroep op de liefde. Ik ben Paulus, een oud man en nu ook een gevangene van Jezus Christus.</verse>
+<verse osisID="Phlm.1.10">Ik vraag je iets voor mijn zoon Onesimus. Ik ben zijn vader geworden tijdens mijn gevangenschap.</verse>
+<verse osisID="Phlm.1.11">Vroeger had je niets aan hem, maar nu is hij zowel voor jou als voor mij heel nuttig. Ik stuur hem naar je terug.</verse>
+<verse osisID="Phlm.1.12">Neem hem weer aan. Hij is mijn eigen hart.</verse>
+<verse osisID="Phlm.1.13">Ik had hem graag bij mij gehouden, zodat hij mij namens jou kon dienen tijdens mijn gevangenschap voor het evangelie.</verse>
+<verse osisID="Phlm.1.14">Maar ik wilde niets doen zonder jouw goedkeuring. Zo is je goede daad niet gedwongen, maar uit vrije wil.</verse>
+<verse osisID="Phlm.1.15">Misschien is hij juist daarom een korte tijd van je gescheiden geweest: zodat je hem voorgoed terug zou krijgen.</verse>
+<verse osisID="Phlm.1.16">Nu niet meer als slaaf, maar als meer dan een slaaf: als een geliefde broeder. Dat is hij voor mij, en hoeveel te meer voor jou, zowel als mens als in de Heere.</verse>
+<verse osisID="Phlm.1.17">Als je mij dus als een metgezel ziet, neem hem dan aan alsof hij mijzelf is.</verse>
+<verse osisID="Phlm.1.18">En heeft hij je onrecht gedaan of is hij je iets schuldig, reken dat mij dan aan.</verse>
+<verse osisID="Phlm.1.19">Ik, Paulus, schrijf dit met mijn eigen hand: ik zal het betalen. Ik zal niet zeggen dat je jezelf aan mij schuldig bent.</verse>
+<verse osisID="Phlm.1.20">Ja, broeder, laat mij dit plezier van je hebben in de Heere. Fris mijn hart op in Christus.</verse>
+<verse osisID="Phlm.1.21">Ik schrijf je omdat ik op je gehoorzaamheid vertrouw. Ik weet dat je zelfs meer zult doen dan ik zeg.</verse>
+<verse osisID="Phlm.1.22">Maak tegelijk ook een logeerplek voor mij klaar. Ik hoop namelijk dat ik door jullie gebeden aan jullie teruggegeven word.</verse>
+<verse osisID="Phlm.1.23">Epafras groet je, mijn medegevangene in Christus Jezus.</verse>
+<verse osisID="Phlm.1.24">Markus, Aristarchus, Demas en Lukas groeten je ook, mijn medewerkers.</verse>
+<verse osisID="Phlm.1.25">De genade van onze Heere Jezus Christus zij met jullie geest. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

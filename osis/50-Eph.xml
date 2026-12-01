@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Eph">
+<title type="main">Efeziërs</title>
+<chapter osisID="Eph.1">
+<title type="main" canonical="false">Gezegend met alle geestelijke zegen</title>
+<title canonical="false">Uitgekozen in Christus</title>
+<verse osisID="Eph.1.1">Van Paulus, apostel van Jezus Christus door de wil van God. Aan de heiligen in Efeze en aan de gelovigen in Christus Jezus.</verse>
+<verse osisID="Eph.1.2">Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="Eph.1.3">Gezegend zij de God en Vader van onze Heere Jezus Christus. Hij heeft ons in Christus gezegend met alle geestelijke zegen in de hemel.</verse>
+<verse osisID="Eph.1.4">In Hem heeft God ons uitgekozen, vóór de grondlegging van de wereld. Zo zouden wij heilig en onberispelijk voor Hem zijn in de liefde.</verse>
+<verse osisID="Eph.1.5">Hij heeft ons van tevoren bestemd om Zijn kinderen te worden, door Jezus Christus. Dat was Zijn eigen wil en vreugde.</verse>
+<verse osisID="Eph.1.6">Zo wordt de heerlijkheid van Zijn genade geprezen, waarmee Hij ons begenadigd heeft in de Geliefde.</verse>
+<verse osisID="Eph.1.7">In Hem hebben wij de verlossing door Zijn bloed: de vergeving van de overtredingen, naar de rijkdom van Zijn genade.</verse>
+<verse osisID="Eph.1.8">Die genade heeft Hij overvloedig over ons uitgestort, met alle wijsheid en inzicht.</verse>
+<verse osisID="Eph.1.9">Hij heeft ons het geheim van Zijn wil bekendgemaakt, naar het plan dat Hij van tevoren had opgevat.</verse>
+<verse osisID="Eph.1.10">Als de tijd helemaal vol is, brengt Hij alles weer samen onder één Hoofd in Christus. Dat geldt voor wat in de hemel is en wat op de aarde is.</verse>
+<verse osisID="Eph.1.11">In Hem zijn wij ook erfgenaam geworden. Wij waren van tevoren bestemd naar het plan van Hem die alles doet naar de raad van Zijn wil.</verse>
+<verse osisID="Eph.1.12">Zo zouden wij, die als eersten op Christus hoopten, Zijn heerlijkheid prijzen.</verse>
+<verse osisID="Eph.1.13">In Hem zijn ook jullie, sinds jullie het woord van de waarheid gehoord hebben, het evangelie van jullie redding. En toen jullie geloofden, werden jullie verzegeld met de beloofde Heilige Geest.</verse>
+<verse osisID="Eph.1.14">Die Geest is het onderpand van onze erfenis, tot de verlossing die ons wacht, tot lof van Zijn heerlijkheid.</verse>
+<title canonical="false">Gebed om inzicht</title>
+<verse osisID="Eph.1.15">Ik heb gehoord van jullie geloof in de Heere Jezus en van jullie liefde voor alle heiligen.</verse>
+<verse osisID="Eph.1.16">Daarom houd ik niet op God voor jullie te danken en aan jullie te denken in mijn gebeden.</verse>
+<verse osisID="Eph.1.17">Ik bid tot de God van onze Heere Jezus Christus, de Vader van de heerlijkheid. Moge Hij jullie de Geest van wijsheid en openbaring geven, zodat jullie Hem kennen.</verse>
+<verse osisID="Eph.1.18">Ik bid dat de ogen van jullie hart verlicht worden. Dan weten jullie wat de hoop is van Zijn roeping, en hoe rijk en heerlijk Zijn erfenis onder de heiligen is.</verse>
+<verse osisID="Eph.1.19">En hoe geweldig groot Zijn kracht is voor ons die geloven, naar de werking van Zijn sterke macht.</verse>
+<verse osisID="Eph.1.20">Die kracht heeft Hij gebruikt in Christus, toen Hij Hem uit de doden opwekte en aan Zijn rechterhand zette in de hemel.</verse>
+<verse osisID="Eph.1.21">Daar is Hij ver boven alle overheid, macht, kracht en heerschappij, en boven elke naam die genoemd wordt, nu en in de toekomst.</verse>
+<verse osisID="Eph.1.22">God heeft alles aan Zijn voeten onderworpen en Hem als Hoofd boven alles gegeven aan de gemeenschap van gelovigen.</verse>
+<verse osisID="Eph.1.23">Die gemeenschap is Zijn lichaam, de volheid van Hem die alles in allen vervult.</verse>
+</chapter>
+<chapter osisID="Eph.2">
+<title type="main" canonical="false">Uit genade gered</title>
+<title canonical="false">Levend gemaakt met Christus</title>
+<verse osisID="Eph.2.1">Ook jullie heeft Hij levend gemaakt. Jullie waren dood door jullie overtredingen en zonden.</verse>
+<verse osisID="Eph.2.2">Daarin leefden jullie vroeger, naar de gewoonte van deze wereld. Jullie volgden de heerser over de macht van de lucht, de geest die nu werkt in de ongehoorzame mensen.</verse>
+<verse osisID="Eph.2.3">Daartussen leefden wij allemaal vroeger. Wij volgden de verlangens van ons vlees en deden wat het vlees en het denken wilden. Van nature waren wij kinderen van de toorn, net als de anderen.</verse>
+<verse osisID="Eph.2.4">Maar God is rijk in barmhartigheid. Door Zijn grote liefde, waarmee Hij ons heeft liefgehad,</verse>
+<verse osisID="Eph.2.5">heeft Hij ons levend gemaakt met Christus, ook toen wij dood waren door onze overtredingen. Uit genade zijn jullie gered.</verse>
+<verse osisID="Eph.2.6">Hij heeft ons met Christus opgewekt en ons met Hem een plaats gegeven in de hemel, in Christus Jezus.</verse>
+<verse osisID="Eph.2.7">Zo laat Hij in de eeuwen die komen de geweldige rijkdom van Zijn genade zien, in Zijn goedheid voor ons in Christus Jezus.</verse>
+<verse osisID="Eph.2.8">Uit genade zijn jullie gered, door het geloof. Dat komt niet uit jezelf, het is een gave van God.</verse>
+<verse osisID="Eph.2.9">Het komt niet uit werken, zodat niemand kan opscheppen.</verse>
+<verse osisID="Eph.2.10">Wij zijn namelijk Zijn maaksel, geschapen in Christus Jezus om goede werken te doen. God heeft die van tevoren klaargelegd, zodat wij daarin zouden leven.</verse>
+<title canonical="false">Beiden één gemaakt</title>
+<verse osisID="Eph.2.11">Denk er dus aan dat jullie vroeger bij de volken hoorden, naar het vlees. Jullie werden onbesnedenen genoemd door wie met de hand besneden zijn.</verse>
+<verse osisID="Eph.2.12">In die tijd waren jullie zonder Christus, buitengesloten van het burgerschap van Israël en vreemd aan de verbonden van de belofte. Jullie hadden geen hoop en leefden zonder God in de wereld.</verse>
+<verse osisID="Eph.2.13">Maar nu zijn jullie in Christus Jezus dichtbij gekomen door het bloed van Christus, terwijl jullie eerst ver weg waren.</verse>
+<verse osisID="Eph.2.14">Hij is namelijk onze vrede. Hij heeft die twee tot één gemaakt en de scheidsmuur afgebroken.</verse>
+<verse osisID="Eph.2.15">In Zijn vlees heeft Hij de vijandschap teniet gedaan, namelijk de wet met haar geboden en regels. Zo schiep Hij die twee in Hemzelf tot één nieuwe mens en maakte Hij vrede.</verse>
+<verse osisID="Eph.2.16">Zo verzoende Hij die twee in één lichaam met God, door het kruis. Daaraan heeft Hij de vijandschap gedood.</verse>
+<verse osisID="Eph.2.17">Hij is gekomen en heeft vrede verkondigd aan jullie die ver weg waren en aan wie dichtbij waren.</verse>
+<verse osisID="Eph.2.18">Door Hem hebben wij allebei toegang tot de Vader, in één Geest.</verse>
+<verse osisID="Eph.2.19">Jullie zijn dus geen vreemdelingen en bijwoners meer. Jullie zijn medeburgers van de heiligen en huisgenoten van God.</verse>
+<verse osisID="Eph.2.20">Jullie zijn gebouwd op het fundament van de apostelen en profeten, met Jezus Christus Zelf als hoeksteen.</verse>
+<verse osisID="Eph.2.21">In Hem groeit het hele gebouw, goed samengevoegd, uit tot een heilige tempel in de Heere.</verse>
+<verse osisID="Eph.2.22">In Hem worden ook jullie mee opgebouwd tot een woning van God in de Geest.</verse>
+</chapter>
+<chapter osisID="Eph.3">
+<title type="main" canonical="false">Het geheim bekendgemaakt</title>
+<title canonical="false">De dienst van Paulus</title>
+<verse osisID="Eph.3.1">Daarom ben ik, Paulus, de gevangene van Christus Jezus, voor jullie die uit de volken komen.</verse>
+<verse osisID="Eph.3.2">Jullie hebben immers gehoord van de opdracht die God mij in Zijn genade voor jullie gegeven heeft.</verse>
+<verse osisID="Eph.3.3">Hij heeft mij dit geheim door een openbaring bekendgemaakt. Ik heb daar al kort over geschreven.</verse>
+<verse osisID="Eph.3.4">Als jullie dat lezen, kunnen jullie zien hoeveel inzicht ik in het geheim van Christus heb.</verse>
+<verse osisID="Eph.3.5">In andere tijden is dat geheim niet aan de mensen bekendgemaakt. Nu is het door de Geest geopenbaard aan Zijn heilige apostelen en profeten.</verse>
+<verse osisID="Eph.3.6">Het geheim is dit: de volken zijn mede-erfgenamen, horen bij hetzelfde lichaam en delen in Zijn belofte in Christus, door het evangelie.</verse>
+<verse osisID="Eph.3.7">Daarvan ben ik dienaar geworden, door de gave van de genade van God. Die genade is mij gegeven naar de werking van Zijn kracht.</verse>
+<verse osisID="Eph.3.8">Ik ben de allerminste van alle heiligen. Toch is mij deze genade gegeven om onder de volken de onmetelijke rijkdom van Christus te verkondigen.</verse>
+<verse osisID="Eph.3.9">En om iedereen te laten zien hoe dat geheim uitwerkt. Het lag eeuwenlang verborgen bij God, die alles geschapen heeft.</verse>
+<verse osisID="Eph.3.10">Zo wordt nu door de gemeenschap van gelovigen de veelzijdige wijsheid van God bekend aan de overheden en machten in de hemel.</verse>
+<verse osisID="Eph.3.11">Dat is naar het eeuwige plan dat Hij uitgevoerd heeft in Christus Jezus, onze Heere.</verse>
+<verse osisID="Eph.3.12">In Hem hebben wij vrijmoedigheid en toegang met vertrouwen, door het geloof in Hem.</verse>
+<verse osisID="Eph.3.13">Daarom vraag ik jullie: verlies de moed niet door wat ik voor jullie meemaak. Dat is juist jullie eer.</verse>
+<title canonical="false">Gebed om kracht en liefde</title>
+<verse osisID="Eph.3.14">Daarom buig ik mijn knieën voor de Vader van onze Heere Jezus Christus.</verse>
+<verse osisID="Eph.3.15">Naar Hem is elk geslacht in de hemel en op de aarde genoemd.</verse>
+<verse osisID="Eph.3.16">Ik bid dat Hij jullie geeft, naar de rijkdom van Zijn heerlijkheid, om met kracht versterkt te worden door Zijn Geest in de innerlijke mens.</verse>
+<verse osisID="Eph.3.17">Ik bid dat Christus door het geloof in jullie hart woont, en dat jullie geworteld en gegrond zijn in de liefde.</verse>
+<verse osisID="Eph.3.18">Dan kunnen jullie met alle heiligen helemaal begrijpen wat de breedte, lengte, diepte en hoogte is.</verse>
+<verse osisID="Eph.3.19">En dan kennen jullie de liefde van Christus, die alle kennis te boven gaat. Zo worden jullie vervuld tot alle volheid van God.</verse>
+<verse osisID="Eph.3.20">God kan oneindig veel meer doen dan wij bidden of bedenken, naar de kracht die in ons werkt.</verse>
+<verse osisID="Eph.3.21">Hem zij de heerlijkheid in de gemeenschap van gelovigen, door Christus Jezus, in alle generaties, tot in alle eeuwigheid. Amen.</verse>
+</chapter>
+<chapter osisID="Eph.4">
+<title type="main" canonical="false">Eén lichaam, één Geest</title>
+<title canonical="false">Bewaar de eenheid</title>
+<verse osisID="Eph.4.1">Ik, de gevangene in de Heere, vraag jullie dringend: leef zoals past bij de roeping die jullie gekregen hebben.</verse>
+<verse osisID="Eph.4.2">Wees nederig en zachtmoedig en heb geduld. Verdraag elkaar in liefde.</verse>
+<verse osisID="Eph.4.3">Doe je best om de eenheid van de Geest te bewaren door de band van de vrede.</verse>
+<verse osisID="Eph.4.4">Er is één lichaam en één Geest, zoals jullie ook geroepen zijn tot één hoop.</verse>
+<verse osisID="Eph.4.5">Er is één Heere, één geloof, één doop.</verse>
+<verse osisID="Eph.4.6">Er is één God en Vader van allen, boven allen, door allen en in allen.</verse>
+<verse osisID="Eph.4.7">Aan ieder van ons is genade gegeven, naar de maat van de gave van Christus.</verse>
+<verse osisID="Eph.4.8">Daarom staat er: Toen Hij opsteeg naar de hoogte, nam Hij gevangenen mee en gaf Hij gaven aan de mensen.</verse>
+<verse osisID="Eph.4.9">Hij is opgestegen, maar wat betekent dat anders dan dat Hij ook eerst is afgedaald naar de lagere delen van de aarde?</verse>
+<verse osisID="Eph.4.10">Hij die afdaalde, is dezelfde die opsteeg, ver boven alle hemelen, om alles te vervullen.</verse>
+<verse osisID="Eph.4.11">Hij is het ook die sommigen gaf als apostelen, anderen als profeten, anderen als evangelisten en anderen als herders en leraars.</verse>
+<verse osisID="Eph.4.12">Zo worden de heiligen toegerust voor het werk van de dienst en voor de opbouw van het lichaam van Christus.</verse>
+<verse osisID="Eph.4.13">Dat gaat door tot wij allemaal komen tot de eenheid van het geloof en de kennis van de Zoon van God. Dan zijn wij volwassen en bereiken wij de volle maat van Christus.</verse>
+<verse osisID="Eph.4.14">Dan zijn wij geen kinderen meer, die heen en weer geslingerd worden door elke wind van leer. Wij laten ons dan niet meer misleiden door sluwe mensen die ons willen doen dwalen.</verse>
+<verse osisID="Eph.4.15">Nee, wij spreken de waarheid in liefde en groeien in alles naar Hem toe, die het Hoofd is: Christus.</verse>
+<verse osisID="Eph.4.16">Vanuit Hem wordt het hele lichaam samengevoegd en bijeengehouden. Elk deel doet zijn eigen werk naar zijn maat. Zo groeit het lichaam en bouwt het zichzelf op in liefde.</verse>
+<title canonical="false">De oude en de nieuwe mens</title>
+<verse osisID="Eph.4.17">Daarom zeg ik dit en getuig ik het in de Heere: leef niet meer zoals de andere volken, in de leegheid van hun denken.</verse>
+<verse osisID="Eph.4.18">Hun verstand is verduisterd en zij staan buiten het leven van God. Dat komt door hun onwetendheid en door de hardheid van hun hart.</verse>
+<verse osisID="Eph.4.19">Zij zijn afgestompt en hebben zich overgegeven aan losbandigheid. Zij bedrijven gretig allerlei onreinheid.</verse>
+<verse osisID="Eph.4.20">Maar zo hebben jullie Christus niet leren kennen.</verse>
+<verse osisID="Eph.4.21">Jullie hebben toch van Hem gehoord en zijn in Hem onderwezen, zoals de waarheid in Jezus is.</verse>
+<verse osisID="Eph.4.22">Jullie hebben geleerd de oude mens af te leggen, die bij je vroegere leven hoort. Die gaat te gronde door bedrieglijke verlangens.</verse>
+<verse osisID="Eph.4.23">En dat jullie vernieuwd worden in de geest van jullie denken.</verse>
+<verse osisID="Eph.4.24">Trek de nieuwe mens aan, die naar God geschapen is in ware gerechtigheid en heiligheid.</verse>
+<verse osisID="Eph.4.25">Leg daarom de leugen af en spreek de waarheid tegen je naaste. Wij horen immers als lichaamsdelen bij elkaar.</verse>
+<verse osisID="Eph.4.26">Word je boos, zondig dan niet. Laat de zon niet ondergaan over je boosheid.</verse>
+<verse osisID="Eph.4.27">Geef de duivel geen kans.</verse>
+<verse osisID="Eph.4.28">Wie gestolen heeft, moet niet meer stelen. Laat hij liever hard werken en met zijn handen het goede doen. Dan kan hij delen met wie tekortkomt.</verse>
+<verse osisID="Eph.4.29">Laat geen vuil woord uit je mond komen, maar alleen een goed woord dat opbouwt waar dat nodig is. Zo doet het de hoorders goed.</verse>
+<verse osisID="Eph.4.30">Maak de Heilige Geest van God niet bedroefd. Door Hem zijn jullie verzegeld tot de dag van de verlossing.</verse>
+<verse osisID="Eph.4.31">Doe alle bitterheid, woede, drift, geschreeuw en laster weg, met alle kwaad.</verse>
+<verse osisID="Eph.4.32">Wees goed en barmhartig voor elkaar en vergeef elkaar, zoals God jullie in Christus vergeven heeft.</verse>
+</chapter>
+<chapter osisID="Eph.5">
+<title type="main" canonical="false">Leef als kinderen van het licht</title>
+<title canonical="false">Kinderen van het licht</title>
+<verse osisID="Eph.5.1">Volg God dus na, als geliefde kinderen.</verse>
+<verse osisID="Eph.5.2">Leef in de liefde, zoals ook Christus ons heeft liefgehad. Hij gaf Zijn leven voor ons als offer, een geur die God blij maakt.</verse>
+<verse osisID="Eph.5.3">Laat ontucht en alle onreinheid of hebzucht bij jullie zelfs niet genoemd worden. Zo hoort het bij heiligen.</verse>
+<verse osisID="Eph.5.4">Onfatsoenlijke taal, dwaas gepraat en grove grappen passen niet. Zeg liever dank.</verse>
+<verse osisID="Eph.5.5">Weet dit goed: wie ontucht pleegt, onrein is of hebzuchtig, is een afgodendienaar. Hij heeft geen erfenis in het Koninkrijk van Christus en van God.</verse>
+<verse osisID="Eph.5.6">Laat niemand jullie misleiden met lege woorden. Om zulke dingen komt de toorn van God over de ongehoorzame mensen.</verse>
+<verse osisID="Eph.5.7">Doe dus niet met hen mee.</verse>
+<verse osisID="Eph.5.8">Vroeger waren jullie duisternis, maar nu zijn jullie licht in de Heere. Leef als kinderen van het licht.</verse>
+<verse osisID="Eph.5.9">De vrucht van het licht bestaat namelijk in alle goedheid, gerechtigheid en waarheid.</verse>
+<verse osisID="Eph.5.10">Toets wat de Heere blij maakt.</verse>
+<verse osisID="Eph.5.11">Doe niet mee met de vruchteloze werken van de duisternis, maar breng ze juist aan het licht.</verse>
+<verse osisID="Eph.5.12">Wat zij in het geheim doen, is zelfs te schandelijk om te noemen.</verse>
+<verse osisID="Eph.5.13">Maar alles wordt zichtbaar als het licht erop valt. En alles wat zichtbaar maakt, is licht.</verse>
+<verse osisID="Eph.5.14">Daarom staat er: Word wakker, jij die slaapt, en sta op uit de doden. Dan zal Christus over je lichten.</verse>
+<verse osisID="Eph.5.15">Let dus goed op hoe je leeft: niet als onverstandige mensen, maar als wijze.</verse>
+<verse osisID="Eph.5.16">Maak goed gebruik van de tijd, want de dagen zijn slecht.</verse>
+<verse osisID="Eph.5.17">Wees daarom niet onverstandig, maar begrijp wat de wil van de Heere is.</verse>
+<verse osisID="Eph.5.18">Word niet dronken van wijn, want dat leidt tot losbandigheid. Word vervuld met de Geest.</verse>
+<verse osisID="Eph.5.19">Spreek met elkaar in psalmen, lofzangen en geestelijke liederen. Zing en maak muziek voor de Heere in je hart.</verse>
+<verse osisID="Eph.5.20">Dank God de Vader altijd voor alles, in de Naam van onze Heere Jezus Christus.</verse>
+<verse osisID="Eph.5.21">Onderschik je aan elkaar, in ontzag voor God.</verse>
+<title canonical="false">Man en vrouw</title>
+<verse osisID="Eph.5.22">Vrouwen, onderschik je aan je eigen man, zoals aan de Heere.</verse>
+<verse osisID="Eph.5.23">De man is namelijk het hoofd van de vrouw, zoals Christus het Hoofd is van de gemeenschap van gelovigen. Hij is de redder van dat lichaam.</verse>
+<verse osisID="Eph.5.24">Zoals die gemeenschap zich onderschikt aan Christus, zo doen de vrouwen dat in alles aan hun eigen man.</verse>
+<verse osisID="Eph.5.25">Mannen, heb je eigen vrouw lief, zoals ook Christus de gemeenschap van gelovigen heeft liefgehad en Zijn leven voor haar heeft gegeven.</verse>
+<verse osisID="Eph.5.26">Zo wilde Hij haar heiligen. Hij heeft haar gereinigd met het bad van het water, door het woord.</verse>
+<verse osisID="Eph.5.27">Zo wilde Hij haar stralend voor Zijn ogen plaatsen, zonder vlek of rimpel of iets dergelijks, maar heilig en onberispelijk.</verse>
+<verse osisID="Eph.5.28">Zo horen ook mannen hun eigen vrouw lief te hebben als hun eigen lichaam. Wie zijn vrouw liefheeft, heeft zichzelf lief.</verse>
+<verse osisID="Eph.5.29">Niemand heeft ooit zijn eigen vlees gehaat. Hij voedt en verzorgt het, zoals ook Christus de gemeenschap van gelovigen.</verse>
+<verse osisID="Eph.5.30">Wij horen namelijk bij Zijn lichaam.</verse>
+<verse osisID="Eph.5.31">Daarom zal een man zijn vader en moeder verlaten en zich hechten aan zijn vrouw. En die twee zullen één zijn.</verse>
+<verse osisID="Eph.5.32">Dit geheim is groot. Ik zeg dit met het oog op Christus en de gemeenschap van gelovigen.</verse>
+<verse osisID="Eph.5.33">Laat dus ieder van jullie zijn eigen vrouw liefhebben als zichzelf. En laat de vrouw ontzag hebben voor haar man.</verse>
+</chapter>
+<chapter osisID="Eph.6">
+<title type="main" canonical="false">De wapenrusting van God</title>
+<title canonical="false">Kinderen, ouders, slaven en heren</title>
+<verse osisID="Eph.6.1">Kinderen, wees je ouders gehoorzaam in de Heere, want dat is juist.</verse>
+<verse osisID="Eph.6.2">Eer je vader en je moeder. Dat is het eerste gebod met een belofte:</verse>
+<verse osisID="Eph.6.3">zodat het je goed gaat en je lang leeft op de aarde.</verse>
+<verse osisID="Eph.6.4">Vaders, maak je kinderen niet boos. Voed hen op met onderwijs en vermaning van de Heere.</verse>
+<verse osisID="Eph.6.5">Slaven, wees gehoorzaam aan je aardse heren, met ontzag en beven, met een eerlijk hart, zoals aan Christus.</verse>
+<verse osisID="Eph.6.6">Doe dat niet alleen als zij kijken, om mensen te behagen. Doe het als slaven van Christus, die van harte de wil van God doen.</verse>
+<verse osisID="Eph.6.7">Dien met goede wil, alsof je de Heere dient en niet mensen.</verse>
+<verse osisID="Eph.6.8">Jullie weten dat ieder van de Heere terugkrijgt wat hij aan goeds gedaan heeft, of hij nu slaaf is of vrij.</verse>
+<verse osisID="Eph.6.9">Heren, doe hetzelfde bij hen en dreig niet. Jullie weten dat hun Heere en die van jullie in de hemel is, en dat Hij niet naar de persoon kijkt.</verse>
+<title canonical="false">Sterk in de kracht van God</title>
+<verse osisID="Eph.6.10">Broeders, word verder sterk in de Heere en in de kracht van Zijn macht.</verse>
+<verse osisID="Eph.6.11">Trek de hele wapenrusting van God aan. Zo kunnen jullie standhouden tegen de listen van de duivel.</verse>
+<verse osisID="Eph.6.12">Wij vechten namelijk niet tegen vlees en bloed, maar tegen de overheden en machten. Wij vechten tegen de wereldbeheersers van deze duisternis en tegen de boze geesten in de hemelse gewesten.</verse>
+<verse osisID="Eph.6.13">Neem daarom de hele wapenrusting van God op. Dan kunnen jullie weerstand bieden op de dag van het kwaad en staande blijven als jullie alles gedaan hebben.</verse>
+<verse osisID="Eph.6.14">Blijf dus staan. Bind de waarheid als een gordel om je middel en trek de gerechtigheid aan als een borstplaat.</verse>
+<verse osisID="Eph.6.15">Schoei je voeten met de bereidheid van het evangelie van de vrede.</verse>
+<verse osisID="Eph.6.16">Neem vooral het schild van het geloof op. Daarmee kunnen jullie alle brandende pijlen van de boze doven.</verse>
+<verse osisID="Eph.6.17">Zet de helm van de redding op en pak het zwaard van de Geest, dat is het woord van God.</verse>
+<verse osisID="Eph.6.18">Bid altijd in de Geest, met alle gebed en smeking. Blijf daarin waken en bid volhardend voor alle heiligen.</verse>
+<verse osisID="Eph.6.19">Bid ook voor mij, dat ik de juiste woorden krijg als ik mijn mond opendoe. Zo kan ik vrijmoedig het geheim van het evangelie bekendmaken.</verse>
+<verse osisID="Eph.6.20">Daarvoor ben ik een gezant in ketenen. Bid dat ik daarover vrijmoedig spreek, zoals het hoort.</verse>
+<verse osisID="Eph.6.21">Tychikus zal jullie alles vertellen over mij en over wat ik doe. Hij is een geliefde broeder en een trouwe dienaar in de Heere.</verse>
+<verse osisID="Eph.6.22">Ik stuur hem juist daarvoor naar jullie toe: om jullie te laten weten hoe het met ons gaat en om jullie hart te bemoedigen.</verse>
+<verse osisID="Eph.6.23">Vrede voor alle gelovigen, en liefde met geloof, van God de Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="Eph.6.24">De genade zij met allen die onze Heere Jezus Christus onvergankelijk liefhebben. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

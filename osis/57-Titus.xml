@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Titus">
+<title type="main">Titus</title>
+<chapter osisID="Titus.1">
+<title type="main" canonical="false">Oudsten aanstellen op Kreta</title>
+<title canonical="false">Groet</title>
+<verse osisID="Titus.1.1">Van Paulus, dienaar van God en apostel van Jezus Christus. Ik dien het geloof van de uitverkorenen van God en de kennis van de waarheid die bij de vroomheid past.</verse>
+<verse osisID="Titus.1.2">Wij leven in de hoop op het eeuwige leven. God, die niet liegen kan, heeft dat vóór alle tijden beloofd.</verse>
+<verse osisID="Titus.1.3">Op Zijn eigen tijd heeft Hij Zijn woord bekendgemaakt in de verkondiging die mij is toevertrouwd, in opdracht van God, onze Redder. Aan Titus, mijn echte zoon in het gemeenschappelijke geloof.</verse>
+<verse osisID="Titus.1.4">Genade, barmhartigheid en vrede voor jou, van God de Vader en van de Heere Jezus Christus, onze Redder.</verse>
+<title canonical="false">Wie oudste mag zijn</title>
+<verse osisID="Titus.1.5">Ik heb je op Kreta achtergelaten om af te maken wat nog ontbrak. Stel in elke stad oudsten aan, zoals ik je opgedragen heb.</verse>
+<verse osisID="Titus.1.6">Iemand komt daarvoor in aanmerking als hij onberispelijk is, man van één vrouw, en gelovige kinderen heeft die niet losbandig of ongehoorzaam zijn.</verse>
+<verse osisID="Titus.1.7">Een opziener moet namelijk onberispelijk zijn, als een beheerder van het huis van God. Hij mag niet eigenzinnig zijn, niet snel boos, niet aan de wijn verslaafd, geen ruziemaker en niet uit op oneerlijke winst.</verse>
+<verse osisID="Titus.1.8">Hij moet gastvrij zijn, het goede liefhebben, beheerst, rechtvaardig, heilig en zuiver.</verse>
+<verse osisID="Titus.1.9">Hij moet vasthouden aan het betrouwbare woord van de leer. Zo kan hij anderen bemoedigen met de gezonde leer en de tegensprekers weerleggen.</verse>
+<title canonical="false">Tegenstanders de mond snoeren</title>
+<verse osisID="Titus.1.10">Er zijn namelijk veel opstandige mensen, die leeg praten en anderen misleiden, vooral onder de besnedenen.</verse>
+<verse osisID="Titus.1.11">Zij moeten de mond gesnoerd worden. Zij zetten hele huizen op hun kop en onderwijzen wat niet hoort, uit oneerlijke winstbejag.</verse>
+<verse osisID="Titus.1.12">Een van hen, hun eigen profeet, heeft gezegd: De Kretenzers zijn altijd leugenaars, gemene beesten en luie vreters.</verse>
+<verse osisID="Titus.1.13">Dat getuigenis is waar. Wijs hen daarom scherp terecht, zodat zij gezond worden in het geloof.</verse>
+<verse osisID="Titus.1.14">Laat hen zich niet bezighouden met Joodse verzinsels en met geboden van mensen die zich van de waarheid afkeren.</verse>
+<verse osisID="Titus.1.15">Voor wie zuiver zijn is alles zuiver. Maar voor wie bevlekt en ongelovig zijn, is niets zuiver. Hun verstand en hun geweten zijn allebei bevlekt.</verse>
+<verse osisID="Titus.1.16">Zij belijden dat zij God kennen, maar met hun daden verloochenen zij Hem. Zij zijn weerzinwekkend en ongehoorzaam en deugen voor geen enkel goed werk.</verse>
+</chapter>
+<chapter osisID="Titus.2">
+<title type="main" canonical="false">De genade voedt ons op</title>
+<title canonical="false">Wat bij de gezonde leer past</title>
+<verse osisID="Titus.2.1">Maar jij moet spreken wat bij de gezonde leer past.</verse>
+<verse osisID="Titus.2.2">Zeg dat oude mannen nuchter moeten zijn, waardig en bezonnen, gezond in geloof, liefde en volharding.</verse>
+<verse osisID="Titus.2.3">Zeg dat oude vrouwen zich net zo moeten gedragen als het heiligen past. Zij mogen geen kwaadspreeksters zijn en niet aan de wijn verslaafd. Zij moeten het goede leren.</verse>
+<verse osisID="Titus.2.4">Dan kunnen zij de jonge vrouwen leren om bezonnen te zijn en hun man en hun kinderen lief te hebben.</verse>
+<verse osisID="Titus.2.5">Zij moeten beheerst en zuiver zijn, hun huis goed verzorgen, goed zijn en zich onderschikken aan hun eigen man. Zo wordt het woord van God niet gelasterd.</verse>
+<verse osisID="Titus.2.6">Roep ook de jonge mannen op om bezonnen te zijn.</verse>
+<verse osisID="Titus.2.7">Wees zelf in alles een voorbeeld van goede werken. Geef zuiver onderwijs, met waardigheid en oprechtheid.</verse>
+<verse osisID="Titus.2.8">Laat je woord gezond zijn, zodat niemand het kan afwijzen. Dan staat de tegenstander beschaamd en heeft hij niets slechts over ons te zeggen.</verse>
+<verse osisID="Titus.2.9">Roep de slaven op om zich te onderschikken aan hun eigen heren en hen in alles te behagen, zonder tegen te spreken.</verse>
+<verse osisID="Titus.2.10">Zij mogen niets achterhouden, maar moeten in alles betrouwbaar zijn. Zo maken zij de leer van God, onze Redder, in alles mooi.</verse>
+<title canonical="false">De genade is verschenen</title>
+<verse osisID="Titus.2.11">De genade van God is namelijk verschenen, die redding brengt voor alle mensen.</verse>
+<verse osisID="Titus.2.12">Die genade voedt ons op, zodat wij de goddeloosheid en de wereldse verlangens afwijzen. Wij gaan bezonnen, rechtvaardig en vroom leven in deze wereld.</verse>
+<verse osisID="Titus.2.13">Zo verwachten wij de gelukkige hoop en de verschijning van de heerlijkheid van de grote God en onze Redder Jezus Christus.</verse>
+<verse osisID="Titus.2.14">Hij heeft Zijn leven voor ons gegeven om ons vrij te kopen van alle onrecht. Zo reinigde Hij een eigen volk, vol ijver voor goede werken.</verse>
+<verse osisID="Titus.2.15">Spreek hierover, bemoedig en wijs terecht, met alle ernst. Laat niemand op je neerkijken.</verse>
+</chapter>
+<chapter osisID="Titus.3">
+<title type="main" canonical="false">Gered door Zijn barmhartigheid</title>
+<title canonical="false">Doe wat goed is</title>
+<verse osisID="Titus.3.1">Herinner hen eraan dat zij zich moeten onderschikken aan overheden en machten. Zij moeten gehoorzaam zijn en klaarstaan voor elk goed werk.</verse>
+<verse osisID="Titus.3.2">Zij mogen niemand belasteren en geen ruziemakers zijn. Zij moeten mild zijn en zachtmoedig voor alle mensen.</verse>
+<verse osisID="Titus.3.3">Ook wij waren vroeger onverstandig, ongehoorzaam en op een dwaalweg. Wij dienden allerlei verlangens en genot, leefden in slechtheid en afgunst, waren hatelijk en haatten elkaar.</verse>
+<verse osisID="Titus.3.4">Maar toen verscheen de goedheid van God, onze Redder, en Zijn liefde voor de mensen.</verse>
+<verse osisID="Titus.3.5">Hij heeft ons gered, niet door de rechtvaardige werken die wij hadden gedaan, maar naar Zijn barmhartigheid. Dat deed Hij door het bad van de wedergeboorte en de vernieuwing door de Heilige Geest.</verse>
+<verse osisID="Titus.3.6">Die Geest heeft Hij rijkelijk over ons uitgegoten door Jezus Christus, onze Redder.</verse>
+<verse osisID="Titus.3.7">Zo zijn wij rechtvaardig verklaard door Zijn genade en erfgenamen geworden, naar de hoop op het eeuwige leven.</verse>
+<verse osisID="Titus.3.8">Dit woord is betrouwbaar. Ik wil dat je dit met kracht bevestigt. Dan zullen wie in God geloven, hun best doen om goede werken te doen. Dat is goed en nuttig voor de mensen.</verse>
+<title canonical="false">Blijf weg bij ruzie</title>
+<verse osisID="Titus.3.9">Blijf weg bij dwaze vragen, geslachtslijsten, ruzies en gevechten over de wet. Die zijn nutteloos en leeg.</verse>
+<verse osisID="Titus.3.10">Wijs iemand die verdeeldheid brengt af, na hem één of twee keer gewaarschuwd te hebben.</verse>
+<verse osisID="Titus.3.11">Je weet dat zo iemand op een dwaalweg zit en zondigt. Hij veroordeelt zichzelf.</verse>
+<verse osisID="Titus.3.12">Als ik Artemas of Tychikus naar je toe stuur, doe dan je best om naar mij toe te komen in Nikopolis. Ik ben namelijk van plan daar te overwinteren.</verse>
+<verse osisID="Titus.3.13">Help Zenas, de rechtsgeleerde, en Apollos goed op weg, zodat zij niets tekortkomen.</verse>
+<verse osisID="Titus.3.14">Laten ook onze mensen leren om goede werken te doen waar dat nodig is. Dan blijven zij niet zonder vrucht.</verse>
+<verse osisID="Titus.3.15">Iedereen die bij mij is, groet je. Groet wie ons liefhebben in het geloof. De genade zij met jullie allemaal. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

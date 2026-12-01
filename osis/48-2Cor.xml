@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="2Cor">
+<title type="main">2 Korintiërs</title>
+<chapter osisID="2Cor.1">
+<title type="main" canonical="false">De God van alle troost</title>
+<title canonical="false">Troost in verdrukking</title>
+<verse osisID="2Cor.1.1">Van Paulus, apostel van Jezus Christus door de wil van God, en van Timotheüs, die bij ons hoort. Aan de gemeenschap van God in Korinthe, met alle heiligen in heel Achaje.</verse>
+<verse osisID="2Cor.1.2">Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="2Cor.1.3">Geprezen zij de God en Vader van onze Heere Jezus Christus, de Vader vol barmhartigheid en de God van alle troost.</verse>
+<verse osisID="2Cor.1.4">Hij troost ons bij alles wat wij meemaken. Zo kunnen wij anderen troosten die het moeilijk hebben, met de troost die wij zelf van God krijgen.</verse>
+<verse osisID="2Cor.1.5">Zoals het lijden van Christus overvloedig over ons komt, zo komt door Christus ook de troost overvloedig over ons.</verse>
+<verse osisID="2Cor.1.6">Hebben wij het moeilijk, dan is dat tot troost en redding voor jullie. Worden wij getroost, dan is dat ook tot jullie troost. Die troost werkt door als jullie hetzelfde lijden geduldig dragen.</verse>
+<verse osisID="2Cor.1.7">Onze hoop voor jullie staat vast. Wij weten namelijk dat jullie delen in het lijden en daarom ook delen in de troost.</verse>
+<verse osisID="2Cor.1.8">Broeders, wij willen dat jullie weten wat wij in Asia hebben meegemaakt. Wij werden zo zwaar belast dat wij het niet aankonden. Wij twijfelden zelfs of wij het zouden overleven.</verse>
+<verse osisID="2Cor.1.9">Ja, wij hadden het gevoel dat ons doodvonnis al geveld was. Zo leerden wij niet op onszelf te vertrouwen, maar op God, die de doden opwekt.</verse>
+<verse osisID="2Cor.1.10">Hij heeft ons uit zo&apos;n groot doodsgevaar gered en Hij redt ons nog. Op Hem hopen wij, dat Hij ons zal blijven redden.</verse>
+<verse osisID="2Cor.1.11">Ook jullie helpen daaraan mee met jullie gebed. Zo zullen velen God danken voor de gunst die wij door de gebeden van velen gekregen hebben.</verse>
+<title canonical="false">Waarom Paulus niet kwam</title>
+<verse osisID="2Cor.1.12">Onze roem is dit: ons geweten getuigt dat wij eerlijk en zuiver voor God geleefd hebben in de wereld, en vooral bij jullie. Dat deden wij niet met menselijke wijsheid, maar door de genade van God.</verse>
+<verse osisID="2Cor.1.13">Wij schrijven jullie niets anders dan wat jullie lezen en begrijpen. En ik hoop dat jullie het tot het einde toe zullen begrijpen.</verse>
+<verse osisID="2Cor.1.14">Jullie hebben al voor een deel begrepen dat wij jullie roem zijn, zoals jullie de onze zijn, op de dag van onze Heere Jezus.</verse>
+<verse osisID="2Cor.1.15">In dat vertrouwen wilde ik eerst naar jullie toe komen, zodat jullie een tweede blijk van genade zouden krijgen.</verse>
+<verse osisID="2Cor.1.16">Ik wilde via jullie stad naar Macedonië gaan en daarna weer bij jullie langs, om door jullie op weg geholpen te worden naar Judea.</verse>
+<verse osisID="2Cor.1.17">Was ik lichtzinnig toen ik dat van plan was? Of maak ik mijn plannen op menselijke manier, zodat ik tegelijk ja en nee zeg?</verse>
+<verse osisID="2Cor.1.18">God is trouw: ons woord aan jullie was geen ja en nee tegelijk.</verse>
+<verse osisID="2Cor.1.19">De Zoon van God, Jezus Christus, is bij jullie verkondigd door mij, Silvanus en Timotheüs. Hij was geen ja en nee, maar in Hem is het ja.</verse>
+<verse osisID="2Cor.1.20">Alle beloften van God zijn namelijk in Hem ja en in Hem amen. Zo eren wij God.</verse>
+<verse osisID="2Cor.1.21">God is het die ons samen met jullie vaststelt in Christus en die ons gezalfd heeft.</verse>
+<verse osisID="2Cor.1.22">Hij heeft ons ook verzegeld en de Geest in ons hart gegeven als onderpand.</verse>
+<verse osisID="2Cor.1.23">Ik roep God op als getuige van mijn ziel: ik ben nog niet naar Korinthe gekomen om jullie te sparen.</verse>
+<verse osisID="2Cor.1.24">Wij willen niet heersen over jullie geloof. Wij werken mee aan jullie blijdschap, want jullie staan vast door het geloof.</verse>
+</chapter>
+<chapter osisID="2Cor.2">
+<title type="main" canonical="false">Vergeving en de geur van Christus</title>
+<title canonical="false">Vergeef wie berouw heeft</title>
+<verse osisID="2Cor.2.1">Ik had bij mijzelf besloten om niet weer met verdriet naar jullie toe te komen.</verse>
+<verse osisID="2Cor.2.2">Als ik jullie verdriet doe, wie maakt mij dan blij? Alleen degene die ik verdriet gedaan heb.</verse>
+<verse osisID="2Cor.2.3">Daarom heb ik jullie dit geschreven. Zo hoef ik bij mijn komst geen verdriet te hebben van wie mij juist blij moeten maken. Ik vertrouw erop dat mijn blijdschap die van jullie allemaal is.</verse>
+<verse osisID="2Cor.2.4">Ik heb jullie geschreven vanuit veel verdriet en benauwdheid, met veel tranen. Niet om jullie verdriet te doen, maar om jullie te laten zien hoeveel ik van jullie houd.</verse>
+<verse osisID="2Cor.2.5">Heeft iemand verdriet veroorzaakt, dan deed hij dat niet bij mij, maar voor een deel bij jullie allemaal. Ik wil hem niet te zwaar belasten.</verse>
+<verse osisID="2Cor.2.6">Voor zo iemand is de straf van de meerderheid genoeg geweest.</verse>
+<verse osisID="2Cor.2.7">Jullie moeten hem nu juist vergeven en troosten. Anders wordt hij verzwolgen door al te groot verdriet.</verse>
+<verse osisID="2Cor.2.8">Daarom vraag ik jullie: laat hem merken dat jullie van hem houden.</verse>
+<verse osisID="2Cor.2.9">Ik heb namelijk geschreven om te zien of jullie de proef doorstaan en in alles gehoorzaam zijn.</verse>
+<verse osisID="2Cor.2.10">Wie jullie iets vergeven, vergeef ik ook. Wat ik vergeven heb, heb ik vergeven om jullie, voor het aangezicht van Christus. Zo krijgt de satan geen voordeel op ons.</verse>
+<verse osisID="2Cor.2.11">Wij kennen zijn plannen namelijk maar al te goed.</verse>
+<title canonical="false">De geur van de kennis van God</title>
+<verse osisID="2Cor.2.12">Toen ik in Troas kwam om het evangelie van Christus te verkondigen, ging er een deur voor mij open in de Heere.</verse>
+<verse osisID="2Cor.2.13">Toch had ik geen rust in mijn geest, omdat ik Titus niet vond. Ik nam afscheid van hen en vertrok naar Macedonië.</verse>
+<verse osisID="2Cor.2.14">God zij dank. Hij voert ons altijd mee in de overwinningsstoet van Christus. Door ons verspreidt Hij overal de geur van de kennis van Hem.</verse>
+<verse osisID="2Cor.2.15">Wij zijn voor God een goede geur van Christus, zowel bij wie gered worden als bij wie verloren gaan.</verse>
+<verse osisID="2Cor.2.16">Voor de een zijn wij een geur van dood tot dood, voor de ander een geur van leven tot leven. Wie is hiertoe in staat?</verse>
+<verse osisID="2Cor.2.17">Wij drijven geen handel in het woord van God, zoals zovelen. Wij spreken uit zuiverheid, uit God en voor Gods aangezicht, in Christus.</verse>
+</chapter>
+<chapter osisID="2Cor.3">
+<title type="main" canonical="false">Dienaren van een nieuw verbond</title>
+<title canonical="false">Jullie zijn onze brief</title>
+<verse osisID="2Cor.3.1">Beginnen wij onszelf weer aan te prijzen? Of hebben wij aanbevelingsbrieven nodig, aan jullie of van jullie, zoals sommigen?</verse>
+<verse osisID="2Cor.3.2">Jullie zijn onze brief, geschreven in ons hart, gekend en gelezen door alle mensen.</verse>
+<verse osisID="2Cor.3.3">Het is duidelijk dat jullie een brief van Christus zijn, door ons bezorgd. Die brief is niet met inkt geschreven, maar met de Geest van de levende God. Hij staat niet op stenen platen, maar op platen van vlees in het hart.</verse>
+<verse osisID="2Cor.3.4">Zo&apos;n vertrouwen hebben wij door Christus bij God.</verse>
+<verse osisID="2Cor.3.5">Niet dat wij uit onszelf iets kunnen bedenken. Ons vermogen komt uit God.</verse>
+<verse osisID="2Cor.3.6">Hij heeft ons geschikt gemaakt om dienaars van een nieuw verbond te zijn. Dat verbond is niet van de letter, maar van de Geest. De letter doodt, maar de Geest maakt levend.</verse>
+<title canonical="false">De doek van Mozes</title>
+<verse osisID="2Cor.3.7">De bediening van de dood stond met letters in steen gegrift. Toch kwam die met heerlijkheid, zodat de Israëlieten Mozes niet konden aankijken door de glans op zijn gezicht, die weer verdween.</verse>
+<verse osisID="2Cor.3.8">Zal de bediening van de Geest dan niet veel heerlijker zijn?</verse>
+<verse osisID="2Cor.3.9">Kwam de bediening van de veroordeling al met heerlijkheid, hoeveel te meer is de bediening van de gerechtigheid vol heerlijkheid.</verse>
+<verse osisID="2Cor.3.10">Wat toen heerlijk was, stelt nu zelfs niets meer voor, vergeleken met die veel grotere heerlijkheid.</verse>
+<verse osisID="2Cor.3.11">Kwam wat verdwijnt al met heerlijkheid, hoeveel te meer is dan wat blijft vol heerlijkheid.</verse>
+<verse osisID="2Cor.3.12">Omdat wij zo&apos;n hoop hebben, spreken wij met veel vrijmoedigheid.</verse>
+<verse osisID="2Cor.3.13">Wij doen niet zoals Mozes, die een doek over zijn gezicht legde. Zo konden de Israëlieten het einde van wat verdween niet zien.</verse>
+<verse osisID="2Cor.3.14">Maar hun denken werd hard. Tot op vandaag blijft diezelfde doek liggen als het oude verbond gelezen wordt. Alleen in Christus wordt hij weggenomen.</verse>
+<verse osisID="2Cor.3.15">Tot op vandaag ligt er een doek op hun hart als Mozes gelezen wordt.</verse>
+<verse osisID="2Cor.3.16">Maar zodra iemand zich tot de Heere keert, wordt de doek weggenomen.</verse>
+<verse osisID="2Cor.3.17">De Heere is de Geest. En waar de Geest van de Heere is, daar is vrijheid.</verse>
+<verse osisID="2Cor.3.18">Wij allen zien met onbedekt gezicht de heerlijkheid van de Heere, als in een spiegel. Zo worden wij veranderd naar hetzelfde beeld, van heerlijkheid tot heerlijkheid, door de Geest van de Heere.</verse>
+</chapter>
+<chapter osisID="2Cor.4">
+<title type="main" canonical="false">Een schat in aarden potten</title>
+<title canonical="false">Wij verkondigen niet onszelf</title>
+<verse osisID="2Cor.4.1">Wij hebben deze bediening gekregen door de barmhartigheid van God. Daarom geven wij de moed niet op.</verse>
+<verse osisID="2Cor.4.2">Wij hebben alles afgewezen wat je uit schaamte verbergt. Wij gaan niet sluw te werk en vervalsen het woord van God niet. Wij maken de waarheid bekend en zo bevelen wij onszelf aan bij ieders geweten, voor het aangezicht van God.</verse>
+<verse osisID="2Cor.4.3">Is ons evangelie toch bedekt, dan is het bedekt voor wie verloren gaan.</verse>
+<verse osisID="2Cor.4.4">De god van deze tijd heeft het denken van de ongelovigen verblind. Zo zien zij het licht niet van het evangelie van de heerlijkheid van Christus, die het beeld van God is.</verse>
+<verse osisID="2Cor.4.5">Wij verkondigen namelijk niet onszelf, maar Christus Jezus als de Heere. Onszelf verkondigen wij als jullie dienaren, om Jezus.</verse>
+<verse osisID="2Cor.4.6">God heeft gezegd dat het licht uit het donker zou schijnen. Hij is het die in ons hart geschenen heeft. Zo geeft Hij het licht van de kennis van de heerlijkheid van God in het gezicht van Jezus Christus.</verse>
+<title canonical="false">Kwetsbaar, maar niet verloren</title>
+<verse osisID="2Cor.4.7">Maar wij hebben deze schat in aarden potten. Zo blijkt dat die geweldige kracht van God komt en niet uit onszelf.</verse>
+<verse osisID="2Cor.4.8">Wij worden van alle kanten bedrukt, maar niet in het nauw gedreven. Wij weten het soms niet meer, maar wij wanhopen niet.</verse>
+<verse osisID="2Cor.4.9">Wij worden vervolgd, maar niet in de steek gelaten. Wij worden neergeworpen, maar niet vernietigd.</verse>
+<verse osisID="2Cor.4.10">Wij dragen altijd het sterven van de Heere Jezus in ons lichaam mee. Zo wordt ook het leven van Jezus zichtbaar in ons lichaam.</verse>
+<verse osisID="2Cor.4.11">Wij die leven, worden namelijk altijd aan de dood overgegeven om Jezus. Zo wordt ook het leven van Jezus zichtbaar in ons sterfelijke vlees.</verse>
+<verse osisID="2Cor.4.12">Zo werkt de dood in ons, maar het leven in jullie.</verse>
+<verse osisID="2Cor.4.13">Wij hebben dezelfde Geest van het geloof. Er staat geschreven: Ik heb geloofd, daarom heb ik gesproken. Ook wij geloven en daarom spreken wij.</verse>
+<verse osisID="2Cor.4.14">Wij weten dat God de Heere Jezus opgewekt heeft. Hij zal ook ons met Jezus opwekken en ons samen met jullie voor Zijn troon stellen.</verse>
+<verse osisID="2Cor.4.15">Dit alles gebeurt om jullie. Zo bereikt de genade steeds meer mensen en groeit de dankbaarheid, tot eer van God.</verse>
+<verse osisID="2Cor.4.16">Daarom geven wij de moed niet op. Onze uiterlijke mens vergaat wel, maar onze innerlijke mens wordt dag na dag vernieuwd.</verse>
+<verse osisID="2Cor.4.17">Onze lichte verdrukking gaat snel voorbij. Zij levert ons een eeuwig gewicht van heerlijkheid op, dat alles te boven gaat.</verse>
+<verse osisID="2Cor.4.18">Wij letten namelijk niet op wat je ziet, maar op wat je niet ziet. Wat je ziet is tijdelijk, maar wat je niet ziet is eeuwig.</verse>
+</chapter>
+<chapter osisID="2Cor.5">
+<title type="main" canonical="false">Het werk van de verzoening</title>
+<title canonical="false">Een huis in de hemel</title>
+<verse osisID="2Cor.5.1">Wij weten dit: als onze aardse tent wordt afgebroken, hebben wij een gebouw van God. Dat is een huis dat niet met handen gemaakt is, maar eeuwig in de hemel.</verse>
+<verse osisID="2Cor.5.2">Daarom zuchten wij ook. Wij verlangen ernaar om onze woning uit de hemel aan te trekken.</verse>
+<verse osisID="2Cor.5.3">Dan worden wij niet naakt bevonden, maar bekleed.</verse>
+<verse osisID="2Cor.5.4">Wij die in deze tent leven, zuchten onder een zware last. Wij willen niet uitgekleed worden, maar overkleed. Zo wordt het sterfelijke verslonden door het leven.</verse>
+<verse osisID="2Cor.5.5">God heeft ons hiervoor klaargemaakt. Hij heeft ons ook de Geest gegeven als onderpand.</verse>
+<verse osisID="2Cor.5.6">Wij hebben dus altijd goede moed. Wij weten dat wij, zolang wij in dit lichaam wonen, ver van de Heere wonen.</verse>
+<verse osisID="2Cor.5.7">Wij leven namelijk door geloof en niet door zien.</verse>
+<verse osisID="2Cor.5.8">Wij hebben goede moed en willen liever uit dit lichaam vertrekken en bij de Heere wonen.</verse>
+<verse osisID="2Cor.5.9">Daarom willen wij Hem graag behagen, of wij nu thuis zijn of niet.</verse>
+<verse osisID="2Cor.5.10">Wij moeten namelijk allemaal verschijnen voor de rechterstoel van Christus. Dan krijgt ieder wat hij in zijn lichaam gedaan heeft, goed of kwaad.</verse>
+<title canonical="false">Een nieuwe schepping</title>
+<verse osisID="2Cor.5.11">Wij kennen het ontzag voor de Heere, en daarom overtuigen wij mensen. Voor God liggen wij open, en ik hoop dat wij ook voor jullie geweten open liggen.</verse>
+<verse osisID="2Cor.5.12">Wij prijzen onszelf niet opnieuw bij jullie aan. Wij geven jullie reden om over ons te roemen. Zo hebben jullie iets tegenover wie roemen op het uiterlijk en niet op het hart.</verse>
+<verse osisID="2Cor.5.13">Zijn wij buiten onszelf, dan is dat voor God. Zijn wij bij ons verstand, dan is dat voor jullie.</verse>
+<verse osisID="2Cor.5.14">De liefde van Christus dringt ons. Wij zijn ervan overtuigd dat Eén voor allen gestorven is, en dat allen dus gestorven zijn.</verse>
+<verse osisID="2Cor.5.15">Hij is voor allen gestorven, zodat wie leven niet meer voor zichzelf leven. Zij leven voor Hem die voor hen gestorven en opgewekt is.</verse>
+<verse osisID="2Cor.5.16">Daarom kennen wij van nu af niemand meer naar het vlees. Hebben wij Christus naar het vlees gekend, dan kennen wij Hem nu zo niet meer.</verse>
+<verse osisID="2Cor.5.17">Is iemand in Christus, dan is hij een nieuwe schepping. Het oude is voorbij, kijk, het is allemaal nieuw geworden.</verse>
+<verse osisID="2Cor.5.18">Dit alles komt uit God. Door Jezus Christus heeft Hij ons weer met Hemzelf verbonden en ons de dienst van de verzoening gegeven.</verse>
+<verse osisID="2Cor.5.19">God was namelijk in Christus bezig de wereld met Hemzelf te verzoenen. Hij rekende hun de zonden niet aan en legde het woord van de verzoening in ons.</verse>
+<verse osisID="2Cor.5.20">Wij zijn dus gezanten van Christus. God doet door ons Zijn oproep. Namens Christus vragen wij jullie dringend: laat je met God verzoenen.</verse>
+<verse osisID="2Cor.5.21">Hij die geen zonde gekend heeft, heeft God voor ons tot zonde gemaakt. Zo zouden wij in Hem de gerechtigheid van God worden.</verse>
+</chapter>
+<chapter osisID="2Cor.6">
+<title type="main" canonical="false">Dienaren van God</title>
+<title canonical="false">Nu is de tijd van de redding</title>
+<verse osisID="2Cor.6.1">Als medewerkers van God vragen wij jullie ook dringend: ontvang de genade van God niet tevergeefs.</verse>
+<verse osisID="2Cor.6.2">Hij zegt namelijk: Op de juiste tijd heb ik je gehoord en op de dag van de redding heb ik je geholpen. Kijk, nu is die juiste tijd, nu is de dag van de redding.</verse>
+<verse osisID="2Cor.6.3">Wij geven op geen enkel punt aanstoot, zodat onze dienst niet in opspraak komt.</verse>
+<verse osisID="2Cor.6.4">Als dienaren van God bevelen wij onszelf juist in alles aan: met veel geduld, in verdrukking, nood en benauwdheid,</verse>
+<verse osisID="2Cor.6.5">onder slagen, in gevangenschap en bij oproer, met hard werken, waken en vasten,</verse>
+<verse osisID="2Cor.6.6">met zuiverheid, kennis, geduld en vriendelijkheid, met de Heilige Geest en oprechte liefde,</verse>
+<verse osisID="2Cor.6.7">met het woord van de waarheid en de kracht van God, met de wapens van de gerechtigheid links en rechts.</verse>
+<verse osisID="2Cor.6.8">Wij gaan door eer en oneer, door slechte en goede naam. Wij worden gezien als bedriegers, en toch zijn wij waar.</verse>
+<verse osisID="2Cor.6.9">Wij lijken onbekend en zijn toch bekend. Wij lijken te sterven, en kijk, wij leven. Wij worden gestraft, maar niet gedood.</verse>
+<verse osisID="2Cor.6.10">Wij lijken bedroefd, maar zijn altijd blij. Wij lijken arm, maar maken velen rijk. Wij lijken niets te hebben en bezitten toch alles.</verse>
+<title canonical="false">Blijf niet in één span met ongelovigen</title>
+<verse osisID="2Cor.6.11">Korinthiërs, wij spreken open tegen jullie en ons hart staat wijd voor jullie open.</verse>
+<verse osisID="2Cor.6.12">Bij ons is er ruimte genoeg voor jullie, maar in jullie eigen hart is die ruimte er niet.</verse>
+<verse osisID="2Cor.6.13">Geef ons hetzelfde terug. Ik spreek tot jullie als tot mijn kinderen: maak ook jullie hart wijd.</verse>
+<verse osisID="2Cor.6.14">Ga niet in één span met ongelovigen. Wat heeft gerechtigheid te maken met onrecht? En wat heeft licht gemeen met duisternis?</verse>
+<verse osisID="2Cor.6.15">Wat is de overeenkomst tussen Christus en Belial? Of wat heeft een gelovige gemeen met een ongelovige?</verse>
+<verse osisID="2Cor.6.16">Wat past er van de tempel van God bij afgoden? Wij zijn de tempel van de levende God. God heeft immers gezegd: Ik zal bij hen wonen en tussen hen leven. Ik zal hun God zijn en zij zullen mijn volk zijn.</verse>
+<verse osisID="2Cor.6.17">Daarom: Ga weg uit hun midden en zonder je af, zegt de Heere. Raak niets aan wat onrein is, dan zal ik jullie aannemen.</verse>
+<verse osisID="2Cor.6.18">Ik zal jullie Vader zijn en jullie zullen mijn zonen en dochters zijn, zegt de Heere, de Almachtige.</verse>
+</chapter>
+<chapter osisID="2Cor.7">
+<title type="main" canonical="false">Verdriet dat tot bekering leidt</title>
+<title canonical="false">Maak ruimte voor ons</title>
+<verse osisID="2Cor.7.1">Geliefden, wij hebben deze beloften. Laten wij onszelf dan reinigen van alles wat lichaam en geest bevuilt. Zo maken wij de heiliging af, in ontzag voor God.</verse>
+<verse osisID="2Cor.7.2">Maak ruimte voor ons in jullie hart. Wij hebben niemand onrecht gedaan, niemand te gronde gericht en van niemand geprofiteerd.</verse>
+<verse osisID="2Cor.7.3">Ik zeg dit niet om jullie te veroordelen. Ik heb al eerder gezegd dat jullie in ons hart zijn, om samen te sterven en samen te leven.</verse>
+<verse osisID="2Cor.7.4">Ik spreek heel open tegen jullie en ik roem veel over jullie. Ik ben vol troost en overloop van blijdschap bij alles wat wij meemaken.</verse>
+<verse osisID="2Cor.7.5">Ook toen wij in Macedonië kwamen, had ons lichaam geen rust. Wij werden van alle kanten bedrukt: van buiten strijd, van binnen vrees.</verse>
+<verse osisID="2Cor.7.6">Maar God troost wie nederig zijn. Hij heeft ons getroost door de komst van Titus.</verse>
+<verse osisID="2Cor.7.7">Niet alleen door zijn komst, maar ook door de troost die hij bij jullie gekregen had. Hij vertelde ons over jullie verlangen, jullie verdriet en jullie inzet voor mij. Daardoor werd ik nog blijer.</verse>
+<title canonical="false">Blij over jullie berouw</title>
+<verse osisID="2Cor.7.8">Ik heb jullie met mijn brief verdriet gedaan, en toch heb ik daar geen spijt van. Even had ik er wel spijt van, want ik zie dat die brief jullie een tijdje verdriet gedaan heeft.</verse>
+<verse osisID="2Cor.7.9">Nu ben ik blij. Niet omdat jullie verdriet hadden, maar omdat dat verdriet jullie tot bekering bracht. Jullie hadden verdriet zoals God het wil, dus jullie hebben door ons geen schade geleden.</verse>
+<verse osisID="2Cor.7.10">Verdriet zoals God het wil, brengt namelijk bekering en redding, en daar krijg je geen spijt van. Verdriet van de wereld brengt de dood.</verse>
+<verse osisID="2Cor.7.11">Kijk wat dit verdriet naar Gods wil bij jullie gedaan heeft. Wat een inzet, wat een verantwoording, wat een afkeer, wat een ontzag, wat een verlangen, wat een ijver, wat een recht. In alles hebben jullie laten zien dat jullie in deze zaak zuiver zijn.</verse>
+<verse osisID="2Cor.7.12">Ik heb jullie geschreven, maar niet om wie onrecht deed of om wie onrecht leed. Ik deed het zodat jullie eigen inzet voor ons duidelijk zou worden, voor het aangezicht van God.</verse>
+<verse osisID="2Cor.7.13">Daarom zijn wij getroost. En nog veel blijer waren wij over de blijdschap van Titus, want zijn geest is door jullie allemaal verkwikt.</verse>
+<verse osisID="2Cor.7.14">Ik had bij hem over jullie geroemd, en ik ben niet beschaamd geworden. Wij hebben altijd de waarheid tegen jullie gesproken, en zo bleek ook onze roem bij Titus waar te zijn.</verse>
+<verse osisID="2Cor.7.15">Zijn hart gaat nog meer naar jullie uit. Hij denkt aan de gehoorzaamheid van jullie allemaal en aan jullie ontvangst, met vrees en beven.</verse>
+<verse osisID="2Cor.7.16">Ik ben dus blij dat ik in alles op jullie kan vertrouwen.</verse>
+</chapter>
+<chapter osisID="2Cor.8">
+<title type="main" canonical="false">Geven met een gulle hand</title>
+<title canonical="false">Het voorbeeld van Macedonië</title>
+<verse osisID="2Cor.8.1">Broeders, wij maken jullie bekend wat de genade van God gedaan heeft in de gemeenschappen van Macedonië.</verse>
+<verse osisID="2Cor.8.2">Zij werden zwaar beproefd door verdrukking. Toch was hun blijdschap groot en hun diepe armoede werd een rijkdom van vrijgevigheid.</verse>
+<verse osisID="2Cor.8.3">Ik kan getuigen dat zij gaven naar vermogen, ja zelfs boven hun vermogen, en helemaal uit eigen beweging.</verse>
+<verse osisID="2Cor.8.4">Zij smeekten ons dringend of zij mochten meedoen aan deze dienst voor de heiligen.</verse>
+<verse osisID="2Cor.8.5">Zij deden meer dan wij gehoopt hadden. Zij gaven eerst zichzelf aan de Heere en daarna aan ons, door de wil van God.</verse>
+<verse osisID="2Cor.8.6">Daarom hebben wij Titus gevraagd om deze inzameling bij jullie af te maken, zoals hij haar begonnen was.</verse>
+<verse osisID="2Cor.8.7">Jullie hebben van alles in overvloed: geloof, spreken, kennis, inzet en liefde voor ons. Zorg dan dat jullie ook overvloedig zijn in deze gave.</verse>
+<verse osisID="2Cor.8.8">Ik zeg dit niet als bevel. Met de inzet van anderen wil ik toetsen of jullie liefde echt is.</verse>
+<verse osisID="2Cor.8.9">Jullie kennen de genade van onze Heere Jezus Christus. Hij was rijk, maar werd arm om jullie. Zo zouden jullie rijk worden door Zijn armoede.</verse>
+<title canonical="false">Maak de inzameling af</title>
+<verse osisID="2Cor.8.10">Ik geef jullie hierin mijn mening, want dat is goed voor jullie. Jullie zijn een jaar geleden begonnen, niet alleen met doen maar ook met willen.</verse>
+<verse osisID="2Cor.8.11">Maak het nu ook af. Jullie waren bereidwillig van harte, maak het nu af naar wat jullie hebben.</verse>
+<verse osisID="2Cor.8.12">Is de bereidwilligheid er, dan telt wat iemand heeft en niet wat hij niet heeft.</verse>
+<verse osisID="2Cor.8.13">Het is niet de bedoeling dat anderen het makkelijk krijgen en jullie het moeilijk.</verse>
+<verse osisID="2Cor.8.14">Het gaat om gelijkheid. Jullie overvloed vult nu hun tekort aan, zodat later hun overvloed jullie tekort aanvult. Zo ontstaat er gelijkheid.</verse>
+<verse osisID="2Cor.8.15">Zo staat er geschreven: Wie veel verzameld had, hield niets over, en wie weinig verzameld had, kwam niets tekort.</verse>
+<verse osisID="2Cor.8.16">God zij dank. Hij heeft dezelfde inzet voor jullie in het hart van Titus gelegd.</verse>
+<verse osisID="2Cor.8.17">Hij heeft onze oproep aangenomen. Met grote inzet is hij uit eigen beweging naar jullie toe gegaan.</verse>
+<verse osisID="2Cor.8.18">Met hem hebben wij de broeder gestuurd die om zijn werk aan het evangelie in alle gemeenschappen geprezen wordt.</verse>
+<verse osisID="2Cor.8.19">Hij is ook door de gemeenschappen aangewezen om met ons mee te reizen met deze gave. Die dienen wij tot eer van de Heere Zelf en om onze bereidwilligheid te tonen.</verse>
+<verse osisID="2Cor.8.20">Zo voorkomen wij dat iemand ons iets verwijt over deze grote gave die wij beheren.</verse>
+<verse osisID="2Cor.8.21">Wij willen namelijk doen wat goed is, niet alleen voor de Heere maar ook voor de mensen.</verse>
+<verse osisID="2Cor.8.22">Wij hebben ook onze medegelovige met hen meegestuurd. Wij hebben hem vaak beproefd en hem ijverig bevonden, en nu is hij nog ijveriger door zijn grote vertrouwen in jullie.</verse>
+<verse osisID="2Cor.8.23">Titus is mijn metgezel en medewerker bij jullie. De anderen zijn afgezanten van de gemeenschappen en een eer voor Christus.</verse>
+<verse osisID="2Cor.8.24">Laat hun dus zien dat jullie liefhebben en dat onze roem over jullie terecht is, waar de gemeenschappen bij zijn.</verse>
+</chapter>
+<chapter osisID="2Cor.9">
+<title type="main" canonical="false">God houdt van een blijmoedige gever</title>
+<title canonical="false">Zorg dat het klaarligt</title>
+<verse osisID="2Cor.9.1">Over de dienst voor de heiligen hoef ik jullie eigenlijk niet te schrijven.</verse>
+<verse osisID="2Cor.9.2">Ik ken jullie bereidwilligheid en roem daarover bij de Macedoniërs. Ik vertel dat Achaje al een jaar geleden klaarstond, en jullie ijver heeft velen aangestoken.</verse>
+<verse osisID="2Cor.9.3">Toch stuur ik deze mannen, zodat onze roem over jullie op dit punt niet loos blijkt. Ik wil dat jullie klaarstaan, zoals ik gezegd heb.</verse>
+<verse osisID="2Cor.9.4">Anders zouden wij beschaamd staan als er Macedoniërs met mij meekomen en jullie niet klaar zijn. En jullie nog meer dan wij.</verse>
+<verse osisID="2Cor.9.5">Daarom leek het mij nodig deze mannen vooruit te sturen. Zij kunnen jullie beloofde gave alvast klaarmaken. Dan ligt die klaar als een echte gave en niet als iets waar jullie toe gedwongen zijn.</verse>
+<title canonical="false">Wie rijk zaait, zal rijk oogsten</title>
+<verse osisID="2Cor.9.6">Dit bedoel ik: wie spaarzaam zaait, zal spaarzaam oogsten. En wie rijk zaait, zal rijk oogsten.</verse>
+<verse osisID="2Cor.9.7">Laat ieder geven zoals hij in zijn hart besloten heeft. Niet met verdriet of uit dwang, want God houdt van een blijmoedige gever.</verse>
+<verse osisID="2Cor.9.8">God kan jullie overvloedig genade geven. Zo hebben jullie altijd van alles genoeg en houden jullie over voor elk goed werk.</verse>
+<verse osisID="2Cor.9.9">Zo staat er geschreven: Hij deelt uit, hij geeft aan de armen. Zijn gerechtigheid blijft tot in eeuwigheid.</verse>
+<verse osisID="2Cor.9.10">God geeft zaad aan de zaaier en brood om te eten. Hij zal ook jullie zaaigoed vermeerderen en de vrucht van jullie gerechtigheid laten groeien.</verse>
+<verse osisID="2Cor.9.11">Zo worden jullie in alles rijk om vrijgevig te zijn. Door ons leidt dat tot dank aan God.</verse>
+<verse osisID="2Cor.9.12">Deze dienst vult namelijk niet alleen het tekort van de heiligen aan. Zij zorgt ook voor veel dank aan God.</verse>
+<verse osisID="2Cor.9.13">Door deze beproefde dienst eren zij God. Jullie zijn immers gehoorzaam aan het evangelie van Christus en delen vrijgevig met hen en met iedereen.</verse>
+<verse osisID="2Cor.9.14">Zij bidden voor jullie en verlangen naar jullie, om de geweldige genade van God over jullie.</verse>
+<verse osisID="2Cor.9.15">God zij dank voor Zijn onuitsprekelijke gave.</verse>
+</chapter>
+<chapter osisID="2Cor.10">
+<title type="main" canonical="false">Roemen binnen de maat</title>
+<title canonical="false">Wapens die niet van vlees en bloed zijn</title>
+<verse osisID="2Cor.10.1">Ik, Paulus, vraag jullie dringend, bij de zachtmoedigheid en vriendelijkheid van Christus. Als ik bij jullie ben, lijk ik onbeduidend, maar van ver ben ik flink tegen jullie.</verse>
+<verse osisID="2Cor.10.2">Ik hoop dat ik bij mijn komst niet flink hoef te zijn. Sommigen denken namelijk dat wij naar het vlees leven, en tegen hen durf ik wel op te treden.</verse>
+<verse osisID="2Cor.10.3">Wij leven wel in het vlees, maar wij voeren geen strijd naar het vlees.</verse>
+<verse osisID="2Cor.10.4">De wapens van onze strijd zijn niet van vlees en bloed. Zij zijn krachtig door God en breken bolwerken af.</verse>
+<verse osisID="2Cor.10.5">Wij halen redeneringen neer en alles wat zich hoog opstelt tegen de kennis van God. Wij maken elke gedachte tot gevangene van de gehoorzaamheid aan Christus.</verse>
+<verse osisID="2Cor.10.6">Wij staan klaar om elke ongehoorzaamheid te straffen, zodra jullie gehoorzaamheid volledig is.</verse>
+<title canonical="false">Niet zichzelf aanprijzen</title>
+<verse osisID="2Cor.10.7">Kijken jullie alleen naar het uiterlijk? Vertrouwt iemand erop dat hij van Christus is, laat hij dan ook dit bedenken: zoals hij van Christus is, zo zijn wij dat ook.</verse>
+<verse osisID="2Cor.10.8">Al zou ik nog meer roemen op ons gezag, dan word ik niet beschaamd. De Heere heeft ons dat gezag gegeven om op te bouwen en niet om af te breken.</verse>
+<verse osisID="2Cor.10.9">Ik wil namelijk niet de indruk wekken dat ik jullie met brieven bang wil maken.</verse>
+<verse osisID="2Cor.10.10">Zij zeggen: Zijn brieven zijn zwaar en krachtig, maar in eigen persoon is hij zwak en zijn spreken stelt niets voor.</verse>
+<verse osisID="2Cor.10.11">Laat zo iemand dit bedenken: zoals wij van ver zijn in onze brieven, zo zijn wij ook in daden als wij er zijn.</verse>
+<verse osisID="2Cor.10.12">Wij durven onszelf niet te rekenen tot wie zichzelf aanprijzen, of ons met hen te vergelijken. Zij meten zich aan zichzelf en vergelijken zich met zichzelf, en dat is onverstandig.</verse>
+<verse osisID="2Cor.10.13">Wij zullen niet roemen buiten de maat. Wij blijven binnen de maat van het gebied dat God ons toegewezen heeft, en daar horen ook jullie bij.</verse>
+<verse osisID="2Cor.10.14">Wij gaan onze grenzen niet te buiten, alsof wij niet bij jullie hoorden. Wij zijn immers met het evangelie van Christus tot bij jullie gekomen.</verse>
+<verse osisID="2Cor.10.15">Wij roemen niet buiten de maat op het werk van anderen. Wij hopen dat ons werkgebied bij jullie veel groter wordt als jullie geloof groeit.</verse>
+<verse osisID="2Cor.10.16">Dan kunnen wij het evangelie verkondigen in de streken verderop. Wij willen niet roemen op wat in het gebied van een ander al klaar is.</verse>
+<verse osisID="2Cor.10.17">Wie roemt, moet roemen in de Heere.</verse>
+<verse osisID="2Cor.10.18">Niet wie zichzelf aanprijst, maar wie door de Heere geprezen wordt, is betrouwbaar.</verse>
+</chapter>
+<chapter osisID="2Cor.11">
+<title type="main" canonical="false">Roemen in zwakheid</title>
+<title canonical="false">Valse apostelen</title>
+<verse osisID="2Cor.11.1">Ik wou dat jullie een beetje dwaasheid van mij konden verdragen. Verdraag mij maar.</verse>
+<verse osisID="2Cor.11.2">Ik ben namelijk jaloers op jullie met een jaloezie van God. Ik heb jullie uitgehuwelijkt aan één man, om jullie als een reine bruid aan Christus voor te stellen.</verse>
+<verse osisID="2Cor.11.3">Maar ik ben bang voor iets. De slang heeft Eva met sluwheid misleid. Zo kan ook jullie denken bedorven worden, weg van de eenvoud en zuiverheid voor Christus.</verse>
+<verse osisID="2Cor.11.4">Komt er iemand die een andere Jezus verkondigt dan wij, dan verdragen jullie dat maar al te goed. Hetzelfde geldt voor een andere geest of een ander evangelie dan jullie ontvangen hebben.</verse>
+<verse osisID="2Cor.11.5">Ik vind namelijk dat ik in niets minder ben dan die geweldige apostelen.</verse>
+<verse osisID="2Cor.11.6">Misschien ben ik geen groot spreker, maar in kennis ben ik dat wel. Dat hebben wij jullie op alle manieren duidelijk gemaakt.</verse>
+<verse osisID="2Cor.11.7">Heb ik gezondigd door mijzelf te vernederen zodat jullie verhoogd werden? Ik heb jullie immers het evangelie van God gratis verkondigd.</verse>
+<verse osisID="2Cor.11.8">Ik heb andere gemeenschappen beroofd door van hen geld aan te nemen, om jullie te kunnen dienen.</verse>
+<verse osisID="2Cor.11.9">Toen ik bij jullie was en tekortkwam, viel ik niemand lastig. Wat ik tekortkwam vulden de gelovigen uit Macedonië aan. Ik heb jullie in niets tot last willen zijn en dat zal ik ook niet doen.</verse>
+<verse osisID="2Cor.11.10">Zo waar de waarheid van Christus in mij is: niemand in de streken van Achaje neemt mij deze roem af.</verse>
+<verse osisID="2Cor.11.11">Waarom niet? Omdat ik niet van jullie houd? God weet wel beter.</verse>
+<verse osisID="2Cor.11.12">Wat ik doe, zal ik blijven doen. Zo neem ik de kans weg van wie graag willen roemen op dezelfde voet als wij.</verse>
+<verse osisID="2Cor.11.13">Zulke mensen zijn valse apostelen en bedrieglijke werkers. Zij doen zich voor als apostelen van Christus.</verse>
+<verse osisID="2Cor.11.14">Dat is geen wonder, want de satan zelf doet zich voor als een engel van het licht.</verse>
+<verse osisID="2Cor.11.15">Het is dus niet vreemd dat ook zijn dienaren zich voordoen als dienaren van de gerechtigheid. Hun einde zal zijn naar hun werken.</verse>
+<title canonical="false">Wat Paulus heeft meegemaakt</title>
+<verse osisID="2Cor.11.16">Ik zeg het nog eens: laat niemand denken dat ik dwaas ben. Denkt iemand dat toch, neem mij dan maar aan als een dwaas, zodat ook ik een beetje kan roemen.</verse>
+<verse osisID="2Cor.11.17">Wat ik nu zeg, zeg ik niet naar de Heere, maar als in dwaasheid, met deze stellige roem.</verse>
+<verse osisID="2Cor.11.18">Velen roemen naar het vlees, dus zal ik ook roemen.</verse>
+<verse osisID="2Cor.11.19">Jullie zijn immers wijs en verdragen graag de dwazen.</verse>
+<verse osisID="2Cor.11.20">Jullie verdragen het als iemand jullie tot slaaf maakt, uitbuit, uitkleedt, hoogmoedig is of jullie in het gezicht slaat.</verse>
+<verse osisID="2Cor.11.21">Tot mijn schande zeg ik: daarvoor waren wij te zwak. Maar durft iemand ergens in te roemen, dan durf ik dat ook. Ik spreek nu in dwaasheid.</verse>
+<verse osisID="2Cor.11.22">Zijn zij Hebreeën? Ik ook. Zijn zij Israëlieten? Ik ook. Zijn zij nageslacht van Abraham? Ik ook.</verse>
+<verse osisID="2Cor.11.23">Zijn zij dienaars van Christus? Ik spreek nu als een dwaas: ik nog meer. Ik werkte harder, zat vaker in de gevangenis, kreeg meer slagen en verkeerde vaak in doodsgevaar.</verse>
+<verse osisID="2Cor.11.24">Van de Joden kreeg ik vijf keer veertig min één slagen.</verse>
+<verse osisID="2Cor.11.25">Drie keer ben ik met stokken geslagen, één keer gestenigd en drie keer leed ik schipbreuk. Een hele nacht en dag dreef ik op zee.</verse>
+<verse osisID="2Cor.11.26">Ik was vaak op reis, in gevaar door rivieren en rovers, in gevaar van mijn eigen volk en van andere volken. Ik liep gevaar in de stad, in de woestijn, op zee en onder valse gelovigen.</verse>
+<verse osisID="2Cor.11.27">Ik werkte hard en zwoegde, sliep vaak niet, had honger en dorst. Ik vastte vaak en had het koud en had te weinig kleren.</verse>
+<verse osisID="2Cor.11.28">En dan is er nog de dagelijkse druk: mijn zorg voor alle gemeenschappen.</verse>
+<verse osisID="2Cor.11.29">Wie is er zwak zonder dat ik zwak ben? Wie struikelt zonder dat ik in brand sta?</verse>
+<verse osisID="2Cor.11.30">Moet er geroemd worden, dan roem ik over mijn zwakheid.</verse>
+<verse osisID="2Cor.11.31">De God en Vader van onze Heere Jezus Christus, die geprezen is tot in eeuwigheid, weet dat ik niet lieg.</verse>
+<verse osisID="2Cor.11.32">De stadhouder van koning Aretas in Damascus liet de stad bewaken om mij te vangen.</verse>
+<verse osisID="2Cor.11.33">Maar ik werd door een venster in een mand over de muur neergelaten en ontsnapte uit zijn handen.</verse>
+</chapter>
+<chapter osisID="2Cor.12">
+<title type="main" canonical="false">Genade genoeg</title>
+<title canonical="false">Weggevoerd tot in de derde hemel</title>
+<verse osisID="2Cor.12.1">Roemen levert niets op, maar ik zal het toch doen. Ik kom nu bij visioenen en openbaringen van de Heere.</verse>
+<verse osisID="2Cor.12.2">Ik ken een mens in Christus die veertien jaar geleden werd weggevoerd tot in de derde hemel. Of dat in het lichaam was of buiten het lichaam, weet ik niet; God weet het.</verse>
+<verse osisID="2Cor.12.3">En ik weet van deze mens, in het lichaam of buiten het lichaam weet ik niet, God weet het,</verse>
+<verse osisID="2Cor.12.4">dat hij weggevoerd werd naar het paradijs. Daar hoorde hij woorden die niet te zeggen zijn en die een mens niet mag uitspreken.</verse>
+<verse osisID="2Cor.12.5">Over zo iemand zal ik roemen, maar over mijzelf roem ik niet, behalve over mijn zwakheden.</verse>
+<verse osisID="2Cor.12.6">Wilde ik roemen, dan zou ik niet dwaas zijn, want ik zou de waarheid zeggen. Toch doe ik het niet. Ik wil niet dat iemand meer van mij denkt dan hij ziet of van mij hoort.</verse>
+<verse osisID="2Cor.12.7">En omdat die openbaringen zo bijzonder waren, kreeg ik een scherpe doorn in mijn vlees. Dat is een engel van de satan, die mij slaat, zodat ik niet hoogmoedig word.</verse>
+<verse osisID="2Cor.12.8">Hierover heb ik de Heere drie keer gebeden of die van mij zou wijken.</verse>
+<verse osisID="2Cor.12.9">Hij heeft tegen mij gezegd: Mijn genade is genoeg voor je. Mijn kracht wordt juist in zwakheid volbracht. Daarom roem ik veel liever over mijn zwakheden, zodat de kracht van Christus in mij woont.</verse>
+<verse osisID="2Cor.12.10">Daarom ben ik blij met zwakheden, beledigingen, nood, vervolging en benauwdheid, om Christus. Want als ik zwak ben, dan ben ik sterk.</verse>
+<title canonical="false">Zorg van een vader</title>
+<verse osisID="2Cor.12.11">Met dat roemen ben ik dwaas geworden, en jullie hebben mij daartoe gedwongen. Jullie hadden mij juist moeten prijzen. Ik ben namelijk in niets minder dan die geweldige apostelen, al ben ik niets.</verse>
+<verse osisID="2Cor.12.12">De kenmerken van een apostel zijn bij jullie zichtbaar geworden, met veel volharding, met tekenen, wonderen en krachten.</verse>
+<verse osisID="2Cor.12.13">Waarin hebben jullie het minder gehad dan de andere gemeenschappen? Alleen hierin, dat ik jullie zelf niet tot last was. Vergeef mij dat onrecht.</verse>
+<verse osisID="2Cor.12.14">Kijk, ik sta klaar om voor de derde keer naar jullie toe te komen, en ik zal jullie niet tot last zijn. Ik zoek niet jullie bezit, maar jullie zelf. Kinderen horen namelijk niet te sparen voor hun ouders, maar ouders voor hun kinderen.</verse>
+<verse osisID="2Cor.12.15">Ik geef graag alles uit en word zelf ook graag opgebruikt voor jullie. Houd ik meer van jullie, word ik dan minder bemind?</verse>
+<verse osisID="2Cor.12.16">Goed, ik ben jullie niet tot last geweest. Maar sluw als ik was, heb ik jullie met list gevangen, zeggen zij.</verse>
+<verse osisID="2Cor.12.17">Heb ik dan van jullie geprofiteerd door iemand die ik gestuurd heb?</verse>
+<verse osisID="2Cor.12.18">Ik heb Titus gevraagd te gaan en een medegelovige met hem meegestuurd. Heeft Titus soms van jullie geprofiteerd? Zijn wij niet in dezelfde geest opgetreden en in dezelfde voetstappen gegaan?</verse>
+<verse osisID="2Cor.12.19">Denken jullie de hele tijd dat wij ons bij jullie verdedigen? Wij spreken voor het aangezicht van God, in Christus. En dit alles, geliefden, is om jullie op te bouwen.</verse>
+<verse osisID="2Cor.12.20">Ik ben namelijk bang dat ik jullie bij mijn komst anders aantref dan ik wil. En dat jullie mij anders aantreffen dan jullie willen. Ik ben bang voor ruzie, jaloezie, woede, geroddel, achterklap, hoogmoed en wanorde.</verse>
+<verse osisID="2Cor.12.21">Ik ben bang dat mijn God mij bij mijn komst opnieuw vernedert bij jullie. Dan zou ik moeten treuren over velen die vroeger gezondigd hebben en zich niet bekeerd hebben van hun onreinheid, ontucht en losbandigheid.</verse>
+</chapter>
+<chapter osisID="2Cor.13">
+<title type="main" canonical="false">Onderzoek jezelf</title>
+<title canonical="false">De derde keer dat ik kom</title>
+<verse osisID="2Cor.13.1">Dit is de derde keer dat ik naar jullie toe kom. Elke zaak moet vaststaan op het woord van twee of drie getuigen.</verse>
+<verse osisID="2Cor.13.2">Ik heb het al eerder gezegd, bij mijn tweede bezoek, en ik zeg het nu van ver. Kom ik weer, dan zal ik wie vroeger gezondigd hebben en alle anderen niet sparen.</verse>
+<verse osisID="2Cor.13.3">Jullie zoeken immers een bewijs dat Christus in mij spreekt. Hij is niet zwak tegenover jullie, maar sterk onder jullie.</verse>
+<verse osisID="2Cor.13.4">Hij is wel gekruisigd in zwakheid, maar Hij leeft door de kracht van God. Ook wij zijn zwak in Hem, maar wij zullen met Hem leven door de kracht van God, voor jullie.</verse>
+<verse osisID="2Cor.13.5">Onderzoek jezelf of jullie in het geloof zijn. Toets jezelf. Weten jullie niet van jezelf dat Jezus Christus in jullie is? Anders zouden jullie afgewezen zijn.</verse>
+<verse osisID="2Cor.13.6">Ik hoop dat jullie zullen inzien dat wij niet afgewezen zijn.</verse>
+<verse osisID="2Cor.13.7">Wij bidden God dat jullie geen kwaad doen. Niet om zelf goedgekeurd te lijken, maar zodat jullie het goede doen, ook al lijken wij dan afgewezen.</verse>
+<verse osisID="2Cor.13.8">Wij kunnen namelijk niets tegen de waarheid doen, alleen voor de waarheid.</verse>
+<verse osisID="2Cor.13.9">Wij zijn blij als wij zwak zijn en jullie sterk. Wij bidden ook hierom: dat jullie volmaakt worden.</verse>
+<verse osisID="2Cor.13.10">Daarom schrijf ik dit van ver. Zo hoef ik bij mijn komst niet streng te zijn met het gezag dat de Heere mij gegeven heeft. Dat gezag is om op te bouwen, niet om af te breken.</verse>
+<title canonical="false">Slotgroet</title>
+<verse osisID="2Cor.13.11">Broeders, wees verder blij. Laat je terechtbrengen, laat je bemoedigen, wees eensgezind en leef in vrede. Dan zal de God van liefde en vrede met jullie zijn.</verse>
+<verse osisID="2Cor.13.12">Groet elkaar met een heilige kus. Alle heiligen groeten jullie.</verse>
+<verse osisID="2Cor.13.13">De genade van de Heere Jezus Christus, de liefde van God en de gemeenschap van de Heilige Geest zij met jullie allemaal. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="1Thess">
+<title type="main">1 Thessalonicenzen</title>
+<chapter osisID="1Thess.1">
+<title type="main" canonical="false">Een voorbeeld voor alle gelovigen</title>
+<title canonical="false">Dank voor jullie geloof</title>
+<verse osisID="1Thess.1.1">Van Paulus, Silvanus en Timotheüs. Aan de gemeenschap van Tessalonicensen, die in God de Vader en de Heere Jezus Christus is. Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="1Thess.1.2">Wij danken God altijd voor jullie allemaal en denken aan jullie in onze gebeden.</verse>
+<verse osisID="1Thess.1.3">Steeds denken wij voor onze God en Vader aan jullie. Wij denken aan het werk van jullie geloof, de inzet van jullie liefde en jullie volharding in de hoop op onze Heere Jezus Christus.</verse>
+<verse osisID="1Thess.1.4">Broeders, jullie zijn geliefd en wij weten dat God jullie uitgekozen heeft.</verse>
+<verse osisID="1Thess.1.5">Ons evangelie kwam namelijk niet alleen met woorden bij jullie, maar ook met kracht, met de Heilige Geest en met volle zekerheid. Jullie weten hoe wij onder jullie geleefd hebben, om jullie te helpen.</verse>
+<verse osisID="1Thess.1.6">En jullie zijn ons en de Heere gaan volgen. Jullie hebben het woord aangenomen in veel verdrukking, met blijdschap van de Heilige Geest.</verse>
+<verse osisID="1Thess.1.7">Zo zijn jullie een voorbeeld geworden voor alle gelovigen in Macedonië en Achaje.</verse>
+<verse osisID="1Thess.1.8">Van jullie uit heeft het woord van de Heere geklonken, niet alleen in Macedonië en Achaje. Overal is jullie geloof in God bekend geworden, zodat wij daar niets over hoeven te zeggen.</verse>
+<verse osisID="1Thess.1.9">De mensen vertellen zelf hoe wij bij jullie ontvangen zijn. Zij vertellen hoe jullie je van de afgoden tot God bekeerd hebben, om de levende en echte God te dienen.</verse>
+<verse osisID="1Thess.1.10">En om Zijn Zoon uit de hemel te verwachten, die God uit de doden heeft opgewekt: Jezus, die ons redt van de toorn die komt.</verse>
+</chapter>
+<chapter osisID="1Thess.2">
+<title type="main" canonical="false">Hoe wij bij jullie waren</title>
+<title canonical="false">Eerlijk en zorgzaam</title>
+<verse osisID="1Thess.2.1">Broeders, jullie weten zelf dat ons bezoek bij jullie niet voor niets is geweest.</verse>
+<verse osisID="1Thess.2.2">Wij hadden eerst geleden en waren mishandeld in Filippi, zoals jullie weten. Toch kregen wij vrijmoedigheid in onze God om het evangelie van God aan jullie te brengen, onder veel tegenstand.</verse>
+<verse osisID="1Thess.2.3">Onze oproep kwam niet uit dwaling, niet uit onreinheid en niet met bedrog.</verse>
+<verse osisID="1Thess.2.4">God heeft ons beproefd en ons het evangelie toevertrouwd. Zo spreken wij, niet om mensen te behagen maar God, die ons hart toetst.</verse>
+<verse osisID="1Thess.2.5">Wij hebben nooit gevleid, zoals jullie weten, en nooit iets verborgen uit hebzucht. God is getuige.</verse>
+<verse osisID="1Thess.2.6">Wij zochten geen eer bij mensen, niet bij jullie en niet bij anderen. Als apostelen van Christus hadden wij jullie tot last kunnen zijn.</verse>
+<verse osisID="1Thess.2.7">Maar wij waren vriendelijk onder jullie, zoals een moeder haar kinderen koestert.</verse>
+<verse osisID="1Thess.2.8">Wij waren zo op jullie gesteld dat wij jullie graag niet alleen het evangelie van God gaven, maar ook onszelf. Jullie waren ons namelijk lief geworden.</verse>
+<verse osisID="1Thess.2.9">Broeders, jullie herinneren je ons harde werken. Wij werkten dag en nacht om niemand van jullie tot last te zijn, terwijl wij het evangelie van God verkondigden.</verse>
+<verse osisID="1Thess.2.10">Jullie zijn getuigen, en God ook, hoe heilig, rechtvaardig en onberispelijk wij waren bij jullie die geloven.</verse>
+<verse osisID="1Thess.2.11">Jullie weten hoe wij ieder van jullie bemoedigden en troostten, zoals een vader zijn kinderen doet.</verse>
+<verse osisID="1Thess.2.12">Wij drongen erop aan dat jullie zouden leven zoals het God past, die jullie roept tot Zijn Koninkrijk en heerlijkheid.</verse>
+<title canonical="false">Jullie hebben het woord aangenomen</title>
+<verse osisID="1Thess.2.13">Daarom danken wij God ook steeds. Jullie hebben het woord van God dat jullie van ons hoorden, niet aangenomen als woord van mensen. Jullie namen het aan als wat het echt is: het woord van God, dat ook werkt in jullie die geloven.</verse>
+<verse osisID="1Thess.2.14">Broeders, jullie zijn gaan lijken op de gemeenschappen van God in Judea, die in Christus Jezus zijn. Jullie hebben namelijk hetzelfde geleden van je eigen volksgenoten als zij van de Joden.</verse>
+<verse osisID="1Thess.2.15">Die hebben de Heere Jezus gedood en hun eigen profeten, en ons vervolgd. Zij behagen God niet en staan tegenover alle mensen.</verse>
+<verse osisID="1Thess.2.16">Zij houden ons tegen om tot de volken te spreken over hun redding. Zo maken zij de maat van hun zonden vol. Maar de toorn is over hen gekomen, tot het einde toe.</verse>
+<verse osisID="1Thess.2.17">Broeders, wij zijn korte tijd van jullie gescheiden geweest, uit het oog maar niet uit het hart. Daardoor hebben wij des te meer ons best gedaan om jullie te zien, met groot verlangen.</verse>
+<verse osisID="1Thess.2.18">Daarom wilden wij naar jullie toe komen, ik, Paulus, zelfs meer dan eens. Maar de satan heeft ons tegengehouden.</verse>
+<verse osisID="1Thess.2.19">Wat is namelijk onze hoop, onze blijdschap, onze erekroon? Zijn jullie dat niet, voor onze Heere Jezus Christus bij Zijn komst?</verse>
+<verse osisID="1Thess.2.20">Jullie zijn onze eer en blijdschap.</verse>
+</chapter>
+<chapter osisID="1Thess.3">
+<title type="main" canonical="false">Het bericht van Timotheüs</title>
+<title canonical="false">Timotheüs gestuurd</title>
+<verse osisID="1Thess.3.1">Wij konden het niet langer uithouden. Daarom besloten wij om alleen in Athene achter te blijven.</verse>
+<verse osisID="1Thess.3.2">Wij stuurden Timotheüs, onze broeder en dienaar van God en onze medewerker in het evangelie van Christus. Hij moest jullie versterken en bemoedigen in jullie geloof.</verse>
+<verse osisID="1Thess.3.3">Zo zou niemand wankelen door deze verdrukkingen. Jullie weten zelf dat wij daarvoor bestemd zijn.</verse>
+<verse osisID="1Thess.3.4">Toen wij bij jullie waren, zeiden wij al dat wij verdrukt zouden worden. En zo is het ook gebeurd, zoals jullie weten.</verse>
+<verse osisID="1Thess.3.5">Daarom kon ik het ook niet langer uithouden en stuurde ik hem, om te horen hoe jullie geloof erbij stond. Ik was bang dat de verleider jullie verleid had en dat ons werk voor niets was.</verse>
+<title canonical="false">Goed nieuws en gebed</title>
+<verse osisID="1Thess.3.6">Maar nu is Timotheüs bij ons teruggekomen. Hij bracht goed nieuws over jullie geloof en liefde. Jullie denken altijd goed over ons en verlangen ernaar ons te zien, zoals wij naar jullie.</verse>
+<verse osisID="1Thess.3.7">Broeders, daardoor zijn wij in al onze verdrukking en nood bemoedigd door jullie geloof.</verse>
+<verse osisID="1Thess.3.8">Nu leven wij weer op, als jullie vast staan in de Heere.</verse>
+<verse osisID="1Thess.3.9">Hoe kunnen wij God genoeg danken voor jullie, om alle blijdschap die wij om jullie hebben voor onze God?</verse>
+<verse osisID="1Thess.3.10">Dag en nacht bidden wij vurig of wij jullie mogen zien en mogen aanvullen wat aan jullie geloof ontbreekt.</verse>
+<verse osisID="1Thess.3.11">Laat onze God en Vader Zelf en onze Heere Jezus onze weg naar jullie banen.</verse>
+<verse osisID="1Thess.3.12">En laat de Heere jullie laten groeien en overvloeien in liefde voor elkaar en voor iedereen, zoals wij dat zijn voor jullie.</verse>
+<verse osisID="1Thess.3.13">Zo zal Hij jullie hart versterken. Dan zijn jullie onberispelijk en heilig voor onze God en Vader, bij de komst van onze Heere Jezus met al Zijn heiligen.</verse>
+</chapter>
+<chapter osisID="1Thess.4">
+<title type="main" canonical="false">Als Christus terugkomt</title>
+<title canonical="false">Leven zoals God het wil</title>
+<verse osisID="1Thess.4.1">Broeders, verder vragen wij jullie dringend in de Heere Jezus: jullie hebben van ons geleerd hoe jullie moeten leven en God behagen. Doe dat dan ook steeds meer.</verse>
+<verse osisID="1Thess.4.2">Jullie weten welke opdrachten wij jullie gegeven hebben, namens de Heere Jezus.</verse>
+<verse osisID="1Thess.4.3">Dit is namelijk de wil van God: jullie heiliging. Blijf weg van de ontucht.</verse>
+<verse osisID="1Thess.4.4">Laat ieder van jullie zijn eigen lichaam bezitten in heiliging en eer.</verse>
+<verse osisID="1Thess.4.5">Niet met begeerte en hartstocht, zoals de volken die God niet kennen.</verse>
+<verse osisID="1Thess.4.6">Laat niemand zijn broeder te na komen of hem in zaken bedriegen. De Heere straft dat allemaal, zoals wij jullie eerder gezegd en verzekerd hebben.</verse>
+<verse osisID="1Thess.4.7">God heeft ons namelijk niet geroepen tot onreinheid, maar tot heiliging.</verse>
+<verse osisID="1Thess.4.8">Wie dit verwerpt, verwerpt dus geen mens maar God, die ook Zijn Heilige Geest in ons gegeven heeft.</verse>
+<verse osisID="1Thess.4.9">Over de onderlinge liefde hoef ik jullie niet te schrijven. Jullie zijn zelf door God geleerd om elkaar lief te hebben.</verse>
+<verse osisID="1Thess.4.10">Jullie doen dat ook voor alle gelovigen in heel Macedonië. Broeders, wij vragen jullie dringend om daarin nog meer te groeien.</verse>
+<verse osisID="1Thess.4.11">Doe je best om rustig te leven, je eigen zaken te doen en met je eigen handen te werken, zoals wij jullie opgedragen hebben.</verse>
+<verse osisID="1Thess.4.12">Dan leven jullie netjes tegenover wie buiten staan en komen jullie niets tekort.</verse>
+<title canonical="false">Wie gestorven zijn</title>
+<verse osisID="1Thess.4.13">Broeders, wij willen dat jullie weten hoe het zit met wie gestorven zijn. Dan hoeven jullie geen verdriet te hebben zoals de anderen, die geen hoop hebben.</verse>
+<verse osisID="1Thess.4.14">Wij geloven immers dat Jezus gestorven en opgestaan is. Zo zal God ook wie in Jezus gestorven zijn met Hem meebrengen.</verse>
+<verse osisID="1Thess.4.15">Dit zeggen wij jullie met een woord van de Heere. Wij die in leven blijven tot Zijn komst, gaan hun die gestorven zijn niet voor.</verse>
+<verse osisID="1Thess.4.16">De Heere Zelf zal namelijk neerdalen uit de hemel, met een bevel, met de stem van een aartsengel en met de bazuin van God. En wie in Christus gestorven zijn, zullen eerst opstaan.</verse>
+<verse osisID="1Thess.4.17">Daarna zullen wij die in leven zijn samen met hen worden weggevoerd in de wolken, de Heere tegemoet in de lucht. En zo zullen wij altijd bij de Heere zijn.</verse>
+<verse osisID="1Thess.4.18">Bemoedig elkaar dus met deze woorden.</verse>
+</chapter>
+<chapter osisID="1Thess.5">
+<title type="main" canonical="false">Kinderen van het licht</title>
+<title canonical="false">Die dag komt als een dief</title>
+<verse osisID="1Thess.5.1">Broeders, over tijden en gelegenheden hoeft men jullie niet te schrijven.</verse>
+<verse osisID="1Thess.5.2">Jullie weten zelf heel goed dat de dag van de Heere komt als een dief in de nacht.</verse>
+<verse osisID="1Thess.5.3">Als zij zeggen: Er is vrede en veiligheid, dan overvalt hen plotseling de ondergang, zoals weeën een zwangere vrouw. En zij zullen niet ontkomen.</verse>
+<verse osisID="1Thess.5.4">Broeders, jullie leven niet in het donker, zodat die dag jullie als een dief zou overvallen.</verse>
+<verse osisID="1Thess.5.5">Jullie zijn allemaal kinderen van het licht en kinderen van de dag. Wij horen niet bij de nacht of bij de duisternis.</verse>
+<verse osisID="1Thess.5.6">Laten wij dus niet slapen zoals de anderen, maar waken en nuchter zijn.</verse>
+<verse osisID="1Thess.5.7">Wie slapen, slapen namelijk &apos;s nachts, en wie dronken zijn, zijn &apos;s nachts dronken.</verse>
+<verse osisID="1Thess.5.8">Maar wij horen bij de dag. Laten wij dan nuchter zijn, met het geloof en de liefde als borstplaat en de hoop op redding als helm.</verse>
+<verse osisID="1Thess.5.9">God heeft ons namelijk niet bestemd tot toorn, maar om redding te krijgen door onze Heere Jezus Christus.</verse>
+<verse osisID="1Thess.5.10">Hij is voor ons gestorven, zodat wij samen met Hem leven, of wij nu waken of slapen.</verse>
+<verse osisID="1Thess.5.11">Bemoedig elkaar dus en bouw elkaar op, zoals jullie ook doen.</verse>
+<title canonical="false">Laatste aanwijzingen</title>
+<verse osisID="1Thess.5.12">Broeders, wij vragen jullie: erken wie onder jullie hard werken, jullie leiden in de Heere en jullie terechtwijzen.</verse>
+<verse osisID="1Thess.5.13">Waardeer hen heel hoog in liefde om hun werk. Leef in vrede met elkaar.</verse>
+<verse osisID="1Thess.5.14">Broeders, wij vragen jullie: wijs de ongeregelden terecht, bemoedig de moedelozen, steun de zwakken en heb geduld met iedereen.</verse>
+<verse osisID="1Thess.5.15">Zorg dat niemand kwaad met kwaad vergeldt. Jaag altijd het goede na, voor elkaar en voor iedereen.</verse>
+<verse osisID="1Thess.5.16">Wees altijd blij.</verse>
+<verse osisID="1Thess.5.17">Bid zonder ophouden.</verse>
+<verse osisID="1Thess.5.18">Dank God in alles. Dat is namelijk de wil van God in Christus Jezus voor jullie.</verse>
+<verse osisID="1Thess.5.19">Blus de Geest niet uit.</verse>
+<verse osisID="1Thess.5.20">Minacht de profetieën niet.</verse>
+<verse osisID="1Thess.5.21">Toets alles en houd vast aan het goede.</verse>
+<verse osisID="1Thess.5.22">Blijf weg van elke vorm van kwaad.</verse>
+<verse osisID="1Thess.5.23">Laat de God van de vrede Zelf jullie helemaal heiligen. En laat jullie geest, ziel en lichaam volledig onberispelijk bewaard worden bij de komst van onze Heere Jezus Christus.</verse>
+<verse osisID="1Thess.5.24">Hij die jullie roept, is trouw. Hij zal het ook doen.</verse>
+<verse osisID="1Thess.5.25">Broeders, bid voor ons.</verse>
+<verse osisID="1Thess.5.26">Groet alle gelovigen met een heilige kus.</verse>
+<verse osisID="1Thess.5.27">Ik bezweer jullie bij de Heere dat deze brief aan alle heiligen wordt voorgelezen.</verse>
+<verse osisID="1Thess.5.28">De genade van onze Heere Jezus Christus zij met jullie. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

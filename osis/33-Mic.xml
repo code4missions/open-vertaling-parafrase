@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Mic">
+<title type="main">Micha</title>
+<chapter osisID="Mic.1">
+<title type="main" canonical="false">De HEERE komt uit Zijn plaats</title>
+<title canonical="false">De bergen smelten onder Hem</title>
+<verse osisID="Mic.1.1">Het woord van de <divineName>HEERE</divineName> dat kwam tot Micha uit Moreset. Dat was in de dagen van Jotham, Achaz en Hizkia, koningen van Juda. Dit heeft hij gezien over Samaria en Jeruzalem.</verse>
+<verse osisID="Mic.1.2">Hoor, alle volken! Let op, aarde en alles wat daarop is. De Heere <divineName>HEERE</divineName> zal getuige tegen jullie zijn, de Heere vanuit Zijn heilige tempel.</verse>
+<verse osisID="Mic.1.3">Want kijk, de <divineName>HEERE</divineName> gaat uit Zijn plaats. Hij daalt af en loopt over de hoogten van de aarde.</verse>
+<verse osisID="Mic.1.4">De bergen smelten onder Hem en de dalen scheuren open, als was voor het vuur, als water dat een helling af stort.</verse>
+<verse osisID="Mic.1.5">Dit alles gebeurt om de overtreding van Jakob en om de zonden van het volk van Israël. Wat is het begin van de overtreding van Jakob? Is dat niet Samaria? En wat zijn de offerhoogten van Juda? Is dat niet Jeruzalem?</verse>
+<verse osisID="Mic.1.6">Daarom zal ik Samaria tot een puinhoop in het veld maken, tot een plek om wijnstokken te planten. Ik zal haar stenen het dal in storten en haar fundamenten blootleggen.</verse>
+<verse osisID="Mic.1.7">Al haar gesneden beelden zullen verbrijzeld worden. Al haar geschenken zullen met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want zij verzamelde ze van ontrouw en tot ontrouw zullen zij terugkeren.</verse>
+<title canonical="false">Een klacht over de steden</title>
+<verse osisID="Mic.1.8">Daarom zal ik klagen en jammeren. Ik zal blootsvoets en naakt rondlopen. Ik zal huilen als de jakhalzen en treuren als de struisvogels.</verse>
+<verse osisID="Mic.1.9">Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. De plaag heeft de poort van mijn volk bereikt, tot aan Jeruzalem.</verse>
+<verse osisID="Mic.1.10">Vertel het niet in Gath en huil niet zo luid. Wentel je in het stof in Beth-Afra.</verse>
+<verse osisID="Mic.1.11">Trek verder, bewoners van Safir, naakt en beschaamd. De bewoners van Zaänan komen niet naar buiten. In Beth-Haëzel wordt gerouwd; hij neemt zijn steun van jullie weg.</verse>
+<verse osisID="Mic.1.12">De bewoners van Maroth wachten angstig op iets goeds. Maar onheil daalde van de <divineName>HEERE</divineName> af, tot aan de poort van Jeruzalem.</verse>
+<verse osisID="Mic.1.13">Span de paarden voor de wagen, bewoners van Lachis. Daar begon de zonde voor de dochter van Sion. Want bij jullie zijn de overtredingen van Israël gevonden.</verse>
+<verse osisID="Mic.1.14">Daarom moet je afscheidsgeschenken geven aan Moreset-Gath. De huizen van Achzib zullen de koningen van Israël bedriegen.</verse>
+<verse osisID="Mic.1.15">Ik zal een veroveraar naar je toe brengen, bewoners van Maresa. De heerlijkheid van Israël zal komen tot aan Adullam.</verse>
+<verse osisID="Mic.1.16">Scheer je kaal om je geliefde kinderen. Maak je hoofd zo kaal als een gier, want zij worden van jullie weggevoerd.</verse>
+</chapter>
+<chapter osisID="Mic.2">
+<title type="main" canonical="false">Zij begeren akkers en roven ze</title>
+<title canonical="false">Wee wie kwaad bedenken</title>
+<verse osisID="Mic.2.1">Wee wie onrecht bedenken en op hun bed kwaad beramen. In het licht van de morgen voeren zij het uit, want zij hebben de macht ervoor.</verse>
+<verse osisID="Mic.2.2">Zij begeren akkers en roven ze. Zij begeren huizen en nemen ze mee. Zo doen zij een man geweld aan en zijn gezin, ja iedereen en zijn erfdeel.</verse>
+<verse osisID="Mic.2.3">Daarom zegt de <divineName>HEERE</divineName> dit: kijk, ik bedenk onheil over dit geslacht. Jullie zullen je nek er niet uit kunnen trekken en niet meer rechtop lopen. Want het zal een slechte tijd zijn.</verse>
+<verse osisID="Mic.2.4">Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: wij zijn helemaal verwoest. Hij verdeelt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.</verse>
+<verse osisID="Mic.2.5">Daarom zul je niemand hebben die het meetlint uitwerpt bij het loten, in de vergadering van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Mic.2.6">Zij zeggen: jullie moeten niet profeteren. Laat zij niet zo profeteren; over deze dingen komt geen schande over ons.</verse>
+<verse osisID="Mic.2.7">Mag men zo spreken, huis van Jakob? Heeft de Geest van de <divineName>HEERE</divineName> geen geduld meer? Zijn dit Zijn daden? Doen mijn woorden geen goed bij wie eerlijk leeft?</verse>
+<title canonical="false">Ik zal Jakob verzamelen</title>
+<verse osisID="Mic.2.8">Maar sinds kort staat mijn volk op als een vijand. Jullie stropen de mantel af van mensen die zorgeloos voorbijlopen, terug uit de strijd.</verse>
+<verse osisID="Mic.2.9">De vrouwen van mijn volk verjagen jullie uit hun mooie huizen. Hun kinderen nemen jullie mijn pracht voor altijd af.</verse>
+<verse osisID="Mic.2.10">Sta op en ga weg, want hier is geen rust. Dit land is onrein en het zal jullie te gronde richten, met een zware ondergang.</verse>
+<verse osisID="Mic.2.11">Stel dat iemand met wind rondloopt en leugens vertelt: ik zal voor je profeteren over wijn en sterke drank. Dan is dat de profeet die dit volk wil.</verse>
+<verse osisID="Mic.2.12">Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen in de kooi, als een kudde in de wei. Het zal er gonzen van de mensen.</verse>
+<verse osisID="Mic.2.13">Wie de bres slaat, trekt voor hen uit. Zij zullen doorbreken, door de poort gaan en naar buiten trekken. Hun koning gaat voor hen uit en de <divineName>HEERE</divineName> loopt voorop.</verse>
+</chapter>
+<chapter osisID="Mic.3">
+<title type="main" canonical="false">Leiders die het recht verdraaien</title>
+<title canonical="false">Zij eten het vlees van mijn volk</title>
+<verse osisID="Mic.3.1">Toen zei ik: Hoor toch, leiders van Jakob en bestuurders van het volk van Israël! Moeten jullie het recht niet kennen?</verse>
+<verse osisID="Mic.3.2">Zij haten het goede en houden van het kwade. Zij stropen de huid van mijn volk af en het vlees van hun botten.</verse>
+<verse osisID="Mic.3.3">Ja, zij zijn het die het vlees van mijn volk eten. Zij stropen hun huid af en breken hun botten. Zij hakken hen in stukken als vlees in een pot, als vlees midden in een ketel.</verse>
+<verse osisID="Mic.3.4">Dan zullen zij tot de <divineName>HEERE</divineName> roepen, maar Hij zal hen niet antwoorden. Hij zal Zijn gezicht op die tijd voor hen verbergen, omdat zij zulke slechte dingen gedaan hebben.</verse>
+<verse osisID="Mic.3.5">Dit zegt de <divineName>HEERE</divineName> over de profeten die mijn volk misleiden. Als zij iets te bijten krijgen, roepen zij: vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog.</verse>
+<verse osisID="Mic.3.6">Daarom wordt het nacht voor jullie, zonder visioen. Het wordt donker voor jullie, zonder waarzegging. De zon zal ondergaan over deze profeten en de dag wordt zwart boven hen.</verse>
+<verse osisID="Mic.3.7">De zieners zullen beschaamd staan en de waarzeggers rood van schaamte. Zij zullen allemaal hun snor bedekken, want er komt geen antwoord van God.</verse>
+<verse osisID="Mic.3.8">Maar ik ben vol kracht door de Geest van de <divineName>HEERE</divineName>, vol recht en moed. Zo kan ik Jakob zijn overtreding bekendmaken en Israël zijn zonde.</verse>
+<title canonical="false">Sion zal als een akker geploegd worden</title>
+<verse osisID="Mic.3.9">Hoor dit toch, leiders van het huis van Jakob en bestuurders van het volk van Israël. Jullie hebben een afkeer van het recht en verdraaien alles wat eerlijk is.</verse>
+<verse osisID="Mic.3.10">Jullie bouwen Sion met bloed en Jeruzalem met onrecht.</verse>
+<verse osisID="Mic.3.11">Haar leiders spreken recht voor geschenken. Haar priesters onderwijzen voor geld en haar profeten waarzeggen voor betaling. Toch steunen zij op de <divineName>HEERE</divineName> en zeggen: is de <divineName>HEERE</divineName> niet in ons midden? Ons zal geen onheil overkomen.</verse>
+<verse osisID="Mic.3.12">Daarom zal Sion om jullie als een akker geploegd worden. Jeruzalem zal een puinhoop worden en de tempelberg een beboste hoogte.</verse>
+</chapter>
+<chapter osisID="Mic.4">
+<title type="main" canonical="false">Zwaarden omgesmeed tot ploegen</title>
+<title canonical="false">De berg van het huis van de HEERE</title>
+<verse osisID="Mic.4.1">Aan het einde van de dagen zal de berg van het huis van de <divineName>HEERE</divineName> vast staan op de top van de bergen. Hij zal hoger zijn dan de heuvels en de volken zullen ernaartoe stromen.</verse>
+<verse osisID="Mic.4.2">Veel volken zullen gaan en zeggen: Kom, laten wij opgaan naar de berg van de <divineName>HEERE</divineName> en naar het huis van de God van Jakob. Dan zal Hij ons Zijn wegen leren en zullen wij op Zijn paden gaan. Want uit Sion komt de wet en uit Jeruzalem het woord van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Mic.4.3">Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot ploegen en hun speren tot snoeimessen. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.</verse>
+<verse osisID="Mic.4.4">Ieder zal zitten onder zijn wijnstok en onder zijn vijgenboom, en niemand zal hen opschrikken. Want de mond van de <divineName>HEERE</divineName> van de legermachten heeft het gesproken.</verse>
+<verse osisID="Mic.4.5">Alle volken gaan hun weg in de naam van hun eigen god. Maar wij zullen onze weg gaan in de naam van de <divineName>HEERE</divineName>, onze God, voor eeuwig en altijd.</verse>
+<verse osisID="Mic.4.6">Op die dag, zegt de <divineName>HEERE</divineName>, zal ik bijeenbrengen wie kreupel was. Ik zal verzamelen wie verdreven was en wie ik geslagen had.</verse>
+<verse osisID="Mic.4.7">Ik zal wie kreupel was tot een overblijfsel maken. Wie ver weg verstoten was, maak ik tot een machtig volk. De <divineName>HEERE</divineName> zal Koning over hen zijn op de berg Sion, van nu af tot in eeuwigheid.</verse>
+<verse osisID="Mic.4.8">En jij, wachttoren van de kudde, heuvel van de dochter van Sion: naar jou zal de vroegere heerschappij terugkomen. Jij krijgt het koningschap van Jeruzalem terug.</verse>
+<title canonical="false">Naar Babel en toch gered</title>
+<verse osisID="Mic.4.9">Waarom schreeuw je nu zo hard? Is er geen koning bij je? Is je raadsman omgekomen, zodat pijn je overvalt als bij een barende vrouw?</verse>
+<verse osisID="Mic.4.10">Krimp ineen en pers, dochter van Sion, als een barende vrouw. Want nu moet je de stad uit en in het open veld wonen. Je zult tot in Babel komen. Maar daar zul je gered worden; daar zal de <divineName>HEERE</divineName> je verlossen uit de hand van je vijanden.</verse>
+<verse osisID="Mic.4.11">Nu zijn veel volken tegen je verzameld. Zij zeggen: laat haar ontheiligd worden en laten onze ogen zich verlustigen aan Sion.</verse>
+<verse osisID="Mic.4.12">Maar zij kennen de gedachten van de <divineName>HEERE</divineName> niet en begrijpen Zijn plan niet. Hij heeft hen bijeengebracht als schoven op de dorsvloer.</verse>
+<verse osisID="Mic.4.13">Sta op en dors, dochter van Sion. Want ik zal je hoorn van ijzer maken en je hoeven van brons. Je zult veel volken verpletteren. Ik zal hun winst aan de <divineName>HEERE</divineName> wijden en hun bezit aan de Heere van heel de aarde.</verse>
+<verse osisID="Mic.4.14">Verzamel je nu in benden, stad van benden. Hij slaat het beleg om ons heen. Met een stok slaan zij de rechter van Israël op de wang.</verse>
+</chapter>
+<chapter osisID="Mic.5">
+<title type="main" canonical="false">Uit Bethlehem Efratha</title>
+<title canonical="false">Een Heerser uit Bethlehem</title>
+<verse osisID="Mic.5.1">En jij, Bethlehem Efratha, ben je te klein om bij de duizenden van Juda te horen? Uit jou zal voor mij Iemand voortkomen die Heerser zal zijn in Israël. Zijn oorsprong ligt in het verre verleden, in de dagen van de eeuwigheid.</verse>
+<verse osisID="Mic.5.2">Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn verwanten over zijn, terugkeren bij de Israëlieten.</verse>
+<verse osisID="Mic.5.3">Hij zal staan en weiden in de kracht van de <divineName>HEERE</divineName>, in de verhevenheid van de naam van de <divineName>HEERE</divineName>, Zijn God. Zij zullen veilig wonen, want dan zal Hij groot zijn tot aan de einden van de aarde.</verse>
+<verse osisID="Mic.5.4">En Hij zal vrede zijn. Als Assur in ons land komt en onze paleizen betreedt, dan zullen wij zeven herders tegen hem opstellen en acht leiders uit de mensen.</verse>
+<verse osisID="Mic.5.5">Zij zullen het land van Assur met het zwaard weiden en het land van Nimrod bij zijn ingangen. Zo zal Hij ons redden van Assur, als die in ons land komt en onze grens overschrijdt.</verse>
+<title canonical="false">Wat er van Jakob over is</title>
+<verse osisID="Mic.5.6">Wat er van Jakob over is, zal te midden van veel volken zijn als dauw van de <divineName>HEERE</divineName>, als regendruppels op het gras. Die wachten niet op een mens en verwachten niets van mensenkinderen.</verse>
+<verse osisID="Mic.5.7">Ja, wat er van Jakob over is, zal onder de volken zijn als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.</verse>
+<verse osisID="Mic.5.8">Jouw hand zal verheven zijn boven je tegenstanders. Al je vijanden zullen uitgeroeid worden.</verse>
+<verse osisID="Mic.5.9">Op die dag, zegt de <divineName>HEERE</divineName>, zal ik je paarden uit je midden uitroeien. Ik zal je wagens vernietigen.</verse>
+<verse osisID="Mic.5.10">Ik zal de steden van je land uitroeien en al je vestingen afbreken.</verse>
+<verse osisID="Mic.5.11">Ik zal de toverij uit je hand uitroeien. Je zult geen waarzeggers meer hebben.</verse>
+<verse osisID="Mic.5.12">Ik zal je gesneden beelden en je gedenkstenen uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.</verse>
+<verse osisID="Mic.5.13">Ik zal je gewijde palen uit je midden wegrukken en je steden vernietigen.</verse>
+<verse osisID="Mic.5.14">In toorn en woede zal ik wraak nemen op de volken die niet luisteren.</verse>
+</chapter>
+<chapter osisID="Mic.6">
+<title type="main" canonical="false">Wat de HEERE van je vraagt</title>
+<title canonical="false">Mijn volk, wat heb ik je gedaan?</title>
+<verse osisID="Mic.6.1">Hoor nu wat de <divineName>HEERE</divineName> zegt. Sta op en voer je zaak voor de bergen. Laat de heuvels je stem horen.</verse>
+<verse osisID="Mic.6.2">Hoor, bergen, de rechtszaak van de <divineName>HEERE</divineName>, en ook jullie, vaste fundamenten van de aarde. Want de <divineName>HEERE</divineName> heeft een rechtszaak met Zijn volk. Hij gaat met Israël in gesprek.</verse>
+<verse osisID="Mic.6.3">Mijn volk, wat heb ik je gedaan? Waarmee heb ik je vermoeid? Getuig tegen mij!</verse>
+<verse osisID="Mic.6.4">Ik heb je toch uit Egypte geleid en je bevrijd uit het slavenhuis. Ik stuurde Mozes, Aäron en Mirjam voor je uit.</verse>
+<verse osisID="Mic.6.5">Mijn volk, denk toch aan wat Balak, de koning van Moab, van plan was en wat Bileam, de zoon van Beor, hem antwoordde. Denk aan wat er gebeurde van Sittim tot Gilgal, zodat je de rechtvaardige daden van de <divineName>HEERE</divineName> kent.</verse>
+<verse osisID="Mic.6.6">Waarmee zal ik de <divineName>HEERE</divineName> tegemoet gaan en mij buigen voor de hoge God? Zal ik Hem tegemoet gaan met brandoffers, met eenjarige kalveren?</verse>
+<verse osisID="Mic.6.7">Zou de <divineName>HEERE</divineName> blij zijn met duizenden rammen, met tienduizenden stromen olie? Zal ik mijn eerstgeboren kind geven voor mijn overtreding, mijn eigen kind voor de zonde van mijn ziel?</verse>
+<verse osisID="Mic.6.8">Hij heeft je verteld, mens, wat goed is. En wat vraagt de <divineName>HEERE</divineName> van je? Alleen dit: recht doen, trouw liefhebben en nederig wandelen met je God.</verse>
+<title canonical="false">Zaaien maar niet maaien</title>
+<verse osisID="Mic.6.9">De stem van de <divineName>HEERE</divineName> roept tot de stad, en het is wijsheid om Zijn naam te ontzien. Hoor de stok en wie hem besteld heeft.</verse>
+<verse osisID="Mic.6.10">Zijn er nog steeds oneerlijk verkregen schatten in het huis van de goddeloze? En een te kleine korenmaat, die ik verafschuw?</verse>
+<verse osisID="Mic.6.11">Zou ik iemand rein verklaren met een oneerlijke weegschaal en met een zak vol valse gewichten?</verse>
+<verse osisID="Mic.6.12">Haar rijke mensen zijn vol geweld. Haar bewoners spreken leugens en hun tong is vals in hun mond.</verse>
+<verse osisID="Mic.6.13">Daarom zal ook ik je ziek slaan en je verwoesten om je zonden.</verse>
+<verse osisID="Mic.6.14">Je zult eten, maar niet verzadigd worden. Er zal honger in je binnenste blijven. Je zult opslaan, maar niets bewaren. En wat je bewaart, geef ik over aan het zwaard.</verse>
+<verse osisID="Mic.6.15">Je zult zaaien, maar niet maaien. Je zult olijven persen, maar je niet met olie zalven. Je zult druiven persen, maar geen wijn drinken.</verse>
+<verse osisID="Mic.6.16">Want jullie houden de regels van Omri en alles wat het huis van Achab deed. Jullie volgen hun plannen. Daarom maak ik je tot een woestenij en je bewoners tot een mikpunt van spot. Zo zullen jullie de smaad van mijn volk dragen.</verse>
+</chapter>
+<chapter osisID="Mic.7">
+<title type="main" canonical="false">Wie is een God als U?</title>
+<title canonical="false">Niemand is meer betrouwbaar</title>
+<verse osisID="Mic.7.1">Ach, het gaat mij als na de zomeroogst, als na de nalezing bij de druivenpluk. Er is geen tros om te eten en ik verlang naar een vroege vijg.</verse>
+<verse osisID="Mic.7.2">De trouwe mens is verdwenen uit het land. Er is niemand meer eerlijk onder de mensen. Zij loeren allemaal op bloed. Ieder jaagt zijn naaste op met een net.</verse>
+<verse osisID="Mic.7.3">Met beide handen zijn zij goed in het kwaad. De vorst vraagt en de rechter oordeelt voor betaling. De machtige spreekt uit wat hij begeert, en samen draaien zij het krom.</verse>
+<verse osisID="Mic.7.4">De beste van hen is als een doorn, de eerlijkste erger dan een doornheg. De dag van je wachters komt, de dag van je bezoeking. Dan zal er verwarring zijn.</verse>
+<verse osisID="Mic.7.5">Vertrouw je vriend niet en reken niet op een goede kennis. Let op je woorden tegen haar die in je armen ligt.</verse>
+<verse osisID="Mic.7.6">Want de zoon veracht zijn vader, de dochter staat op tegen haar moeder, de schoondochter tegen haar schoonmoeder. Iemands vijanden zijn zijn eigen huisgenoten.</verse>
+<verse osisID="Mic.7.7">Maar ik zal uitkijken naar de <divineName>HEERE</divineName>. Ik zal wachten op de God die mij redt. Mijn God zal mij horen.</verse>
+<title canonical="false">Ik zal opstaan</title>
+<verse osisID="Mic.7.8">Wees niet blij over mij, mijn vijandin. Al ben ik gevallen, ik zal weer opstaan. Al zit ik in het donker, de <divineName>HEERE</divineName> zal mijn licht zijn.</verse>
+<verse osisID="Mic.7.9">Ik zal de toorn van de <divineName>HEERE</divineName> dragen, want ik heb tegen Hem gezondigd. Dat duurt tot Hij het voor mij opneemt en mij recht doet. Hij zal mij naar het licht brengen en ik zal Zijn gerechtigheid zien.</verse>
+<verse osisID="Mic.7.10">Mijn vijandin zal het zien en schaamte zal haar bedekken. Zij zei tegen mij: waar is de <divineName>HEERE</divineName>, je God? Mijn ogen zullen naar haar kijken. Nu wordt zij vertrapt als modder op straat.</verse>
+<verse osisID="Mic.7.11">Er komt een dag dat je muren herbouwd worden. Op die dag zal de grens verder weg liggen.</verse>
+<verse osisID="Mic.7.12">Op die dag zullen zij naar je toe komen, van Assur en de steden van Egypte. Zij komen van Egypte tot aan de rivier, van zee tot zee en van berg tot berg.</verse>
+<verse osisID="Mic.7.13">Maar het land zal een woestenij worden om zijn bewoners, door de vrucht van hun daden.</verse>
+<title canonical="false">U werpt hun zonden in de diepte van de zee</title>
+<verse osisID="Mic.7.14">Weid Uw volk met Uw staf, de kudde van Uw erfdeel. Zij wonen afgezonderd in het bos, midden in een vruchtbaar land. Laat hen weiden in Bazan en Gilead, als in de dagen van vroeger.</verse>
+<verse osisID="Mic.7.15">Ik zal hun wonderen laten zien, als in de dagen dat jullie uit Egypte trokken.</verse>
+<verse osisID="Mic.7.16">De volken zullen het zien en beschaamd staan, ondanks al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.</verse>
+<verse osisID="Mic.7.17">Zij zullen stof likken als een slang, als dieren die over de grond kruipen. Bevend zullen zij uit hun schuilplaatsen komen. Met angst zullen zij naar de <divineName>HEERE</divineName>, onze God, komen en ontzag voor U hebben.</verse>
+<verse osisID="Mic.7.18">Wie is een God als U, die schuld vergeeft en voorbijgaat aan de overtreding van wie er van Zijn erfdeel over is? Hij houdt Zijn toorn niet voor altijd vast, want Hij heeft vreugde in trouw.</verse>
+<verse osisID="Mic.7.19">Hij zal zich weer over ons ontfermen. Hij zal onze schuld vertrappen. Ja, U zult al hun zonden in de diepte van de zee werpen.</verse>
+<verse osisID="Mic.7.20">U zult trouw bewijzen aan Jakob en goedheid aan Abraham, zoals U onze vaderen lang geleden gezworen hebt.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

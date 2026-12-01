@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Hag">
+<title type="main">Haggaï</title>
+<chapter osisID="Hag.1">
+<title type="main" canonical="false">Bouw het huis van de HEERE</title>
+<title canonical="false">Let goed op jullie wegen</title>
+<verse osisID="Hag.1.1">Het was in het tweede jaar van koning Darius, in de zesde maand, op de eerste dag van de maand. Toen kwam het woord van de <divineName>HEERE</divineName> door de profeet Haggai. Het kwam tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda, en tot Jozua, de hogepriester, de zoon van Jozadak.</verse>
+<verse osisID="Hag.1.2">Dit zegt de <divineName>HEERE</divineName> van de legermachten: Dit volk zegt: de tijd is nog niet gekomen om het huis van de <divineName>HEERE</divineName> te bouwen.</verse>
+<verse osisID="Hag.1.3">Toen kwam het woord van de <divineName>HEERE</divineName> door de profeet Haggai.</verse>
+<verse osisID="Hag.1.4">Is het voor jullie wel de tijd om zelf in betimmerde huizen te wonen, terwijl dit huis in puin ligt?</verse>
+<verse osisID="Hag.1.5">Welnu, dit zegt de <divineName>HEERE</divineName> van de legermachten: let goed op jullie wegen.</verse>
+<verse osisID="Hag.1.6">Jullie zaaien veel, maar oogsten weinig. Jullie eten, maar worden niet verzadigd. Jullie drinken, maar krijgen niet genoeg. Jullie kleden je, maar het geeft geen warmte. Wie loon verdient, doet het in een buidel met gaten.</verse>
+<verse osisID="Hag.1.7">Dit zegt de <divineName>HEERE</divineName> van de legermachten: let goed op jullie wegen.</verse>
+<verse osisID="Hag.1.8">Ga het bergland in, haal hout en bouw dit huis. Dan zal ik er blij mee zijn en geëerd worden, zegt de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Hag.1.9">Jullie verwachtten veel, maar kijk, het werd weinig. En als jullie het binnenhaalden, blies ik het weg. Waarom? zegt de <divineName>HEERE</divineName> van de legermachten. Omdat mijn huis in puin ligt, terwijl ieder van jullie druk is met zijn eigen huis.</verse>
+<verse osisID="Hag.1.10">Daarom houdt de hemel de dauw boven jullie in en houdt het land zijn opbrengst in.</verse>
+<verse osisID="Hag.1.11">Want ik heb droogte geroepen over het land en over de bergen. Die kwam over het koren, de wijn en de olie, over alles wat de grond voortbrengt. Ook over mensen en dieren en over al het werk van hun handen.</verse>
+<title canonical="false">Het volk gaat aan het werk</title>
+<verse osisID="Hag.1.12">Toen luisterden Zerubbabel en Jozua de hogepriester naar de stem van de <divineName>HEERE</divineName>, hun God. Heel de rest van het volk luisterde ook. Zij luisterden naar de woorden van de profeet Haggai, die de <divineName>HEERE</divineName>, hun God, gestuurd had. En het volk kreeg ontzag voor de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Hag.1.13">Toen sprak Haggai, de bode van de <divineName>HEERE</divineName>, de boodschap van de <divineName>HEERE</divineName> tot het volk: Ik ben met jullie, zegt de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Hag.1.14">De <divineName>HEERE</divineName> wekte de geest van Zerubbabel, de gouverneur van Juda, en de geest van Jozua, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de <divineName>HEERE</divineName> van de legermachten, hun God.</verse>
+</chapter>
+<chapter osisID="Hag.2">
+<title type="main" canonical="false">De heerlijkheid van dit huis</title>
+<title canonical="false">Wees sterk en werk door</title>
+<verse osisID="Hag.2.1">Het was op de vierentwintigste dag van de zesde maand, in het tweede jaar van koning Darius.</verse>
+<verse osisID="Hag.2.2">In de zevende maand, op de eenentwintigste dag van de maand, kwam het woord van de <divineName>HEERE</divineName> door de profeet Haggai.</verse>
+<verse osisID="Hag.2.3">Spreek nu tot Zerubbabel, de zoon van Sealthiël, de gouverneur van Juda. Spreek ook tot Jozua, de hogepriester, en tot de rest van het volk.</verse>
+<verse osisID="Hag.2.4">Wie is er onder jullie nog over die dit huis in zijn eerste pracht gezien heeft? En hoe ziet het er nu voor jullie uit? Is het in jullie ogen niet als niets?</verse>
+<verse osisID="Hag.2.5">Maar wees nu sterk, Zerubbabel, zegt de <divineName>HEERE</divineName>. Wees sterk, Jozua, zoon van Jozadak, hogepriester. Wees sterk, heel het volk van het land, zegt de <divineName>HEERE</divineName>. Ga aan het werk, want ik ben met jullie, zegt de <divineName>HEERE</divineName> van de legermachten.</verse>
+<verse osisID="Hag.2.6">Dat is het woord waarmee ik een verbond met jullie sloot toen jullie uit Egypte trokken. Mijn Geest blijft in jullie midden. Wees niet bang.</verse>
+<verse osisID="Hag.2.7">Want dit zegt de <divineName>HEERE</divineName> van de legermachten. Nog even, en ik zal de hemel en de aarde, de zee en het droge land laten beven.</verse>
+<verse osisID="Hag.2.8">Ja, ik zal alle volken laten beven. Zij zullen komen met hun kostbaarheden en ik zal dit huis met heerlijkheid vullen, zegt de <divineName>HEERE</divineName> van de legermachten.</verse>
+<verse osisID="Hag.2.9">Van mij is het zilver en van mij is het goud, zegt de <divineName>HEERE</divineName> van de legermachten.</verse>
+<verse osisID="Hag.2.10">De heerlijkheid van dit laatste huis zal groter zijn dan die van het eerste, zegt de <divineName>HEERE</divineName> van de legermachten. Op deze plaats zal ik vrede geven, zegt de <divineName>HEERE</divineName> van de legermachten.</verse>
+<title canonical="false">Wat rein is en wat onrein is</title>
+<verse osisID="Hag.2.11">Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de <divineName>HEERE</divineName> door de profeet Haggai.</verse>
+<verse osisID="Hag.2.12">Dit zegt de <divineName>HEERE</divineName> van de legermachten: vraag de priesters om onderwijs.</verse>
+<verse osisID="Hag.2.13">Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig? De priesters antwoordden: Nee.</verse>
+<verse osisID="Hag.2.14">Haggai zei: Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein? De priesters antwoordden: Het wordt onrein.</verse>
+<verse osisID="Hag.2.15">Toen zei Haggai: Zo is dit volk en zo is deze natie voor mij, zegt de <divineName>HEERE</divineName>. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.</verse>
+<verse osisID="Hag.2.16">Let nu goed op, vanaf deze dag en verder. Denk terug aan de tijd voordat er steen op steen gelegd werd aan de tempel van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Hag.2.17">Voordat dit gebeurde, kwam men bij een korenhoop van twintig maten en er waren er maar tien. Men kwam bij de wijnbak om vijftig maten te scheppen en er waren er maar twintig.</verse>
+<verse osisID="Hag.2.18">Ik sloeg jullie met graanbrand, meeldauw en hagel, al het werk van jullie handen. Toch keerden jullie je niet naar mij, zegt de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Hag.2.19">Let toch goed op, vanaf deze dag en verder. Let goed op vanaf de vierentwintigste dag van de negende maand. Dat is de dag dat het fundament van de tempel van de <divineName>HEERE</divineName> gelegd is.</verse>
+<verse osisID="Hag.2.20">Is er nog zaad in de schuur? Ook de wijnstok, de vijgenboom, de granaatappelboom en de olijfboom hebben nog niets gedragen. Vanaf deze dag zal ik zegenen.</verse>
+<title canonical="false">Ik maak je tot een zegelring</title>
+<verse osisID="Hag.2.21">Het woord van de <divineName>HEERE</divineName> kwam voor de tweede keer tot Haggai, op de vierentwintigste dag van de maand.</verse>
+<verse osisID="Hag.2.22">Spreek tot Zerubbabel, de gouverneur van Juda: Ik zal de hemel en de aarde laten beven.</verse>
+<verse osisID="Hag.2.23">Ik zal de troon van de koninkrijken omkeren. Ik zal de kracht van de koninkrijken van de volken vernietigen. Ik zal de wagens omkeren en wie erop rijden. De paarden en hun ruiters zullen vallen, ieder door het zwaard van de ander.</verse>
+<verse osisID="Hag.2.24">Op die dag, zegt de <divineName>HEERE</divineName> van de legermachten, zal ik je nemen, Zerubbabel, zoon van Sealthiël, mijn knecht, zegt de <divineName>HEERE</divineName>. Ik zal je maken tot een zegelring, want ik heb je uitgekozen, zegt de <divineName>HEERE</divineName> van de legermachten.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

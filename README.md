@@ -25,6 +25,9 @@ versie.json             het versienummer van deze export, met aantallen
 versies.json            alle versies, nieuwste eerst, met wat er wijzigde
 boeken.json             de 82 boeken in volgorde, met aantal hoofdstukken en verzen
 boeken/<slug>.json      één bestand per boek
+usfm/<nr>-<CODE>.usfm   de tekst als USFM, één bestand per boek
+osis/<nr>-<Code>.xml    de tekst als OSIS, één bestand per boek
+osis/nldow.conf         voorstel voor het .conf-bestand van een SWORD-module
 ```
 
 De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
@@ -69,6 +72,26 @@ hoofdstukken en verzen. Wie de tekst overneemt, kan aan `version` zien of er iet
 | `html` | Dezelfde tekst met opmaak: `<span class="god-speaks">`, `<span class="direct-speech">` en verwante klassen (wie er spreekt), en `<i>`, `<em>`, `<b>`, `<strong>`, `<br>`. |
 
 Wie alleen de tekst nodig heeft, gebruikt `text`.
+
+### USFM en OSIS: `usfm/` en `osis/`
+
+Voor bijbelprogramma's staat de tekst ook in de twee formaten waarin die een vertaling
+inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org) en
+[OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén bestand per
+boek, met de gangbare boekcodes (`01-GEN.usfm`, `44-John.xml`). Elk OSIS-bestand is een
+volledig document en geldig volgens het schema.
+
+De titel van het hoofdstuk is `\ms1` en `<title type="main">`, een kopje `\s1` en `<title>`,
+de Godsnaam `\nd HEERE\nd*` en `<divineName>`. Wie er spreekt, gaat niet mee.
+
+De boeken volgen de indeling en de versnummers van de Statenvertaling, gelijk aan de
+OpenVertaling. Bij de apocriefe boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`,
+Esther (apocrief) is `ESG`/`AddEsth` met de hoofdstukken 10 tot en met 16. Het Gebed van
+Azaria (vers 24–50) en het Gezang in de vuuroven (vers 51–90) staan samen in één bestand
+(`S3Y`, `PrAzar`), met hun eigen versnummers.
+
+In de bestanden per boek staat geen versienummer; dat staat in `versie.json` en in
+`osis/nldow.conf`.
 
 ### De Godsnaam en andere namen
 

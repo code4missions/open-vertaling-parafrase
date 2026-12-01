@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Bel">
+<title type="main">Bel en de draak</title>
+<chapter osisID="Bel.1">
+<title type="main" canonical="false">Bel en de draak</title>
+<title canonical="false">Wie eet het eten van Bel op?</title>
+<verse osisID="Bel.1.1">Koning Astyages werd bij zijn voorouders gevoegd, en Cyrus uit Perzië nam zijn koninkrijk over. Daniël was altijd bij de koning en stond in hoger aanzien dan alle vrienden van de koning.</verse>
+<verse osisID="Bel.1.2">De Babyloniërs hadden een afgod die Bel heette. Aan hem werd elke dag besteed: twaalf schepel meel, veertig schapen en zes kruiken wijn.</verse>
+<verse osisID="Bel.1.3">De koning vereerde hem en ging elke dag naar hem toe om hem te aanbidden, maar Daniël aanbad God. De koning zei tegen hem: Waarom aanbid jij Bel niet?</verse>
+<verse osisID="Bel.1.4">Hij zei: Omdat ik geen afgoden aanbid die met handen gemaakt zijn, maar de levende God, die de hemel en de aarde geschapen heeft en die heerst over alles wat leeft.</verse>
+<verse osisID="Bel.1.5">De koning zei tegen hem: Vind je dan niet dat Bel een levende god is? Zie je niet hoeveel hij elke dag eet?</verse>
+<verse osisID="Bel.1.6">Maar Daniël lachte en zei: Laat u niet misleiden, koning. Deze Bel is vanbinnen leem en vanbuiten brons, en hij heeft nooit gegeten of gedronken.</verse>
+<verse osisID="Bel.1.7">De koning werd boos, liet zijn priesters roepen en zei tegen hen: Als jullie mij niet zeggen wie dit eten opeet, zullen jullie sterven.</verse>
+<verse osisID="Bel.1.8">Maar als jullie bewijzen dat Bel dit opeet, dan zal Daniël sterven, want hij heeft over Bel gelasterd. En Daniël zei tegen de koning: Laat het gaan zoals u zegt.</verse>
+<verse osisID="Bel.1.9">De priesters van Bel waren met zeventig, hun vrouwen en kinderen niet meegerekend. De koning ging met Daniël het huis van Bel binnen.</verse>
+<verse osisID="Bel.1.10">De priesters zeiden: Kijk, wij gaan naar buiten. Zet u zelf het eten neer, heer koning, schenk de wijn in en zet die neer, doe de deur op slot en verzegel die met uw ring.</verse>
+<verse osisID="Bel.1.11">Kom morgenvroeg terug. Als u niet vindt dat Bel alles opgegeten heeft, zullen wij sterven; anders sterft Daniël, die over ons gelogen heeft.</verse>
+<title canonical="false">De as op de vloer</title>
+<verse osisID="Bel.1.12">Zij maakten zich er niet druk om, want zij hadden onder de tafel een geheime toegang gemaakt, en daardoor gingen zij altijd naar binnen om het op te eten.</verse>
+<verse osisID="Bel.1.13">Toen zij naar buiten waren gegaan, zette de koning het eten voor Bel neer. Daniël droeg zijn dienaren op as te halen, en hij bestrooide de hele tempel waar de koning bij was. Zij gingen naar buiten, deden de deur op slot, verzegelden die met de ring van de koning en gingen weg.</verse>
+<verse osisID="Bel.1.14">Die nacht kwamen de priesters zoals altijd, met hun vrouwen en kinderen. Zij aten alles op en gingen weer weg.</verse>
+<verse osisID="Bel.1.15">De koning stond &apos;s morgens heel vroeg op, en Daniël met hem.</verse>
+<verse osisID="Bel.1.16">De koning zei: Daniël, zijn de zegels nog heel? En hij zei: Ja, heer koning, ze zijn heel.</verse>
+<verse osisID="Bel.1.17">Zodra de koning de deuren had opengedaan en op de tafel keek, riep hij met luide stem: Bel, jij bent groot, en bij jou is geen bedrog.</verse>
+<verse osisID="Bel.1.18">Maar Daniël lachte en hield de koning tegen, zodat hij niet naar binnen ging, en hij zei: Kijk naar de vloer en let op van wie die voetstappen zijn.</verse>
+<verse osisID="Bel.1.19">De koning zei: Ik zie voetstappen van mannen, van vrouwen en van kinderen.</verse>
+<verse osisID="Bel.1.20">De koning werd woedend en liet de priesters grijpen met hun vrouwen en kinderen. Zij lieten hem de verborgen deurtjes zien waardoor zij naar binnen gingen en opaten wat op de tafel stond.</verse>
+<verse osisID="Bel.1.21">De koning liet hen doden en gaf Bel aan Daniël over. Die vernietigde hem en zijn tempel.</verse>
+<title canonical="false">De draak barst open</title>
+<verse osisID="Bel.1.22">Op diezelfde plaats was een grote draak, en de Babyloniërs aanbaden hem.</verse>
+<verse osisID="Bel.1.23">De koning zei tegen Daniël: Zeg je ook van deze dat hij van brons is? Kijk, hij leeft, hij eet en drinkt. Je kunt niet zeggen dat dit geen levende god is. Aanbid hem daarom.</verse>
+<verse osisID="Bel.1.24">Daniël zei: De Heere, mijn God, zal ik aanbidden, want Hij is de levende God.</verse>
+<verse osisID="Bel.1.25">Maar geef mij toestemming, heer koning, dan zal ik deze draak doden zonder zwaard of stok. En de koning zei: Ja, ik geef je verlof.</verse>
+<verse osisID="Bel.1.26">Daniël nam pek, vet en haar, kookte dat samen, maakte er koeken van en gaf die de draak in zijn muil. De draak barstte ervan open, en hij zei: Kijk, dat zijn jullie goden.</verse>
+<verse osisID="Bel.1.27">Toen de Babyloniërs dat hoorden, namen zij het hem zeer kwalijk. Zij kwamen in opstand tegen de koning en zeiden: Onze koning is een Jood geworden. Hij heeft Bel vernield, de draak gedood en de priesters omgebracht.</verse>
+<verse osisID="Bel.1.28">Zij kwamen bij de koning en zeiden: Lever Daniël aan ons uit, anders doden wij u en uw huis.</verse>
+<verse osisID="Bel.1.29">De koning zag dat zij sterk op hem aandrongen, en hij werd gedwongen Daniël aan hen uit te leveren.</verse>
+<title canonical="false">Daniël in de leeuwenkuil</title>
+<verse osisID="Bel.1.30">Zij wierpen hem in de leeuwenkuil, en hij was daar zes dagen.</verse>
+<verse osisID="Bel.1.31">Er waren zeven leeuwen in de kuil, en elke dag kregen zij twee lichamen en twee schapen. Maar nu kregen zij die niet, zodat zij Daniël zouden verslinden.</verse>
+<verse osisID="Bel.1.32">Habakuk, de profeet, was in Judea. Hij had pap gekookt en brood gebrokkeld in een diepe schaal, en hij ging het veld in om het naar de maaiers te brengen.</verse>
+<verse osisID="Bel.1.33">De engel van de Heere zei tegen Habakuk: Breng het middageten dat je hebt naar Babel, naar Daniël in de leeuwenkuil.</verse>
+<verse osisID="Bel.1.34">Habakuk zei: Heere, ik heb Babel nooit gezien en ik weet niet waar die kuil is.</verse>
+<verse osisID="Bel.1.35">Toen pakte de engel van de Heere hem bij zijn hoofd, droeg hem aan het haar van zijn hoofd en bracht hem door de kracht van zijn Geest naar Babel, boven de kuil.</verse>
+<verse osisID="Bel.1.36">Habakuk riep: Daniël, Daniël, neem dit middageten dat God je gestuurd heeft.</verse>
+<verse osisID="Bel.1.37">En Daniël zei: U denkt dus aan mij, Heere, en U verlaat niet wie van U houden.</verse>
+<verse osisID="Bel.1.38">Daniël stond op en at, en de engel van de Heere bracht Habakuk meteen terug naar zijn eigen plaats.</verse>
+<verse osisID="Bel.1.39">Op de zevende dag kwam de koning om te rouwen om Daniël. Hij kwam bij de kuil, keek erin, en kijk, Daniël zat daar.</verse>
+<verse osisID="Bel.1.40">De koning riep met luide stem: U bent groot, Heere, God van Daniël, en er is niemand behalve U. En hij trok hem eruit.</verse>
+<verse osisID="Bel.1.41">En wie zijn ondergang gezocht hadden, liet hij in de kuil werpen, en zij werden meteen voor zijn ogen verslonden.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

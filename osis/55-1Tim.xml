@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="1Tim">
+<title type="main">1 Timotheüs</title>
+<chapter osisID="1Tim.1">
+<title type="main" canonical="false">Houd vast aan de gezonde leer</title>
+<title canonical="false">Geen andere leer</title>
+<verse osisID="1Tim.1.1">Van Paulus, apostel van Jezus Christus in opdracht van God, onze Redder, en van de Heere Jezus Christus, die onze hoop is.</verse>
+<verse osisID="1Tim.1.2">Aan Timotheüs, mijn echte zoon in het geloof. Genade, barmhartigheid en vrede voor jou, van God onze Vader en van Christus Jezus, onze Heere.</verse>
+<verse osisID="1Tim.1.3">Ik heb je gevraagd in Efeze te blijven toen ik naar Macedonië reisde. Dat vraag ik nog steeds. Draag sommigen op geen andere leer te brengen.</verse>
+<verse osisID="1Tim.1.4">Zij moeten zich ook niet bezighouden met verzinsels en eindeloze geslachtslijsten. Die leveren alleen maar vragen en ruzie op en niet het werk van God, dat door geloof komt.</verse>
+<verse osisID="1Tim.1.5">Het doel van dit gebod is liefde, uit een zuiver hart, een goed geweten en een oprecht geloof.</verse>
+<verse osisID="1Tim.1.6">Sommigen zijn daarvan afgeweken en verdwaald in leeg gepraat.</verse>
+<verse osisID="1Tim.1.7">Zij willen leraars van de wet zijn, maar begrijpen niet wat zij zeggen of met stelligheid beweren.</verse>
+<verse osisID="1Tim.1.8">Wij weten dat de wet goed is, als iemand haar gebruikt zoals het hoort.</verse>
+<verse osisID="1Tim.1.9">Hij moet weten dat de wet er niet is voor rechtvaardige mensen. Zij is er voor wie onrechtvaardig en opstandig zijn, voor goddelozen en zondaars. Zij is er ook voor wie onheilig zijn, voor wie hun vader of moeder doden en voor moordenaars.</verse>
+<verse osisID="1Tim.1.10">Ook voor wie ontucht plegen, met mannen slapen, mensen roven, liegen of meineed plegen, en voor al het andere dat ingaat tegen de gezonde leer.</verse>
+<verse osisID="1Tim.1.11">Die leer past bij het heerlijke evangelie van de gelukkige God, dat aan mij is toevertrouwd.</verse>
+<title canonical="false">Genade voor de grootste zondaar</title>
+<verse osisID="1Tim.1.12">Ik dank Christus Jezus, onze Heere, die mij kracht gegeven heeft. Hij vond mij betrouwbaar en gaf mij deze dienst.</verse>
+<verse osisID="1Tim.1.13">Vroeger was ik een godslasteraar, een vervolger en een geweldenaar. Toch kreeg ik barmhartigheid, want ik deed het uit onwetendheid, in ongeloof.</verse>
+<verse osisID="1Tim.1.14">De genade van onze Heere is overvloedig geweest, met geloof en liefde in Christus Jezus.</verse>
+<verse osisID="1Tim.1.15">Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden. Christus Jezus is in de wereld gekomen om zondaars te redden, en ik ben de eerste van hen.</verse>
+<verse osisID="1Tim.1.16">Juist daarom kreeg ik barmhartigheid. Zo kon Jezus Christus aan mij, de eerste, al Zijn geduld laten zien, als voorbeeld voor wie in Hem gaan geloven tot eeuwig leven.</verse>
+<verse osisID="1Tim.1.17">De Koning van de eeuwen, de onvergankelijke, de onzichtbare, de enige God, zij eer en heerlijkheid tot in alle eeuwigheid. Amen.</verse>
+<verse osisID="1Tim.1.18">Dit gebod geef ik jou, mijn zoon Timotheüs. Strijd de goede strijd, zoals de profetieën over jou dat aangeven.</verse>
+<verse osisID="1Tim.1.19">Houd vast aan het geloof en aan een goed geweten. Sommigen hebben dat weggeduwd en zijn in hun geloof schipbreuk geleden.</verse>
+<verse osisID="1Tim.1.20">Onder hen zijn Hymeneüs en Alexander. Ik heb hen aan de satan overgegeven, zodat zij leren niet meer te lasteren.</verse>
+</chapter>
+<chapter osisID="1Tim.2">
+<title type="main" canonical="false">Bid voor alle mensen</title>
+<title canonical="false">Één God en één Middelaar</title>
+<verse osisID="1Tim.2.1">Allereerst vraag ik dat er gesmeekt, gebeden en gedankt wordt voor alle mensen, en dat er voor hen gepleit wordt.</verse>
+<verse osisID="1Tim.2.2">Bid voor koningen en voor iedereen met gezag. Dan kunnen wij een rustig en stil leven leiden, in alle vroomheid en eerbaarheid.</verse>
+<verse osisID="1Tim.2.3">Dat is goed en aangenaam voor God, onze Redder.</verse>
+<verse osisID="1Tim.2.4">Hij wil dat alle mensen gered worden en tot kennis van de waarheid komen.</verse>
+<verse osisID="1Tim.2.5">Er is namelijk één God, en één Middelaar tussen God en mensen: de Mens Christus Jezus.</verse>
+<verse osisID="1Tim.2.6">Hij heeft Zijn leven gegeven als losprijs voor allen. Dat werd op de juiste tijd bekend.</verse>
+<verse osisID="1Tim.2.7">Daarvoor ben ik aangesteld als verkondiger en apostel. Ik spreek de waarheid in Christus, ik lieg niet. Ik ben een leraar van de volken, in geloof en waarheid.</verse>
+<title canonical="false">Mannen en vrouwen in de samenkomst</title>
+<verse osisID="1Tim.2.8">Ik wil dus dat de mannen overal bidden. Laat hen heilige handen opheffen, zonder woede en ruzie.</verse>
+<verse osisID="1Tim.2.9">Ik wil ook dat de vrouwen zich net kleden, met bescheidenheid en beheersing. Niet met opgemaakte vlechten, goud, parels of dure kleren.</verse>
+<verse osisID="1Tim.2.10">Laat hen zich sieren met goede werken. Dat past bij vrouwen die zeggen dat zij God dienen.</verse>
+<verse osisID="1Tim.2.11">Laat een vrouw in stilte leren, in alle onderschikking.</verse>
+<verse osisID="1Tim.2.12">Ik sta niet toe dat een vrouw onderwijst of over de man heerst. Ik wil dat zij stil is.</verse>
+<verse osisID="1Tim.2.13">Adam is namelijk eerst gemaakt en daarna Eva.</verse>
+<verse osisID="1Tim.2.14">En Adam is niet misleid, maar de vrouw werd misleid en overtrad het gebod.</verse>
+<verse osisID="1Tim.2.15">Toch zal zij gered worden door kinderen te krijgen, als zij blijft in geloof, liefde en heiliging, met beheersing.</verse>
+</chapter>
+<chapter osisID="1Tim.3">
+<title type="main" canonical="false">Opzieners en dienaren</title>
+<title canonical="false">Wie leiding geeft</title>
+<verse osisID="1Tim.3.1">Dit woord is betrouwbaar: wie graag opziener wil zijn, verlangt naar een mooie taak.</verse>
+<verse osisID="1Tim.3.2">Een opziener moet onberispelijk zijn, man van één vrouw, waakzaam, beheerst, eerbaar, gastvrij en in staat om te onderwijzen.</verse>
+<verse osisID="1Tim.3.3">Hij mag niet aan de wijn verslaafd zijn, geen ruziemaker, niet uit op oneerlijke winst. Hij moet mild zijn, vreedzaam en niet geldzuchtig.</verse>
+<verse osisID="1Tim.3.4">Hij moet zijn eigen huis goed leiden en zijn kinderen met alle waardigheid in gehoorzaamheid houden.</verse>
+<verse osisID="1Tim.3.5">Wie zijn eigen huis niet weet te leiden, hoe kan die dan zorgen voor de gemeenschap van God?</verse>
+<verse osisID="1Tim.3.6">Hij mag geen pasbekeerde zijn, anders raakt hij opgeblazen en valt hij onder het oordeel van de duivel.</verse>
+<verse osisID="1Tim.3.7">Hij moet ook een goede naam hebben bij wie buiten staan. Anders komt hij in opspraak en valt hij in de strik van de duivel.</verse>
+<title canonical="false">Wie dient</title>
+<verse osisID="1Tim.3.8">De dienaren moeten net zo eerbaar zijn, niet met twee tongen spreken, niet aan de wijn verslaafd en niet uit op oneerlijke winst.</verse>
+<verse osisID="1Tim.3.9">Zij moeten het geheim van het geloof vasthouden in een zuiver geweten.</verse>
+<verse osisID="1Tim.3.10">Laat hen eerst beproefd worden. Zijn zij onberispelijk, dan mogen zij daarna dienen.</verse>
+<verse osisID="1Tim.3.11">De vrouwen moeten net zo eerbaar zijn, geen kwaadspreeksters, maar waakzaam en in alles betrouwbaar.</verse>
+<verse osisID="1Tim.3.12">Laat de dienaren man van één vrouw zijn en hun kinderen en hun eigen huis goed leiden.</verse>
+<verse osisID="1Tim.3.13">Wie goed gediend hebben, krijgen een goede positie en veel vrijmoedigheid in het geloof in Christus Jezus.</verse>
+<title canonical="false">Het geheim van de vroomheid</title>
+<verse osisID="1Tim.3.14">Ik schrijf je dit, al hoop ik snel bij je te komen.</verse>
+<verse osisID="1Tim.3.15">Blijf ik toch langer weg, dan weet je hoe men zich moet gedragen in het huis van God. Dat is de gemeenschap van de levende God, een pilaar en fundament van de waarheid.</verse>
+<verse osisID="1Tim.3.16">En het geheim van de vroomheid is zonder twijfel groot. God is geopenbaard in het vlees, gerechtvaardigd in de Geest en gezien door de engelen. Hij is verkondigd onder de volken, geloofd in de wereld en opgenomen in heerlijkheid.</verse>
+</chapter>
+<chapter osisID="1Tim.4">
+<title type="main" canonical="false">Een goed dienaar van Christus</title>
+<title canonical="false">Dwaalleer in de laatste tijd</title>
+<verse osisID="1Tim.4.1">De Geest zegt duidelijk dat in de laatste tijd sommigen van het geloof zullen afvallen. Zij zullen zich richten op misleidende geesten en op leringen van boze geesten.</verse>
+<verse osisID="1Tim.4.2">Dat komt door huichelaars die liegen en die hun eigen geweten hebben dichtgeschroeid.</verse>
+<verse osisID="1Tim.4.3">Zij verbieden te trouwen en dragen op om bepaald voedsel te laten staan. God heeft dat juist geschapen om met dank te gebruiken door wie geloven en de waarheid kennen.</verse>
+<verse osisID="1Tim.4.4">Alles wat God geschapen heeft is namelijk goed. Niets hoeft afgewezen te worden als het met dank aangenomen wordt.</verse>
+<verse osisID="1Tim.4.5">Het wordt namelijk geheiligd door het woord van God en door het gebed.</verse>
+<title canonical="false">Oefen jezelf in vroomheid</title>
+<verse osisID="1Tim.4.6">Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus. Dan word je gevoed door de woorden van het geloof en door de goede leer die je gevolgd hebt.</verse>
+<verse osisID="1Tim.4.7">Wijs de goddeloze verzinsels van oude vrouwen af. Oefen jezelf juist in de vroomheid.</verse>
+<verse osisID="1Tim.4.8">Lichamelijke oefening heeft weinig nut, maar vroomheid heeft nut voor alles. Zij heeft de belofte van dit leven en van het leven dat komt.</verse>
+<verse osisID="1Tim.4.9">Dit woord is betrouwbaar en verdient het om helemaal aangenomen te worden.</verse>
+<verse osisID="1Tim.4.10">Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Redder van alle mensen, vooral van de gelovigen.</verse>
+<verse osisID="1Tim.4.11">Draag dit op en onderwijs het.</verse>
+<verse osisID="1Tim.4.12">Laat niemand op je neerkijken omdat je jong bent. Wees juist een voorbeeld voor de gelovigen in woord, in leven, in liefde, in geest, in geloof en in zuiverheid.</verse>
+<verse osisID="1Tim.4.13">Houd vol in het voorlezen, het bemoedigen en het onderwijzen, totdat ik kom.</verse>
+<verse osisID="1Tim.4.14">Verwaarloos de gave niet die in je is. Die heb je gekregen door profetie, toen de oudsten je de handen oplegden.</verse>
+<verse osisID="1Tim.4.15">Denk hierover na en ga hier helemaal in op. Dan is je groei voor iedereen zichtbaar.</verse>
+<verse osisID="1Tim.4.16">Let op jezelf en op de leer. Houd daarin vol. Als je dat doet, red je jezelf en wie naar je luisteren.</verse>
+</chapter>
+<chapter osisID="1Tim.5">
+<title type="main" canonical="false">Zorg voor de weduwen</title>
+<title canonical="false">Hoe je met mensen omgaat</title>
+<verse osisID="1Tim.5.1">Wijs een oude man niet hard terecht, maar spreek hem aan als een vader. Spreek jonge mannen aan als je eigen broer.</verse>
+<verse osisID="1Tim.5.2">Spreek oude vrouwen aan als moeders en jonge vrouwen als je eigen zus, in alle zuiverheid.</verse>
+<title canonical="false">Weduwen en hun families</title>
+<verse osisID="1Tim.5.3">Eer de weduwen die echt weduwe zijn.</verse>
+<verse osisID="1Tim.5.4">Heeft een weduwe kinderen of kleinkinderen? Laten die dan eerst thuis leren hun eigen familie te eren en hun ouders terug te geven wat zij kregen. Dat is goed en aangenaam voor God.</verse>
+<verse osisID="1Tim.5.5">Wie echt weduwe is en alleen achterblijft, hoopt op God. Zij blijft dag en nacht smeken en bidden.</verse>
+<verse osisID="1Tim.5.6">Maar wie leeft voor haar genot, is levend dood.</verse>
+<verse osisID="1Tim.5.7">Draag dit op, zodat zij onberispelijk zijn.</verse>
+<verse osisID="1Tim.5.8">Zorgt iemand niet voor zijn eigen mensen, en vooral niet voor zijn huisgenoten, dan heeft hij het geloof verloochend. Hij is erger dan een ongelovige.</verse>
+<verse osisID="1Tim.5.9">Laat een weduwe pas op de lijst komen als zij minstens zestig jaar is en de vrouw van één man is geweest.</verse>
+<verse osisID="1Tim.5.10">Zij moet bekendstaan om haar goede werken. Zij heeft kinderen opgevoed, was gastvrij en waste de voeten van de heiligen. Zij heeft mensen in nood geholpen en elk goed werk nagejaagd.</verse>
+<verse osisID="1Tim.5.11">Neem jonge weduwen niet op. Als hun verlangens sterker worden dan hun band met Christus, willen zij trouwen.</verse>
+<verse osisID="1Tim.5.12">Dan krijgen zij een oordeel, omdat zij hun eerste belofte hebben gebroken.</verse>
+<verse osisID="1Tim.5.13">Bovendien leren zij van huis tot huis te gaan zonder iets te doen. Zij zijn niet alleen lui, maar ook roddelaars. Zij bemoeien zich met alles en zeggen dingen die niet horen.</verse>
+<verse osisID="1Tim.5.14">Ik wil daarom dat jonge weduwen trouwen, kinderen krijgen en hun huis leiden. Dan geven zij de tegenstander geen aanleiding om kwaad te spreken.</verse>
+<verse osisID="1Tim.5.15">Sommigen zijn namelijk al afgedwaald, achter de satan aan.</verse>
+<verse osisID="1Tim.5.16">Heeft een gelovige man of vrouw weduwen in de familie, laat die hen dan helpen. Dan wordt de gemeenschap niet belast en kan zij helpen wie echt weduwe zijn.</verse>
+<title canonical="false">Oudsten en goede werken</title>
+<verse osisID="1Tim.5.17">Laat de oudsten die goed leiding geven dubbele eer krijgen, vooral wie zich inzetten voor het woord en het onderwijs.</verse>
+<verse osisID="1Tim.5.18">De Schrift zegt namelijk: Je mag een os die dorst geen muilkorf omdoen, en: De arbeider is zijn loon waard.</verse>
+<verse osisID="1Tim.5.19">Neem geen beschuldiging tegen een oudste aan, behalve op het woord van twee of drie getuigen.</verse>
+<verse osisID="1Tim.5.20">Wijs wie zondigen terecht waar iedereen bij is, zodat ook de anderen ontzag krijgen.</verse>
+<verse osisID="1Tim.5.21">Ik roep God, de Heere Jezus Christus en de uitverkoren engelen op als getuigen. Houd je hieraan zonder vooroordeel en doe niets uit voorkeur.</verse>
+<verse osisID="1Tim.5.22">Leg niemand te snel de handen op en deel niet in de zonden van anderen. Houd jezelf zuiver.</verse>
+<verse osisID="1Tim.5.23">Drink niet langer alleen water. Neem ook wat wijn, om je maag en je vele zwakheden.</verse>
+<verse osisID="1Tim.5.24">Bij sommige mensen zijn de zonden al zichtbaar en gaan zij voor hen uit naar het oordeel. Bij anderen komen zij pas later aan het licht.</verse>
+<verse osisID="1Tim.5.25">Zo zijn ook de goede werken al zichtbaar. En wat nog niet zichtbaar is, kan niet verborgen blijven.</verse>
+</chapter>
+<chapter osisID="1Tim.6">
+<title type="main" canonical="false">Vroomheid met tevredenheid</title>
+<title canonical="false">Slaven en dwaalleraars</title>
+<verse osisID="1Tim.6.1">Slaven die onder een juk leven, moeten hun heren alle eer waard vinden. Anders wordt de Naam van God en de leer gelasterd.</verse>
+<verse osisID="1Tim.6.2">Wie gelovige heren hebben, moeten niet op hen neerkijken omdat zij bij dezelfde familie horen. Zij moeten juist beter dienen, want hun heren zijn gelovig en geliefd en delen in dezelfde weldaad. Onderwijs dit en houd het voor.</verse>
+<verse osisID="1Tim.6.3">Brengt iemand een andere leer? Houdt hij zich niet aan de gezonde woorden van onze Heere Jezus Christus en aan de leer die bij de vroomheid past?</verse>
+<verse osisID="1Tim.6.4">Dan is hij opgeblazen en weet hij niets. Hij is ziek van vragen en woordenstrijd, en daaruit komen afgunst, ruzie, laster en kwade verdenkingen.</verse>
+<verse osisID="1Tim.6.5">Zulke mensen hebben een bedorven verstand en missen de waarheid. Zij denken dat vroomheid een verdienmodel is. Blijf bij hen weg.</verse>
+<verse osisID="1Tim.6.6">Vroomheid met tevredenheid is juist een grote winst.</verse>
+<verse osisID="1Tim.6.7">Wij hebben niets in de wereld meegebracht en het is duidelijk dat wij er ook niets uit kunnen meenemen.</verse>
+<verse osisID="1Tim.6.8">Als wij voedsel en kleding hebben, zijn wij daarmee tevreden.</verse>
+<verse osisID="1Tim.6.9">Wie rijk willen worden, komen in verleiding en in een strik. Zij vallen in veel dwaze en schadelijke verlangens, die mensen doen wegzinken in verderf en ondergang.</verse>
+<verse osisID="1Tim.6.10">De liefde voor geld is namelijk een wortel van alle kwaad. Sommigen zijn daarnaar gaan verlangen en zijn van het geloof afgedwaald. Zij hebben zichzelf veel pijn bezorgd.</verse>
+<title canonical="false">Strijd de goede strijd</title>
+<verse osisID="1Tim.6.11">Maar jij, mens van God, blijf daar weg. Jaag naar gerechtigheid, vroomheid, geloof, liefde, volharding en zachtmoedigheid.</verse>
+<verse osisID="1Tim.6.12">Strijd de goede strijd van het geloof. Grijp het eeuwige leven, waartoe je geroepen bent en waarvan je de goede belijdenis afgelegd hebt voor veel getuigen.</verse>
+<verse osisID="1Tim.6.13">Ik draag je dit op voor God, die alles levend maakt, en voor Christus Jezus, die onder Pontius Pilatus de goede belijdenis heeft afgelegd.</verse>
+<verse osisID="1Tim.6.14">Houd dit gebod zuiver en onberispelijk, tot de verschijning van onze Heere Jezus Christus.</verse>
+<verse osisID="1Tim.6.15">God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en enige Heerser, de Koning van de koningen en de Heere van de heren.</verse>
+<verse osisID="1Tim.6.16">Alleen Hij heeft onsterfelijkheid en woont in een ontoegankelijk licht. Geen mens heeft Hem gezien of kan Hem zien. Hem zij eer en eeuwige kracht. Amen.</verse>
+<verse osisID="1Tim.6.17">Draag de rijken in deze wereld op niet hoogmoedig te zijn. Laat hen niet hopen op onzekere rijkdom, maar op God, die ons alles rijkelijk geeft om ervan te genieten.</verse>
+<verse osisID="1Tim.6.18">Laat hen goed doen, rijk worden in goede werken, vrijgevig zijn en graag delen.</verse>
+<verse osisID="1Tim.6.19">Zo leggen zij voor zichzelf een schat weg als goed fundament voor de toekomst, om het echte leven te grijpen.</verse>
+<verse osisID="1Tim.6.20">Timotheüs, bewaar wat jou is toevertrouwd. Blijf weg van goddeloos leeg gepraat en van tegenwerpingen uit wat ten onrechte kennis heet.</verse>
+<verse osisID="1Tim.6.21">Sommigen hebben dat aangeprezen en zijn van het geloof afgedwaald. De genade zij met jou. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

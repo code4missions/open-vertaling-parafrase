@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Jonah">
+<title type="main">Jona</title>
+<chapter osisID="Jonah.1">
+<title type="main" canonical="false">Jona vlucht naar Tarsis</title>
+<title canonical="false">Een storm op zee</title>
+<verse osisID="Jonah.1.1">Het woord van de <divineName>HEERE</divineName> kwam tot Jona, de zoon van Amitthai.</verse>
+<verse osisID="Jonah.1.2">Sta op en ga naar de grote stad Ninevé. Waarschuw haar, want hun kwaad is tot mij opgestegen.</verse>
+<verse osisID="Jonah.1.3">Maar Jona stond op om naar Tarsis te vluchten, weg van de <divineName>HEERE</divineName>. Hij ging naar Jafo en vond daar een schip dat naar Tarsis ging. Hij betaalde de overtocht en ging aan boord om met hen mee te varen naar Tarsis, weg van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Jonah.1.4">Maar de <divineName>HEERE</divineName> wierp een sterke wind op de zee. Er kwam een zware storm op zee en het schip dreigde te breken.</verse>
+<verse osisID="Jonah.1.5">Toen werden de zeelui bang. Ieder riep tot zijn eigen god. Zij gooiden de lading in zee om het schip lichter te maken. Maar Jona was in het ruim gegaan. Hij lag daar en sliep diep.</verse>
+<verse osisID="Jonah.1.6">De kapitein kwam bij hem en zei tegen hem: Wat doe jij, slaapkop? Sta op en roep tot je God. Misschien denkt die God aan ons, zodat wij niet vergaan.</verse>
+<verse osisID="Jonah.1.7">Toen zeiden zij tegen elkaar: Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt. Zij wierpen het lot en het lot viel op Jona.</verse>
+<verse osisID="Jonah.1.8">Toen zeiden zij tegen hem: Vertel ons door wiens schuld dit onheil ons overkomt. Wat is je werk en waar kom je vandaan? Wat is je land en uit welk volk kom je?</verse>
+<verse osisID="Jonah.1.9">Hij zei tegen hen: Ik ben een Hebreeër. Ik heb ontzag voor de <divineName>HEERE</divineName>, de God van de hemel, die de zee en het land gemaakt heeft.</verse>
+<verse osisID="Jonah.1.10">Toen werden die mannen heel bang. Zij zeiden tegen hem: Waarom heb je dit gedaan? Want de mannen wisten dat hij op de vlucht was voor de <divineName>HEERE</divineName>; hij had het hun verteld.</verse>
+<title canonical="false">Overboord</title>
+<verse osisID="Jonah.1.11">Zij zeiden tegen hem: Wat moeten wij met je doen, zodat de zee ons met rust laat? Want de zee werd steeds wilder.</verse>
+<verse osisID="Jonah.1.12">Hij zei tegen hen: Pak mij op en gooi mij in zee, dan zal de zee jullie met rust laten. Want ik weet dat deze zware storm door mij over jullie komt.</verse>
+<verse osisID="Jonah.1.13">Maar de mannen roeiden om het schip terug naar het land te brengen. Het lukte hun niet, want de zee werd steeds wilder tegen hen.</verse>
+<verse osisID="Jonah.1.14">Toen riepen zij tot de <divineName>HEERE</divineName>: Ach <divineName>HEERE</divineName>, laat ons toch niet vergaan om het leven van deze man. Leg geen onschuldig bloed op ons. Want U, <divineName>HEERE</divineName>, hebt gedaan wat U wilde.</verse>
+<verse osisID="Jonah.1.15">Zij pakten Jona op en gooiden hem in zee. Toen bedaarde de woede van de zee.</verse>
+<verse osisID="Jonah.1.16">De mannen kregen groot ontzag voor de <divineName>HEERE</divineName>. Zij brachten de <divineName>HEERE</divineName> een offer en deden beloften.</verse>
+<verse osisID="Jonah.1.17">De <divineName>HEERE</divineName> liet een grote vis komen om Jona op te slokken. Jona zat drie dagen en drie nachten in de buik van de vis.</verse>
+</chapter>
+<chapter osisID="Jonah.2">
+<title type="main" canonical="false">Het gebed uit de vis</title>
+<title canonical="false">Uit de diepte riep ik</title>
+<verse osisID="Jonah.2.1">Jona bad tot de <divineName>HEERE</divineName>, zijn God, uit de buik van de vis.</verse>
+<verse osisID="Jonah.2.2">Hij zei: In mijn nood riep ik tot de <divineName>HEERE</divineName> en Hij antwoordde mij. Uit de buik van het dodenrijk schreeuwde ik en U hoorde mijn stem.</verse>
+<verse osisID="Jonah.2.3">Want U had mij in de diepte gegooid, in het hart van de zee. De stroom omringde mij. Al Uw golven en baren sloegen over mij heen.</verse>
+<verse osisID="Jonah.2.4">Ik zei: ik ben weggestoten van voor Uw ogen. Toch zal ik Uw heilige tempel weer zien.</verse>
+<verse osisID="Jonah.2.5">Het water kwam mij tot aan de keel. De diepte omringde mij. Het zeewier zat om mijn hoofd gewikkeld.</verse>
+<verse osisID="Jonah.2.6">Ik zonk tot de voet van de bergen. De grendels van de aarde sloten zich voor altijd achter mij. Maar U hebt mijn leven uit de put omhooggehaald, <divineName>HEERE</divineName>, mijn God.</verse>
+<verse osisID="Jonah.2.7">Toen mijn leven in mij wegvloeide, dacht ik aan de <divineName>HEERE</divineName>. Mijn gebed kwam bij U, in Uw heilige tempel.</verse>
+<verse osisID="Jonah.2.8">Wie zich vastklampen aan nietige afgoden, laten hun trouw los.</verse>
+<verse osisID="Jonah.2.9">Maar ik zal U offeren met een lied van dank. Wat ik beloofd heb, zal ik nakomen. De redding komt van de <divineName>HEERE</divineName>.</verse>
+<verse osisID="Jonah.2.10">Toen sprak de <divineName>HEERE</divineName> tot de vis en die spuwde Jona uit op het land.</verse>
+</chapter>
+<chapter osisID="Jonah.3">
+<title type="main" canonical="false">Ninevé keert terug</title>
+<title canonical="false">Nog veertig dagen</title>
+<verse osisID="Jonah.3.1">Het woord van de <divineName>HEERE</divineName> kwam voor de tweede keer tot Jona.</verse>
+<verse osisID="Jonah.3.2">Sta op en ga naar de grote stad Ninevé. Verkondig daar de boodschap die ik je zeg.</verse>
+<verse osisID="Jonah.3.3">Toen stond Jona op en ging naar Ninevé, zoals de <divineName>HEERE</divineName> gezegd had. Ninevé was een geweldig grote stad, drie dagreizen groot.</verse>
+<verse osisID="Jonah.3.4">Jona begon de stad in te gaan, één dagreis ver. Hij riep: Nog veertig dagen en Ninevé wordt omgekeerd.</verse>
+<verse osisID="Jonah.3.5">De mensen van Ninevé geloofden in God. Zij riepen een vastentijd uit en trokken rouwkleren aan, van groot tot klein.</verse>
+<verse osisID="Jonah.3.6">Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten.</verse>
+<verse osisID="Jonah.3.7">Hij liet in Ninevé afkondigen op bevel van de koning en zijn machthebbers: Mensen en dieren, runderen en schapen mogen niets eten. Zij mogen niet grazen en geen water drinken.</verse>
+<verse osisID="Jonah.3.8">Mensen en dieren moeten rouwkleren dragen en luid tot God roepen. Iedereen moet zich bekeren van zijn slechte weg en van het geweld in zijn handen.</verse>
+<verse osisID="Jonah.3.9">Wie weet keert God zich om en krijgt Hij spijt. Misschien laat Hij Zijn brandende toorn varen, zodat wij niet vergaan.</verse>
+<verse osisID="Jonah.3.10">God zag wat zij deden: zij bekeerden zich van hun slechte weg. Toen kreeg God spijt over het onheil dat Hij gezegd had hun te zullen doen. Hij deed het niet.</verse>
+</chapter>
+<chapter osisID="Jonah.4">
+<title type="main" canonical="false">Jona is boos</title>
+<title canonical="false">De plant en de worm</title>
+<verse osisID="Jonah.4.1">Dit deed Jona veel verdriet en hij werd woedend.</verse>
+<verse osisID="Jonah.4.2">Hij bad tot de <divineName>HEERE</divineName> en zei: Ach <divineName>HEERE</divineName>, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouw, en dat U spijt krijgt over het onheil.</verse>
+<verse osisID="Jonah.4.3">Neem nu toch mijn leven van mij weg, <divineName>HEERE</divineName>. Want het is beter voor mij om te sterven dan te leven.</verse>
+<verse osisID="Jonah.4.4">De <divineName>HEERE</divineName> zei: Is het terecht dat je boos bent?</verse>
+<verse osisID="Jonah.4.5">Jona ging de stad uit en ging ten oosten van de stad zitten. Daar maakte hij een afdakje en zat eronder in de schaduw. Zo wilde hij zien wat er met de stad zou gebeuren.</verse>
+<verse osisID="Jonah.4.6">God, de <divineName>HEERE</divineName>, liet een plant opkomen boven Jona, om schaduw over zijn hoofd te geven en hem van zijn ergernis te bevrijden. Jona was heel blij met die plant.</verse>
+<verse osisID="Jonah.4.7">Maar de volgende dag, bij het aanbreken van de dageraad, liet God een worm komen. Die stak de plant, zodat hij verdorde.</verse>
+<verse osisID="Jonah.4.8">Toen de zon opkwam, liet God een verzengende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij flauwviel. Hij wilde graag sterven en zei: Het is beter voor mij om te sterven dan te leven.</verse>
+<verse osisID="Jonah.4.9">Toen zei God tegen Jona: Is het terecht dat je boos bent om die plant? Hij zei: Terecht ben ik boos, tot de dood toe.</verse>
+<verse osisID="Jonah.4.10">De <divineName>HEERE</divineName> zei: Jij hebt medelijden met die plant, waarvoor je niet gewerkt hebt en die je niet hebt laten groeien. Hij kwam op in één nacht en verging in één nacht.</verse>
+<verse osisID="Jonah.4.11">Zou ik dan geen medelijden hebben met die grote stad Ninevé? Daar wonen meer dan honderdtwintigduizend mensen die het verschil niet weten tussen hun rechterhand en hun linkerhand, en er is ook veel vee.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

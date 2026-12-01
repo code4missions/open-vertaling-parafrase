@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Jas">
+<title type="main">Jakobus</title>
+<chapter osisID="Jas.1">
+<title type="main" canonical="false">Volharding en wijsheid</title>
+<title canonical="false">Beproeving levert volharding op</title>
+<verse osisID="Jas.1.1">Van Jakobus, dienaar van God en van de Heere Jezus Christus. Aan de twaalf stammen in de verstrooiing: gegroet.</verse>
+<verse osisID="Jas.1.2">Broeders, zie het als grote vreugde wanneer je in allerlei beproevingen terechtkomt.</verse>
+<verse osisID="Jas.1.3">Jullie weten immers dat de beproeving van jullie geloof volharding oplevert.</verse>
+<verse osisID="Jas.1.4">Laat die volharding haar werk afmaken. Dan zijn jullie volmaakt en heel, en komen jullie in niets tekort.</verse>
+<verse osisID="Jas.1.5">Komt iemand van jullie wijsheid tekort, laat hij die dan aan God vragen. Hij geeft aan iedereen royaal en zonder verwijt, en zij zal hem gegeven worden.</verse>
+<verse osisID="Jas.1.6">Maar laat hij erom vragen in geloof, zonder te twijfelen. Wie twijfelt, lijkt op een golf van de zee, die door de wind heen en weer gedreven wordt.</verse>
+<verse osisID="Jas.1.7">Laat zo iemand niet denken dat hij iets van de Heere zal krijgen.</verse>
+<verse osisID="Jas.1.8">Een verdeeld mens is onvast in al zijn wegen.</verse>
+<verse osisID="Jas.1.9">Laat een gelovige in eenvoudige omstandigheden roemen in zijn hoge plaats.</verse>
+<verse osisID="Jas.1.10">En laat de rijke roemen in zijn nederige plaats, want hij zal verdwijnen als een bloem in het gras.</verse>
+<verse osisID="Jas.1.11">De zon komt op met haar hitte en maakt het gras dor. De bloem valt af en haar mooie aanblik verdwijnt. Zo zal ook de rijke verwelken bij alles wat hij onderneemt.</verse>
+<title canonical="false">Waar verleiding vandaan komt</title>
+<verse osisID="Jas.1.12">Gelukkig is de man die beproeving verdraagt. Als hij de proef doorstaan heeft, krijgt hij de krans van het leven, die de Heere beloofd heeft aan wie Hem liefhebben.</verse>
+<verse osisID="Jas.1.13">Laat niemand die verleid wordt zeggen: Ik word door God verleid. God kan namelijk niet door het kwade verleid worden, en Hij verleidt Zelf niemand.</verse>
+<verse osisID="Jas.1.14">Ieder wordt verleid doordat zijn eigen begeerte hem meetrekt en lokt.</verse>
+<verse osisID="Jas.1.15">Als die begeerte zwanger wordt, baart zij zonde. En als de zonde volgroeid is, baart zij de dood.</verse>
+<verse osisID="Jas.1.16">Vergis je niet, mijn geliefden.</verse>
+<verse osisID="Jas.1.17">Elke goede gave en elk volmaakt geschenk komt van boven, van de Vader van de lichten. Bij Hem is geen verandering of schaduw van omkeer.</verse>
+<verse osisID="Jas.1.18">Hij heeft ons naar Zijn wil voortgebracht door het woord van de waarheid. Zo zijn wij een soort eerstelingen van Zijn schepselen.</verse>
+<title canonical="false">Doe het woord</title>
+<verse osisID="Jas.1.19">Broeders, jullie zijn geliefd. Weet dit: laat ieder mens snel zijn om te horen, langzaam om te spreken en langzaam tot woede.</verse>
+<verse osisID="Jas.1.20">De woede van een mens brengt namelijk de gerechtigheid van God niet voort.</verse>
+<verse osisID="Jas.1.21">Leg dus alle vuilheid en overvloed van slechtheid af. Ontvang met zachtmoedigheid het woord dat in jullie geplant is en dat jullie ziel kan redden.</verse>
+<verse osisID="Jas.1.22">Wees daders van het woord en niet alleen hoorders. Anders bedriegen jullie jezelf.</verse>
+<verse osisID="Jas.1.23">Wie het woord hoort en niet doet, lijkt op een man die in de spiegel naar zijn eigen gezicht kijkt.</verse>
+<verse osisID="Jas.1.24">Hij ziet zichzelf, loopt weg en vergeet meteen hoe hij eruitzag.</verse>
+<verse osisID="Jas.1.25">Maar wie zich verdiept in de volmaakte wet van de vrijheid en daarbij blijft, vergeet niet wat hij hoorde. Hij doet het werk en zal gelukkig zijn in wat hij doet.</verse>
+<verse osisID="Jas.1.26">Denkt iemand van jullie dat hij God dient, maar houdt hij zijn tong niet in toom? Dan bedriegt hij zijn eigen hart en is zijn dienst waardeloos.</verse>
+<verse osisID="Jas.1.27">Zuivere en onbevlekte dienst voor God de Vader is dit: omzien naar wezen en weduwen in hun nood, en jezelf onbesmet bewaren van de wereld.</verse>
+</chapter>
+<chapter osisID="Jas.2">
+<title type="main" canonical="false">Geloof en werken</title>
+<title canonical="false">Geen aanzien des persoons</title>
+<verse osisID="Jas.2.1">Broeders, verbind het geloof in onze Heere Jezus Christus, de Heere van de heerlijkheid, niet met het aanzien van personen.</verse>
+<verse osisID="Jas.2.2">Stel dat er in jullie samenkomst een man binnenkomt met een gouden ring en mooie kleren, en ook een arme man met vuile kleren.</verse>
+<verse osisID="Jas.2.3">En jullie kijken op naar de man met de mooie kleren en zeggen: Gaat u hier maar zitten, op een goede plaats. En tegen de arme zeggen jullie: Ga jij daar maar staan, of: Zit hier bij mijn voetenbank.</verse>
+<verse osisID="Jas.2.4">Maken jullie dan geen onderscheid onder elkaar? Zijn jullie dan geen rechters met kwade overwegingen geworden?</verse>
+<verse osisID="Jas.2.5">Luister, mijn geliefden. Heeft God niet de armen in de wereld uitgekozen om rijk te zijn in het geloof en erfgenaam van het Koninkrijk? Dat heeft Hij beloofd aan wie Hem liefhebben.</verse>
+<verse osisID="Jas.2.6">Maar jullie hebben de arme onteerd. Zijn het niet de rijken die jullie onderdrukken en voor de rechtbank slepen?</verse>
+<verse osisID="Jas.2.7">Lasteren zij niet de goede Naam die over jullie is uitgeroepen?</verse>
+<verse osisID="Jas.2.8">Houden jullie je aan de koninklijke wet volgens de Schrift: Heb je naaste lief als jezelf, dan doen jullie goed.</verse>
+<verse osisID="Jas.2.9">Maar kijken jullie naar de persoon, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders.</verse>
+<verse osisID="Jas.2.10">Wie namelijk de hele wet houdt maar op één punt struikelt, is schuldig aan alles.</verse>
+<verse osisID="Jas.2.11">Hij die gezegd heeft: Je mag geen overspel plegen, heeft ook gezegd: Je mag niet doden. Pleeg je geen overspel maar dood je wel, dan ben je een overtreder van de wet geworden.</verse>
+<verse osisID="Jas.2.12">Spreek en doe dus als mensen die geoordeeld zullen worden door de wet van de vrijheid.</verse>
+<verse osisID="Jas.2.13">Het oordeel is namelijk onbarmhartig voor wie geen barmhartigheid bewezen heeft. De barmhartigheid triomfeert over het oordeel.</verse>
+<title canonical="false">Geloof zonder werken is dood</title>
+<verse osisID="Jas.2.14">Broeders, wat heb je eraan als iemand zegt dat hij geloof heeft, maar geen werken? Kan dat geloof hem redden?</verse>
+<verse osisID="Jas.2.15">Stel dat een broeder of een medegelovige geen kleren heeft en dagelijks voedsel tekortkomt.</verse>
+<verse osisID="Jas.2.16">En iemand van jullie zegt tegen hen: Ga in vrede, kleed je warm en eet genoeg, maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?</verse>
+<verse osisID="Jas.2.17">Zo is ook het geloof op zichzelf dood als het geen werken heeft.</verse>
+<verse osisID="Jas.2.18">Maar iemand zal zeggen: Jij hebt geloof en ik heb werken. Laat mij je geloof maar eens zien zonder werken, dan laat ik jou uit mijn werken mijn geloof zien.</verse>
+<verse osisID="Jas.2.19">Jij gelooft dat God één is. Dat doe je goed. De boze geesten geloven dat ook, en zij beven.</verse>
+<verse osisID="Jas.2.20">Wil je weten, dwaze mens, dat geloof zonder werken nutteloos is?</verse>
+<verse osisID="Jas.2.21">Is Abraham, onze voorvader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?</verse>
+<verse osisID="Jas.2.22">Je ziet dat zijn geloof samenwerkte met zijn werken en dat het geloof door de werken volmaakt werd.</verse>
+<verse osisID="Jas.2.23">Zo ging de Schrift in vervulling die zegt: Abraham geloofde God, en het werd hem als gerechtigheid aangerekend. Hij werd zelfs een vriend van God genoemd.</verse>
+<verse osisID="Jas.2.24">Jullie zien dus dat een mens uit werken rechtvaardig verklaard wordt en niet alleen uit geloof.</verse>
+<verse osisID="Jas.2.25">Zo is ook Rachab, de hoer, uit werken rechtvaardig verklaard. Zij ontving de boodschappers en liet hen langs een andere weg vertrekken.</verse>
+<verse osisID="Jas.2.26">Zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.</verse>
+</chapter>
+<chapter osisID="Jas.3">
+<title type="main" canonical="false">De tong en de wijsheid</title>
+<title canonical="false">Een klein lid met grote macht</title>
+<verse osisID="Jas.3.1">Broeders, laat niet velen van jullie leraar worden. Jullie weten dat wij een strenger oordeel zullen krijgen.</verse>
+<verse osisID="Jas.3.2">Wij struikelen namelijk allemaal in veel dingen. Wie niet struikelt in zijn woorden, is een volmaakt man en kan ook zijn hele lichaam in toom houden.</verse>
+<verse osisID="Jas.3.3">Wij leggen paarden een bit in de mond om hen te laten gehoorzamen. Zo sturen wij hun hele lichaam.</verse>
+<verse osisID="Jas.3.4">Kijk ook naar de schepen. Ze zijn zo groot en worden door harde wind gedreven, en toch stuurt een heel klein roer ze, waarheen de stuurman maar wil.</verse>
+<verse osisID="Jas.3.5">Zo is ook de tong een klein lid, en toch schept zij hoog op. Kijk, een klein vuurtje steekt een grote hoop hout aan.</verse>
+<verse osisID="Jas.3.6">Ook de tong is een vuur, een wereld van onrecht. Zij staat tussen onze lichaamsdelen en besmet het hele lichaam. Zij zet ons hele bestaan in vlam en wordt zelf aangestoken door de hel.</verse>
+<verse osisID="Jas.3.7">Elke soort wilde dieren, vogels, kruipende dieren en zeedieren wordt getemd en is getemd door de mens.</verse>
+<verse osisID="Jas.3.8">Maar de tong kan geen mens temmen. Zij is een onbedwingbaar kwaad, vol dodelijk gif.</verse>
+<verse osisID="Jas.3.9">Met de tong loven wij God de Vader, en met de tong vervloeken wij de mensen, die naar het beeld van God gemaakt zijn.</verse>
+<verse osisID="Jas.3.10">Uit dezelfde mond komen zegen en vloek. Broeders, zo hoort het niet te gaan.</verse>
+<verse osisID="Jas.3.11">Geeft een bron soms uit dezelfde opening zoet en bitter water?</verse>
+<verse osisID="Jas.3.12">Broeders, kan een vijgenboom olijven voortbrengen, of een wijnstok vijgen? Zo kan een zoute bron ook geen zoet water geven.</verse>
+<title canonical="false">Wijsheid van boven</title>
+<verse osisID="Jas.3.13">Wie is wijs en verstandig onder jullie? Laat hij het uit zijn goede leven laten zien, met werken in zachtmoedige wijsheid.</verse>
+<verse osisID="Jas.3.14">Maar hebben jullie bittere afgunst en eigenbelang in je hart, schep dan niet op en lieg niet tegen de waarheid.</verse>
+<verse osisID="Jas.3.15">Dat is namelijk niet de wijsheid die van boven komt. Die is aards, ongeestelijk en duivels.</verse>
+<verse osisID="Jas.3.16">Waar afgunst en eigenbelang zijn, is wanorde en allerlei kwaad.</verse>
+<verse osisID="Jas.3.17">Maar de wijsheid van boven is allereerst zuiver, en verder vreedzaam, mild en meegaand. Zij is vol barmhartigheid en goede vruchten, onpartijdig en oprecht.</verse>
+<verse osisID="Jas.3.18">En de vrucht van de gerechtigheid wordt in vrede gezaaid door wie vrede maken.</verse>
+</chapter>
+<chapter osisID="Jas.4">
+<title type="main" canonical="false">Onderschik je aan God</title>
+<title canonical="false">Waar ruzie vandaan komt</title>
+<verse osisID="Jas.4.1">Waar komen de ruzies en gevechten onder jullie vandaan? Komen zij niet uit jullie verlangens, die strijd voeren in je lichaam?</verse>
+<verse osisID="Jas.4.2">Jullie begeren en krijgen niets. Jullie zijn jaloers en willen iets hebben, maar krijgen het niet. Jullie vechten en voeren strijd, en toch hebben jullie niets, omdat jullie niet bidden.</verse>
+<verse osisID="Jas.4.3">Jullie bidden wel en krijgen niets, omdat jullie verkeerd bidden. Jullie willen het opmaken aan je eigen genot.</verse>
+<verse osisID="Jas.4.4">Overspelige mensen, weten jullie niet dat vriendschap met de wereld vijandschap tegen God is? Wie een vriend van de wereld wil zijn, wordt een vijand van God.</verse>
+<verse osisID="Jas.4.5">Of denken jullie dat de Schrift voor niets zegt dat de Geest die in ons woont, met jaloezie naar ons verlangt?</verse>
+<verse osisID="Jas.4.6">Maar Hij geeft des te meer genade. Daarom zegt de Schrift: God staat tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade.</verse>
+<verse osisID="Jas.4.7">Onderschik je dus aan God. Bied weerstand aan de duivel, en hij zal van jullie wegvluchten.</verse>
+<verse osisID="Jas.4.8">Nader tot God, dan zal Hij tot jullie naderen. Was je handen, zondaars, en zuiver je hart, jullie die verdeeld zijn.</verse>
+<verse osisID="Jas.4.9">Besef je ellende, treur en huil. Laat jullie lachen veranderen in treuren en jullie blijdschap in somberheid.</verse>
+<verse osisID="Jas.4.10">Verneder je voor de Heere, dan zal Hij jullie verhogen.</verse>
+<title canonical="false">Spreek geen kwaad en schep niet op</title>
+<verse osisID="Jas.4.11">Broeders, spreek geen kwaad van elkaar. Wie kwaad spreekt van zijn broeder en hem oordeelt, spreekt kwaad van de wet en oordeelt de wet. En als je de wet oordeelt, ben je geen dader van de wet maar een rechter.</verse>
+<verse osisID="Jas.4.12">Er is één Wetgever, die kan redden en verderven. Maar wie ben jij, dat je een ander oordeelt?</verse>
+<verse osisID="Jas.4.13">En nu jullie, die zeggen: Vandaag of morgen gaan wij naar die stad. Daar blijven wij een jaar, doen zaken en maken winst.</verse>
+<verse osisID="Jas.4.14">Jullie weten niet eens wat er morgen gebeurt. Wat is jullie leven? Het is een damp die even te zien is en daarna verdwijnt.</verse>
+<verse osisID="Jas.4.15">Zeg liever: Als de Heere het wil en wij leven, dan zullen wij dit of dat doen.</verse>
+<verse osisID="Jas.4.16">Maar nu scheppen jullie op in je hoogmoed. Al zulke opschepperij is kwaad.</verse>
+<verse osisID="Jas.4.17">Wie dus weet goed te doen en het niet doet, die zondigt.</verse>
+</chapter>
+<chapter osisID="Jas.5">
+<title type="main" canonical="false">Geduld en gebed</title>
+<title canonical="false">Waarschuwing aan de rijken</title>
+<verse osisID="Jas.5.1">En nu jullie, rijken: huil en jammer over de ellende die over jullie komt.</verse>
+<verse osisID="Jas.5.2">Jullie rijkdom is verrot en jullie kleren zijn door motten aangevreten.</verse>
+<verse osisID="Jas.5.3">Jullie goud en zilver is verroest. Die roest zal tegen jullie getuigen en jullie vlees verteren als vuur. Jullie hebben schatten verzameld in de laatste dagen.</verse>
+<verse osisID="Jas.5.4">Kijk, het loon van de arbeiders die jullie akkers gemaaid hebben, roept. Jullie hebben het achtergehouden. Het geschreeuw van de maaiers is gekomen tot de oren van de Heere van de hemelse legers.</verse>
+<verse osisID="Jas.5.5">Jullie hebben op aarde in weelde geleefd en jezelf genot gegund. Jullie hebben je hart vetgemest, en dat op de dag van de slacht.</verse>
+<verse osisID="Jas.5.6">Jullie hebben de rechtvaardige veroordeeld en gedood, en hij biedt geen weerstand.</verse>
+<title canonical="false">Wees geduldig</title>
+<verse osisID="Jas.5.7">Broeders, wees dus geduldig tot de komst van de Heere. Kijk, de boer wacht op de kostbare vrucht van het land. Hij wacht geduldig totdat de vroege en de late regen gevallen zijn.</verse>
+<verse osisID="Jas.5.8">Wees ook zo geduldig en maak je hart sterk, want de komst van de Heere is dichtbij.</verse>
+<verse osisID="Jas.5.9">Broeders, mopper niet op elkaar, anders worden jullie geoordeeld. Kijk, de Rechter staat voor de deur.</verse>
+<verse osisID="Jas.5.10">Broeders, neem een voorbeeld aan de profeten die in de Naam van de Heere gesproken hebben. Zij leden en hielden vol.</verse>
+<verse osisID="Jas.5.11">Wij noemen hen gelukkig die volhouden. Jullie hebben gehoord van de volharding van Job en gezien wat de Heere uiteindelijk deed. De Heere is namelijk vol medelijden en barmhartig.</verse>
+<verse osisID="Jas.5.12">Broeders, zweer vooral niet, niet bij de hemel en niet bij de aarde, en ook geen andere eed. Laat jullie ja ja zijn en jullie nee nee. Dan vallen jullie niet onder het oordeel.</verse>
+<title canonical="false">Bid voor elkaar</title>
+<verse osisID="Jas.5.13">Heeft iemand van jullie het moeilijk? Laat hij bidden. Is iemand goedgemutst? Laat hij een psalm zingen.</verse>
+<verse osisID="Jas.5.14">Is iemand van jullie ziek? Laat hij de oudsten van de gemeenschap roepen. Zij moeten over hem bidden en hem zalven met olie in de Naam van de Heere.</verse>
+<verse osisID="Jas.5.15">Het gelovige gebed zal de zieke redden en de Heere zal hem oprichten. En heeft hij zonden gedaan, dan worden die hem vergeven.</verse>
+<verse osisID="Jas.5.16">Belijd elkaar je overtredingen en bid voor elkaar, zodat jullie genezen. Het krachtige gebed van een rechtvaardige doet veel.</verse>
+<verse osisID="Jas.5.17">Elia was een mens zoals wij. Hij bad vurig dat het niet zou regenen, en het regende drie jaar en zes maanden niet op de aarde.</verse>
+<verse osisID="Jas.5.18">Hij bad opnieuw, en de hemel gaf regen en de aarde bracht haar vrucht voort.</verse>
+<verse osisID="Jas.5.19">Broeders, als iemand van jullie van de waarheid afdwaalt en een ander brengt hem terug,</verse>
+<verse osisID="Jas.5.20">laat hij dan weten: wie een zondaar terugbrengt van zijn dwaalweg, redt zijn ziel van de dood en bedekt een menigte zonden.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

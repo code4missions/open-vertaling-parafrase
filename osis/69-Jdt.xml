@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Jdt">
+<title type="main">Judith</title>
+<chapter osisID="Jdt.1">
+<title type="main" canonical="false">Nebukadnezar verslaat Arfaxad</title>
+<title canonical="false">De muren van Ecbatana</title>
+<verse osisID="Jdt.1.1">In het twaalfde jaar van het koninkrijk van Nebukadnezar, die regeerde in de grote stad Nineve, in de tijd van Arfaxad, die over de Meden regeerde in Ecbatana.</verse>
+<verse osisID="Jdt.1.2">Arfaxad bouwde rondom Ecbatana muren van gehouwen steen, drie el breed en zes el lang. De muur maakte hij zeventig el hoog en vijftig el breed.</verse>
+<verse osisID="Jdt.1.3">Op de poorten van die stad zette hij torens van honderd el hoog.</verse>
+<verse osisID="Jdt.1.4">Het fundament van de muren maakte hij zestig el breed.</verse>
+<verse osisID="Jdt.1.5">Haar poorten maakte hij zeventig el hoog en veertig el breed, zodat zijn machtige legers eruit konden trekken en zijn voetvolk zich kon opstellen.</verse>
+<title canonical="false">Niemand komt hem helpen</title>
+<verse osisID="Jdt.1.6">In diezelfde tijd voerde koning Nebukadnezar oorlog tegen koning Arfaxad, in de grote vlakte bij de grens van Ragau. Bij hem sloten zich allen aan die in dat bergland woonden, en allen die woonden aan de Eufraat, de Tigris en de Hydaspes, en in de vlakte van Arioch, de koning van de Elymeeërs. Heel veel volken uit de kinderen van Cheleoud kwamen samen voor die oorlog.</verse>
+<verse osisID="Jdt.1.7">Nebukadnezar, de koning van Assyrië, stuurde boodschappers naar allen die in Perzië woonden en naar allen in het westen, naar de bewoners van Cilicië en Damascus, van de Libanon en de Antilibanon, en naar allen die langs de vlakte aan de kust woonden,</verse>
+<verse osisID="Jdt.1.8">en ook naar de volken van de Karmel en Gilead, naar Boven-Galilea en de grote vlakte van Esdrelon,</verse>
+<verse osisID="Jdt.1.9">en naar allen in Samaria en de steden daar, en aan de overkant van de Jordaan tot aan Jeruzalem, Bethane, Chellus, Kades en de rivier van Egypte, Tafnes, Rameses en heel het land Gosen,</verse>
+<verse osisID="Jdt.1.10">tot voorbij het gebergte van Tanis en Memfis, en naar allen die in Egypte woonden, tot aan de grens van Ethiopië.</verse>
+<verse osisID="Jdt.1.11">Maar alle inwoners van dat land trokken zich niets aan van het woord van Nebukadnezar, de koning van Assyrië, en zij kwamen niet bij hem voor die oorlog. Zij waren niet bang voor hem, want voor hen was hij maar één man, en zij stuurden zijn boodschappers met schande en met lege handen terug.</verse>
+<verse osisID="Jdt.1.12">Toen werd Nebukadnezar woedend op dat hele land. Hij zwoer bij zijn troon en zijn koninkrijk dat hij zich zeker zou wreken op heel het gebied van Cilicië, Damascus en Syrië, en dat hij met het zwaard alle inwoners zou ombrengen van Moab, de Ammonieten, heel Judea en allen in Egypte, tot aan de grens van de twee zeeën.</verse>
+<title canonical="false">De overwinning</title>
+<verse osisID="Jdt.1.13">In het zeventiende jaar trok hij met zijn leger in slagorde op tegen koning Arfaxad. Hij won die oorlog en versloeg heel het leger van Arfaxad, met al zijn ruiters en wagens, en veroverde zijn steden.</verse>
+<verse osisID="Jdt.1.14">Hij kwam tot bij Ecbatana, nam de torens in, verwoestte de straten en maakte haar pracht tot schande.</verse>
+<verse osisID="Jdt.1.15">Hij ving Arfaxad in het gebergte van Ragau, doorschoot hem met zijn pijlen en maakte die dag een eind aan hem.</verse>
+<verse osisID="Jdt.1.16">Hij keerde met hen terug naar Nineve, hij en heel zijn leger uit vele volken, een enorme menigte soldaten. Daar rustte hij, en hij hield honderdtwintig dagen lang feestmaaltijden met zijn leger.</verse>
+</chapter>
+<chapter osisID="Jdt.2">
+<title type="main" canonical="false">Holofernes trekt uit</title>
+<title canonical="false">De opdracht aan Holofernes</title>
+<verse osisID="Jdt.2.1">In het achttiende jaar, op de tweeëntwintigste dag van de eerste maand, werd er in het huis van Nebukadnezar, de koning van Assyrië, gesproken over wraak op heel het land, zoals hij gezegd had.</verse>
+<verse osisID="Jdt.2.2">Hij riep al zijn dienaren en al zijn hoge heren bijeen, legde hun zijn geheime plan voor en vertelde met eigen mond over alle kwaad van dat land.</verse>
+<verse osisID="Jdt.2.3">Zij besloten dat men iedereen zou uitroeien die niet had gedaan wat hij gezegd had.</verse>
+<verse osisID="Jdt.2.4">Toen hij zijn beraad beëindigd had, riep Nebukadnezar, de koning van Assyrië, Holofernes, de opperbevelhebber van zijn leger, die na hem de tweede man was, en hij zei tegen hem:</verse>
+<verse osisID="Jdt.2.5">Dit zegt de grote koning, de heer van heel de aarde. Kijk, jij zult van mij weggaan en mannen meenemen die op hun eigen kracht vertrouwen: honderdtwintigduizend man voetvolk en twaalfduizend paarden met hun ruiters. Trek op tegen heel het land in het westen, omdat zij niet gehoorzaamd hebben aan wat ik gezegd heb. Zeg hun dat zij aarde en water voor mij klaarleggen, want ik zal in mijn woede tegen hen optrekken. Ik zal de hele aarde bedekken met de voeten van mijn leger en hen overgeven als buit. Hun gewonden zullen hun dalen en beken vullen, de rivier zal overstromen van hun doden, en ik zal hun gevangenen wegvoeren tot aan de uiterste einden van de aarde. Maar jij, trek uit en neem eerst al hun gebied in. Zij zullen zich aan je overgeven, en jij bewaart hen voor mij tot de dag van hun straf.</verse>
+<verse osisID="Jdt.2.6">Maar wie ongehoorzaam zijn, zal je oog niet sparen: geef hen over aan de dood en aan plundering in heel je gebied. Want zo zeker als ik leef en als de macht van mijn koninkrijk: alles wat ik gezegd heb, zal ik met eigen hand doen. En jij zult geen enkel woord van je heer overtreden, maar het helemaal uitvoeren zoals ik je opgedragen heb, en je zult er niet mee wachten.</verse>
+<title canonical="false">Honderdtwintigduizend man</title>
+<verse osisID="Jdt.2.7">Holofernes ging weg bij zijn heer, riep alle machthebbers, legeraanvoerders en officieren van het Assyrische leger bijeen, en telde uitgelezen mannen voor de oorlog, zoals zijn heer hem had opgedragen: honderdtwintigduizend man en twaalfduizend boogschutters te paard.</verse>
+<verse osisID="Jdt.2.8">Hij stelde hen op zoals een groot leger geordend wordt. Hij nam kamelen en ezels mee voor hun bagage, een enorme menigte, en schapen, runderen en geiten als voorraad, ontelbaar veel.</verse>
+<verse osisID="Jdt.2.9">En een grote hoeveelheid graan voor iedere man.</verse>
+<verse osisID="Jdt.2.10">Hij nam heel veel goud en zilver uit het huis van de koning mee.</verse>
+<verse osisID="Jdt.2.11">Hij trok met heel zijn leger op weg, vóór koning Nebukadnezar uit, en bedekte het hele land in het westen met hun wagens, ruiters en keurtroepen. Veel gemengd volk sloot zich bij hen aan, als sprinkhanen en als het zand van de aarde; niemand kon hen tellen, zo talrijk waren zij.</verse>
+<title canonical="false">De veldtocht naar het westen</title>
+<verse osisID="Jdt.2.12">Zij trokken drie dagreizen van Nineve weg, naar de vlakte van Bektileth. Vanaf Bektileth sloeg hij zijn kamp op bij de berg links van Boven-Cilicië. Hij nam heel zijn leger mee, zijn voetvolk, zijn ruiters en zijn wagens, en trok vandaar naar het bergland.</verse>
+<verse osisID="Jdt.2.13">Hij verwoestte Put en Lud, plunderde alle kinderen van Rassis en de Ismaëlieten die aan de woestijn ten zuiden van Cheleon woonden. Hij trok over de Eufraat en door Mesopotamië,</verse>
+<verse osisID="Jdt.2.14">en verwoestte alle hooggelegen steden aan de beek Abrona, tot aan de zee.</verse>
+<verse osisID="Jdt.2.15">Hij nam het gebied van Cilicië in, versloeg iedereen die zich tegen hem verzette en kwam tot aan het gebied van Jafeth, dat in het zuiden tegenover Arabië ligt.</verse>
+<verse osisID="Jdt.2.16">Hij omsingelde alle Midianieten, verbrandde hun tenten en plunderde hun kudden.</verse>
+<verse osisID="Jdt.2.17">Hij daalde af naar de vlakte van Damascus in de tijd van de tarweoogst, verbrandde al hun akkers, gaf hun kleinvee en runderen over aan de vernietiging, plunderde hun steden, maakte hun velden kaal en doodde al hun jonge mannen met het zwaard.</verse>
+<verse osisID="Jdt.2.18">Angst en beven voor hem overviel de bewoners van de kust, in Sidon en Tyrus, in Sur en Okina, en allen die tot aan Jamnia woonden. Wie in Asdod en Askelon woonden, waren doodsbang voor hem.</verse>
+</chapter>
+<chapter osisID="Jdt.3">
+<title type="main" canonical="false">De kuststeden geven zich over</title>
+<title canonical="false">Wij liggen open voor u</title>
+<verse osisID="Jdt.3.1">Zij stuurden gezanten naar hem toe met woorden van vrede, en die zeiden:</verse>
+<verse osisID="Jdt.3.2">Kijk, wij zijn dienaren van de grote koning Nebukadnezar, en wij liggen open voor u.</verse>
+<verse osisID="Jdt.3.3">Doe met ons wat u goeddunkt.</verse>
+<verse osisID="Jdt.3.4">Kijk, al onze boerderijen, al onze plaatsen, al onze graanvelden, al ons kleinvee en al onze runderen en alle stallen bij onze huizen liggen open voor u. Doe daarmee wat u goeddunkt.</verse>
+<verse osisID="Jdt.3.5">Kijk, ook onze steden en hun inwoners zijn uw dienaren. Kom en doe met hen wat goed is in uw ogen.</verse>
+<verse osisID="Jdt.3.6">Die mannen kwamen bij Holofernes en brachten deze boodschap over.</verse>
+<title canonical="false">Alle goden moeten verdwijnen</title>
+<verse osisID="Jdt.3.7">Hij trok met zijn leger naar de kust,</verse>
+<verse osisID="Jdt.3.8">bezette de versterkte steden en nam daaruit uitgelezen mannen op in zijn leger.</verse>
+<verse osisID="Jdt.3.9">Zijzelf en het land daaromheen ontvingen hem met kransen, reidansen en tamboerijnen.</verse>
+<verse osisID="Jdt.3.10">Hij verwoestte heel hun gebied en hakte hun heilige bossen om.</verse>
+<verse osisID="Jdt.3.11">Hij had besloten alle goden van het land te vernietigen,</verse>
+<verse osisID="Jdt.3.12">zodat alle volken alleen hem, Nebukadnezar, zouden dienen, en alle talen en alle geslachten hem als god zouden aanroepen.</verse>
+<verse osisID="Jdt.3.13">Hij kwam in het zicht van Esdrelon, bij Dothaïm, dat tegenover de grote engte van Judea ligt.</verse>
+<verse osisID="Jdt.3.14">Hij sloeg zijn kamp op tussen Gaba en Scythopolis en bleef daar een hele maand stil liggen om alle bagage van zijn leger bijeen te brengen.</verse>
+</chapter>
+<chapter osisID="Jdt.4">
+<title type="main" canonical="false">Israël bidt en vast</title>
+<title canonical="false">Zij versterken de bergpassen</title>
+<verse osisID="Jdt.4.1">De Israëlieten die in Judea woonden, hoorden alles wat Holofernes, de opperbevelhebber van de koning van Assyrië, met die volken gedaan had, en hoe hij al hun tempels geplunderd en vernietigd had.</verse>
+<verse osisID="Jdt.4.2">Zij werden vreselijk bang voor hem en waren zeer bezorgd om de stad Jeruzalem en om de tempel van de Heere, hun God. Want zij waren pas kort geleden teruggekomen uit de ballingschap, en heel het volk was nog maar net weer bijeen in Judea; de voorwerpen, het altaar en het huis van God waren pas gereinigd van de ontwijding.</verse>
+<verse osisID="Jdt.4.3">Zij stuurden boodschappers naar heel het gebied van Samaria, naar de dorpen, naar Bethoron, Belmen, Jericho, Choba, Esora en het dal van Salem, en zij bezetten alle toppen van de hoge bergen.</verse>
+<verse osisID="Jdt.4.4">Zij bouwden muren om de dorpen daar en legden graan aan als voorraad voor de oorlog, want hun velden waren pas gemaaid.</verse>
+<verse osisID="Jdt.4.5">Joakim, de hogepriester die in die tijd in Jeruzalem was, schreef aan de inwoners van Betulia en Betomestaïm, dat tegenover Esdrelon ligt, bij de vlakte in de buurt van Dothaïm. Hij droeg hun op de bergpassen bezet te houden,</verse>
+<verse osisID="Jdt.4.6">want daardoor liep de toegang naar Judea, en het was makkelijk om mensen tegen te houden die omhoog wilden komen, omdat de doorgang zo smal was dat er hoogstens twee mannen naast elkaar pasten.</verse>
+<verse osisID="Jdt.4.7">De Israëlieten deden wat de hogepriester Joakim en de raad van heel Israël in Jeruzalem hun hadden opgedragen.</verse>
+<title canonical="false">Zakken en as</title>
+<verse osisID="Jdt.4.8">Alle mannen van Israël riepen met grote ernst tot God en vernederden zich diep, zij en hun vrouwen en hun kleine kinderen en hun vee.</verse>
+<verse osisID="Jdt.4.9">Alle inwoners, ook de loonarbeiders en de slaven, deden rouwkleren om hun middel.</verse>
+<verse osisID="Jdt.4.10">Alle mannen en vrouwen van Israël, ook de kinderen en wie in Jeruzalem woonden, wierpen zich neer voor de tempel.</verse>
+<verse osisID="Jdt.4.11">Zij strooiden as op hun hoofd en spreidden hun rouwkleren uit voor het gezicht van de Heere.</verse>
+<verse osisID="Jdt.4.12">Zij bekleedden het altaar met een rouwkleed.</verse>
+<verse osisID="Jdt.4.13">Eendrachtig en met grote ernst riepen zij tot de God van Israël, dat Hij toch hun kleine kinderen niet als buit zou overgeven, hun vrouwen niet als roof, de steden van hun erfdeel niet aan verwoesting, en hun heiligdom niet aan ontwijding en spot, tot vreugde van de volken.</verse>
+<title canonical="false">De Heere hoorde hen</title>
+<verse osisID="Jdt.4.14">En de Heere hoorde hun stem en zag hun nood aan.</verse>
+<verse osisID="Jdt.4.15">Het volk vastte vele dagen lang in heel Judea en in Jeruzalem, voor het heiligdom van de almachtige Heere.</verse>
+<verse osisID="Jdt.4.16">Joakim, de hogepriester, en alle priesters die voor de Heere stonden en Hem dienden, brachten met rouwkleren om hun middel het dagelijkse brandoffer, de offers die beloofd waren en de vrijwillige gaven van het volk, en zij hadden as op hun hoofd.</verse>
+<verse osisID="Jdt.4.17">Zij riepen uit alle macht tot de Heere dat Hij zou omzien naar heel het huis van Israël.</verse>
+</chapter>
+<chapter osisID="Jdt.5">
+<title type="main" canonical="false">Achior vertelt wie Israël is</title>
+<title canonical="false">Wie is dat volk daar in de bergen?</title>
+<verse osisID="Jdt.5.1">Aan Holofernes, de opperbevelhebber van het Assyrische leger, werd gemeld dat de Israëlieten zich klaarmaakten voor oorlog, dat zij de bergpassen hadden afgesloten, alle toppen van de hoge bergen versterkt en in de vlakten hindernissen aangelegd hadden.</verse>
+<verse osisID="Jdt.5.2">Hij werd woedend en riep alle leiders van Moab, de aanvoerders van Ammon en alle vorsten van het kustland bijeen.</verse>
+<verse osisID="Jdt.5.3">Hij zei tegen hen: Vertel mij eens, Kanaänieten, wat is dat voor volk dat zich in dit bergland ophoudt? Welke steden bewonen zij? Hoe groot is hun leger? Waarin zit hun kracht en hun sterkte? Welke koning is bij hen opgestaan die hun leger aanvoert?</verse>
+<verse osisID="Jdt.5.4">En waarom hebben zij mij de rug toegekeerd en zijn zij mij niet tegemoet gekomen, als enigen van allen die in het westen wonen?</verse>
+<verse osisID="Jdt.5.5">Achior, de aanvoerder van alle Ammonieten, zei tegen hem: Mijn heer, luister toch naar een woord uit de mond van uw dienaar. Ik zal u de waarheid vertellen over dit volk dat bij u in de buurt woont en dit bergland bewoont. Geen leugen zal over de lippen van uw dienaar komen.</verse>
+<title canonical="false">Van Chaldea tot Kanaän</title>
+<verse osisID="Jdt.5.6">Dit volk stamt af van de Chaldeeën.</verse>
+<verse osisID="Jdt.5.7">Zij hebben eerst als vreemdelingen in Mesopotamië gewoond, want zij wilden de goden van hun voorouders in het land Chaldea niet volgen.</verse>
+<verse osisID="Jdt.5.8">Zij verlieten de weg van hun voorouders en aanbaden de God van de hemel, de God die zij hadden leren kennen. Daarom hebben hun landgenoten hen verdreven van het gezicht van hun goden. Zij kwamen in Mesopotamië en woonden daar lange tijd als vreemdelingen. Hun God droeg hun op weg te gaan uit het land waar zij vreemdeling waren en naar het land Kanaän te reizen. Daar bleven zij wonen en zij kregen veel goud, zilver en vee.</verse>
+<verse osisID="Jdt.5.9">Zij trokken door naar Egypte, want hongersnood had het land Kanaän bedekt, en woonden daar als vreemdelingen tot zij terugkeerden. Daar werden zij een grote menigte, en hun nageslacht was niet te tellen.</verse>
+<verse osisID="Jdt.5.10">De koning van Egypte keerde zich tegen hen, ging listig met hen om door zwaar werk en het maken van tichelstenen, vernederde hen en maakte hen tot slaven.</verse>
+<verse osisID="Jdt.5.11">Zij riepen tot hun God, en Hij sloeg heel Egypte met plagen die niet te genezen waren, en de Egyptenaren verdreven hen van zich.</verse>
+<verse osisID="Jdt.5.12">En God heeft de Rode Zee voor hen drooggelegd.</verse>
+<verse osisID="Jdt.5.13">Hij leidde hen langs de weg van de berg Sinaï en van Kades-Barnea, en zij verdreven allen die in de woestijn woonden.</verse>
+<verse osisID="Jdt.5.14">Zij vestigden zich in het land van de Amorieten.</verse>
+<verse osisID="Jdt.5.15">Met hun kracht roeiden zij alle inwoners van Hesbon uit.</verse>
+<verse osisID="Jdt.5.16">Zij trokken door de Jordaan</verse>
+<verse osisID="Jdt.5.17">en kregen heel dit bergland als erfdeel.</verse>
+<verse osisID="Jdt.5.18">Zij verdreven voor zich uit de Kanaäniet, de Ferisiet, de Jebusiet, de Sichemiet en alle Girgasieten, en zij hebben lange tijd in het bergland gewoond.</verse>
+<title canonical="false">Zolang zij niet zondigen, gaat het hun goed</title>
+<verse osisID="Jdt.5.19">Zolang zij niet zondigden tegen hun God, ging het hun goed, want bij hen is een God die onrecht haat.</verse>
+<verse osisID="Jdt.5.20">Maar toen zij afweken van de weg die Hij hun gewezen had, zijn zij door veel oorlogen zwaar verwoest.</verse>
+<verse osisID="Jdt.5.21">Zij zijn als gevangenen weggevoerd naar een vreemd land, de tempel van hun God is tot de grond toe afgebroken en hun steden zijn door hun vijanden ingenomen.</verse>
+<verse osisID="Jdt.5.22">En nu zijn zij teruggekeerd naar hun God. Zij zijn teruggekomen uit de plaatsen waarheen zij verstrooid waren, hebben zich in Jeruzalem gevestigd, waar hun heiligdom is, en het bergland bewoond, want het lag verlaten.</verse>
+<verse osisID="Jdt.5.23">En nu, heer en meester: als er schuld is bij dit volk, als zij zondigen tegen hun God en wij merken dat er zoiets bij hen speelt, dan zullen wij optrekken en hen verslaan.</verse>
+<verse osisID="Jdt.5.24">Maar als er geen onrecht is onder hun volk, ga hen dan voorbij, mijn heer, anders zou hun Heere hen weleens kunnen beschermen en hun God vóór hen zijn, en dan worden wij een spot voor het hele land.</verse>
+<title canonical="false">Het leger wordt woedend</title>
+<verse osisID="Jdt.5.25">Toen Achior uitgesproken was, begon heel het volk dat om de tent stond te mopperen.</verse>
+<verse osisID="Jdt.5.26">De machthebbers van Holofernes en de bewoners van het kustland en van Moab zeiden dat men hem in stukken moest hakken. Want, zeiden zij: Wij zijn niet bang voor de Israëlieten. Kijk, het is een volk zonder kracht en zonder macht voor een sterk leger.</verse>
+<verse osisID="Jdt.5.27">Laten wij daarom optrekken, heer Holofernes, en zij zullen een prooi zijn voor heel uw leger.</verse>
+</chapter>
+<chapter osisID="Jdt.6">
+<title type="main" canonical="false">Achior wordt aan Israël overgeleverd</title>
+<title canonical="false">Wie is God behalve Nebukadnezar?</title>
+<verse osisID="Jdt.6.1">Toen het gemopper van de mannen rondom de vergadering ophield, zei Holofernes, de opperbevelhebber van het Assyrische leger, tegen Achior, waar heel het vreemde volk en alle Moabieten bij waren:</verse>
+<verse osisID="Jdt.6.2">Wie ben jij eigenlijk, Achior, jij en die huurlingen uit Efraïm, dat je vandaag bij ons zo geprofeteerd hebt en gezegd hebt dat wij het volk van Israël niet moeten aanvallen omdat hun God hen zal beschermen? Wie is God behalve Nebukadnezar?</verse>
+<verse osisID="Jdt.6.3">Hij zal zijn macht sturen en hen van de aardbodem wegvagen, en hun God zal hen niet redden. Wij, zijn dienaren, zullen hen verslaan als één man. Zij zullen de kracht van onze paarden niet weerstaan, maar wij zullen hen ermee vertrappen.</verse>
+<verse osisID="Jdt.6.4">Hun bergen zullen dronken worden van hun bloed, hun vlakten zullen vol liggen met hun doden, en geen voetstap van hen zal voor ons standhouden; zij zullen helemaal omkomen. Zo zegt Nebukadnezar, de heer van heel de aarde. Hij heeft het gezegd, en zijn woorden zullen niet leeg blijken.</verse>
+<verse osisID="Jdt.6.5">En jij, Achior, huurling van de Ammonieten, die deze woorden gesproken hebt op de dag van je onrecht: je zult mijn gezicht niet meer zien, vanaf vandaag, totdat ik mij gewroken heb op dat volk dat uit Egypte gekomen is. Dan zal het zwaard van mijn leger en het volk van mijn dienaren door je zij gaan, en jij zult vallen bij hun gewonden, wanneer ik bij je terugkom.</verse>
+<verse osisID="Jdt.6.6">Mijn dienaren zullen je naar het bergland brengen en je in een van de steden bij de bergpassen zetten. Je zult niet sterven voordat je samen met hen wordt uitgeroeid. En als je in je hart gelooft dat zij niet gevangen zullen worden, laat je gezicht dan niet betrekken. Ik heb het gezegd, en geen van mijn woorden zal onvervuld blijven.</verse>
+<title canonical="false">Bij de bron onder Betulia</title>
+<verse osisID="Jdt.6.7">Holofernes gaf zijn dienaren, die bij hem in de tent stonden, opdracht Achior te grijpen, hem naar Betulia te brengen en hem uit te leveren aan de Israëlieten.</verse>
+<verse osisID="Jdt.6.8">Zijn dienaren grepen hem, brachten hem het kamp uit, de vlakte in, en trokken vanuit het midden van de vlakte naar het bergland, tot bij de bronnen onder Betulia. Toen de mannen van de stad hen op de bergtop zagen, grepen zij hun wapens, trokken de stad uit naar de bergtop, en alle slingeraars hielden hen tegen door stenen op hen te werpen.</verse>
+<verse osisID="Jdt.6.9">Maar zij kwamen gedekt onder aan de berg, bonden Achior vast, wierpen hem aan de voet van de berg neer en lieten hem daar liggen, en zij keerden terug naar hun heer.</verse>
+<verse osisID="Jdt.6.10">De Israëlieten kwamen vanuit hun stad naar hem toe, maakten hem los en brachten hem Betulia binnen.</verse>
+<verse osisID="Jdt.6.11">Zij brachten hem bij de leiders van hun stad. Dat waren in die tijd Ozias, de zoon van Micha, uit de stam Simeon, Chabris, de zoon van Gothoniël, en Charmis, de zoon van Melchiël.</verse>
+<title canonical="false">Betulia bidt tot God</title>
+<verse osisID="Jdt.6.12">Zij riepen alle oudsten van de stad bijeen en al hun jonge mannen, en ook de vrouwen liepen samen naar de vergadering. Zij zetten Achior midden in het volk, en Ozias vroeg hem wat hem overkomen was.</verse>
+<verse osisID="Jdt.6.13">Hij antwoordde en vertelde hun wat er in de krijgsraad van Holofernes gezegd was, en alles wat hij zelf gezegd had bij de leiders van Assyrië, en hoe hoogmoedig Holofernes over het huis van Israël gesproken had.</verse>
+<verse osisID="Jdt.6.14">Het volk wierp zich neer, aanbad God en riep:</verse>
+<verse osisID="Jdt.6.15">Heere, God van de hemel, zie hun hoogmoed aan en ontferm U over de vernedering van ons volk. Kijk vandaag naar het gezicht van wie aan U geheiligd zijn.</verse>
+<verse osisID="Jdt.6.16">Zij spraken Achior moed in en prezen hem zeer.</verse>
+<verse osisID="Jdt.6.17">Ozias nam hem na de vergadering mee naar zijn huis en maakte een maaltijd klaar voor de oudsten.</verse>
+<verse osisID="Jdt.6.18">En die hele nacht riepen zij de God van Israël om hulp aan.</verse>
+</chapter>
+<chapter osisID="Jdt.7">
+<title type="main" canonical="false">Betulia wordt belegerd</title>
+<title canonical="false">Honderdzeventigduizend man voor de stad</title>
+<verse osisID="Jdt.7.1">De volgende dag gaf Holofernes heel zijn leger en al het volk dat hem te hulp was gekomen opdracht om op te trekken naar Betulia, eerst de bergpassen in te nemen en de oorlog tegen de Israëlieten te beginnen.</verse>
+<verse osisID="Jdt.7.2">Alle weerbare mannen onder hen trokken die dag op. Hun strijdmacht was honderdzeventigduizend man te voet en twaalfduizend te paard, de tros niet meegerekend, en er was een heel grote menigte mannen die te voet met hen meetrok.</verse>
+<verse osisID="Jdt.7.3">Zij sloegen hun kamp op in het dal bij Betulia, bij de bron. Zij strekten zich in de breedte uit van Dothaïm tot Belthem en in de lengte van onder Betulia tot aan Kyamon, dat tegenover Esdrelon ligt.</verse>
+<verse osisID="Jdt.7.4">Toen de Israëlieten die menigte zagen, raakten zij diep ontsteld, en zij zeiden tegen elkaar: Zij zullen het hele land opslokken. Niet de hoge bergen, niet de dalen en niet de heuvels kunnen dit gewicht dragen.</verse>
+<verse osisID="Jdt.7.5">Zij grepen al hun wapens, staken vuren aan op hun torens en hielden die hele nacht de wacht.</verse>
+<verse osisID="Jdt.7.6">Op de tweede dag liet Holofernes al zijn ruiters uitrijden voor de ogen van de Israëlieten in Betulia, en hij bekeek de toegangen tot de stad.</verse>
+<verse osisID="Jdt.7.7">Hij kwam bij de waterbron, nam die in, zette er wachtposten bij en trok zelf terug naar zijn volk.</verse>
+<title canonical="false">Neem hun de bron af</title>
+<verse osisID="Jdt.7.8">Toen kwamen alle leiders van de Edomieten, alle aanvoerders van Moab en de bevelhebbers van het kustland bij hem en zeiden: Laat mijn heer toch een woord horen, zodat zijn leger geen schade lijdt.</verse>
+<verse osisID="Jdt.7.9">Want dit volk van Israël vertrouwt niet op hun speren, maar op de hoogte van de bergen waarop zij wonen, want het is niet makkelijk om die toppen te beklimmen.</verse>
+<verse osisID="Jdt.7.10">En nu, heer, val hen niet aan zoals bij een bestorming, dan zal er niet één man uit uw volk vallen. Blijf in uw kamp en houd alle mannen van het leger bij elkaar. Laat uw dienaren alleen de waterbron innemen die aan de voet van deze berg opkomt, want alle inwoners van Betulia halen daar hun water. Dan zal de dorst hen wegnemen en moeten zij hun stad overgeven. Wij en ons volk zullen de dichtstbijzijnde bergtoppen beklimmen, ons daar legeren en de wacht houden, zodat er niet één man de stad uit komt. Zij zullen wegsmelten van honger, zij en hun vrouwen en hun kinderen, en nog voordat het zwaard over hen komt, zullen zij neervallen in de straten van hun stad. En u zult hen zwaar laten boeten, omdat zij tegen u in opstand zijn gekomen en u niet in vrede tegemoet zijn gegaan.</verse>
+<verse osisID="Jdt.7.11">Die woorden bevielen Holofernes en al zijn dienaren, en zij besloten te doen wat zij gezegd hadden.</verse>
+<verse osisID="Jdt.7.12">Het leger van de Ammonieten en vijfduizend Assyriërs met hen trokken op, sloegen hun kamp op in het dal en namen eerst de waterleidingen en de bronnen van de Israëlieten in. De Edomieten en de Ammonieten klommen omhoog en sloegen hun kamp op in het bergland tegenover Dothaïm, en zij stuurden een deel van hun mannen naar het zuiden en het oosten, tegenover Ekrebel bij Chus aan de beek Mochmur. Het overige Assyrische leger legerde zich in de vlakte en bedekte het hele land. Hun tenten en hun uitrusting zetten zij in grote groepen neer, en zij waren een enorme menigte.</verse>
+<title canonical="false">Het volk versmacht van dorst</title>
+<verse osisID="Jdt.7.13">De Israëlieten riepen tot de Heere, hun God, want zij verloren de moed nu al hun vijanden hen omsingeld hadden en er geen ontsnappen aan was. Heel het Assyrische leger, het voetvolk, de wagens en de ruiters, bleef vierendertig dagen lang om hen heen liggen. De watervoorraden van alle inwoners van Betulia raakten op, hun bakken werden leeg en zij hadden geen water om zich te drinken te geven, zelfs niet voor één dag; men gaf hun een afgemeten hoeveelheid. Hun kleine kinderen versmachtten, hun vrouwen en jonge mannen bezweken van dorst, en zij vielen neer in de straten van de stad en in de poortdoorgangen; er was geen kracht meer in hen. Heel het volk kwam samen bij Ozias en de leiders van de stad, jonge mannen, vrouwen en kinderen, en zij riepen luid tegen alle leiders: God zij rechter tussen ons en u, dat u ons zo groot onrecht hebt aangedaan en geen woorden van vrede tot de Assyriërs hebt gesproken.</verse>
+<verse osisID="Jdt.7.14">Nu is er geen helper meer voor ons, maar God heeft ons in hun handen gegeven, zodat wij voor hun ogen moeten neervallen van dorst en grote ellende.</verse>
+<verse osisID="Jdt.7.15">En nu, roep hen bij u en geef de hele stad over als buit aan het volk van Holofernes en aan heel zijn leger.</verse>
+<verse osisID="Jdt.7.16">Want het is beter voor ons dat wij hun buit worden. Dan zullen wij hun slaven zijn en in leven blijven, en wij hoeven onze kleine kinderen niet met eigen ogen te zien sterven, en onze vrouwen en kinderen niet te zien versmachten.</verse>
+<verse osisID="Jdt.7.17">Wij roepen tegen u de hemel en de aarde tot getuige, en onze God en Heere van onze voorouders, die ons vergeldt naar onze misdaden en naar die van onze voorouders, dat Hij vandaag niet doet naar deze woorden.</verse>
+<verse osisID="Jdt.7.18">En er kwam een groot en eendrachtig geschreeuw op van allen midden in de vergadering, en zij riepen luid tot God de Heere.</verse>
+<title canonical="false">Ozias vraagt vijf dagen</title>
+<verse osisID="Jdt.7.19">Ozias zei tegen hen: Houd moed, broeders. Laten wij nog vijf dagen standhouden. Binnen die tijd zal de Heere onze God Zijn barmhartigheid naar ons keren, want Hij zal ons niet tot het einde toe verlaten.</verse>
+<verse osisID="Jdt.7.20">Maar als die voorbijgaan en er geen hulp komt, dan zal ik doen wat jullie zeggen. Zo liet hij het volk uiteengaan, ieder naar zijn post, en zij gingen naar de muren en torens van hun stad. De vrouwen en kinderen stuurde hij naar hun huizen. En zij waren in de stad diep vernederd.</verse>
+</chapter>
+<chapter osisID="Jdt.8">
+<title type="main" canonical="false">Judith spreekt de oudsten toe</title>
+<title canonical="false">Wie Judith was</title>
+<verse osisID="Jdt.8.1">In die dagen hoorde Judith dit, de dochter van Merari, de zoon van Ox, de zoon van Jozef, de zoon van Oziël, de zoon van Elkia, de zoon van Ananias, de zoon van Gideon, de zoon van Rafaïn, de zoon van Achitob, de zoon van Elia, de zoon van Eliab, de zoon van Nathanaël, de zoon van Salamiël, de zoon van Sarasadaï, de zoon van Israël.</verse>
+<verse osisID="Jdt.8.2">Haar man was Manasse geweest, uit dezelfde stam en dezelfde familie. Hij was gestorven in de tijd van de gersteoogst.</verse>
+<verse osisID="Jdt.8.3">Want hij stond bij wie de schoven bond op het veld, en de hitte kwam op zijn hoofd. Hij ging op bed liggen en stierf in zijn stad Betulia, en zij begroeven hem bij zijn voorouders in het veld tussen Dothaïm en Balamon.</verse>
+<verse osisID="Jdt.8.4">Judith was al drie jaar en vier maanden weduwe in haar huis.</verse>
+<verse osisID="Jdt.8.5">Zij had voor zichzelf een tent gemaakt op het dak van haar huis, deed een rouwkleed om haar middel en droeg weduwekleren.</verse>
+<verse osisID="Jdt.8.6">Zij vastte alle dagen van haar weduwschap, behalve op de dag voor de sabbat en op de sabbat, op de dag voor nieuwe maan en op nieuwe maan, en op de feestdagen en vreugdedagen van het huis van Israël.</verse>
+<verse osisID="Jdt.8.7">Zij was mooi van gestalte en zag er heel goed uit. Haar man Manasse had haar goud en zilver nagelaten, knechten en dienstmeisjes, vee en akkers, en zij bleef daarbij.</verse>
+<verse osisID="Jdt.8.8">Er was niemand die iets kwaads over haar te zeggen had, want zij had veel ontzag voor God.</verse>
+<title canonical="false">Jullie stellen God op de proef</title>
+<verse osisID="Jdt.8.9">Judith hoorde de kwade woorden van het volk tegen de leiders, omdat zij de moed verloren door het gebrek aan water. Zij hoorde ook alle woorden die Ozias tegen hen gesproken had, hoe hij hun gezworen had de stad na vijf dagen aan de Assyriërs over te geven. Zij stuurde haar dienstmeisje, dat over al haar bezit ging, en liet Ozias, Chabris en Charmis, de oudsten van haar stad, bij zich roepen.</verse>
+<verse osisID="Jdt.8.10">Zij kwamen bij haar, en zij zei tegen hen: Luister nu naar mij, leiders van de inwoners van Betulia. Wat u vandaag tegen het volk gezegd hebt, is niet juist. U hebt die eed tussen God en ons uitgesproken en beloofd dat u de stad aan onze vijanden zult overgeven als de Heere Zich binnen die dagen niet wendt om ons te helpen.</verse>
+<verse osisID="Jdt.8.11">En nu, wie bent u dat u God vandaag op de proef hebt gesteld en uzelf in Gods plaats hebt gezet, midden onder de mensen?</verse>
+<verse osisID="Jdt.8.12">U onderzoekt nu de Heere, de Almachtige, maar u zult in eeuwigheid niets begrijpen.</verse>
+<verse osisID="Jdt.8.13">Want u kunt de diepte van het hart van een mens niet doorgronden en u kunt zijn gedachten niet vatten. Hoe zult u dan God, die dit alles geschapen heeft, onderzoeken, Zijn bedoeling te weten komen en Zijn gedachten begrijpen?</verse>
+<verse osisID="Jdt.8.14">Zo niet, broeders. Maak de Heere, onze God, niet boos. Want als Hij ons binnen deze vijf dagen niet wil helpen, dan heeft Hij de macht om ons te beschermen op elke dag die Hij wil, of ook om ons voor de ogen van onze vijanden te vernietigen.</verse>
+<verse osisID="Jdt.8.15">Zet de plannen van de Heere, onze God, niet in onderpand. Want God is niet als een mens, die je onder druk kunt zetten, en niet als een mensenkind, dat je kunt berechten.</verse>
+<verse osisID="Jdt.8.16">Laten wij daarom op Zijn redding wachten en Hem om hulp roepen. Hij zal onze stem horen, als het Hem goeddunkt.</verse>
+<title canonical="false">Wij kennen geen andere God</title>
+<verse osisID="Jdt.8.17">Want in onze geslachten is niemand opgestaan, en er is vandaag geen stam, geen familie, geen volk en geen stad onder ons die goden dient die met handen gemaakt zijn,</verse>
+<verse osisID="Jdt.8.18">zoals in vroeger dagen wel gebeurd is. Daarom zijn onze voorouders overgegeven aan het zwaard en aan plundering, en zijn zij in een grote val gevallen voor onze vijanden.</verse>
+<verse osisID="Jdt.8.19">Maar wij erkennen geen andere God dan Hem. Daarom hopen wij dat Hij ons niet zal verachten en ook niemand van ons volk.</verse>
+<verse osisID="Jdt.8.20">Want als wij ingenomen worden, zal Judea niet meer zo heten, en onze heilige plaatsen zullen geplunderd worden, en de Heere, onze God, zal die ontwijding van onze mond eisen. Hij zal de dood van onze broeders, de ballingschap van het land en de verwoesting van ons erfdeel op ons eigen hoofd laten terugkomen onder de volken waar wij slaven zullen zijn. Wij zullen tot aanstoot en spot worden voor wie ons bezitten, want onze slavernij zal niet met genade beloond worden, maar de Heere, onze God, zal haar tot oneer maken.</verse>
+<verse osisID="Jdt.8.21">En nu, broeders, laten wij onze broeders een voorbeeld geven, want van ons hangt hun leven af, en het heiligdom, het huis van God en het altaar rusten op ons. Bij dit alles, laten wij de Heere, onze God, danken, die ons op de proef stelt, zoals Hij ook onze voorouders op de proef gesteld heeft.</verse>
+<verse osisID="Jdt.8.22">Denk aan alles wat Hij met Abraham gedaan heeft,</verse>
+<verse osisID="Jdt.8.23">hoe Hij Izak op de proef gesteld heeft, en wat Jakob allemaal is overkomen in Mesopotamië in het land Syrië, toen hij de schapen hoedde van Laban, de broer van zijn moeder.</verse>
+<verse osisID="Jdt.8.24">Want zoals Hij hen door vuur beproefd heeft om hun hart te onderzoeken, zo wreekt Hij Zich niet op ons, maar de Heere straft wie Hem naderen, als waarschuwing.</verse>
+<title canonical="false">Ik zal iets doen</title>
+<verse osisID="Jdt.8.25">Ozias zei tegen haar: Alles wat je gezegd hebt, heb je met een goed hart gezegd, en er is niemand die je woorden kan weerspreken. Want je wijsheid komt niet vandaag pas aan het licht: vanaf het begin van je leven kent heel het volk je verstand, en ook de gedachten van je hart zijn goed. Maar het volk lijdt grote dorst en heeft ons gedwongen te doen wat wij hun beloofd hebben en de eed over ons te nemen, die wij niet mogen overtreden.</verse>
+<verse osisID="Jdt.8.26">En nu, bid jij voor ons, want je bent een vrouw die ontzag heeft voor God, en de Heere zal regen sturen, zodat onze waterbakken vol worden en wij geen gebrek meer lijden.</verse>
+<verse osisID="Jdt.8.27">En Judith zei tegen hen: Luister naar mij. Ik zal iets doen dat van geslacht op geslacht doorverteld zal worden aan onze nakomelingen.</verse>
+<verse osisID="Jdt.8.28">Gaat u vannacht bij de poort staan. Ik zal er met mijn dienstmeisje uit gaan, en binnen die dagen waarvan u gezegd hebt dat u de stad dan aan onze vijanden overgeeft, zal de Heere door mijn hand naar Israël omzien.</verse>
+<verse osisID="Jdt.8.29">Maar u moet niet onderzoeken wat ik ga doen, want ik zal het u niet vertellen totdat het klaar is.</verse>
+<verse osisID="Jdt.8.30">Ozias en de leiders zeiden tegen haar: Ga in vrede, en de Heere God ga voor je uit om onze vijanden te straffen. En zij gingen weg uit haar tent en keerden terug naar hun posten.</verse>
+</chapter>
+<chapter osisID="Jdt.9">
+<title type="main" canonical="false">Het gebed van Judith</title>
+<title canonical="false">God van mijn vader Simeon</title>
+<verse osisID="Jdt.9.1">Judith wierp zich op haar gezicht, deed as op haar hoofd en maakte het rouwkleed zichtbaar dat zij aanhad. Het was juist de tijd dat in Jeruzalem in het huis van God het avondreukoffer gebracht werd. Judith riep met luide stem tot de Heere en zei:</verse>
+<verse osisID="Jdt.9.2">Heere, God van mijn vader Simeon, U hebt hem het zwaard in de hand gegeven om wraak te nemen op vreemden die de schoot van een meisje hadden geopend tot onreinheid, haar hadden ontkleed tot schande en haar schoot hadden bevlekt. U had immers gezegd: zo zal het niet gaan. Daarom hebt U hun leiders aan de dood overgegeven en hun kamp, dat van hun bedrog wist, aan het bloed. U hebt de slaven met de machtigen geslagen en de machtigen op hun tronen.</verse>
+<verse osisID="Jdt.9.3">U hebt hun vrouwen als buit gegeven en hun dochters in gevangenschap, en heel de buit ter verdeling aan Uw geliefde kinderen, die met Uw ijver geijverd hadden, die een afschuw hadden van de bevlekking van hun bloed en U om hulp hadden aangeroepen. God, mijn God, verhoor ook mij, die weduwe ben.</verse>
+<verse osisID="Jdt.9.4">Want U hebt gedaan wat er vroeger was, en wat toen gebeurde, en wat daarna kwam. U kent wat er nu is en wat komen gaat, en wat U besloten hebt, staat er en zegt: kijk, hier zijn wij.</verse>
+<verse osisID="Jdt.9.5">Want al Uw wegen liggen klaar en Uw oordeel is U vooraf bekend.</verse>
+<title canonical="false">Breek hun macht</title>
+<verse osisID="Jdt.9.6">Want kijk, de Assyriërs zijn talrijk geworden in hun leger. Zij zijn hoogmoedig op hun paarden en ruiters en roemen op de arm van hun voetvolk. Zij hopen op hun schilden, speren, bogen en slingers, en zij weten niet dat U de Heere bent, die de oorlogen verplettert. Heere is Uw naam.</verse>
+<verse osisID="Jdt.9.7">Breek hun geweld met Uw kracht en sla hun sterkte neer in Uw toorn.</verse>
+<verse osisID="Jdt.9.8">Want zij zijn van plan Uw heiligdom te ontwijden,</verse>
+<verse osisID="Jdt.9.9">de tent te bevlekken waar Uw heerlijke naam rust, en de hoorn van Uw altaar met een breekijzer om te gooien.</verse>
+<verse osisID="Jdt.9.10">Zie hun hoogmoed aan.</verse>
+<verse osisID="Jdt.9.11">Stuur Uw toorn over hun hoofd.</verse>
+<verse osisID="Jdt.9.12">Geef mij, die weduwe ben, de kracht in mijn hand voor wat ik bedacht heb.</verse>
+<verse osisID="Jdt.9.13">Sla met mijn bedrieglijke lippen de slaaf samen met de heer, en de heer samen met zijn dienaar.</verse>
+<verse osisID="Jdt.9.14">Breek hun hoogmoed door de hand van een vrouw.</verse>
+<title canonical="false">U bent een God van de kleinen</title>
+<verse osisID="Jdt.9.15">Want Uw kracht zit niet in de menigte en Uw macht niet in de geweldenaars, maar U bent een God van de nederigen. U bent een helper van de kleinen, een steun voor de zwakken, een beschutting voor wie het niet meer zien zitten, en een redder van wie geen hoop hebben.</verse>
+<verse osisID="Jdt.9.16">Ja, ja, God van mijn vader, God van het erfdeel van Israël, Heere van hemel en aarde, schepper van het water, Koning van al Uw schepselen,</verse>
+<verse osisID="Jdt.9.17">verhoor toch mijn gebed,</verse>
+<verse osisID="Jdt.9.18">en geef dat mijn woorden en mijn misleiding een wond en een striem worden voor hen die zulke harde plannen gemaakt hebben tegen Uw verbond, tegen Uw geheiligde huis, tegen de top van de berg Sion en tegen het huis dat Uw kinderen bezitten.</verse>
+<verse osisID="Jdt.9.19">Maak dat heel Uw volk en alle stammen weten en ervaren dat U de God bent van alle kracht en sterkte, en dat er geen andere beschermer is van het volk van Israël dan U.</verse>
+</chapter>
+<chapter osisID="Jdt.10">
+<title type="main" canonical="false">Judith gaat het kamp binnen</title>
+<title canonical="false">Zij maakt zich mooi</title>
+<verse osisID="Jdt.10.1">Toen zij ophield met roepen tot de God van Israël en al deze woorden beëindigd had,</verse>
+<verse osisID="Jdt.10.2">stond zij op van haar knieval, riep haar dienstmeisje en ging naar beneden in het huis, waar zij op de sabbat en op haar feestdagen verbleef. Zij legde het rouwkleed af dat zij droeg en trok haar weduwekleren uit.</verse>
+<verse osisID="Jdt.10.3">Zij waste haar hele lichaam met water, zalfde het met kostbare zalf, vlocht haar haar, zette er een hoofdband op en trok de feestkleren aan die zij droeg toen haar man Manasse nog leefde.</verse>
+<verse osisID="Jdt.10.4">Zij deed sandalen aan haar voeten, en armbanden, halskettingen, ringen, oorringen en al haar sieraden om. Zij maakte zich heel mooi, om de ogen te misleiden van iedere man die haar zou zien.</verse>
+<verse osisID="Jdt.10.5">Zij gaf haar dienstmeisje een leren zak met wijn en een kruik met olie, vulde een reistas met meel, vijgen en reine broden, wikkelde al haar vaatwerk in en legde het haar op.</verse>
+<verse osisID="Jdt.10.6">Zij gingen naar de poort van de stad Betulia en vonden daar Ozias staan met de oudsten van de stad, Chabris en Charmis.</verse>
+<title canonical="false">Zij gaat de stad uit</title>
+<verse osisID="Jdt.10.7">Toen zij haar zagen, hoe haar gezicht veranderd was en haar kleding anders, waren zij diep onder de indruk van haar schoonheid.</verse>
+<verse osisID="Jdt.10.8">Zij zeiden tegen haar: God, de God van onze voorouders, make je aangenaam en voere je plannen uit, tot roem van de Israëlieten en tot verhoging van Jeruzalem. En zij aanbad God.</verse>
+<verse osisID="Jdt.10.9">Zij zei tegen hen: Geef bevel dat de poort van de stad voor mij wordt opengedaan, dan zal ik naar buiten gaan om te doen waarover u met mij gesproken hebt. En zij droegen de jonge mannen op de poort te openen zoals zij gezegd had, en die deden dat.</verse>
+<verse osisID="Jdt.10.10">Judith ging naar buiten met haar dienstmeisje, en de mannen van de stad keken haar na tot zij de berg af was en het dal door, en zij haar niet meer zagen.</verse>
+<title canonical="false">De voorwacht brengt haar naar Holofernes</title>
+<verse osisID="Jdt.10.11">Zij gingen recht door het dal, en de Assyrische voorwacht kwam haar tegemoet, greep haar en vroeg: Bij wie hoor je? Waar kom je vandaan? Waar ga je heen?</verse>
+<verse osisID="Jdt.10.12">Zij zei: Ik ben een Hebreeuwse vrouw en ik vlucht bij hen weg, want zij zullen aan jullie overgegeven worden om vernietigd te worden.</verse>
+<verse osisID="Jdt.10.13">Ik kom naar Holofernes, de opperbevelhebber van jullie leger, om hem ware woorden te brengen. Ik zal hem een weg wijzen waarlangs hij kan optrekken en heel het bergland veroveren, en van zijn mannen zal niemand omkomen, geen levend wezen.</verse>
+<verse osisID="Jdt.10.14">Toen de mannen haar woorden hoorden en naar haar gezicht keken, vonden zij haar wonderlijk mooi.</verse>
+<verse osisID="Jdt.10.15">Zij zeiden tegen haar: Je hebt je leven gered doordat je je gehaast hebt om naar onze heer af te dalen. Ga nu door naar zijn tent; enkelen van ons zullen je begeleiden tot zij je aan hem overdragen.</verse>
+<verse osisID="Jdt.10.16">En als je voor hem staat, wees dan niet bang in je hart, maar breng hem je boodschap, en hij zal goed voor je zijn. Zij kozen honderd mannen uit, gaven die aan haar en haar dienstmeisje mee, en die brachten haar naar de tent van Holofernes. Er ontstond een oploop in heel het kamp, want haar komst werd door de tenten bekend. Zij kwamen en omringden haar terwijl zij buiten de tent van Holofernes stond, totdat zij hem over haar bericht hadden. Zij waren verbaasd over haar schoonheid en verbaasden zich om haar over de Israëlieten, en zij zeiden tegen elkaar: wie zou een volk kunnen verachten dat zulke vrouwen heeft? Daarom is het niet goed dat er ook maar één man van hen overblijft, want als zij overblijven, zouden zij het hele land met list kunnen misleiden.</verse>
+<verse osisID="Jdt.10.17">De kamerdienaars van Holofernes en al zijn dienaren kwamen naar buiten en brachten haar de tent binnen.</verse>
+<verse osisID="Jdt.10.18">Holofernes rustte op zijn bed onder een gordijn dat geweven was van purper, goud, smaragden en kostbare stenen. Zij vertelden hem over haar, en hij kwam naar de voortent, met zilveren lampen voor zich uit.</verse>
+<verse osisID="Jdt.10.19">Toen Judith voor hem en voor zijn dienaren kwam, verbaasden zij zich allen over de schoonheid van haar gezicht. Zij viel op haar gezicht neer en boog voor hem, en zijn dienaren richtten haar op.</verse>
+</chapter>
+<chapter osisID="Jdt.11">
+<title type="main" canonical="false">Judith spreekt Holofernes toe</title>
+<title canonical="false">Wees niet bang, vrouw</title>
+<verse osisID="Jdt.11.1">Holofernes zei tegen haar: Houd moed, vrouw, en laat je hart niet bang zijn. Ik heb nooit iemand kwaad gedaan die Nebukadnezar, de koning van heel de aarde, heeft willen dienen.</verse>
+<verse osisID="Jdt.11.2">En als je volk, dat in dit bergland woont, mij niet veracht had, zou ik mijn speer niet tegen hen opgeheven hebben. Zij hebben het zichzelf aangedaan.</verse>
+<verse osisID="Jdt.11.3">Maar zeg mij nu waarom je bij hen bent weggevlucht en naar ons toe bent gekomen, want je komt naar je redding. Houd moed: je zult vannacht in leven blijven en ook daarna. Er is niemand die je onrecht zal doen; iedereen zal goed voor je zijn, zoals dat gaat bij de dienaren van mijn heer, koning Nebukadnezar.</verse>
+<title canonical="false">Ik zal mijn heer geen leugen vertellen</title>
+<verse osisID="Jdt.11.4">Judith zei tegen hem: Neem de woorden van uw dienares aan en laat uw dienares voor u spreken. Ik zal mijn heer vannacht geen leugen vertellen. En als u de woorden van uw dienares opvolgt, zal God de zaak met u helemaal tot een goed einde brengen, en mijn heer zal zijn plannen niet hoeven op te geven.</verse>
+<verse osisID="Jdt.11.5">Want zo waar Nebukadnezar leeft, de koning van heel de aarde, en zo waar zijn macht leeft, die u uitgestuurd heeft om alle levenden in het gareel te brengen: niet alleen de mensen zullen hem door u dienen, maar ook de dieren van het veld, het vee en de vogels van de hemel zullen door uw geweld onder Nebukadnezar en heel zijn huis leven.</verse>
+<verse osisID="Jdt.11.6">Want wij hebben gehoord van uw wijsheid en van de slimme dingen die u bedenkt. In heel de wereld wordt verteld dat u als enige sterk bent in heel het koninkrijk, machtig in kennis en bewonderenswaardig in de krijgskunst.</verse>
+<verse osisID="Jdt.11.7">En wat betreft wat Achior in uw raad gezegd heeft: wij hebben zijn woorden gehoord, want de mannen van Betulia hebben hem opgevangen en hij heeft hun alles verteld wat hij bij u gezegd heeft. Daarom, heer en meester, verwerp zijn woorden niet, maar neem ze ter harte, want ze zijn waar.</verse>
+<verse osisID="Jdt.11.8">Want op ons volk wordt geen wraak genomen en het zwaard krijgt het niet klein, tenzij zij tegen hun God gezondigd hebben.</verse>
+<verse osisID="Jdt.11.9">Maar nu hoeft mijn heer niet voor niets en zonder resultaat te blijven: de dood is over hun gezicht gevallen en een zonde heeft hen gegrepen waarmee zij hun God boos zullen maken zodra zij dat ongeoorloofde doen.</verse>
+<verse osisID="Jdt.11.10">Want omdat hun het eten ontbroken heeft en al het water bijna op is, hebben zij besloten de hand te slaan aan hun lastdieren en te eten wat God in Zijn wetten verboden heeft te eten.</verse>
+<verse osisID="Jdt.11.11">Zij zijn ook van plan de eerste opbrengst van het graan en het tiende deel van de wijn en de olie te eten, die zij bewaard en geheiligd hebben voor de priesters die in Jeruzalem voor onze God staan; niemand uit het volk mag die zelfs maar met de hand aanraken.</verse>
+<verse osisID="Jdt.11.12">Zij hebben ook mensen naar Jeruzalem gestuurd, omdat ook de bewoners daar hetzelfde gedaan hebben, om de toestemming van de raad te halen. Zodra hun dat bericht wordt en zij het gedaan hebben, zullen zij nog diezelfde dag aan u overgegeven worden om vernietigd te worden.</verse>
+<title canonical="false">Ik zal u de weg wijzen</title>
+<verse osisID="Jdt.11.13">Omdat ik, uw dienares, dit allemaal wist, ben ik bij hen weggevlucht, en God heeft mij gestuurd om samen met u dingen te doen waarover de hele wereld zich zal ontzetten, iedereen die ervan hoort.</verse>
+<verse osisID="Jdt.11.14">Want uw dienares heeft ontzag voor God en dient de God van de hemel dag en nacht. En nu zal ik bij u blijven, mijn heer, en uw dienares zal &apos;s nachts het dal in gaan. Ik zal God aanbidden, en Hij zal mij vertellen wanneer zij hun zonde begaan hebben. Dan kom ik het u zeggen, en u zult met heel uw macht uittrekken; niemand van hen zal u weerstaan.</verse>
+<verse osisID="Jdt.11.15">Ik zal u door Judea heen leiden, tot u voor Jeruzalem staat.</verse>
+<verse osisID="Jdt.11.16">Ik zal uw zetel midden onder hen zetten, en u zult hen voortdrijven als schapen zonder herder, en er zal geen hond zijn die met zijn tong tegen u blaft.</verse>
+<verse osisID="Jdt.11.17">Want dit is mij vooraf gezegd, het is mij bekendgemaakt, en ik ben gestuurd om het aan u door te geven.</verse>
+<title canonical="false">Holofernes is onder de indruk</title>
+<verse osisID="Jdt.11.18">Haar woorden bevielen Holofernes en al zijn dienaren. Zij verbaasden zich over haar wijsheid en zeiden:</verse>
+<verse osisID="Jdt.11.19">Er is van het ene eind van de aarde tot het andere geen vrouw als zij, zo mooi van gezicht en zo wijs van woorden.</verse>
+<verse osisID="Jdt.11.20">En Holofernes zei tegen haar: God heeft er goed aan gedaan je vooruit te sturen voor dit volk, zodat wij kracht in onze handen hebben en wie mijn heer verachten te gronde gaan.</verse>
+<verse osisID="Jdt.11.21">En nu, je bent mooi van gestalte en je woorden zijn verstandig. Als je doet wat je gezegd hebt, dan zal jouw God mijn God zijn, en je zult in het huis van koning Nebukadnezar wonen en beroemd zijn in heel het land.</verse>
+</chapter>
+<chapter osisID="Jdt.12">
+<title type="main" canonical="false">Aan tafel bij Holofernes</title>
+<title canonical="false">Ik eet mijn eigen voedsel</title>
+<verse osisID="Jdt.12.1">Hij gaf opdracht haar naar de kamer te brengen waar zijn zilverwerk bewaard werd, en beval dat men haar van zijn eten zou opdienen en dat zij van zijn wijn zou drinken.</verse>
+<verse osisID="Jdt.12.2">Maar Judith zei: Ik zal daar niet van eten, zodat er geen aanstoot uit voortkomt, maar men zal mij geven uit wat ik bij mij heb.</verse>
+<verse osisID="Jdt.12.3">Holofernes zei tegen haar: Maar als op is wat je bij je hebt, waar zullen wij dan zulk eten vandaan halen om je te geven? Er is hier niemand van je volk.</verse>
+<verse osisID="Jdt.12.4">Judith zei tegen hem: Zo waar u leeft, mijn heer, uw dienares zal niet opgebruikt hebben wat ik bij mij heb, of de Heere zal door mijn hand gedaan hebben wat Hij besloten heeft.</verse>
+<title canonical="false">Drie dagen in het kamp</title>
+<verse osisID="Jdt.12.5">De dienaren van Holofernes brachten haar naar de tent, en zij sliep tot middernacht. Tegen de morgenwake stond zij op.</verse>
+<verse osisID="Jdt.12.6">Zij stuurde een boodschap naar Holofernes: Laat mijn heer toch bevelen dat men zijn dienares naar buiten laat gaan om te bidden. Holofernes gaf zijn lijfwacht opdracht haar niet tegen te houden.</verse>
+<verse osisID="Jdt.12.7">Zij bleef drie dagen in het kamp. &apos;s Nachts ging zij naar buiten, het dal van Betulia in, en zij waste zich in het kamp bij de waterbronnen.</verse>
+<verse osisID="Jdt.12.8">En als zij weer omhoog kwam, bad zij de Heere, de God van Israël, of Hij haar weg wilde leiden, zodat de kinderen van haar volk weer overeind kwamen.</verse>
+<verse osisID="Jdt.12.9">Zij kwam terug en bleef rein in de tent, totdat men haar tegen de avond haar eten bracht.</verse>
+<title canonical="false">De maaltijd op de vierde dag</title>
+<verse osisID="Jdt.12.10">Op de vierde dag richtte Holofernes een maaltijd aan, alleen voor zijn dienaren, en hij nodigde niemand uit van wie over de gewone zaken gingen. Hij zei tegen Bagoas, de kamerdienaar die over al zijn bezit ging: Ga en haal die Hebreeuwse vrouw over die bij jou is, zodat zij bij ons komt en met ons eet en drinkt.</verse>
+<verse osisID="Jdt.12.11">Want kijk, het is een schande voor ons als wij zo&apos;n vrouw laten gaan zonder met haar samen geweest te zijn. Als wij haar niet naar ons toe halen, zal zij ons uitlachen.</verse>
+<verse osisID="Jdt.12.12">Bagoas ging weg bij Holofernes, kwam bij haar en zei: Laat de mooie jonge vrouw er niet tegenop zien zelf naar mijn heer te komen, om door hem geëerd te worden, met ons vrolijk wijn te drinken en vandaag te worden als een van de dochters van Assyrië, die in het huis van Nebukadnezar staan.</verse>
+<verse osisID="Jdt.12.13">Judith zei tegen hem: Wie ben ik, dat ik mijn heer zou tegenspreken?</verse>
+<verse osisID="Jdt.12.14">Want alles wat hem goeddunkt, zal ik ijverig doen, en dat zal mij vreugde geven tot de dag van mijn dood.</verse>
+<verse osisID="Jdt.12.15">Toen stond zij op, kleedde zich mooi aan met al haar sieraden. Haar dienstmeisje kwam en spreidde voor haar, recht tegenover Holofernes, de vellen op de grond die zij van Bagoas had gekregen voor dagelijks gebruik, zodat zij erop kon zitten en eten. En Judith kwam binnen en ging zitten.</verse>
+<verse osisID="Jdt.12.16">Het hart van Holofernes raakte buiten zichzelf om haar, zijn ziel raakte in beroering en hij verlangde er hevig naar met haar samen te zijn. Vanaf de dag dat hij haar gezien had, zocht hij een goed moment om haar te verleiden.</verse>
+<verse osisID="Jdt.12.17">Holofernes zei tegen haar: Drink toch, en wees vrolijk met ons.</verse>
+<verse osisID="Jdt.12.18">Judith zei: Ja, heer, ik wil drinken, want mijn leven is vandaag meer verhoogd dan het geweest is sinds ik geboren ben.</verse>
+<verse osisID="Jdt.12.19">Zij nam en at en dronk voor zijn ogen wat haar dienstmeisje had klaargemaakt.</verse>
+<verse osisID="Jdt.12.20">Holofernes was vrolijk om haar en dronk heel veel wijn, meer dan hij ooit op één dag gedronken had sinds hij geboren was.</verse>
+</chapter>
+<chapter osisID="Jdt.13">
+<title type="main" canonical="false">Judith slaat Holofernes het hoofd af</title>
+<title canonical="false">Alleen in de tent</title>
+<verse osisID="Jdt.13.1">Toen het laat geworden was, haastten zijn dienaren zich om weg te gaan. Bagoas sloot de tent van buiten af en stuurde iedereen weg die voor zijn heer stond.</verse>
+<verse osisID="Jdt.13.2">Zij gingen naar hun bed, want zij waren allemaal moe omdat de maaltijd zo lang geduurd had. Judith bleef alleen achter in de tent.</verse>
+<verse osisID="Jdt.13.3">Holofernes was voorover op zijn bed gevallen, want de wijn had hem overmand.</verse>
+<verse osisID="Jdt.13.4">Judith had haar dienstmeisje opgedragen buiten de slaapkamer te blijven staan en op haar naar buiten gaan te letten, zoals elke dag, want zij had gezegd dat zij naar buiten zou gaan om te bidden. Dat had zij ook tegen Bagoas gezegd. Zij waren allemaal bij haar weggegaan, en er werd niemand in de slaapkamer gelaten, klein of groot.</verse>
+<verse osisID="Jdt.13.5">Judith stond bij zijn bed en zei in haar hart:</verse>
+<verse osisID="Jdt.13.6">Heere, God van alle kracht, zie op dit uur naar het werk van mijn handen, tot verhoging van Jeruzalem. Want dit is het goede moment om Uw erfdeel te hulp te komen en mijn plan uit te voeren, tot ontzetting van de vijanden die tegen ons opgestaan zijn.</verse>
+<title canonical="false">Twee slagen met de sabel</title>
+<verse osisID="Jdt.13.7">Zij ging naar de stijl van het bed bij het hoofd van Holofernes, nam daarvandaan zijn sabel, kwam dichtbij het bed, greep hem bij het haar van zijn hoofd en zei:</verse>
+<verse osisID="Jdt.13.8">Maak mij sterk, God van Israël, op deze dag.</verse>
+<verse osisID="Jdt.13.9">Zij sloeg twee keer met al haar kracht in zijn hals, hakte zijn hoofd eraf en rolde het lichaam van het bed.</verse>
+<verse osisID="Jdt.13.10">Zij nam het gordijn van de zuilen weg.</verse>
+<verse osisID="Jdt.13.11">Kort daarna ging zij naar buiten en gaf het hoofd van Holofernes aan haar dienstmeisje, en die stopte het in de zak met haar eten.</verse>
+<verse osisID="Jdt.13.12">Zij gingen samen naar buiten, zoals zij gewend waren. Zij liepen door het kamp, gingen om het dal heen, klommen de berg op naar de stad Betulia en kwamen bij haar poorten.</verse>
+<title canonical="false">Terug in Betulia</title>
+<verse osisID="Jdt.13.13">Judith riep van verre naar wie de wacht hielden bij de poorten: Doe open! Doe toch de poort open. God, onze God, is met ons om nog kracht te tonen in Israël en tegen de vijanden, zoals Hij ook vandaag gedaan heeft.</verse>
+<verse osisID="Jdt.13.14">Toen de mannen van de stad haar stem hoorden, haastten zij zich naar beneden naar de stadspoort, en zij riepen de oudsten van de stad bijeen.</verse>
+<verse osisID="Jdt.13.15">Zij liepen allemaal samen, van de kleinste tot de grootste, want zij vonden het vreemd dat zij terugkwam. Zij deden de poort open en ontvingen haar.</verse>
+<verse osisID="Jdt.13.16">Zij staken vuur aan om licht te hebben en gingen om haar heen staan.</verse>
+<verse osisID="Jdt.13.17">Maar zij sprak met luide stem tegen hen:</verse>
+<verse osisID="Jdt.13.18">Prijs God, prijs Hem. Prijs God, die Zijn barmhartigheid niet van het huis van Israël afkeert, maar Hij heeft onze vijanden vannacht verwond door mijn hand.</verse>
+<verse osisID="Jdt.13.19">Zij haalde het hoofd van Holofernes uit de zak, liet het zien en zei tegen hen: Kijk, hier is het hoofd van Holofernes, de opperbevelhebber van het Assyrische leger, en kijk, hier is het gordijn waaronder hij in zijn dronkenschap lag. De Heere heeft hem geslagen door de hand van een vrouw.</verse>
+<verse osisID="Jdt.13.20">Zo waar de Heere leeft, die mij bewaard heeft op de weg die ik gegaan ben: mijn gezicht heeft hem verleid tot zijn ondergang, en hij heeft met mij geen zonde begaan tot bevlekking en schaamte.</verse>
+<title canonical="false">Gezegend bent u boven alle vrouwen</title>
+<verse osisID="Jdt.13.21">Heel het volk raakte diep ontzet. Zij bogen zich neer en aanbaden God.</verse>
+<verse osisID="Jdt.13.22">Zij zeiden eendrachtig: Geprezen bent U, onze God, die vandaag de vijanden van Uw volk tot niets hebt gemaakt.</verse>
+<verse osisID="Jdt.13.23">Ozias zei tegen haar: Gezegend ben je, dochter, voor de allerhoogste God, boven alle vrouwen op aarde.</verse>
+<verse osisID="Jdt.13.24">En geprezen is de Heere God, die hemel en aarde geschapen heeft, die je geleid heeft om het hoofd van de aanvoerder van onze vijanden te verwonden.</verse>
+<verse osisID="Jdt.13.25">Want de hoop die je gaf, zal nooit verdwijnen uit het hart van mensen die aan de kracht van God denken. En God make dit voor je tot een eeuwige verhoging en bezoeke je met alles wat goed is, omdat je je leven niet gespaard hebt vanwege de vernedering van ons volk, maar onze ondergang bent tegengegaan, doordat je oprecht voor onze God geleefd hebt.</verse>
+<verse osisID="Jdt.13.26">En heel het volk zei: Zo zij het, zo zij het.</verse>
+</chapter>
+<chapter osisID="Jdt.14">
+<title type="main" canonical="false">De Assyriërs slaan op de vlucht</title>
+<title canonical="false">Hang dat hoofd aan de muur</title>
+<verse osisID="Jdt.14.1">Judith zei tegen hen: Luister nu naar mij, broeders. Neem dit hoofd en hang het buiten aan de tinnen van onze stadsmuur.</verse>
+<verse osisID="Jdt.14.2">En wanneer de morgen aanbreekt en de zon boven de aarde opkomt, neemt ieder van jullie zijn wapenrusting. Alle weerbare mannen moeten de stad uit gaan en een aanvoerder aanstellen tegen hen, alsof jullie de vlakte in wilden gaan tegen de voorhoede van Assyrië, maar jullie moeten niet naar beneden gaan.</verse>
+<verse osisID="Jdt.14.3">Zij zullen hun wapens grijpen en naar hun kamp trekken en de bevelhebbers van het Assyrische leger wakker maken.</verse>
+<verse osisID="Jdt.14.4">Zij zullen samen naar de tent van Holofernes rennen en hem niet vinden, en er zal angst over hen komen en zij zullen voor jullie vluchten.</verse>
+<verse osisID="Jdt.14.5">En jullie zullen hen achtervolgen, samen met allen die in heel het gebied van Israël wonen, en hen neerslaan op hun vluchtwegen.</verse>
+<title canonical="false">Achior gelooft in de God van Israël</title>
+<verse osisID="Jdt.14.6">Maar voordat jullie dat doen, roep Achior de Ammoniet bij mij, zodat hij ziet en herkent wie het huis van Israël veracht heeft en wie hem naar ons gestuurd heeft als naar de dood. Zij riepen Achior uit het huis van Ozias. Toen hij kwam en het hoofd van Holofernes zag in de hand van een man midden in de volksvergadering, viel hij op zijn gezicht en raakte buiten bewustzijn. Toen zij hem hadden bijgebracht, viel hij aan de voeten van Judith, boog voor haar en zei: Gezegend bent u in alle tenten van Juda en onder alle volken. Wie uw naam horen, zullen zich ontzetten. Vertel mij nu alles wat u in deze dagen gedaan hebt. En Judith vertelde hem midden onder het volk alles wat zij gedaan had, vanaf de dag dat zij was weggegaan tot het moment dat zij met hen sprak. Toen zij uitgesproken was, juichte het volk luid en liet een vreugdekreet horen in hun stad.</verse>
+<verse osisID="Jdt.14.7">Toen Achior zag wat de God van Israël allemaal gedaan had, geloofde hij vast in God. Hij liet zich besnijden en werd tot op de dag van vandaag bij het huis van Israël gerekend.</verse>
+<verse osisID="Jdt.14.8">Toen de morgen aanbrak, hingen zij het hoofd van Holofernes aan de muur. Alle mannen van Israël namen hun wapens en trokken in groepen uit tot aan de bergpas. Zodra de Assyriërs hen zagen, stuurden zij bericht naar hun bevelhebbers.</verse>
+<title canonical="false">Bagoas vindt zijn heer</title>
+<verse osisID="Jdt.14.9">Die gingen naar hun legeraanvoerders en officieren en naar iedereen die over hen het bevel voerde. Zij kwamen bij de tent van Holofernes en zeiden tegen de man die over al zijn zaken ging:</verse>
+<verse osisID="Jdt.14.10">Maak onze heer toch wakker, want de slaven durven naar beneden te komen om ons aan te vallen, zodat zij helemaal vernietigd worden.</verse>
+<verse osisID="Jdt.14.11">Bagoas ging naar binnen en klopte op de voorhang van de tent,</verse>
+<verse osisID="Jdt.14.12">want hij dacht dat hij bij Judith sliep.</verse>
+<verse osisID="Jdt.14.13">Toen hij niemand hoorde, deed hij open en kwam de slaapkamer binnen.</verse>
+<verse osisID="Jdt.14.14">Hij vond hem dood op de vloer liggen, met zijn hoofd eraf. Hij schreeuwde het uit, huilde, kreunde en jammerde luid, en hij scheurde zijn kleren.</verse>
+<verse osisID="Jdt.14.15">Hij ging de tent binnen waar Judith verbleef en vond haar niet. Hij rende naar buiten naar het volk en riep: Die slaven hebben verraad gepleegd. Eén Hebreeuwse vrouw heeft schande gebracht over het huis van koning Nebukadnezar. Want kijk, Holofernes ligt op de grond en zijn hoofd is er niet meer.</verse>
+<verse osisID="Jdt.14.16">Toen de aanvoerders van het Assyrische leger deze woorden hoorden, scheurden zij hun kleren en raakten diep in verwarring.</verse>
+<verse osisID="Jdt.14.17">Hun geschreeuw en geroep werd groot, midden in het kamp.</verse>
+</chapter>
+<chapter osisID="Jdt.15">
+<title type="main" canonical="false">De buit en de eer voor Judith</title>
+<title canonical="false">Zij vluchten over alle wegen</title>
+<verse osisID="Jdt.15.1">Toen wie in de tenten waren dit hoorden, raakten zij ontzet over wat er gebeurd was, en angst en beven kwam over hen.</verse>
+<verse osisID="Jdt.15.2">Niemand bleef staan voor de ander, maar zij liepen weg en vluchtten allemaal over alle wegen van de vlakte en van het bergland. Ook wie zich rondom Betulia in het bergland gelegerd hadden, sloegen op de vlucht.</verse>
+<verse osisID="Jdt.15.3">Toen vielen alle weerbare mannen van Israël op hen aan.</verse>
+<verse osisID="Jdt.15.4">Ozias stuurde boodschappers naar Betomasthem, Bebai, Chobai en Chola en naar heel het gebied van Israël, die vertelden wat er gebeurd was, zodat zij allemaal op de vijanden zouden aanvallen om hen uit te roeien.</verse>
+<verse osisID="Jdt.15.5">Toen de Israëlieten dat hoorden, vielen zij eendrachtig op hen aan en versloegen hen tot aan Choba. Zo deden ook de mensen uit Jeruzalem die daarheen gekomen waren, en uit heel het bergland, want men had hun verteld wat het leger van hun vijanden overkomen was.</verse>
+<verse osisID="Jdt.15.6">De mannen van Gilead en Galilea versloegen hen met een grote slachting, tot voorbij Damascus en zijn gebied.</verse>
+<verse osisID="Jdt.15.7">De anderen, die in Betulia woonden, vielen het Assyrische kamp binnen, plunderden het en werden er zeer rijk van.</verse>
+<verse osisID="Jdt.15.8">De Israëlieten die van de slag terugkwamen, namen de rest in bezit. De dorpen en steden in het bergland en in de vlakte kregen veel buit, want er was een enorme hoeveelheid.</verse>
+<title canonical="false">U bent de trots van Israël</title>
+<verse osisID="Jdt.15.9">Joakim, de hogepriester, en de raad van de Israëlieten die in Jeruzalem woonden, kwamen om te zien wat God voor Israël gedaan had, en om Judith te zien en haar vrede te wensen.</verse>
+<verse osisID="Jdt.15.10">Toen zij bij haar binnenkwamen, zegenden zij haar allen eendrachtig en zeiden tegen haar:</verse>
+<verse osisID="Jdt.15.11">Jij bent de trots van Israël, jij bent de grote eer van Israël, jij bent de grote roem van ons volk. Jij hebt dit alles met je hand gedaan. Jij hebt Israël goed gedaan, en moge God er vreugde in hebben. Wees gezegend voor de almachtige Heere, tot in eeuwigheid. En heel het volk zei: Zo zij het.</verse>
+<title canonical="false">Dertig dagen plunderen</title>
+<verse osisID="Jdt.15.12">Heel het volk plunderde het kamp, dertig dagen lang.</verse>
+<verse osisID="Jdt.15.13">Zij gaven aan Judith de tent van Holofernes, al het zilverwerk, de bedden, de bekkens en heel zijn huisraad. Zij nam het aan, laadde het op haar muildier, spande haar wagens in en laadde het daarop.</verse>
+<verse osisID="Jdt.15.14">Alle vrouwen van Israël liepen samen om haar te zien. Zij zegenden haar en vormden uit hun midden een reidans.</verse>
+<verse osisID="Jdt.15.15">Zij nam groene takken in haar handen en gaf die ook aan de vrouwen bij haar, en zij kroonden zichzelf en wie bij hen waren met olijftakken. Zij ging voor heel het volk uit in de reidans en leidde alle vrouwen, en alle mannen van Israël volgden gewapend, met kransen en met lofliederen in hun mond.</verse>
+</chapter>
+<chapter osisID="Jdt.16">
+<title type="main" canonical="false">Het lied van Judith</title>
+<title canonical="false">De Heere verplettert de oorlogen</title>
+<verse osisID="Jdt.16.1">Judith begon dit danklied te zingen voor heel Israël, en heel het volk zong dit loflied haar na.</verse>
+<verse osisID="Jdt.16.2">Judith zei: Begin de lof van mijn Heere met de tamboerijn. Zing voor mijn Heere met cimbalen en dicht voor Hem kunstig een nieuwe psalm. Verhef Hem en roep Zijn naam aan.</verse>
+<verse osisID="Jdt.16.3">Want de Heere is een God die de oorlogen verplettert. Want Hij heeft mij in Zijn kamp, midden onder het volk, gered uit de hand van wie mij achtervolgden.</verse>
+<verse osisID="Jdt.16.4">Assyrië kwam uit de bergen van het noorden.</verse>
+<verse osisID="Jdt.16.5">Hij kwam met vele duizenden van zijn macht; hun menigte stopte de beken en hun ruiterij bedekte de heuvels.</verse>
+<verse osisID="Jdt.16.6">Hij zei dat hij mijn gebied zou verbranden, mijn jonge mannen met het zwaard zou ombrengen, mijn zuigelingen tegen de grond zou slaan, mijn kleine kinderen als buit zou geven en mijn meisjes zou wegroven.</verse>
+<verse osisID="Jdt.16.7">De Heere, de Almachtige, heeft hen tot niets gemaakt, door de hand van een vrouw.</verse>
+<verse osisID="Jdt.16.8">Want hun machtige man is niet gevallen door jonge mannen; de zonen van de Titanen hebben hem niet verslagen en de grote reuzen hebben hem niet aangegrepen. Maar Judith, de dochter van Merari, heeft hem machteloos gemaakt door de schoonheid van haar gezicht.</verse>
+<title canonical="false">Door de schoonheid van haar gezicht</title>
+<verse osisID="Jdt.16.9">Want zij trok haar weduwekleren uit, om wie in Israël benauwd waren weer op te richten.</verse>
+<verse osisID="Jdt.16.10">Zij zalfde haar gezicht met geurige zalf, bond haar haar in een band en nam een linnen kleed om hem te misleiden.</verse>
+<verse osisID="Jdt.16.11">Haar mooie sandalen namen zijn oog gevangen en haar schoonheid nam zijn ziel gevangen, en de sabel ging door zijn hals.</verse>
+<verse osisID="Jdt.16.12">De Perzen beefden om haar durf en de Meden waren ontzet om haar dapperheid.</verse>
+<verse osisID="Jdt.16.13">Toen juichten mijn nederigen en riepen mijn zwakken, en zij raakten in verwarring. De mijnen verhieven hun stem en zij sloegen op de vlucht.</verse>
+<verse osisID="Jdt.16.14">De zonen van jonge vrouwen hebben hen doorstoken en hen verwond als kinderen van overlopers. Zij zijn omgekomen door het leger van de Heere, mijn God.</verse>
+<title canonical="false">U bent groot en heerlijk</title>
+<verse osisID="Jdt.16.15">Ik zal voor mijn God een loflied zingen.</verse>
+<verse osisID="Jdt.16.16">Heere, U bent groot en heerlijk, wonderlijk in kracht en onoverwinnelijk.</verse>
+<verse osisID="Jdt.16.17">Laat heel Uw schepping U dienen, want U hebt gesproken en zij ontstonden. U hebt Uw Geest gestuurd en Hij heeft ze gebouwd, en er is niemand die Uw stem zal weerstaan.</verse>
+<verse osisID="Jdt.16.18">Want de bergen zullen met hun water uit hun fundamenten bewegen, en de rotsen zullen voor U smelten als was.</verse>
+<verse osisID="Jdt.16.19">Maar U bent genadig voor wie ontzag voor U hebben. Want elk welriekend offer is een kleinigheid voor U en al het vet van een brandoffer is het minste, maar wie ontzag heeft voor de Heere is altijd groot.</verse>
+<verse osisID="Jdt.16.20">Wee de volken die tegen mijn volk opstaan. De Heere, de Almachtige, zal Zich op hen wreken op de dag van het oordeel.</verse>
+<verse osisID="Jdt.16.21">Hij zal vuur en wormen in hun vlees geven, en zij zullen van pijn huilen tot in eeuwigheid.</verse>
+<title canonical="false">Hoe het met Judith afliep</title>
+<verse osisID="Jdt.16.22">Toen zij in Jeruzalem gekomen waren, aanbaden zij God. Toen het volk gereinigd was, brachten zij hun brandoffers, hun vrijwillige offers en hun gaven.</verse>
+<verse osisID="Jdt.16.23">Judith hing in de tempel al het vaatwerk van Holofernes op dat het volk haar gegeven had, en het gordijn dat zij uit zijn slaapkamer had meegenomen, gaf zij als heilige gave voor de Heere.</verse>
+<verse osisID="Jdt.16.24">Het volk was drie maanden lang vrolijk in Jeruzalem, voor het heiligdom, en Judith bleef bij hen.</verse>
+<verse osisID="Jdt.16.25">Na die dagen ging ieder terug naar zijn erfdeel, en Judith kwam terug in Betulia en bleef bij haar bezit.</verse>
+<verse osisID="Jdt.16.26">Zij was in haar tijd zeer geëerd in heel het land.</verse>
+<verse osisID="Jdt.16.27">Velen wilden met haar trouwen, maar geen man kwam bij haar, heel haar leven lang, vanaf de dag dat haar man Manasse gestorven was en bij zijn volk gevoegd werd.</verse>
+<verse osisID="Jdt.16.28">Zij werd zeer geacht en zeer groot. Zij werd oud in het huis van haar man, honderdvijf jaar. Zij gaf haar dienstmeisje de vrijheid. Zij stierf in Betulia, en zij begroeven haar in de grafspelonk van haar man Manasse, en het huis van Israël rouwde zeven dagen om haar.</verse>
+<verse osisID="Jdt.16.29">Voordat zij stierf, verdeelde zij haar bezit onder alle naaste verwanten van haar man Manasse en onder de naaste verwanten van haar eigen familie.</verse>
+<verse osisID="Jdt.16.30">En er was niemand meer die de Israëlieten nog angst aanjoeg, in de dagen van Judith en ook nog lange tijd nadat zij gestorven was.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

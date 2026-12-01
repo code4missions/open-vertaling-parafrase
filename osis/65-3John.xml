@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="3John">
+<title type="main">3 Johannes</title>
+<chapter osisID="3John.1">
+<title type="main" canonical="false">Volg het goede na</title>
+<title canonical="false">Gajus en de gastvrijheid</title>
+<verse osisID="3John.1.1">Van de oudste. Aan de geliefde Gajus, die ik echt liefheb.</verse>
+<verse osisID="3John.1.2">Geliefde, ik hoop dat het je in alles goed gaat en dat je gezond bent, zoals het je ziel goed gaat.</verse>
+<verse osisID="3John.1.3">Ik was heel blij toen er gelovigen kwamen die getuigden van jouw waarheid, en hoe jij in de waarheid leeft.</verse>
+<verse osisID="3John.1.4">Ik ken geen grotere blijdschap dan te horen dat mijn kinderen in de waarheid leven.</verse>
+<verse osisID="3John.1.5">Geliefde, je handelt trouw in alles wat je doet voor je medegelovigen, en zelfs voor vreemdelingen.</verse>
+<verse osisID="3John.1.6">Zij hebben in de samenkomst getuigd van jouw liefde. Je doet er goed aan hen verder te helpen op een manier die God waard is.</verse>
+<verse osisID="3John.1.7">Zij zijn namelijk voor Zijn Naam op weg gegaan en nemen niets aan van de volken.</verse>
+<verse osisID="3John.1.8">Wij horen zulke mensen te ontvangen. Dan worden wij medewerkers van de waarheid.</verse>
+<title canonical="false">Diotrefes en Demetrius</title>
+<verse osisID="3John.1.9">Ik heb aan de gemeenschap geschreven. Maar Diotrefes, die er graag de eerste wil zijn, aanvaardt ons niet.</verse>
+<verse osisID="3John.1.10">Kom ik daarom, dan zal ik zijn daden aan de orde stellen. Hij kletst met slechte woorden over ons. Daar blijft het niet bij: hij ontvangt zelf de gelovigen niet en houdt anderen die dat willen tegen. Hij gooit hen zelfs de gemeenschap uit.</verse>
+<verse osisID="3John.1.11">Geliefde, volg niet het kwade na, maar het goede. Wie goed doet, is uit God. Wie kwaad doet, heeft God niet gezien.</verse>
+<verse osisID="3John.1.12">Over Demetrius getuigt iedereen goed, en de waarheid zelf ook. Wij getuigen ook, en jij weet dat ons getuigenis waar is.</verse>
+<verse osisID="3John.1.13">Ik had je veel te schrijven, maar ik wil je niet schrijven met inkt en pen.</verse>
+<verse osisID="3John.1.14">Ik hoop je snel te zien, dan zullen wij persoonlijk spreken.</verse>
+<verse osisID="3John.1.15">Vrede voor jou. De vrienden groeten je. Groet de vrienden bij naam.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

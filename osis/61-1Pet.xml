@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="1Pet">
+<title type="main">1 Petrus</title>
+<chapter osisID="1Pet.1">
+<title type="main" canonical="false">Een levende hoop</title>
+<title canonical="false">Opnieuw geboren</title>
+<verse osisID="1Pet.1.1">Van Petrus, apostel van Jezus Christus. Aan de vreemdelingen in de verstrooiing, in Pontus, Galatië, Kappadocië, Asia en Bithynië.</verse>
+<verse osisID="1Pet.1.2">Jullie zijn uitgekozen naar wat God de Vader van tevoren wist. De Geest heeft jullie geheiligd om gehoorzaam te zijn en besprenkeld te worden met het bloed van Jezus Christus. Genade en vrede voor jullie in overvloed.</verse>
+<verse osisID="1Pet.1.3">Geprezen zij de God en Vader van onze Heere Jezus Christus. Naar Zijn grote barmhartigheid heeft Hij ons opnieuw geboren laten worden tot een levende hoop, door de opstanding van Jezus Christus uit de doden.</verse>
+<verse osisID="1Pet.1.4">Zo krijgen wij een erfenis die onvergankelijk, onbevlekt en onverwelkelijk is. Die wordt in de hemel voor jullie bewaard.</verse>
+<verse osisID="1Pet.1.5">Jullie worden door de kracht van God bewaard door het geloof, tot de redding die klaarligt om in de laatste tijd bekend te worden.</verse>
+<verse osisID="1Pet.1.6">Daarover zijn jullie blij, ook al hebben jullie nu even verdriet door allerlei beproevingen, als dat nodig is.</verse>
+<verse osisID="1Pet.1.7">Zo wordt de echtheid van jullie geloof bewezen. Dat is veel kostbaarder dan goud, dat vergaat en toch door vuur beproefd wordt. Het loopt uit op lof, eer en heerlijkheid bij de verschijning van Jezus Christus.</verse>
+<verse osisID="1Pet.1.8">Jullie hebben Hem niet gezien en toch hebben jullie Hem lief. Jullie zien Hem nu niet, maar geloven in Hem en zijn blij met een onuitsprekelijke en heerlijke vreugde.</verse>
+<verse osisID="1Pet.1.9">Zo krijgen jullie het doel van jullie geloof: de redding van je ziel.</verse>
+<verse osisID="1Pet.1.10">Over die redding hebben de profeten gevraagd en onderzoek gedaan. Zij profeteerden over de genade die voor jullie bestemd was.</verse>
+<verse osisID="1Pet.1.11">Zij zochten uit op welke tijd de Geest van Christus in hen doelde. Die Geest getuigde vooraf van het lijden dat over Christus zou komen en van de heerlijkheid daarna.</verse>
+<verse osisID="1Pet.1.12">Hun werd bekendgemaakt dat zij niet zichzelf dienden, maar ons. Dit is jullie nu verkondigd door wie het evangelie brachten in de Heilige Geest, die uit de hemel gestuurd is. Zelfs engelen verlangen ernaar hierin te kijken.</verse>
+<title canonical="false">Wees heilig</title>
+<verse osisID="1Pet.1.13">Maak daarom je denken klaar voor de reis en wees nuchter. Hoop helemaal op de genade die jullie krijgen bij de verschijning van Jezus Christus.</verse>
+<verse osisID="1Pet.1.14">Wees gehoorzame kinderen. Pas je niet aan bij de verlangens van vroeger, toen jullie onwetend waren.</verse>
+<verse osisID="1Pet.1.15">Hij die jullie geroepen heeft, is heilig. Wees daarom zelf ook heilig in heel je leven.</verse>
+<verse osisID="1Pet.1.16">Er staat namelijk geschreven: Wees heilig, want ik ben heilig.</verse>
+<verse osisID="1Pet.1.17">Jullie roepen Hem aan als Vader, en Hij oordeelt zonder aanzien van de persoon, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn.</verse>
+<verse osisID="1Pet.1.18">Jullie weten dat je niet met vergankelijke dingen vrijgekocht bent, zoals zilver of goud. Zo zijn jullie verlost uit het zinloze leven dat jullie van je voorouders gekregen hadden.</verse>
+<verse osisID="1Pet.1.19">Jullie zijn vrijgekocht met het kostbare bloed van Christus, als van een onberispelijk en smetteloos lam.</verse>
+<verse osisID="1Pet.1.20">Hij was al gekend vóór de grondlegging van de wereld en is in deze laatste tijden verschenen om jullie.</verse>
+<verse osisID="1Pet.1.21">Door Hem geloven jullie in God, die Hem uit de doden opgewekt en heerlijkheid gegeven heeft. Zo rusten jullie geloof en hoop op God.</verse>
+<verse osisID="1Pet.1.22">Jullie hebben je ziel gereinigd door gehoorzaam te zijn aan de waarheid, en zo oprecht lief te hebben. Heb elkaar dan vurig lief uit een zuiver hart.</verse>
+<verse osisID="1Pet.1.23">Jullie zijn namelijk opnieuw geboren, niet uit vergankelijk maar uit onvergankelijk zaad, door het levende en blijvende woord van God.</verse>
+<verse osisID="1Pet.1.24">Er staat namelijk: Alle vlees is als gras en alle luister van de mens is als een bloem in het gras. Het gras verdort en de bloem valt af.</verse>
+<verse osisID="1Pet.1.25">Maar het woord van de Heere blijft tot in eeuwigheid. Dat is het woord dat aan jullie verkondigd is.</verse>
+</chapter>
+<chapter osisID="1Pet.2">
+<title type="main" canonical="false">Levende stenen</title>
+<title canonical="false">Een geestelijk huis</title>
+<verse osisID="1Pet.2.1">Leg dus alle slechtheid af, en alle bedrog, schijnheiligheid, afgunst en kwaadsprekerij.</verse>
+<verse osisID="1Pet.2.2">Verlang als pasgeboren kinderen naar de zuivere melk van het woord. Daardoor kunnen jullie groeien tot redding.</verse>
+<verse osisID="1Pet.2.3">Jullie hebben immers geproefd dat de Heere goed is.</verse>
+<verse osisID="1Pet.2.4">Kom naar Hem toe, de levende steen. Door de mensen is Hij afgewezen, maar bij God is Hij uitgekozen en kostbaar.</verse>
+<verse osisID="1Pet.2.5">Laat jullie zelf ook als levende stenen gebouwd worden tot een geestelijk huis en een heilig priesterschap. Dan brengen jullie geestelijke offers, die God welgevallig zijn door Jezus Christus.</verse>
+<verse osisID="1Pet.2.6">Daarom staat er in de Schrift: Kijk, ik leg in Sion een hoeksteen, uitgekozen en kostbaar. Wie in Hem gelooft, wordt niet beschaamd.</verse>
+<verse osisID="1Pet.2.7">Voor jullie die geloven is Hij dus kostbaar. Maar voor de ongehoorzamen geldt: De steen die de bouwers afgekeurd hebben, is de hoeksteen geworden.</verse>
+<verse osisID="1Pet.2.8">En ook: Een steen waarover je struikelt en een rots waaraan je je stoot. Zij stoten zich aan het woord omdat zij ongehoorzaam zijn, en daartoe waren zij ook bestemd.</verse>
+<verse osisID="1Pet.2.9">Maar jullie zijn een uitgekozen geslacht, een koninklijk priesterschap, een heilig volk, een volk dat God Zijn eigendom noemt. Zo kunnen jullie de grote daden verkondigen van Hem die jullie uit de duisternis geroepen heeft tot Zijn wonderbaarlijke licht.</verse>
+<verse osisID="1Pet.2.10">Vroeger waren jullie geen volk, maar nu zijn jullie het volk van God. Vroeger kregen jullie geen ontferming, maar nu is die er wel.</verse>
+<title canonical="false">Leef goed tussen de volken</title>
+<verse osisID="1Pet.2.11">Geliefden, ik vraag jullie dringend, als bijwoners en vreemdelingen: blijf weg bij de verlangens van het vlees, die strijd voeren tegen de ziel.</verse>
+<verse osisID="1Pet.2.12">Leef netjes tussen de volken. Zij spreken kwaad over jullie alsof jullie misdadigers zijn. Maar als zij jullie goede werken zien, zullen zij God eren op de dag dat Hij omziet.</verse>
+<verse osisID="1Pet.2.13">Onderschik je dus aan alle menselijke orde, om de Heere. Dat geldt voor de keizer, als de hoogste macht,</verse>
+<verse osisID="1Pet.2.14">en voor de stadhouders, die door hem gestuurd worden om misdadigers te straffen en om te prijzen wie goed doen.</verse>
+<verse osisID="1Pet.2.15">God wil namelijk dat jullie met goed doen de mond snoeren van dwaze mensen die niets weten.</verse>
+<verse osisID="1Pet.2.16">Leef als vrije mensen. Gebruik je vrijheid niet als dekmantel voor het kwaad, maar leef als dienaren van God.</verse>
+<verse osisID="1Pet.2.17">Geef ieder mens eer. Heb de gelovigen lief. Heb ontzag voor God. Eer de keizer.</verse>
+<title canonical="false">Het voorbeeld van Christus</title>
+<verse osisID="1Pet.2.18">Slaven, onderschik je met alle ontzag aan je heren, niet alleen aan de goede en milde, maar ook aan de harde.</verse>
+<verse osisID="1Pet.2.19">Het is namelijk genade als iemand verdriet verdraagt en ten onrechte lijdt, omdat hij aan God denkt.</verse>
+<verse osisID="1Pet.2.20">Wat is er eervol aan als jullie geslagen worden omdat jullie zondigen en dat verdragen? Maar lijden jullie omdat jullie goed doen, en verdragen jullie dat, dan is dat genade bij God.</verse>
+<verse osisID="1Pet.2.21">Daartoe zijn jullie geroepen. Christus heeft namelijk ook voor ons geleden en ons een voorbeeld nagelaten, zodat jullie Zijn voetstappen volgen.</verse>
+<verse osisID="1Pet.2.22">Hij heeft geen zonde gedaan en in Zijn mond is geen bedrog gevonden.</verse>
+<verse osisID="1Pet.2.23">Toen Hij uitgescholden werd, schold Hij niet terug. Toen Hij leed, dreigde Hij niet. Hij gaf het over aan Hem die rechtvaardig oordeelt.</verse>
+<verse osisID="1Pet.2.24">Hij heeft Zelf onze zonden in Zijn lichaam gedragen op het hout. Zo zouden wij, gestorven aan de zonden, leven voor de gerechtigheid. Door Zijn striemen zijn jullie genezen.</verse>
+<verse osisID="1Pet.2.25">Jullie waren namelijk als dwalende schapen. Maar nu zijn jullie teruggekeerd naar de Herder en Opziener van je ziel.</verse>
+</chapter>
+<chapter osisID="1Pet.3">
+<title type="main" canonical="false">Man en vrouw, en lijden om het goede</title>
+<title canonical="false">Vrouwen en mannen</title>
+<verse osisID="1Pet.3.1">Vrouwen, onderschik je aan je eigen man. Dan kunnen mannen die het woord niet gehoorzamen, zonder woorden gewonnen worden door het leven van hun vrouw.</verse>
+<verse osisID="1Pet.3.2">Zij zien dan jullie zuivere leven vol ontzag.</verse>
+<verse osisID="1Pet.3.3">Laat jullie sieraad niet uiterlijk zijn: gevlochten haar, gouden sieraden of mooie kleren.</verse>
+<verse osisID="1Pet.3.4">Laat het de verborgen mens van het hart zijn, met het onvergankelijke sieraad van een zachtmoedige en stille geest. Dat is kostbaar voor God.</verse>
+<verse osisID="1Pet.3.5">Zo sierden ook vroeger de heilige vrouwen zich die op God hoopten. Zij onderschikten zich aan hun eigen man.</verse>
+<verse osisID="1Pet.3.6">Zo gehoorzaamde Sara aan Abraham en noemde zij hem heer. Jullie zijn haar dochters geworden als jullie goed doen en je door niets bang laten maken.</verse>
+<verse osisID="1Pet.3.7">Mannen, leef net zo met begrip samen met je vrouw. Geef haar eer als de zwakkere. Jullie zijn samen erfgenaam van de genade van het leven. Dan wordt jullie gebed niet gehinderd.</verse>
+<title canonical="false">Wees eensgezind</title>
+<verse osisID="1Pet.3.8">Wees ten slotte allemaal eensgezind, meelevend en vol liefde voor elkaar. Wees barmhartig en vriendelijk.</verse>
+<verse osisID="1Pet.3.9">Vergeld geen kwaad met kwaad en geen schelden met schelden. Zegen juist. Jullie zijn namelijk geroepen om zegen te erven.</verse>
+<verse osisID="1Pet.3.10">Er staat namelijk: Wie van het leven wil houden en goede dagen wil zien, moet zijn tong weghouden van het kwaad. Hij moet niets bedrieglijks zeggen.</verse>
+<verse osisID="1Pet.3.11">Laat hij weggaan bij het kwade en het goede doen. Laat hij vrede zoeken en die najagen.</verse>
+<verse osisID="1Pet.3.12">De ogen van de Heere zijn namelijk op de rechtvaardigen en Zijn oren op hun gebed. Maar het aangezicht van de Heere staat tegen wie kwaad doen.</verse>
+<verse osisID="1Pet.3.13">En wie zal jullie kwaad doen als jullie het goede najagen?</verse>
+<verse osisID="1Pet.3.14">Maar lijden jullie om de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen.</verse>
+<verse osisID="1Pet.3.15">Heilig Christus als Heere in jullie hart. Wees altijd klaar om verantwoording af te leggen aan iedereen die jullie vraagt naar de hoop die in jullie is. Doe dat met zachtmoedigheid en ontzag.</verse>
+<verse osisID="1Pet.3.16">Houd een goed geweten. Dan staan de mensen die kwaad spreken over jullie goede leven in Christus, beschaamd.</verse>
+<verse osisID="1Pet.3.17">Het is namelijk beter om te lijden omdat je goed doet, als God dat wil, dan omdat je kwaad doet.</verse>
+<title canonical="false">Christus en de doop</title>
+<verse osisID="1Pet.3.18">Ook Christus heeft eens en voorgoed geleden voor de zonden, de Rechtvaardige voor de onrechtvaardigen. Zo bracht Hij ons bij God. Hij is gedood in het vlees, maar levend gemaakt door de Geest.</verse>
+<verse osisID="1Pet.3.19">In die Geest is Hij ook heengegaan en heeft Hij gepredikt aan de geesten in de gevangenis.</verse>
+<verse osisID="1Pet.3.20">Die waren vroeger ongehoorzaam, toen God geduldig wachtte in de dagen van Noach en de ark gebouwd werd. Daarin werden weinig mensen gered door het water, namelijk acht.</verse>
+<verse osisID="1Pet.3.21">Het tegenbeeld daarvan is de doop, die ons nu redt. Die doop is geen afwassen van vuil van het lichaam, maar de vraag van een goed geweten tot God, door de opstanding van Jezus Christus.</verse>
+<verse osisID="1Pet.3.22">Hij is naar de hemel gegaan en is aan de rechterhand van God. Engelen, machten en krachten zijn aan Hem onderworpen.</verse>
+</chapter>
+<chapter osisID="1Pet.4">
+<title type="main" canonical="false">Lijden met Christus</title>
+<title canonical="false">Leef naar de wil van God</title>
+<verse osisID="1Pet.4.1">Christus heeft dus in het vlees voor ons geleden. Wapen jullie met dezelfde gedachte: wie in het vlees geleden heeft, is opgehouden met de zonde.</verse>
+<verse osisID="1Pet.4.2">Zo kunnen jullie de rest van je leven in het vlees niet meer leven naar menselijke verlangens, maar naar de wil van God.</verse>
+<verse osisID="1Pet.4.3">Jullie hebben in de tijd die voorbij is genoeg gedaan wat de volken willen. Jullie leefden in losbandigheid, verlangens, dronkenschap, zwelgpartijen, drinkgelagen en verwerpelijke afgoderij.</verse>
+<verse osisID="1Pet.4.4">Zij vinden het vreemd dat jullie niet meedoen aan diezelfde uitspattingen, en zij lasteren jullie.</verse>
+<verse osisID="1Pet.4.5">Zij zullen verantwoording afleggen aan Hem die klaarstaat om levenden en doden te oordelen.</verse>
+<verse osisID="1Pet.4.6">Daarom is ook aan de doden het evangelie verkondigd. Zo zouden zij naar menselijke maatstaf in het vlees geoordeeld worden, maar naar God leven in de geest.</verse>
+<verse osisID="1Pet.4.7">Het einde van alle dingen is nabij. Wees dus nuchter en waak in de gebeden.</verse>
+<verse osisID="1Pet.4.8">Heb vooral vurige liefde voor elkaar, want de liefde bedekt een menigte zonden.</verse>
+<verse osisID="1Pet.4.9">Wees gastvrij voor elkaar, zonder te mopperen.</verse>
+<verse osisID="1Pet.4.10">Laat ieder de gave die hij gekregen heeft gebruiken om de anderen te dienen. Wees goede beheerders van de veelzijdige genade van God.</verse>
+<verse osisID="1Pet.4.11">Spreekt iemand, laat hij dan spreken als met woorden van God. Dient iemand, laat hij dat doen uit de kracht die God geeft. Zo wordt God in alles geprezen door Jezus Christus. Hem komt de heerlijkheid en de kracht toe tot in alle eeuwigheid. Amen.</verse>
+<title canonical="false">Schaam je niet</title>
+<verse osisID="1Pet.4.12">Geliefden, wees niet verbaasd over het vuur van de verdrukking onder jullie, dat er is om jullie te beproeven. Het overkomt jullie niet als iets vreemds.</verse>
+<verse osisID="1Pet.4.13">Wees juist blij, omdat jullie delen in het lijden van Christus. Dan kunnen jullie ook juichen van blijdschap als Zijn heerlijkheid verschijnt.</verse>
+<verse osisID="1Pet.4.14">Worden jullie beledigd om de Naam van Christus, dan zijn jullie gelukkig. De Geest van de heerlijkheid en van God rust namelijk op jullie.</verse>
+<verse osisID="1Pet.4.15">Laat niemand van jullie lijden als moordenaar, dief of misdadiger, of als iemand die zich met andermans zaken bemoeit.</verse>
+<verse osisID="1Pet.4.16">Maar lijdt iemand als christen, laat hij zich dan niet schamen. Laat hij God eren met die naam.</verse>
+<verse osisID="1Pet.4.17">Het is namelijk de tijd dat het oordeel begint bij het huis van God. En begint het bij ons, wat zal dan het einde zijn van wie het evangelie van God ongehoorzaam zijn?</verse>
+<verse osisID="1Pet.4.18">En als de rechtvaardige nauwelijks gered wordt, waar zal de goddeloze en zondaar dan verschijnen?</verse>
+<verse osisID="1Pet.4.19">Laten daarom wie naar de wil van God lijden, hun ziel toevertrouwen aan de trouwe Schepper, terwijl zij goed doen.</verse>
+</chapter>
+<chapter osisID="1Pet.5">
+<title type="main" canonical="false">Weid de kudde van God</title>
+<title canonical="false">Aan de oudsten</title>
+<verse osisID="1Pet.5.1">De oudsten onder jullie roep ik op. Ik ben zelf ook een oudste en getuige van het lijden van Christus, en deel in de heerlijkheid die zal verschijnen.</verse>
+<verse osisID="1Pet.5.2">Weid de kudde van God die bij jullie is. Houd toezicht, niet gedwongen maar vrijwillig, en niet uit winstbejag maar van harte.</verse>
+<verse osisID="1Pet.5.3">Heers niet over wie aan jullie zijn toevertrouwd, maar wees een voorbeeld voor de kudde.</verse>
+<verse osisID="1Pet.5.4">Dan zullen jullie, als de Opperherder verschijnt, de onverwelkelijke krans van de heerlijkheid krijgen.</verse>
+<verse osisID="1Pet.5.5">Jongeren, onderschik je net zo aan de ouderen. Wees allemaal nederig tegenover elkaar. God staat namelijk tegenover de hoogmoedigen, maar aan de nederigen geeft Hij genade.</verse>
+<verse osisID="1Pet.5.6">Verneder je dus onder de sterke hand van God. Dan zal Hij jullie op Zijn tijd verhogen.</verse>
+<verse osisID="1Pet.5.7">Werp al je zorgen op Hem, want Hij zorgt voor jullie.</verse>
+<title canonical="false">Wees waakzaam</title>
+<verse osisID="1Pet.5.8">Wees nuchter en waakzaam. Jullie tegenstander, de duivel, gaat rond als een brullende leeuw en zoekt wie hij kan verslinden.</verse>
+<verse osisID="1Pet.5.9">Bied hem weerstand en sta vast in het geloof. Jullie weten dat hetzelfde lijden overal in de wereld over jullie medegelovigen komt.</verse>
+<verse osisID="1Pet.5.10">De God van alle genade heeft jullie geroepen tot Zijn eeuwige heerlijkheid in Christus Jezus. Na een korte tijd van lijden zal Hij jullie Zelf volmaken, bevestigen, versterken en vast zetten.</verse>
+<verse osisID="1Pet.5.11">Hem zij de heerlijkheid en de kracht tot in alle eeuwigheid. Amen.</verse>
+<verse osisID="1Pet.5.12">Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie bemoedigen en verzekeren dat dit de echte genade van God is, waarin jullie staan.</verse>
+<verse osisID="1Pet.5.13">De gemeenschap in Babylon, die met jullie uitgekozen is, groet jullie, en ook Markus, mijn zoon.</verse>
+<verse osisID="1Pet.5.14">Groet elkaar met een kus van liefde. Vrede voor jullie allemaal die in Christus Jezus zijn. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="2Tim">
+<title type="main">2 Timotheüs</title>
+<chapter osisID="2Tim.1">
+<title type="main" canonical="false">Schaam je niet voor het evangelie</title>
+<title canonical="false">Dank en aansporing</title>
+<verse osisID="2Tim.1.1">Van Paulus, apostel van Jezus Christus door de wil van God, naar de belofte van het leven dat in Christus Jezus is.</verse>
+<verse osisID="2Tim.1.2">Aan Timotheüs, mijn geliefde zoon. Genade, barmhartigheid en vrede voor jou, van God de Vader en van Christus Jezus, onze Heere.</verse>
+<verse osisID="2Tim.1.3">Ik dank God, die ik dien met een zuiver geweten, zoals mijn voorouders deden. Dag en nacht denk ik in mijn gebeden steeds aan jou.</verse>
+<verse osisID="2Tim.1.4">Ik verlang ernaar je te zien, want ik denk aan je tranen. Dan zal ik vol blijdschap zijn.</verse>
+<verse osisID="2Tim.1.5">Ik denk aan je oprechte geloof. Dat woonde eerst in je grootmoeder Loïs en in je moeder Eunice, en ik weet zeker dat het ook in jou woont.</verse>
+<verse osisID="2Tim.1.6">Daarom herinner ik je eraan dat je de gave van God moet aanwakkeren die in je is door de oplegging van mijn handen.</verse>
+<verse osisID="2Tim.1.7">God heeft ons namelijk geen geest van angst gegeven, maar van kracht, liefde en bezonnenheid.</verse>
+<title canonical="false">Bewaar wat je is toevertrouwd</title>
+<verse osisID="2Tim.1.8">Schaam je dan niet voor het getuigenis van onze Heere, en ook niet voor mij, Zijn gevangene. Lijd juist mee voor het evangelie, door de kracht van God.</verse>
+<verse osisID="2Tim.1.9">Hij heeft ons gered en geroepen met een heilige roeping. Dat deed Hij niet naar onze werken, maar naar Zijn eigen plan en genade, die ons in Christus Jezus gegeven is vóór alle tijden.</verse>
+<verse osisID="2Tim.1.10">Nu is die genade bekend geworden door de verschijning van onze Redder Jezus Christus. Hij heeft de dood tenietgedaan en leven en onvergankelijkheid aan het licht gebracht door het evangelie.</verse>
+<verse osisID="2Tim.1.11">Daarvoor ben ik aangesteld als verkondiger, apostel en leraar van de volken.</verse>
+<verse osisID="2Tim.1.12">Daarom lijd ik dit ook, en toch schaam ik mij niet. Ik weet in wie ik geloofd heb. En ik weet zeker dat Hij bij machte is te bewaren wat ik Hem toevertrouwd heb, tot die dag.</verse>
+<verse osisID="2Tim.1.13">Houd je aan het voorbeeld van de gezonde woorden die je van mij gehoord hebt, in geloof en liefde in Christus Jezus.</verse>
+<verse osisID="2Tim.1.14">Bewaar het goede dat jou is toevertrouwd, door de Heilige Geest die in ons woont.</verse>
+<verse osisID="2Tim.1.15">Je weet dat iedereen in Asia zich van mij heeft afgekeerd, ook Fygelus en Hermogenes.</verse>
+<verse osisID="2Tim.1.16">Laat de Heere barmhartig zijn voor het huis van Onesiforus. Hij heeft mij vaak bemoedigd en schaamde zich niet voor mijn ketenen.</verse>
+<verse osisID="2Tim.1.17">Toen hij in Rome kwam, heeft hij mij zelfs ijverig gezocht en gevonden.</verse>
+<verse osisID="2Tim.1.18">Laat de Heere geven dat hij barmhartigheid vindt bij de Heere op die dag. En jij weet heel goed hoeveel hij mij in Efeze gediend heeft.</verse>
+</chapter>
+<chapter osisID="2Tim.2">
+<title type="main" canonical="false">Een goede soldaat van Christus</title>
+<title canonical="false">Geef het door</title>
+<verse osisID="2Tim.2.1">Mijn zoon, word dan sterk in de genade die in Christus Jezus is.</verse>
+<verse osisID="2Tim.2.2">Wat je van mij gehoord hebt bij veel getuigen, moet je toevertrouwen aan betrouwbare mensen. Zij zullen in staat zijn om ook anderen te onderwijzen.</verse>
+<verse osisID="2Tim.2.3">Lijd mee als een goede soldaat van Jezus Christus.</verse>
+<verse osisID="2Tim.2.4">Wie in dienst is, laat zich niet in met zaken van het gewone leven. Hij wil zijn bevelhebber behagen.</verse>
+<verse osisID="2Tim.2.5">En wie aan een wedstrijd meedoet, krijgt de krans niet als hij zich niet aan de regels houdt.</verse>
+<verse osisID="2Tim.2.6">De boer die hard werkt, moet als eerste van de vruchten krijgen.</verse>
+<verse osisID="2Tim.2.7">Denk na over wat ik zeg. De Heere zal je in alles inzicht geven.</verse>
+<verse osisID="2Tim.2.8">Denk eraan dat Jezus Christus uit de doden is opgewekt en dat Hij uit het nageslacht van David komt. Zo luidt mijn evangelie.</verse>
+<verse osisID="2Tim.2.9">Daarvoor lijd ik verdrukking, zelfs tot in de ketenen, als een misdadiger. Maar het woord van God is niet geketend.</verse>
+<verse osisID="2Tim.2.10">Daarom verdraag ik alles om de uitverkorenen. Zo krijgen ook zij de redding die in Christus Jezus is, met eeuwige heerlijkheid.</verse>
+<verse osisID="2Tim.2.11">Dit woord is betrouwbaar. Als wij met Hem gestorven zijn, zullen wij ook met Hem leven.</verse>
+<verse osisID="2Tim.2.12">Als wij volhouden, zullen wij ook met Hem heersen. Als wij Hem verloochenen, zal Hij ons ook verloochenen.</verse>
+<verse osisID="2Tim.2.13">Als wij ontrouw zijn, blijft Hij trouw. Hij kan Zijn eigen woord niet verloochenen.</verse>
+<title canonical="false">Een vat tot eer</title>
+<verse osisID="2Tim.2.14">Herinner de mensen hieraan en roep God op als getuige. Zij moeten geen woordenstrijd voeren. Dat helpt niemand en richt de hoorders alleen maar te gronde.</verse>
+<verse osisID="2Tim.2.15">Doe je best om jezelf beproefd aan God te laten zien. Wees een werker die zich niet hoeft te schamen en die het woord van de waarheid recht uitlegt.</verse>
+<verse osisID="2Tim.2.16">Blijf weg van goddeloos leeg gepraat. Dat leidt alleen maar tot meer goddeloosheid.</verse>
+<verse osisID="2Tim.2.17">Zulke praat vreet om zich heen als een gezwel. Hymeneüs en Filetus horen daarbij.</verse>
+<verse osisID="2Tim.2.18">Zij zijn van de waarheid afgeweken en zeggen dat de opstanding al geweest is. Zo maken zij het geloof van sommigen kapot.</verse>
+<verse osisID="2Tim.2.19">Toch staat het vaste fundament van God. Het draagt dit zegel: De Heere kent wie van Hem zijn, en: Wie de Naam van Christus noemt, moet weggaan bij het onrecht.</verse>
+<verse osisID="2Tim.2.20">In een groot huis zijn niet alleen gouden en zilveren voorwerpen. Er zijn ook houten en aarden voorwerpen: sommige voor mooi gebruik en andere voor gewoon gebruik.</verse>
+<verse osisID="2Tim.2.21">Houdt iemand zich daarvan vrij, dan is hij een voorwerp voor mooi gebruik. Hij is geheiligd en bruikbaar voor de Heere, klaar voor elk goed werk.</verse>
+<verse osisID="2Tim.2.22">Vlucht weg van de verlangens van de jeugd. Jaag naar gerechtigheid, geloof, liefde en vrede, samen met wie de Heere aanroepen uit een zuiver hart.</verse>
+<verse osisID="2Tim.2.23">Wijs dwaze vragen af die niets opleveren. Je weet dat die alleen maar ruzie geven.</verse>
+<verse osisID="2Tim.2.24">Een dienaar van de Heere moet geen ruzie maken. Hij moet vriendelijk zijn voor iedereen, in staat om te onderwijzen en geduldig als het moeilijk wordt.</verse>
+<verse osisID="2Tim.2.25">Hij moet met zachtmoedigheid onderwijzen wie tegenspreken. Misschien geeft God hun ooit bekering, zodat zij de waarheid leren kennen.</verse>
+<verse osisID="2Tim.2.26">Dan worden zij weer wakker uit de strik van de duivel, die hen gevangen hield voor zijn wil.</verse>
+</chapter>
+<chapter osisID="2Tim.3">
+<title type="main" canonical="false">Zware tijden komen</title>
+<title canonical="false">Mensen in de laatste dagen</title>
+<verse osisID="2Tim.3.1">Weet dit: in de laatste dagen zullen er zware tijden komen.</verse>
+<verse osisID="2Tim.3.2">De mensen zullen namelijk van zichzelf houden en van geld. Zij zullen opscheppen, hoogmoedig zijn, lasteren, hun ouders ongehoorzaam zijn, ondankbaar en onheilig.</verse>
+<verse osisID="2Tim.3.3">Zij zullen zonder liefde zijn, onverzoenlijk, kwaadsprekend, onbeheerst, wreed en zonder liefde voor het goede.</verse>
+<verse osisID="2Tim.3.4">Zij zullen verraden, roekeloos en opgeblazen zijn. Zij houden meer van genot dan van God.</verse>
+<verse osisID="2Tim.3.5">Zij hebben de schijn van vroomheid, maar verloochenen de kracht ervan. Blijf ook bij die mensen weg.</verse>
+<verse osisID="2Tim.3.6">Zulke mensen sluipen namelijk huizen binnen en krijgen vrouwen in hun greep die geladen zijn met zonden en gedreven worden door allerlei verlangens.</verse>
+<verse osisID="2Tim.3.7">Die vrouwen leren altijd, maar kunnen nooit tot kennis van de waarheid komen.</verse>
+<verse osisID="2Tim.3.8">Jannes en Jambres verzetten zich tegen Mozes. Zo verzetten deze mensen zich tegen de waarheid. Hun verstand is bedorven en hun geloof is waardeloos.</verse>
+<verse osisID="2Tim.3.9">Maar zij komen niet verder. Hun dwaasheid zal voor iedereen duidelijk worden, net als bij die twee.</verse>
+<title canonical="false">Blijf bij wat je geleerd hebt</title>
+<verse osisID="2Tim.3.10">Maar jij bent mij gevolgd in mijn leer, mijn manier van leven, mijn plan, mijn geloof, mijn geduld, mijn liefde en mijn volharding.</verse>
+<verse osisID="2Tim.3.11">Je kent mijn vervolgingen en mijn lijden in Antiochië, Ikonium en Lystre. Wat een vervolgingen heb ik verdragen, en de Heere heeft mij uit alles gered.</verse>
+<verse osisID="2Tim.3.12">Iedereen die vroom wil leven in Christus Jezus, zal vervolgd worden.</verse>
+<verse osisID="2Tim.3.13">Slechte mensen en bedriegers gaan van kwaad tot erger. Zij misleiden anderen en worden zelf misleid.</verse>
+<verse osisID="2Tim.3.14">Maar blijf jij bij wat je geleerd hebt en waarvan je overtuigd bent. Je weet immers van wie je het geleerd hebt.</verse>
+<verse osisID="2Tim.3.15">Van kinds af aan ken je de heilige Schriften. Die kunnen je wijs maken tot redding, door het geloof in Christus Jezus.</verse>
+<verse osisID="2Tim.3.16">Heel de Schrift is door God ingegeven. Zij is nuttig om te onderwijzen, te weerleggen, te verbeteren en op te voeden in de gerechtigheid.</verse>
+<verse osisID="2Tim.3.17">Zo is de mens van God helemaal toegerust en klaar voor elk goed werk.</verse>
+</chapter>
+<chapter osisID="2Tim.4">
+<title type="main" canonical="false">Ik heb de goede strijd gestreden</title>
+<title canonical="false">Verkondig het woord</title>
+<verse osisID="2Tim.4.1">Ik roep God en de Heere Jezus Christus op als getuigen. Hij zal levenden en doden oordelen bij Zijn verschijning en in Zijn Koninkrijk.</verse>
+<verse osisID="2Tim.4.2">Verkondig het woord. Houd vol, gelegen of ongelegen. Weerleg, wijs terecht en bemoedig, met alle geduld en onderwijs.</verse>
+<verse osisID="2Tim.4.3">Er komt namelijk een tijd dat men de gezonde leer niet meer verdraagt. Dan zoeken de mensen leraars naar hun eigen verlangens, omdat hun oren gestreeld willen worden.</verse>
+<verse osisID="2Tim.4.4">Zij zullen hun oren afkeren van de waarheid en zich richten op verzinsels.</verse>
+<verse osisID="2Tim.4.5">Maar jij, wees nuchter in alles, lijd verdrukking, doe het werk van een evangelist en maak je dienst helemaal af.</verse>
+<verse osisID="2Tim.4.6">Ik word namelijk al als drankoffer uitgegoten. De tijd van mijn vertrek is gekomen.</verse>
+<verse osisID="2Tim.4.7">Ik heb de goede strijd gestreden, de loop volbracht en het geloof bewaard.</verse>
+<verse osisID="2Tim.4.8">Nu ligt de krans van de gerechtigheid voor mij klaar. De Heere, de rechtvaardige Rechter, zal hem mij op die dag geven. En niet alleen aan mij, maar aan allen die Zijn verschijning hebben liefgehad.</verse>
+<title canonical="false">Laatste berichten</title>
+<verse osisID="2Tim.4.9">Doe je best om snel bij mij te komen.</verse>
+<verse osisID="2Tim.4.10">Demas heeft mij namelijk verlaten. Hij kreeg deze wereld lief en reisde naar Tessalonica. Krescens ging naar Galatië en Titus naar Dalmatië.</verse>
+<verse osisID="2Tim.4.11">Alleen Lukas is bij mij. Haal Markus op en breng hem mee, want hij is nuttig voor mij in de dienst.</verse>
+<verse osisID="2Tim.4.12">Tychikus heb ik naar Efeze gestuurd.</verse>
+<verse osisID="2Tim.4.13">Breng de reismantel mee die ik in Troas bij Karpus heb laten liggen, en de boeken, vooral de perkamenten.</verse>
+<verse osisID="2Tim.4.14">Alexander, de kopersmid, heeft mij veel kwaad gedaan. De Heere zal hem vergelden naar zijn werken.</verse>
+<verse osisID="2Tim.4.15">Pas ook zelf voor hem op, want hij heeft onze woorden fel tegengesproken.</verse>
+<verse osisID="2Tim.4.16">Bij mijn eerste verdediging stond niemand mij bij. Iedereen liet mij in de steek. Laat het hun niet aangerekend worden.</verse>
+<verse osisID="2Tim.4.17">Maar de Heere heeft mij bijgestaan en kracht gegeven. Zo kon de verkondiging door mij helemaal doorklinken en konden alle volken die horen. En ik ben gered uit de muil van de leeuw.</verse>
+<verse osisID="2Tim.4.18">De Heere zal mij redden van elk slecht werk en mij bewaren voor Zijn hemelse Koninkrijk. Hem zij de heerlijkheid tot in alle eeuwigheid. Amen.</verse>
+<verse osisID="2Tim.4.19">Groet Prisca en Aquila en het huis van Onesiforus.</verse>
+<verse osisID="2Tim.4.20">Erastus is in Korinthe gebleven. Trofimus heb ik ziek achtergelaten in Milete.</verse>
+<verse osisID="2Tim.4.21">Doe je best om vóór de winter te komen. Eubulus, Pudens, Linus, Klaudia en alle gelovigen groeten je.</verse>
+<verse osisID="2Tim.4.22">De Heere Jezus Christus zij met je geest. De genade zij met jullie. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

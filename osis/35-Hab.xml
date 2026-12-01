@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="Hab">
+<title type="main">Habakuk</title>
+<chapter osisID="Hab.1">
+<title type="main" canonical="false">Hoelang nog, HEERE?</title>
+<title canonical="false">De klacht van de profeet</title>
+<verse osisID="Hab.1.1">De last die de profeet Habakuk gezien heeft.</verse>
+<verse osisID="Hab.1.2"><divineName>HEERE</divineName>, hoelang roep ik al om hulp en U hoort niet? Hoelang schreeuw ik al tot U om het geweld en U redt niet?</verse>
+<verse osisID="Hab.1.3">Waarom laat U mij onrecht zien en kijkt U toe bij ellende? Verwoesting en geweld staan voor mij. Er is ruzie en de strijd laait op.</verse>
+<verse osisID="Hab.1.4">Daarom verslapt de wet en komt het recht nooit tevoorschijn. Want de goddeloze omsingelt de rechtvaardige. Zo komt het recht verdraaid naar buiten.</verse>
+<title canonical="false">Ik laat de Chaldeeën opstaan</title>
+<verse osisID="Hab.1.5">Kijk rond onder de volken en verbaas je, ja, sta versteld. Want ik doe in jullie dagen iets dat jullie niet zouden geloven als het verteld werd.</verse>
+<verse osisID="Hab.1.6">Want kijk, ik laat de Chaldeeën opstaan, dat bittere en snelle volk. Zij trekken over de hele breedte van de aarde om woningen in bezit te nemen die niet van hen zijn.</verse>
+<verse osisID="Hab.1.7">Zij zijn angstaanjagend en verschrikkelijk. Hun recht en hun macht komen uit henzelf.</verse>
+<verse osisID="Hab.1.8">Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters komen aangestormd en van ver. Zij vliegen als een arend die zich op zijn prooi stort.</verse>
+<verse osisID="Hab.1.9">Zij komen allemaal om geweld te doen. Hun gezichten zijn naar voren gericht. Zij verzamelen gevangenen als zand.</verse>
+<verse osisID="Hab.1.10">Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij werpen een wal op en nemen haar in.</verse>
+<verse osisID="Hab.1.11">Dan trekken zij verder als de wind en zij gaan voorbij. Zo maken zij zich schuldig, want zij maken hun eigen kracht tot hun god.</verse>
+<title canonical="false">Waarom zwijgt U?</title>
+<verse osisID="Hab.1.12">Bent U niet van oudsher de <divineName>HEERE</divineName>, mijn God, mijn Heilige? Wij zullen niet sterven. <divineName>HEERE</divineName>, U hebt hem aangesteld om te oordelen. Rots, U hebt hem neergezet om te straffen.</verse>
+<verse osisID="Hab.1.13">Uw ogen zijn te rein om het kwade aan te zien. U kunt ellende niet aanzien. Waarom kijkt U dan toe bij mensen die ontrouw handelen? Waarom zwijgt U als de goddeloze iemand verslindt die rechtvaardiger is dan hij?</verse>
+<verse osisID="Hab.1.14">Waarom maakt U de mensen als de vissen van de zee, als kruipende dieren die geen heerser hebben?</verse>
+<verse osisID="Hab.1.15">Hij haalt ze allemaal op met een haak. Hij sleept ze bijeen in zijn net en verzamelt ze in zijn sleepnet. Daarom is hij blij en juicht hij.</verse>
+<verse osisID="Hab.1.16">Daarom offert hij aan zijn net en brandt hij wierook voor zijn sleepnet. Want daardoor is zijn deel vet geworden en zijn voedsel overvloedig.</verse>
+<verse osisID="Hab.1.17">Zal hij daarom altijd zijn net blijven leegmaken? Zal hij zonder medelijden volken blijven doden?</verse>
+</chapter>
+<chapter osisID="Hab.2">
+<title type="main" canonical="false">De rechtvaardige zal door zijn geloof leven</title>
+<title canonical="false">Schrijf het visioen op</title>
+<verse osisID="Hab.2.1">Ik ging op mijn wachtpost staan en stelde mij op de vesting op. Ik hield de wacht om te zien wat Hij tegen mij zou zeggen en wat ik zou antwoorden op mijn klacht.</verse>
+<verse osisID="Hab.2.2">Toen antwoordde de <divineName>HEERE</divineName> mij: Schrijf het visioen op. Zet het duidelijk op tafels, zodat wie het leest, er hard mee kan weglopen.</verse>
+<verse osisID="Hab.2.3">Want het visioen wacht op de vastgestelde tijd. Aan het einde zal het spreken en het zal niet liegen. Als het uitblijft, wacht er dan op. Want het komt zeker; het zal niet uitblijven.</verse>
+<verse osisID="Hab.2.4">Kijk, wie opgeblazen is, is niet oprecht van binnen. Maar de rechtvaardige zal door zijn geloof leven.</verse>
+<verse osisID="Hab.2.5">De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het dodenrijk. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.</verse>
+<title canonical="false">Vijf keer wee</title>
+<verse osisID="Hab.2.6">Zullen zij niet allemaal een spotlied over hem aanheffen, een raadsel vol spot? Men zal zeggen: Wee wie opstapelt wat niet van hem is. Hoelang nog? Wee wie zichzelf verrijkt met onderpanden.</verse>
+<verse osisID="Hab.2.7">Zullen je schuldeisers niet plotseling opstaan? Zullen zij niet wakker worden en je laten beven? Dan word jij hun buit.</verse>
+<verse osisID="Hab.2.8">Jij hebt veel volken beroofd. Daarom zullen alle overgebleven volken jou beroven. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.</verse>
+<verse osisID="Hab.2.9">Wee wie oneerlijke winst maakt voor zijn huis, om zijn nest hoog te bouwen en zo te ontkomen aan het onheil.</verse>
+<verse osisID="Hab.2.10">Je hebt schande bedacht voor je eigen huis. Door veel volken uit te roeien heb je tegen jezelf gezondigd.</verse>
+<verse osisID="Hab.2.11">Want de steen roept uit de muur en de balk antwoordt hem uit het houtwerk.</verse>
+<verse osisID="Hab.2.12">Wee wie een stad met bloed bouwt en een stad met onrecht sticht.</verse>
+<verse osisID="Hab.2.13">Kijk, komt het niet van de <divineName>HEERE</divineName> van de legermachten dat volken zich aftobben voor het vuur? Dat naties zich voor niets vermoeien?</verse>
+<verse osisID="Hab.2.14">Want de aarde zal vol worden van de kennis van de heerlijkheid van de <divineName>HEERE</divineName>, zoals het water de bodem van de zee bedekt.</verse>
+<verse osisID="Hab.2.15">Wee wie zijn naaste te drinken geeft, wie zijn gif erbij schenkt en hem dronken maakt om naar zijn naaktheid te kijken.</verse>
+<verse osisID="Hab.2.16">Je zult verzadigd worden met schande in plaats van eer. Drink nu zelf en wankel. De beker uit de rechterhand van de <divineName>HEERE</divineName> komt bij jou. Schande zal je eer bedekken.</verse>
+<verse osisID="Hab.2.17">Want het geweld tegen de Libanon zal je bedekken. De verwoesting van de dieren zal je schrik aanjagen. Dat komt door het bloed van mensen en om het geweld tegen het land, de stad en al haar bewoners.</verse>
+<verse osisID="Hab.2.18">Wat heeft een gesneden beeld voor nut, als de maker het gesneden heeft? Wat een gegoten beeld, dat leugens leert? De maker vertrouwt op zijn eigen maaksel, terwijl hij stomme afgoden gemaakt heeft.</verse>
+<verse osisID="Hab.2.19">Wee wie tegen een stuk hout zegt: word wakker! en tegen een stomme steen: sta op! Zou dat iets kunnen leren? Kijk, het is met goud en zilver overtrokken, maar er zit helemaal geen adem in.</verse>
+<verse osisID="Hab.2.20">Maar de <divineName>HEERE</divineName> is in Zijn heilige tempel. Wees stil voor Hem, heel de aarde!</verse>
+</chapter>
+<chapter osisID="Hab.3">
+<title type="main" canonical="false">Het gebed van Habakuk</title>
+<title canonical="false">God komt van Theman</title>
+<verse osisID="Hab.3.1">Een gebed van de profeet Habakuk, op de wijs van klaagliederen.</verse>
+<verse osisID="Hab.3.2"><divineName>HEERE</divineName>, ik heb Uw boodschap gehoord en ik ben bang geworden. <divineName>HEERE</divineName>, houd Uw werk in leven midden in de jaren. Maak het bekend midden in de jaren. Denk in Uw toorn aan Uw ontferming.</verse>
+<verse osisID="Hab.3.3">God kwam van Theman en de Heilige van de berg Paran. Sela. Zijn pracht bedekte de hemel en de aarde was vol van Zijn lof.</verse>
+<verse osisID="Hab.3.4">Er was een glans als van licht. Stralen kwamen uit Zijn hand, en daar was Zijn kracht verborgen.</verse>
+<verse osisID="Hab.3.5">Voor Hem uit ging de pest en de koorts volgde Zijn voeten.</verse>
+<verse osisID="Hab.3.6">Hij stond stil en deed de aarde beven. Hij keek en liet de volken opschrikken. De eeuwige bergen werden verbrijzeld en de oude heuvels bogen zich. Zijn wegen zijn eeuwig.</verse>
+<verse osisID="Hab.3.7">Ik zag de tenten van Kusan in nood. De tentdoeken van het land Midian trilden.</verse>
+<verse osisID="Hab.3.8">Was de <divineName>HEERE</divineName> woedend op de rivieren? Was Uw toorn tegen de rivieren gericht? Was Uw woede tegen de zee, toen U op Uw paarden reed en op Uw wagens van redding?</verse>
+<verse osisID="Hab.3.9">U haalde Uw boog tevoorschijn, zoals U met eden gezworen had. Sela. U spleet de aarde open met rivieren.</verse>
+<verse osisID="Hab.3.10">De bergen zagen U en beefden. Een stortvloed ging voorbij. De diepte liet haar stem horen en hief haar handen omhoog.</verse>
+<verse osisID="Hab.3.11">De zon en de maan bleven staan in hun woning. Uw pijlen gingen weg als licht en Uw speer flitste als de bliksem.</verse>
+<verse osisID="Hab.3.12">In woede schreed U door het land. In toorn vertrapte U de volken.</verse>
+<verse osisID="Hab.3.13">U trok uit om Uw volk te redden, om Uw gezalfde te redden. U verbrijzelde de kop van het huis van de goddeloze en legde het bloot van voet tot nek. Sela.</verse>
+<verse osisID="Hab.3.14">U doorboorde met zijn eigen speren het hoofd van zijn krijgers. Zij stormden aan om mij te verstrooien. Zij juichten alsof zij in het verborgene de armen zouden verslinden.</verse>
+<verse osisID="Hab.3.15">U betrad de zee met Uw paarden, de grote watermassa&apos;s.</verse>
+<title canonical="false">Toch zal ik juichen</title>
+<verse osisID="Hab.3.16">Ik hoorde het en mijn binnenste beefde. Bij dat geluid trilden mijn lippen. Mijn botten werden slap en mijn benen wankelden. Toch zal ik rustig wachten op de dag van benauwdheid, als die optrekt tegen het volk dat hem aanvalt.</verse>
+<verse osisID="Hab.3.17">Al zal de vijgenboom niet bloeien en al zit er geen vrucht aan de wijnstok. Al laat de olijfboom het afweten en brengen de velden geen voedsel voort. Al is er geen schaap meer in de kooi en geen rund meer in de stal.</verse>
+<verse osisID="Hab.3.18">Toch zal ik juichen in de <divineName>HEERE</divineName>. Ik zal blij zijn in de God die mij redt.</verse>
+<verse osisID="Hab.3.19">De Heere <divineName>HEERE</divineName> is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij snaarspel.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

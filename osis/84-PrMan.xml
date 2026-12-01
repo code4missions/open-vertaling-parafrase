@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="PrMan">
+<title type="main">Gebed van Manasse</title>
+<chapter osisID="PrMan.1">
+<title type="main" canonical="false">Het gebed van Manasse</title>
+<title canonical="false">U die hemel en aarde gemaakt hebt</title>
+<verse osisID="PrMan.1.1">Heere, almachtige God, God van onze voorouders Abraham, Izak en Jakob en van hun nageslacht,</verse>
+<verse osisID="PrMan.1.2">U die hemel en aarde gemaakt hebt met al hun pracht,</verse>
+<verse osisID="PrMan.1.3">U die de zee verzegeld hebt met Uw bevelend woord en de diepte afgesloten en verzegeld hebt door Uw ontzagwekkende en heerlijke naam,</verse>
+<verse osisID="PrMan.1.4">voor wie alles beeft en siddert voor Uw machtige gezicht.</verse>
+<verse osisID="PrMan.1.5">Want de majesteit van Uw heerlijkheid is niet te dragen, en de dreiging van Uw toorn tegen de zonde is niet te verduren.</verse>
+<title canonical="false">Uw barmhartigheid is niet te meten</title>
+<verse osisID="PrMan.1.6">Maar de barmhartigheid van Uw beloften is niet te meten en niet te doorgronden. Want U, Heere, bent de Allerhoogste. U bent geduldig, groot in goedheid en zeer genadig, en U hebt spijt over de mensenkinderen.</verse>
+<verse osisID="PrMan.1.7">U, Heere, hebt naar Uw grote goedheid beloofd dat U spijt zult hebben en dat U zult vergeven wie tegen U gezondigd hebben. Door Uw vele ontfermingen geeft U, naar Uw besluit, aan zondaars berouw dat leidt tot redding.</verse>
+<verse osisID="PrMan.1.8">U, Heere, bent een God van de rechtvaardigen. U hebt geen berouw opgelegd aan de rechtvaardigen Abraham, Izak en Jakob, die niet tegen U gezondigd hebben. Maar U hebt mij berouw opgelegd, die een zondaar ben.</verse>
+<title canonical="false">Mijn zonden zijn meer dan het zand</title>
+<verse osisID="PrMan.1.9">Want mijn zonden zijn meer dan het zand aan de zee. Mijn overtredingen, Heere, zijn heel veel; mijn overtredingen zijn heel veel. Ik ben het niet waard om met mijn ogen naar de hoge hemel te kijken, zo talrijk zijn mijn overtredingen.</verse>
+<verse osisID="PrMan.1.10">Ik ben gekromd in zware ijzeren boeien. Ik kan mijn hoofd niet opheffen en ik heb geen rust, omdat ik Uw toorn heb opgewekt en kwaad voor Uw ogen heb gedaan. Ik heb Uw wil niet gedaan en Uw geboden niet gehouden, maar ik heb gruwelbeelden opgericht en veel afschuwelijks gedaan.</verse>
+<verse osisID="PrMan.1.11">Nu buig ik de knieën van mijn hart en vraag U om genade. Ik heb gezondigd, Heere, ik heb gezondigd, en ik erken mijn misdaden.</verse>
+<verse osisID="PrMan.1.12">Daarom bid en smeek ik U: vergeef het mij, Heere, vergeef het mij. Vernietig mij niet in mijn zonden, wees niet eeuwig boos op mij, houd het kwaad niet tegen mij vast en veroordeel mij niet tot in de diepten van de aarde. Want U bent God, een God van wie berouw hebben.</verse>
+<verse osisID="PrMan.1.13">Bewijs mij al Uw goedheid en behoud mij, die het niet waard ben, naar Uw grote barmhartigheid.</verse>
+<verse osisID="PrMan.1.14">En ik zal U prijzen, al de dagen van mijn leven. Want alle machten van de hemel prijzen U, en U komt de heerlijkheid toe tot in alle eeuwigheid.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

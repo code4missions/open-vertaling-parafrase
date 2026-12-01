@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<header>
+<work osisWork="NldOW">
+<title>OpenWoord</title>
+<description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
+<publisher>Didache, Dordrecht</publisher>
+<type type="OSIS">Bible</type>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<source>https://openvertaling.nl</source>
+<language type="IETF">nl</language>
+<rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
+<refSystem>Bible</refSystem>
+</work>
+</header>
+<div type="book" osisID="2Thess">
+<title type="main">2 Thessalonicenzen</title>
+<chapter osisID="2Thess.1">
+<title type="main" canonical="false">Als Jezus verschijnt</title>
+<title canonical="false">Dank om jullie volharding</title>
+<verse osisID="2Thess.1.1">Van Paulus, Silvanus en Timotheüs. Aan de gemeenschap van Tessalonicensen, die in God onze Vader en de Heere Jezus Christus is.</verse>
+<verse osisID="2Thess.1.2">Genade en vrede voor jullie, van God onze Vader en van de Heere Jezus Christus.</verse>
+<verse osisID="2Thess.1.3">Broeders, wij moeten God altijd voor jullie danken, en dat is ook terecht. Jullie geloof groeit sterk en de liefde van ieder van jullie voor elkaar wordt steeds groter.</verse>
+<verse osisID="2Thess.1.4">Daarom roemen wij zelf over jullie in de gemeenschappen van God. Wij roemen over jullie volharding en geloof in alle vervolging en verdrukking die jullie verdragen.</verse>
+<verse osisID="2Thess.1.5">Dat is een bewijs van het rechtvaardige oordeel van God. Zo worden jullie het Koninkrijk van God waard geacht, waarvoor jullie ook lijden.</verse>
+<title canonical="false">Het rechtvaardige oordeel</title>
+<verse osisID="2Thess.1.6">Het is namelijk rechtvaardig dat God verdrukking vergeldt aan wie jullie verdrukken.</verse>
+<verse osisID="2Thess.1.7">En dat Hij jullie die verdrukt worden, rust geeft samen met ons. Dat gebeurt als de Heere Jezus vanuit de hemel verschijnt met de engelen van Zijn kracht.</verse>
+<verse osisID="2Thess.1.8">Dan komt Hij met vlammend vuur en straft Hij wie God niet kennen en wie het evangelie van onze Heere Jezus Christus niet gehoorzamen.</verse>
+<verse osisID="2Thess.1.9">Zij zullen als straf eeuwig verderf lijden, ver van het aangezicht van de Heere en van de heerlijkheid van Zijn macht.</verse>
+<verse osisID="2Thess.1.10">Dat gebeurt op die dag, als Hij komt om verheerlijkt te worden in Zijn heiligen en bewonderd te worden door allen die geloven. Ook jullie horen daarbij, want jullie hebben ons getuigenis geloofd.</verse>
+<verse osisID="2Thess.1.11">Daarom bidden wij ook altijd voor jullie. Wij bidden dat onze God jullie de roeping waard acht. Laat Hij met kracht alles vervullen wat Hij in goedheid wil, en het werk van het geloof.</verse>
+<verse osisID="2Thess.1.12">Zo wordt de Naam van onze Heere Jezus Christus in jullie verheerlijkt, en jullie in Hem. Dat gebeurt naar de genade van onze God en de Heere Jezus Christus.</verse>
+</chapter>
+<chapter osisID="2Thess.2">
+<title type="main" canonical="false">De mens van de wetteloosheid</title>
+<title canonical="false">Laat je niet misleiden</title>
+<verse osisID="2Thess.2.1">Broeders, wij vragen jullie iets over de komst van onze Heere Jezus Christus en onze samenkomst bij Hem.</verse>
+<verse osisID="2Thess.2.2">Laat je niet snel van je stuk brengen of schrik aanjagen. Dat kan gebeuren door een geest, een woord of een brief die van ons zou komen, alsof de dag van Christus al aangebroken is.</verse>
+<verse osisID="2Thess.2.3">Laat niemand je op welke manier dan ook misleiden. Die dag komt pas als eerst de afval gekomen is en de mens van de wetteloosheid verschenen is, de zoon van het verderf.</verse>
+<verse osisID="2Thess.2.4">Hij verzet zich en verheft zich boven alles wat God heet of als God vereerd wordt. Hij gaat zelfs in de tempel van God zitten en laat zien dat hij God is.</verse>
+<verse osisID="2Thess.2.5">Weten jullie niet meer dat ik dit gezegd heb toen ik nog bij jullie was?</verse>
+<verse osisID="2Thess.2.6">Jullie weten wat hem nu tegenhoudt, zodat hij pas op zijn eigen tijd verschijnt.</verse>
+<verse osisID="2Thess.2.7">Het geheim van de wetteloosheid is namelijk al aan het werk. Alleen: Hij die hem nu tegenhoudt, zal dat blijven doen totdat Hij wordt weggenomen.</verse>
+<verse osisID="2Thess.2.8">Dan zal de wetteloze verschijnen. De Heere zal hem doden met de adem van Zijn mond en hem vernietigen door de verschijning van Zijn komst.</verse>
+<verse osisID="2Thess.2.9">Die wetteloze komt door de werking van de satan, met alle kracht, met tekenen en met leugenwonderen.</verse>
+<verse osisID="2Thess.2.10">Hij komt met elke verleiding van het onrecht bij wie verloren gaan. Zij hebben namelijk de liefde voor de waarheid niet aangenomen om gered te worden.</verse>
+<verse osisID="2Thess.2.11">Daarom stuurt God hun een kracht van dwaling, zodat zij de leugen geloven.</verse>
+<verse osisID="2Thess.2.12">Zo worden zij allemaal veroordeeld die de waarheid niet geloofd hebben, maar vreugde hadden in het onrecht.</verse>
+<title canonical="false">Sta vast</title>
+<verse osisID="2Thess.2.13">Broeders, wij moeten God altijd voor jullie danken. Jullie zijn geliefd door de Heere. God heeft jullie van het begin af uitgekozen tot redding, in heiliging door de Geest en geloof in de waarheid.</verse>
+<verse osisID="2Thess.2.14">Daartoe heeft Hij jullie geroepen door ons evangelie, om de heerlijkheid van onze Heere Jezus Christus te krijgen.</verse>
+<verse osisID="2Thess.2.15">Broeders, sta dus vast en houd vast aan de overleveringen die jullie geleerd hebben, door ons woord of door onze brief.</verse>
+<verse osisID="2Thess.2.16">Onze Heere Jezus Christus Zelf en onze God en Vader hebben ons liefgehad. In genade gaven zij ons eeuwige troost en goede hoop.</verse>
+<verse osisID="2Thess.2.17">Laat Hij jullie hart bemoedigen en jullie versterken in elk goed woord en werk.</verse>
+</chapter>
+<chapter osisID="2Thess.3">
+<title type="main" canonical="false">Werk rustig door</title>
+<title canonical="false">Bid voor ons</title>
+<verse osisID="2Thess.3.1">Broeders, bid verder voor ons, dat het woord van de Heere snel verder gaat en geëerd wordt, net als bij jullie.</verse>
+<verse osisID="2Thess.3.2">Bid ook dat wij gered worden van verkeerde en slechte mensen. Niet iedereen heeft namelijk het geloof.</verse>
+<verse osisID="2Thess.3.3">Maar de Heere is trouw. Hij zal jullie versterken en bewaren voor de boze.</verse>
+<verse osisID="2Thess.3.4">Wij vertrouwen in de Heere op jullie, dat jullie doen wat wij opdragen en dat ook zullen blijven doen.</verse>
+<verse osisID="2Thess.3.5">Laat de Heere jullie hart richten op de liefde van God en op de volharding van Christus.</verse>
+<title canonical="false">Wie niet wil werken</title>
+<verse osisID="2Thess.3.6">Broeders, wij dragen jullie dit op in de Naam van onze Heere Jezus Christus. Blijf weg bij iedere gelovige die ongeregeld leeft en zich niet houdt aan wat hij van ons geleerd heeft.</verse>
+<verse osisID="2Thess.3.7">Jullie weten zelf hoe je ons moet navolgen. Wij hebben ons namelijk niet ongeregeld gedragen bij jullie.</verse>
+<verse osisID="2Thess.3.8">Wij hebben bij niemand gratis brood gegeten. Met inspanning en moeite werkten wij dag en nacht, om niemand van jullie tot last te zijn.</verse>
+<verse osisID="2Thess.3.9">Niet dat wij daar geen recht op hadden. Wij wilden onszelf als voorbeeld geven, zodat jullie ons zouden navolgen.</verse>
+<verse osisID="2Thess.3.10">Toen wij bij jullie waren, hebben wij dit al opgedragen: wie niet wil werken, zal ook niet eten.</verse>
+<verse osisID="2Thess.3.11">Wij horen namelijk dat sommigen onder jullie ongeregeld leven. Zij werken niet, maar bemoeien zich met van alles.</verse>
+<verse osisID="2Thess.3.12">Zulke mensen dragen wij op en vragen wij dringend, in onze Heere Jezus Christus: werk rustig door en eet je eigen brood.</verse>
+<verse osisID="2Thess.3.13">Broeders, word niet moe om goed te doen.</verse>
+<verse osisID="2Thess.3.14">Gehoorzaamt iemand ons woord in deze brief niet, wijs hem dan aan. Ga niet met hem om, zodat hij beschaamd wordt.</verse>
+<verse osisID="2Thess.3.15">Maar behandel hem niet als een vijand. Wijs hem terecht als een broeder.</verse>
+<verse osisID="2Thess.3.16">Laat de Heere van de vrede Zelf jullie altijd vrede geven, op elke manier. De Heere zij met jullie allemaal.</verse>
+<verse osisID="2Thess.3.17">Deze groet schrijf ik, Paulus, met mijn eigen hand. Dat is het teken in elke brief; zo schrijf ik.</verse>
+<verse osisID="2Thess.3.18">De genade van onze Heere Jezus Christus zij met jullie allemaal. Amen.</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,5 +1,15 @@
 [
     {
+        "version": "1.0.37",
+        "publishedAt": "2026-12-02T21:01:35Z",
+        "message": "Apocriefe boeken, vergelijking met de druk van 1637: namen zoals de Statenvertaling van 1637 en de grondtekst ze hebben."
+    },
+    {
+        "version": "1.0.36",
+        "publishedAt": "2026-12-02T20:54:29Z",
+        "message": "3 Makkabeeën 6:10–12: de woorden die in de digitale tekst waren weggevallen, aangevuld naar de druk van 1637."
+    },
+    {
         "version": "1.0.35",
         "publishedAt": "2026-12-02T20:42:21Z",
         "message": "Vergelijking met de druk van 1637: dezelfde plaatsen als in de OpenVertaling, naar de lezing van de Statenvertaling van 1637 en de grondtekst."

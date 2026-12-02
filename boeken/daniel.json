@@ -1142,8 +1142,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarna, kijk, kwam het tweede dier. Het leek op een beer. Het stond half overeind en had drie ribben tussen zijn tanden in zijn muil. Men zei tegen hem: sta op, eet veel vlees!",
-                    "html": "<span class=\"direct-speech\"><i>Daarna, kijk, kwam het tweede dier. Het leek op een beer. Het stond half overeind en had drie ribben tussen zijn tanden in zijn muil. Men zei tegen hem: <span class=\"direct-speech\"><i>sta op, eet veel vlees!</i></span></i></span>"
+                    "text": "Daarna, kijk, kwam het tweede dier. Het leek op een beer. Het ging aan de ene kant staan en had drie ribben tussen zijn tanden in zijn muil. Men zei tegen hem: sta op, eet veel vlees!",
+                    "html": "<span class=\"direct-speech\"><i>Daarna, kijk, kwam het tweede dier. Het leek op een beer. Het ging aan de ene kant staan en had drie ribben tussen zijn tanden in zijn muil. Men zei tegen hem: <span class=\"direct-speech\"><i>sta op, eet veel vlees!</i></span></i></span>"
                 },
                 {
                     "verse": 6,
@@ -1338,8 +1338,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Daarna hoorde ik een heilige spreken. Een andere heilige zei tegen degene die sprak: Hoelang duurt dit visioen over het dagelijkse offer en over de ontrouw die verwoesting brengt? Hoelang worden het heiligdom en het leger vertrapt?",
-                    "html": "<span class=\"direct-speech\"><i>Daarna hoorde ik een heilige spreken. Een andere heilige zei tegen degene die sprak: <span class=\"angel-speaks\"><i>Hoelang duurt dit visioen over het dagelijkse offer en over de ontrouw die verwoesting brengt? Hoelang worden het heiligdom en het leger vertrapt?</i></span></i></span>"
+                    "text": "Daarna hoorde ik een heilige spreken. Die heilige zei tegen de onbenoemde, die daar sprak: Hoelang duurt dit visioen over het dagelijkse offer en over de ontrouw die verwoesting brengt? Hoelang worden het heiligdom en het leger vertrapt?",
+                    "html": "<span class=\"direct-speech\"><i>Daarna hoorde ik een heilige spreken. Die heilige zei tegen de onbenoemde, die daar sprak: <span class=\"angel-speaks\"><i>Hoelang duurt dit visioen over het dagelijkse offer en over de ontrouw die verwoesting brengt? Hoelang worden het heiligdom en het leger vertrapt?</i></span></i></span>"
                 },
                 {
                     "verse": 14,

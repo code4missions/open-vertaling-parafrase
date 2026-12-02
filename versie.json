@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.16",
-    "publishedAt": "2026-12-02T14:32:47Z",
-    "message": "OpenWoord volgt de lezing van de Statenvertaling en haar kanttekening: nalezing van de verzen waar de kanttekening na \"Anders\" een tweede lezing geeft.",
+    "version": "1.0.19",
+    "publishedAt": "2026-12-02T14:47:41Z",
+    "message": "Job: Zijn met een hoofdletter waar het naar God verwijst, zoals in de rest van OpenWoord.",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

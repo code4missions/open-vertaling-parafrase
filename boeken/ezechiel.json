@@ -1143,8 +1143,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zij zeggen: het duurt nog lang voordat wij huizen bouwen. Deze stad is de pot en wij zijn het vlees.",
-                    "html": "<span class=\"god-speaks\"><i>Zij zeggen: <span class=\"direct-speech\"><i>het duurt nog lang voordat wij huizen bouwen. Deze stad is de pot en wij zijn het vlees.</i></span></i></span>"
+                    "text": "Zij zeggen: men moet geen huizen dichtbij bouwen. Deze stad zou de pot zijn en wij het vlees.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zeggen: <span class=\"direct-speech\"><i>men moet geen huizen dichtbij bouwen. Deze stad zou de pot zijn en wij het vlees.</i></span></i></span>"
                 },
                 {
                     "verse": 4,
@@ -3910,8 +3910,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "In hun gekerm zullen zij een klaaglied over je aanheffen en om je weeklagen. Zij zullen zeggen: wie was er als Tyrus, nu stil geworden midden in de zee?",
-                    "html": "<span class=\"god-speaks\"><i>In hun gekerm zullen zij een klaaglied over je aanheffen en om je weeklagen. Zij zullen zeggen: <span class=\"direct-speech\"><i>wie was er als Tyrus, nu stil geworden midden in de zee?</i></span></i></span>"
+                    "text": "In hun gekerm zullen zij een klaaglied over je aanheffen en om je weeklagen. Zij zullen zeggen: wie was er als Tyrus, als de verwoeste stad midden in de zee?",
+                    "html": "<span class=\"god-speaks\"><i>In hun gekerm zullen zij een klaaglied over je aanheffen en om je weeklagen. Zij zullen zeggen: <span class=\"direct-speech\"><i>wie was er als Tyrus, als de verwoeste stad midden in de zee?</i></span></i></span>"
                 },
                 {
                     "verse": 33,

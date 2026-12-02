@@ -37,8 +37,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. Terecht houden zij van je.",
-                    "html": "<span class=\"direct-speech\"><i>Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. Terecht houden zij van je.</i></span>"
+                    "text": "Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. De oprechten houden van je.",
+                    "html": "<span class=\"direct-speech\"><i>Trek mij mee, dan lopen wij achter je aan! De koning heeft mij in zijn kamers gebracht. Wij zullen blij zijn en ons in jou verheugen. Wij prijzen jouw liefde meer dan wijn. De oprechten houden van je.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -143,8 +143,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Houd mij overeind met rozijnenkoeken, verkwik mij met appels, want ik ben ziek van liefde.",
-                    "html": "<span class=\"direct-speech\"><i>Houd mij overeind met rozijnenkoeken, verkwik mij met appels, want ik ben ziek van liefde.</i></span>"
+                    "text": "Houd mij overeind met de flessen, verkwik mij met appels, want ik ben ziek van liefde.",
+                    "html": "<span class=\"direct-speech\"><i>Houd mij overeind met de flessen, verkwik mij met appels, want ik ben ziek van liefde.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -183,8 +183,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "De vijgenboom geeft zijn eerste vijgen, en de bloeiende wijnstokken geuren. Sta op, mijn vriendin, mijn mooiste, en kom mee!",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>De vijgenboom geeft zijn eerste vijgen, en de bloeiende wijnstokken geuren. Sta op, mijn vriendin, mijn mooiste, en kom mee!</i></span></i></span>"
+                    "text": "De vijgenboom geeft zijn eerste vijgen, en de wijnstokken geuren met hun jonge druifjes. Sta op, mijn vriendin, mijn mooiste, en kom mee!",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>De vijgenboom geeft zijn eerste vijgen, en de wijnstokken geuren met hun jonge druifjes. Sta op, mijn vriendin, mijn mooiste, en kom mee!</i></span></i></span>"
                 },
                 {
                     "verse": 14,
@@ -193,8 +193,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden staan in bloei.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden staan in bloei.</i></span></i></span>"
+                    "text": "Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden hebben jonge druifjes.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Vang de vossen voor ons, de kleine vossen die de wijngaarden vernielen, want onze wijngaarden hebben jonge druifjes.</i></span></i></span>"
                 },
                 {
                     "verse": 16,
@@ -300,18 +300,18 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.",
-                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</i></span>"
+                    "text": "Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze krijgen allemaal tweelingen, en niet één is zonder jongen.",
+                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als pas geschoren schapen die uit het waterbad komen. Ze krijgen allemaal tweelingen, en niet één is zonder jongen.</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "Je lippen zijn als een scharlaken draad, en je mond is lieflijk. Je slapen achter je sluier zijn als een halve granaatappel.",
-                    "html": "<span class=\"direct-speech\"><i>Je lippen zijn als een scharlaken draad, en je mond is lieflijk. Je slapen achter je sluier zijn als een halve granaatappel.</i></span>"
+                    "text": "Je lippen zijn als een scharlaken draad, en je spreken is lieflijk. Je slapen tussen je vlechten zijn als een stuk van een granaatappel.",
+                    "html": "<span class=\"direct-speech\"><i>Je lippen zijn als een scharlaken draad, en je spreken is lieflijk. Je slapen tussen je vlechten zijn als een stuk van een granaatappel.</i></span>"
                 },
                 {
                     "verse": 4,
-                    "text": "Je hals is als de toren van David, gebouwd met rijen stenen. Er hangen duizend schilden aan, allemaal schilden van helden.",
-                    "html": "<span class=\"direct-speech\"><i>Je hals is als de toren van David, gebouwd met rijen stenen. Er hangen duizend schilden aan, allemaal schilden van helden.</i></span>"
+                    "text": "Je hals is als de toren van David, gebouwd om wapens aan op te hangen. Er hangen duizend schilden aan, allemaal schilden van helden.",
+                    "html": "<span class=\"direct-speech\"><i>Je hals is als de toren van David, gebouwd om wapens aan op te hangen. Er hangen duizend schilden aan, allemaal schilden van helden.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -335,13 +335,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Je hebt mijn hart gestolen, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één steen van je halsketting.",
-                    "html": "<span class=\"direct-speech\"><i>Je hebt mijn hart gestolen, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één steen van je halsketting.</i></span>"
+                    "text": "Je hebt mijn hart gestolen, mijn zuster, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één ketting om je hals.",
+                    "html": "<span class=\"direct-speech\"><i>Je hebt mijn hart gestolen, mijn zuster, mijn bruid. Je hebt mijn hart gestolen met één blik van je ogen, met één ketting om je hals.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Wat is jouw liefde mooi, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.",
-                    "html": "<span class=\"direct-speech\"><i>Wat is jouw liefde mooi, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.</i></span>"
+                    "text": "Wat is jouw liefde mooi, mijn zuster, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.",
+                    "html": "<span class=\"direct-speech\"><i>Wat is jouw liefde mooi, mijn zuster, mijn bruid! Jouw liefde is veel beter dan wijn, en de geur van je oliën beter dan alle specerijen.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -391,13 +391,13 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Ik ben in mijn tuin gekomen, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken van liefde!",
-                    "html": "<span class=\"direct-speech\"><i>Ik ben in mijn tuin gekomen, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken van liefde!</i></span>"
+                    "text": "Ik ben in mijn tuin gekomen, mijn zuster, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken, liefsten!",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben in mijn tuin gekomen, mijn zuster, mijn bruid. Ik heb mijn mirre met mijn specerij geplukt. Ik heb mijn honingraat met mijn honing gegeten en mijn wijn met mijn melk gedronken. Eet, vrienden, drink en word dronken, liefsten!</i></span>"
                 },
                 {
                     "verse": 2,
-                    "text": "Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste: Doe open, mijn liefste, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.",
-                    "html": "<span class=\"direct-speech\"><i>Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste:</i></span> <span class=\"direct-speech\"><i>Doe open, mijn liefste, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.</i></span>"
+                    "text": "Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste: Doe open, mijn zuster, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.",
+                    "html": "<span class=\"direct-speech\"><i>Ik sliep, maar mijn hart was wakker. Daar klopte mijn liefste:</i></span> <span class=\"direct-speech\"><i>Doe open, mijn zuster, mijn vriendin, mijn duif, mijn volmaakte! Want mijn hoofd is nat van de dauw en mijn haren zijn vol druppels van de nacht.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -654,8 +654,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zou je meenemen naar het huis van mijn moeder, die mij heeft grootgebracht. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zou je meenemen naar het huis van mijn moeder, die mij heeft grootgebracht. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.</i></span>"
+                    "text": "Ik zou je meenemen naar het huis van mijn moeder. Jij zou mij onderwijzen. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zou je meenemen naar het huis van mijn moeder. Jij zou mij onderwijzen. Ik zou je kruidenwijn te drinken geven, het sap van mijn granaatappels.</i></span>"
                 },
                 {
                     "verse": 3,

@@ -1188,8 +1188,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Als men jullie ergens niet ontvangt of naar jullie luistert, vertrek daar dan. Schud het stof onder je voeten af als getuigenis tegen hen. Ik verzeker jullie: op de dag van het oordeel zal het voor Sodom en Gomorra draaglijker zijn dan voor die stad.",
-                    "html": "<span class=\"god-speaks\"><i>Als men jullie ergens niet ontvangt of naar jullie luistert, vertrek daar dan. Schud het stof onder je voeten af als getuigenis tegen hen. Ik verzeker jullie: op de dag van het oordeel zal het voor Sodom en Gomorra draaglijker zijn dan voor die stad.</i></span>"
+                    "text": "Als men jullie ergens niet ontvangt of naar jullie luistert, vertrek daar dan. Schud het stof onder je voeten af als getuigenis tegen hen. Ik verzeker jullie: op de dag van het oordeel zal het voor Sodom of Gomorra draaglijker zijn dan voor die stad.",
+                    "html": "<span class=\"god-speaks\"><i>Als men jullie ergens niet ontvangt of naar jullie luistert, vertrek daar dan. Schud het stof onder je voeten af als getuigenis tegen hen. Ik verzeker jullie: op de dag van het oordeel zal het voor Sodom of Gomorra draaglijker zijn dan voor die stad.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -1208,8 +1208,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Anderen zeiden: Hij is Elia. Weer anderen zeiden: Hij is een profeet zoals een van de vroegere profeten.",
-                    "html": "Anderen zeiden: <span class=\"direct-speech\"><i>Hij is Elia.</i></span> Weer anderen zeiden: <span class=\"direct-speech\"><i>Hij is een profeet zoals een van de vroegere profeten.</i></span>"
+                    "text": "Anderen zeiden: Hij is Elia. Weer anderen zeiden: Hij is een profeet, of als een van de profeten.",
+                    "html": "Anderen zeiden: <span class=\"direct-speech\"><i>Hij is Elia.</i></span> Weer anderen zeiden: <span class=\"direct-speech\"><i>Hij is een profeet, of als een van de profeten.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -1958,8 +1958,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Waar die geest hem ook grijpt, werpt hij hem op de grond. Mijn zoon schuimbekt, knarst met zijn tanden en verstijft. Ik vroeg Uw leerlingen de geest uit te drijven, maar dat konden zij niet.",
-                    "html": "<span class=\"direct-speech\"><i>Waar die geest hem ook grijpt, werpt hij hem op de grond. Mijn zoon schuimbekt, knarst met zijn tanden en verstijft. Ik vroeg Uw leerlingen de geest uit te drijven, maar dat konden zij niet.</i></span>"
+                    "text": "Waar die geest hem ook grijpt, schudt hij hem hevig door elkaar. Mijn zoon schuimbekt, knarst met zijn tanden en kwijnt weg. Ik vroeg Uw leerlingen de geest uit te drijven, maar dat konden zij niet.",
+                    "html": "<span class=\"direct-speech\"><i>Waar die geest hem ook grijpt, schudt hij hem hevig door elkaar. Mijn zoon schuimbekt, knarst met zijn tanden en kwijnt weg. Ik vroeg Uw leerlingen de geest uit te drijven, maar dat konden zij niet.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -2053,8 +2053,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Wie zo’n kind in mijn naam ontvangt, ontvangt mij. En wie mij ontvangt, ontvangt niet alleen mij, maar ook Hem die mij heeft gestuurd.",
-                    "html": "<span class=\"god-speaks\"><i>Wie zo’n kind in mijn naam ontvangt, ontvangt mij. En wie mij ontvangt, ontvangt niet alleen mij, maar ook Hem die mij heeft gestuurd.</i></span>"
+                    "text": "Wie zo’n kind in mijn naam ontvangt, ontvangt mij. En wie mij ontvangt, ontvangt niet mij, maar Hem die mij heeft gestuurd.",
+                    "html": "<span class=\"god-speaks\"><i>Wie zo’n kind in mijn naam ontvangt, ontvangt mij. En wie mij ontvangt, ontvangt niet mij, maar Hem die mij heeft gestuurd.</i></span>"
                 },
                 {
                     "verse": 38,
@@ -2488,8 +2488,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Gezegend is het komende koninkrijk van onze vader David! Hosanna in de hoogste hemel!",
-                    "html": "<span class=\"direct-speech\"><i>Gezegend is het komende koninkrijk van onze vader David! Hosanna in de hoogste hemel!</i></span>"
+                    "text": "Gezegend is het koninkrijk van onze vader David, dat komt in de naam van de Heere! Hosanna in de hoogste hemel!",
+                    "html": "<span class=\"direct-speech\"><i>Gezegend is het koninkrijk van onze vader David, dat komt in de naam van de Heere! Hosanna in de hoogste hemel!</i></span>"
                 },
                 {
                     "verse": 11,
@@ -3349,8 +3349,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "Judas liep meteen naar Jezus toe, zei: Rabbi! en kuste Hem.",
-                    "html": "Judas liep meteen naar Jezus toe, zei: <span class=\"direct-speech\"><i>Rabbi!</i></span> en kuste Hem."
+                    "text": "Judas liep meteen naar Jezus toe, zei: Rabbi, Rabbi! en kuste Hem.",
+                    "html": "Judas liep meteen naar Jezus toe, zei: <span class=\"direct-speech\"><i>Rabbi, Rabbi!</i></span> en kuste Hem."
                 },
                 {
                     "verse": 46,
@@ -3776,8 +3776,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen de sabbat voorbij was, kochten Maria Magdalena, Maria, de moeder van Jakobus, en Salome geurige kruiden. Daarmee wilden ze Jezus gaan zalven.",
-                    "html": "Toen de sabbat voorbij was, kochten Maria Magdalena, Maria, de moeder van Jakobus, en Salome geurige kruiden. Daarmee wilden ze Jezus gaan zalven."
+                    "text": "Toen de sabbat voorbij was, hadden Maria Magdalena, Maria, de moeder van Jakobus, en Salome geurige kruiden gekocht. Daarmee wilden ze Jezus gaan zalven.",
+                    "html": "Toen de sabbat voorbij was, hadden Maria Magdalena, Maria, de moeder van Jakobus, en Salome geurige kruiden gekocht. Daarmee wilden ze Jezus gaan zalven."
                 },
                 {
                     "verse": 2,

@@ -1200,13 +1200,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hazaël ging hem tegemoet. Hij nam een geschenk mee, het beste van Damaskus, een vracht voor 40 kamelen. Hij ging voor Elisa staan en zei: Uw zoon Benhadad, de koning van Syrië, heeft mij naar u gestuurd. Hij vraagt: Zal ik van deze ziekte genezen?",
-                    "html": "Hazaël ging hem tegemoet. Hij nam een geschenk mee, het beste van Damaskus, een vracht voor 40 kamelen. Hij ging voor Elisa staan en zei: <span class=\"direct-speech\"><i>Uw zoon Benhadad, de koning van Syrië, heeft mij naar u gestuurd. Hij vraagt: Zal ik van deze ziekte genezen?</i></span>"
+                    "text": "Hazaël ging hem tegemoet. Hij nam een geschenk mee, allerlei goeds uit Damaskus, een vracht voor 40 kamelen. Hij ging voor Elisa staan en zei: Uw zoon Benhadad, de koning van Syrië, heeft mij naar u gestuurd. Hij vraagt: Zal ik van deze ziekte genezen?",
+                    "html": "Hazaël ging hem tegemoet. Hij nam een geschenk mee, allerlei goeds uit Damaskus, een vracht voor 40 kamelen. Hij ging voor Elisa staan en zei: <span class=\"direct-speech\"><i>Uw zoon Benhadad, de koning van Syrië, heeft mij naar u gestuurd. Hij vraagt: Zal ik van deze ziekte genezen?</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Elisa zei tegen hem: Ga naar hem toe en zeg: U zult zeker genezen. Maar de HEERE heeft mij laten zien dat hij zeker zal sterven.",
-                    "html": "Elisa zei tegen hem: <span class=\"direct-speech\"><i>Ga naar hem toe en zeg: U zult zeker genezen. Maar de HEERE heeft mij laten zien dat hij zeker zal sterven.</i></span>"
+                    "text": "Elisa zei tegen hem: Ga naar hem toe en zeg: U zult zeker niet genezen. Want de HEERE heeft mij laten zien dat hij zeker zal sterven.",
+                    "html": "Elisa zei tegen hem: <span class=\"direct-speech\"><i>Ga naar hem toe en zeg: U zult zeker niet genezen. Want de HEERE heeft mij laten zien dat hij zeker zal sterven.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -1470,8 +1470,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Jehu kwam in Jizreël aan. Toen Izebel dat hoorde, maakte zij haar ogen op, verzorgde haar haar en keek uit het raam.",
-                    "html": "Jehu kwam in Jizreël aan. Toen Izebel dat hoorde, maakte zij haar ogen op, verzorgde haar haar en keek uit het raam."
+                    "text": "Jehu kwam in Jizreël aan. Toen Izebel dat hoorde, maakte zij haar gezicht op, versierde haar hoofd en keek uit het raam.",
+                    "html": "Jehu kwam in Jizreël aan. Toen Izebel dat hoorde, maakte zij haar gezicht op, versierde haar hoofd en keek uit het raam."
                 },
                 {
                     "verse": 31,
@@ -1654,8 +1654,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Toen het brandoffer klaar was, zei Jehu tegen de wachters en de officieren: Ga naar binnen en dood hen. Laat niemand ontkomen! Zij doodden hen met het zwaard. De wachters en de officieren gooiden hun lichamen naar buiten. Daarna gingen zij door tot het binnenste van de tempel van Baäl.",
-                    "html": "Toen het brandoffer klaar was, zei Jehu tegen de wachters en de officieren: <span class=\"direct-speech\"><i>Ga naar binnen en dood hen. Laat niemand ontkomen!</i></span> Zij doodden hen met het zwaard. De wachters en de officieren gooiden hun lichamen naar buiten. Daarna gingen zij door tot het binnenste van de tempel van Baäl."
+                    "text": "Toen het brandoffer klaar was, zei Jehu tegen de wachters en de officieren: Ga naar binnen en dood hen. Laat niemand ontkomen! Zij doodden hen met het zwaard. De wachters en de officieren gooiden hun lichamen naar buiten. Daarna gingen zij naar de stad, de tempel van Baäl in.",
+                    "html": "Toen het brandoffer klaar was, zei Jehu tegen de wachters en de officieren: <span class=\"direct-speech\"><i>Ga naar binnen en dood hen. Laat niemand ontkomen!</i></span> Zij doodden hen met het zwaard. De wachters en de officieren gooiden hun lichamen naar buiten. Daarna gingen zij naar de stad, de tempel van Baäl in."
                 },
                 {
                     "verse": 26,
@@ -1763,8 +1763,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Een derde staat bij de Surpoort, en een derde bij de poort achter de wachters. Zo houden jullie om de beurt de wacht bij dit huis.",
-                    "html": "<span class=\"direct-speech\"><i>Een derde staat bij de Surpoort, en een derde bij de poort achter de wachters. Zo houden jullie om de beurt de wacht bij dit huis.</i></span>"
+                    "text": "Een derde staat bij de Surpoort, en een derde bij de poort achter de wachters. Zo houden jullie de wacht bij dit huis, tegen inbraak.",
+                    "html": "<span class=\"direct-speech\"><i>Een derde staat bij de Surpoort, en een derde bij de poort achter de wachters. Zo houden jullie de wacht bij dit huis, tegen inbraak.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1923,8 +1923,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Van dit geld werden voor het huis van de HEERE geen zilveren schalen gemaakt. Ook kwamen er geen messen, sprengbekkens, trompetten of gouden en zilveren voorwerpen van.",
-                    "html": "Van dit geld werden voor het huis van de HEERE geen zilveren schalen gemaakt. Ook kwamen er geen messen, sprengbekkens, trompetten of gouden en zilveren voorwerpen van."
+                    "text": "Van dit geld werden voor het huis van de HEERE geen zilveren schalen gemaakt. Ook kwamen er geen vorken, sprengbekkens, trompetten of gouden en zilveren voorwerpen van.",
+                    "html": "Van dit geld werden voor het huis van de HEERE geen zilveren schalen gemaakt. Ook kwamen er geen vorken, sprengbekkens, trompetten of gouden en zilveren voorwerpen van."
                 },
                 {
                     "verse": 14,
@@ -3193,8 +3193,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Ik heb putten gegraven en water gedronken in vreemd land. Met mijn voetzolen heb ik alle rivieren van Egypte drooggelegd.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ik heb putten gegraven en water gedronken in vreemd land. Met mijn voetzolen heb ik alle rivieren van Egypte drooggelegd.</i></span></i></span>"
+                    "text": "Ik heb gegraven en vreemd water gedronken. Met mijn voetzolen heb ik alle rivieren van de belegerde plaatsen drooggelegd.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ik heb gegraven en vreemd water gedronken. Met mijn voetzolen heb ik alle rivieren van de belegerde plaatsen drooggelegd.</i></span></i></span>"
                 },
                 {
                     "verse": 25,
@@ -3223,8 +3223,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Wie van het huis van Juda ontkomen is en overgebleven, zal opnieuw wortel schieten en vrucht dragen.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Wie van het huis van Juda ontkomen is en overgebleven, zal opnieuw wortel schieten en vrucht dragen.</i></span></i></span>"
+                    "text": "Wie van het huis van Juda ontkomen is en overgebleven, zal opnieuw naar beneden wortel schieten en naar boven vrucht dragen.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Wie van het huis van Juda ontkomen is en overgebleven, zal opnieuw naar beneden wortel schieten en naar boven vrucht dragen.</i></span></i></span>"
                 },
                 {
                     "verse": 31,
@@ -3323,8 +3323,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Jesaja zei: Dit is voor u het teken van de HEERE dat Hij zal doen wat Hij gezegd heeft. Moet de schaduw tien treden vooruitgaan of tien treden teruggaan?",
-                    "html": "Jesaja zei: <span class=\"direct-speech\"><i>Dit is voor u het teken van de HEERE dat Hij zal doen wat Hij gezegd heeft. Moet de schaduw tien treden vooruitgaan of tien treden teruggaan?</i></span>"
+                    "text": "Jesaja zei: Dit is voor u het teken van de HEERE dat Hij zal doen wat Hij gezegd heeft. Moet de schaduw tien graden vooruitgaan of tien graden teruggaan?",
+                    "html": "Jesaja zei: <span class=\"direct-speech\"><i>Dit is voor u het teken van de HEERE dat Hij zal doen wat Hij gezegd heeft. Moet de schaduw tien graden vooruitgaan of tien graden teruggaan?</i></span>"
                 },
                 {
                     "verse": 10,
@@ -3732,8 +3732,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Hij schafte de paarden af die de koningen van Juda aan de zon gewijd hadden. Die stonden bij de ingang van het huis van de HEERE, bij de kamer van de hoveling Nathan-Melech, in de bijgebouwen. De wagens van de zon verbrandde hij.",
-                    "html": "Hij schafte de paarden af die de koningen van Juda aan de zon gewijd hadden. Die stonden bij de ingang van het huis van de HEERE, bij de kamer van de hoveling Nathan-Melech, in de bijgebouwen. De wagens van de zon verbrandde hij."
+                    "text": "Hij schafte de paarden af die de koningen van Juda aan de zon gewijd hadden. Die stonden bij de ingang van het huis van de HEERE, bij de kamer van de hoveling Nathan-Melech, die in Parvarim was. De wagens van de zon verbrandde hij.",
+                    "html": "Hij schafte de paarden af die de koningen van Juda aan de zon gewijd hadden. Die stonden bij de ingang van het huis van de HEERE, bij de kamer van de hoveling Nathan-Melech, die in Parvarim was. De wagens van de zon verbrandde hij."
                 },
                 {
                     "verse": 12,
@@ -3852,8 +3852,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Jojakim betaalde het zilver en het goud aan Farao. Daarvoor legde hij het land een belasting op. Van iedereen in het land eiste hij zilver en goud, ieder naar wat hij bezat, om aan Farao Necho te geven.",
-                    "html": "Jojakim betaalde het zilver en het goud aan Farao. Daarvoor legde hij het land een belasting op. Van iedereen in het land eiste hij zilver en goud, ieder naar wat hij bezat, om aan Farao Necho te geven."
+                    "text": "Jojakim betaalde het zilver en het goud aan Farao. Daarvoor legde hij het land een belasting op, om het geld te geven zoals Farao bevolen had. Van iedereen in het land eiste hij zilver en goud, ieder naar wat hij bezat, om aan Farao Necho te geven.",
+                    "html": "Jojakim betaalde het zilver en het goud aan Farao. Daarvoor legde hij het land een belasting op, om het geld te geven zoals Farao bevolen had. Van iedereen in het land eiste hij zilver en goud, ieder naar wat hij bezat, om aan Farao Necho te geven."
                 },
                 {
                     "verse": 36,
@@ -4101,8 +4101,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Uit de stad nam hij een hoveling mee die over de soldaten ging. Ook nam hij vijf mannen uit de naaste kring van de koning mee. Verder nam hij de schrijver van de legerbevelhebber mee, die het volk voor het leger inschreef. Ten slotte nam hij 60 mannen uit het volk mee die nog in de stad waren.",
-                    "html": "Uit de stad nam hij een hoveling mee die over de soldaten ging. Ook nam hij vijf mannen uit de naaste kring van de koning mee. Verder nam hij de schrijver van de legerbevelhebber mee, die het volk voor het leger inschreef. Ten slotte nam hij 60 mannen uit het volk mee die nog in de stad waren."
+                    "text": "Uit de stad nam hij een hoveling mee die over de soldaten ging. Ook nam hij vijf mannen uit de naaste kring van de koning mee. Verder nam hij de hoogste schrijver van het leger mee, die het volk voor het leger inschreef. Ten slotte nam hij 60 mannen uit het volk mee die nog in de stad waren.",
+                    "html": "Uit de stad nam hij een hoveling mee die over de soldaten ging. Ook nam hij vijf mannen uit de naaste kring van de koning mee. Verder nam hij de hoogste schrijver van het leger mee, die het volk voor het leger inschreef. Ten slotte nam hij 60 mannen uit het volk mee die nog in de stad waren."
                 },
                 {
                     "verse": 20,

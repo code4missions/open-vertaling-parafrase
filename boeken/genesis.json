@@ -641,13 +641,13 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Ada kreeg Jabal. Hij was de stamvader van de mensen die in tenten woonden en vee hielden.",
-                    "html": "Ada kreeg Jabal. Hij was de stamvader van de mensen die in tenten woonden en vee hielden."
+                    "text": "Ada kreeg Jabal. Hij was de vader van de mensen die in tenten woonden en vee hielden.",
+                    "html": "Ada kreeg Jabal. Hij was de vader van de mensen die in tenten woonden en vee hielden."
                 },
                 {
                     "verse": 21,
-                    "text": "Zijn broer heette Jubal. Hij was de stamvader van allen die op harpen en fluiten speelden.",
-                    "html": "Zijn broer heette Jubal. Hij was de stamvader van allen die op harpen en fluiten speelden."
+                    "text": "Zijn broer heette Jubal. Hij was de vader van allen die op harpen en fluiten speelden.",
+                    "html": "Zijn broer heette Jubal. Hij was de vader van allen die op harpen en fluiten speelden."
                 },
                 {
                     "verse": 22,
@@ -1035,8 +1035,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Neem van alle reine dieren zeven paar mee, elk paar een mannetje en een vrouwtje. Neem van de dieren die niet rein zijn één paar mee, een mannetje en een vrouwtje.",
-                    "html": "<span class=\"god-speaks\"><i>Neem van alle reine dieren zeven paar mee, elk paar een mannetje en een vrouwtje. Neem van de dieren die niet rein zijn één paar mee, een mannetje en een vrouwtje.</i></span>"
+                    "text": "Neem van alle reine dieren er telkens zeven mee, het mannetje en zijn vrouwtje. Neem van de dieren die niet rein zijn er twee mee, het mannetje en zijn vrouwtje.",
+                    "html": "<span class=\"god-speaks\"><i>Neem van alle reine dieren er telkens zeven mee, het mannetje en zijn vrouwtje. Neem van de dieren die niet rein zijn er twee mee, het mannetje en zijn vrouwtje.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -2149,8 +2149,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Daarna keerden zij om en kwamen bij En-Mispat, dat ook Kades heet. Zij veroverden het hele gebied van de Amalekieten. Ook versloegen zij de Amorieten die in Hazezon-Thamar woonden.",
-                    "html": "Daarna keerden zij om en kwamen bij En-Mispat, dat ook Kades heet. Zij veroverden het hele gebied van de Amalekieten. Ook versloegen zij de Amorieten die in Hazezon-Thamar woonden."
+                    "text": "Daarna keerden zij om en kwamen bij En-Mispat, dat ook Kades heet. Zij versloegen het hele land van de Amalekieten, en ook de Amorieten die in Hazezon-Thamar woonden.",
+                    "html": "Daarna keerden zij om en kwamen bij En-Mispat, dat ook Kades heet. Zij versloegen het hele land van de Amalekieten, en ook de Amorieten die in Hazezon-Thamar woonden."
                 },
                 {
                     "verse": 8,
@@ -2661,8 +2661,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Abraham zei: Mijn Heer, als U mij goedgezind bent, ga dan alstublieft niet aan Uw dienaar voorbij.",
-                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heer, als U mij goedgezind bent, ga dan alstublieft niet aan Uw dienaar voorbij.</i></span>"
+                    "text": "Abraham zei: Mijn Heere, als U mij goedgezind bent, ga dan alstublieft niet aan Uw dienaar voorbij.",
+                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heere, als U mij goedgezind bent, ga dan alstublieft niet aan Uw dienaar voorbij.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -2796,8 +2796,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Abraham zei: Mijn Heer, word alstublieft niet boos als ik verder spreek. Misschien zijn er daar dertig. Hij antwoordde: Ik doe het niet als ik er dertig vind.",
-                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heer, word alstublieft niet boos als ik verder spreek. Misschien zijn er daar dertig.</i></span> Hij antwoordde: <span class=\"god-speaks\"><i>Ik doe het niet als ik er dertig vind.</i></span>"
+                    "text": "Abraham zei: Mijn Heere, word alstublieft niet boos als ik verder spreek. Misschien zijn er daar dertig. Hij antwoordde: Ik doe het niet als ik er dertig vind.",
+                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heere, word alstublieft niet boos als ik verder spreek. Misschien zijn er daar dertig.</i></span> Hij antwoordde: <span class=\"god-speaks\"><i>Ik doe het niet als ik er dertig vind.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -2806,8 +2806,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Abraham zei: Mijn Heer, word alstublieft niet boos als ik nog één keer spreek. Misschien zijn er daar tien. Hij antwoordde: Vanwege die tien zal ik de stad niet vernietigen.",
-                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heer, word alstublieft niet boos als ik nog één keer spreek. Misschien zijn er daar tien.</i></span> Hij antwoordde: <span class=\"god-speaks\"><i>Vanwege die tien zal ik de stad niet vernietigen.</i></span>"
+                    "text": "Abraham zei: Mijn Heere, word alstublieft niet boos als ik nog één keer spreek. Misschien zijn er daar tien. Hij antwoordde: Vanwege die tien zal ik de stad niet vernietigen.",
+                    "html": "Abraham zei: <span class=\"direct-speech\"><i>Mijn Heere, word alstublieft niet boos als ik nog één keer spreek. Misschien zijn er daar tien.</i></span> Hij antwoordde: <span class=\"god-speaks\"><i>Vanwege die tien zal ik de stad niet vernietigen.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -2879,8 +2879,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Kijk, ik heb twee dochters die nog nooit met een man hebben geslapen. Ik zal hen bij jullie brengen. Doe met hen wat jullie willen. Maar doe deze mannen niets. Zij zijn als gasten onder mijn dak gekomen en staan daarom onder mijn bescherming.",
-                    "html": "<span class=\"direct-speech\"><i>Kijk, ik heb twee dochters die nog nooit met een man hebben geslapen. Ik zal hen bij jullie brengen. Doe met hen wat jullie willen. Maar doe deze mannen niets. Zij zijn als gasten onder mijn dak gekomen en staan daarom onder mijn bescherming.</i></span>"
+                    "text": "Kijk, ik heb twee dochters die nog nooit met een man hebben geslapen. Ik zal hen bij jullie brengen. Doe met hen wat jullie willen. Maar doe deze mannen niets, want daarom zijn zij onder de schaduw van mijn dak gekomen.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, ik heb twee dochters die nog nooit met een man hebben geslapen. Ik zal hen bij jullie brengen. Doe met hen wat jullie willen. Maar doe deze mannen niets, want daarom zijn zij onder de schaduw van mijn dak gekomen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -2924,13 +2924,13 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Toen zij hen buiten de stad hadden gebracht, zei een van de engelen: Vlucht voor je leven! Kijk niet om en blijf nergens op deze vlakte staan. Vlucht naar de bergen, anders kom je om.",
-                    "html": "Toen zij hen buiten de stad hadden gebracht, zei een van de engelen: <span class=\"angel-speaks\"><i>Vlucht voor je leven! Kijk niet om en blijf nergens op deze vlakte staan. Vlucht naar de bergen, anders kom je om.</i></span>"
+                    "text": "Toen zij hen buiten de stad hadden gebracht, zei Hij: Vlucht voor je leven! Kijk niet om en blijf nergens op deze vlakte staan. Vlucht naar de bergen, anders kom je om.",
+                    "html": "Toen zij hen buiten de stad hadden gebracht, zei Hij: <span class=\"angel-speaks\"><i>Vlucht voor je leven! Kijk niet om en blijf nergens op deze vlakte staan. Vlucht naar de bergen, anders kom je om.</i></span>"
                 },
                 {
                     "verse": 18,
-                    "text": "Lot antwoordde: Nee toch, Heer!",
-                    "html": "Lot antwoordde: <span class=\"direct-speech\"><i>Nee toch, Heer!</i></span>"
+                    "text": "Lot antwoordde: Nee toch, Heere!",
+                    "html": "Lot antwoordde: <span class=\"direct-speech\"><i>Nee toch, Heere!</i></span>"
                 },
                 {
                     "verse": 19,
@@ -2944,8 +2944,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "De engel antwoordde: Goed, ook dit verzoek sta ik toe. Ik zal de stad die je noemt niet verwoesten.",
-                    "html": "De engel antwoordde: <span class=\"angel-speaks\"><i>Goed, ook dit verzoek sta ik toe. Ik zal de stad die je noemt niet verwoesten.</i></span>"
+                    "text": "Hij antwoordde hem: Goed, ook dit verzoek sta ik toe. Ik zal de stad die je noemt niet verwoesten.",
+                    "html": "Hij antwoordde hem: <span class=\"angel-speaks\"><i>Goed, ook dit verzoek sta ik toe. Ik zal de stad die je noemt niet verwoesten.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -2959,8 +2959,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Toen liet de HEERE vanuit de hemel brandende zwavel regenen op Sodom en Gomorra.",
-                    "html": "Toen liet de HEERE vanuit de hemel brandende zwavel regenen op Sodom en Gomorra."
+                    "text": "Toen liet de HEERE zwavel en vuur regenen op Sodom en Gomorra, van de HEERE uit de hemel.",
+                    "html": "Toen liet de HEERE zwavel en vuur regenen op Sodom en Gomorra, van de HEERE uit de hemel."
                 },
                 {
                     "verse": 25,
@@ -3077,8 +3077,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Abimelech had nog niet met haar geslapen. Hij vroeg: Heer, wilt U dan een onschuldig volk doden?",
-                    "html": "Abimelech had nog niet met haar geslapen. Hij vroeg: <span class=\"direct-speech\"><i>Heer, wilt U dan een onschuldig volk doden?</i></span>"
+                    "text": "Abimelech had nog niet met haar geslapen. Hij vroeg: Heere, wilt U dan een onschuldig volk doden?",
+                    "html": "Abimelech had nog niet met haar geslapen. Hij vroeg: <span class=\"direct-speech\"><i>Heere, wilt U dan een onschuldig volk doden?</i></span>"
                 },
                 {
                     "verse": 5,
@@ -3551,8 +3551,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Mijn heer, luister naar ons. Wij zien u als een machtige leider die door God gezegend is. Begraaf uw vrouw in het beste graf dat wij hebben. Niemand van ons zal u zijn graf weigeren.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn heer, luister naar ons. Wij zien u als een machtige leider die door God gezegend is. Begraaf uw vrouw in het beste graf dat wij hebben. Niemand van ons zal u zijn graf weigeren.</i></span>"
+                    "text": "Mijn heer, luister naar ons. U bent een vorst van God in ons midden. Begraaf uw dode in het beste graf dat wij hebben. Niemand van ons zal u zijn graf weigeren om uw dode te begraven.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn heer, luister naar ons. U bent een vorst van God in ons midden. Begraaf uw dode in het beste graf dat wij hebben. Niemand van ons zal u zijn graf weigeren om uw dode te begraven.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -4159,8 +4159,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Toen de jongens opgroeiden, werd Ezau een ervaren jager die graag buiten was. Jakob was daarentegen een rustige man die bij de tenten bleef.",
-                    "html": "Toen de jongens opgroeiden, werd Ezau een ervaren jager die graag buiten was. Jakob was daarentegen een rustige man die bij de tenten bleef."
+                    "text": "Toen de jongens opgroeiden, werd Ezau een ervaren jager die graag buiten was. Jakob was daarentegen een oprechte man die bij de tenten bleef.",
+                    "html": "Toen de jongens opgroeiden, werd Ezau een ervaren jager die graag buiten was. Jakob was daarentegen een oprechte man die bij de tenten bleef."
                 },
                 {
                     "verse": 28,
@@ -4918,8 +4918,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Lea had zachte ogen, maar Rachel had een mooi figuur en een mooi gezicht.",
-                    "html": "Lea had zachte ogen, maar Rachel had een mooi figuur en een mooi gezicht."
+                    "text": "Lea had zwakke ogen, maar Rachel had een mooi figuur en een mooi gezicht.",
+                    "html": "Lea had zwakke ogen, maar Rachel had een mooi figuur en een mooi gezicht."
                 },
                 {
                     "verse": 18,
@@ -5049,8 +5049,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Rachel merkte dat zij geen kinderen van Jakob kreeg en werd jaloers op haar zus. Ze zei tegen Jakob: Geef mij kinderen, anders sterf ik van verdriet!",
-                    "html": "Rachel merkte dat zij geen kinderen van Jakob kreeg en werd jaloers op haar zus. Ze zei tegen Jakob: <span class=\"direct-speech\"><i>Geef mij kinderen, anders sterf ik van verdriet!</i></span>"
+                    "text": "Rachel merkte dat zij geen kinderen van Jakob kreeg en werd jaloers op haar zus. Ze zei tegen Jakob: Geef mij kinderen, anders sterf ik!",
+                    "html": "Rachel merkte dat zij geen kinderen van Jakob kreeg en werd jaloers op haar zus. Ze zei tegen Jakob: <span class=\"direct-speech\"><i>Geef mij kinderen, anders sterf ik!</i></span>"
                 },
                 {
                     "verse": 2,
@@ -5084,8 +5084,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Rachel zei: Ik heb een hevige strijd met mijn zus gevoerd om kinderen, en ik heb gewonnen. Daarom noemde ze hem Nafthali.",
-                    "html": "Rachel zei: <span class=\"direct-speech\"><i>Ik heb een hevige strijd met mijn zus gevoerd om kinderen, en ik heb gewonnen.</i></span> Daarom noemde ze hem Nafthali."
+                    "text": "Rachel zei: Ik heb een hevige strijd met mijn zus gevoerd, en ik heb gewonnen. Daarom noemde ze hem Nafthali.",
+                    "html": "Rachel zei: <span class=\"direct-speech\"><i>Ik heb een hevige strijd met mijn zus gevoerd, en ik heb gewonnen.</i></span> Daarom noemde ze hem Nafthali."
                 },
                 {
                     "verse": 9,
@@ -6551,8 +6551,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Dit is de familiegeschiedenis van Jakob. Jozef was zeventien jaar en hoedde de kudde met zijn broers. Hij werkte met de zonen van Bilha en Zilpa, de vrouwen van zijn vader. Jozef bracht een slecht bericht over hen aan zijn vader.",
-                    "html": "Dit is de familiegeschiedenis van Jakob. Jozef was zeventien jaar en hoedde de kudde met zijn broers. Hij werkte met de zonen van Bilha en Zilpa, de vrouwen van zijn vader. Jozef bracht een slecht bericht over hen aan zijn vader."
+                    "text": "Dit is de familiegeschiedenis van Jakob. Jozef was zeventien jaar en hoedde de kudde met zijn broers. Hij was nog een jongen en werkte met de zonen van Bilha en Zilpa, de vrouwen van zijn vader. Jozef bracht een slecht bericht over hen aan zijn vader.",
+                    "html": "Dit is de familiegeschiedenis van Jakob. Jozef was zeventien jaar en hoedde de kudde met zijn broers. Hij was nog een jongen en werkte met de zonen van Bilha en Zilpa, de vrouwen van zijn vader. Jozef bracht een slecht bericht over hen aan zijn vader."
                 },
                 {
                     "verse": 3,
@@ -7095,8 +7095,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Op een nacht hadden de schenker en de bakker allebei een droom. Elke droom had zijn eigen betekenis.",
-                    "html": "Op een nacht hadden de schenker en de bakker allebei een droom. Elke droom had zijn eigen betekenis."
+                    "text": "Op een nacht hadden de schenker en de bakker van de koning van Egypte, die in de gevangenis vastzaten, allebei een droom. Elke droom had zijn eigen betekenis.",
+                    "html": "Op een nacht hadden de schenker en de bakker van de koning van Egypte, die in de gevangenis vastzaten, allebei een droom. Elke droom had zijn eigen betekenis."
                 },
                 {
                     "verse": 6,
@@ -7917,8 +7917,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "De broers zaten tegenover Jozef, op volgorde van leeftijd: van de oudste tot de jongste. Verbaasd keken ze elkaar aan.",
-                    "html": "De broers zaten tegenover Jozef, op volgorde van leeftijd: van de oudste tot de jongste. Verbaasd keken ze elkaar aan."
+                    "text": "De broers aten tegenover Jozef, op volgorde van leeftijd: van de oudste tot de jongste. Verbaasd keken ze elkaar aan.",
+                    "html": "De broers aten tegenover Jozef, op volgorde van leeftijd: van de oudste tot de jongste. Verbaasd keken ze elkaar aan."
                 },
                 {
                     "verse": 34,
@@ -8180,8 +8180,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Jullie hebben mij dus niet hierheen gestuurd, maar God zelf. Hij maakte mij als een vader en raadgever voor Farao. Ook stelde Hij mij aan als heer over Farao's hele paleis en als bestuurder over heel Egypte.",
-                    "html": "<span class=\"direct-speech\"><i>Jullie hebben mij dus niet hierheen gestuurd, maar God zelf. Hij maakte mij als een vader en raadgever voor Farao. Ook stelde Hij mij aan als heer over Farao's hele paleis en als bestuurder over heel Egypte.</i></span>"
+                    "text": "Jullie hebben mij dus niet hierheen gestuurd, maar God zelf. Hij maakte mij tot een vader voor Farao. Ook stelde Hij mij aan als heer over Farao's hele paleis en als bestuurder over heel Egypte.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie hebben mij dus niet hierheen gestuurd, maar God zelf. Hij maakte mij tot een vader voor Farao. Ook stelde Hij mij aan als heer over Farao's hele paleis en als bestuurder over heel Egypte.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -8595,8 +8595,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "In het hele land was geen voedsel meer, want de hongersnood was zeer zwaar. De inwoners van Egypte en Kanaän raakten erdoor uitgeput.",
-                    "html": "In het hele land was geen voedsel meer, want de hongersnood was zeer zwaar. De inwoners van Egypte en Kanaän raakten erdoor uitgeput."
+                    "text": "In het hele land was geen voedsel meer, want de hongersnood was zeer zwaar. De inwoners van Egypte en Kanaän raakten buiten zichzelf van de honger.",
+                    "html": "In het hele land was geen voedsel meer, want de hongersnood was zeer zwaar. De inwoners van Egypte en Kanaän raakten buiten zichzelf van de honger."
                 },
                 {
                     "verse": 14,

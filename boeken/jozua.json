@@ -986,8 +986,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen de koning van Ai dat zag, maakten hij en de mannen van de stad zich haastig en vroeg klaar. Hij trok met al zijn volk Israël tegemoet om te strijden, op de afgesproken plaats bij de vlakte. Hij wist niet dat er aan de achterkant van de stad een hinderlaag lag.",
-                    "html": "Toen de koning van Ai dat zag, maakten hij en de mannen van de stad zich haastig en vroeg klaar. Hij trok met al zijn volk Israël tegemoet om te strijden, op de afgesproken plaats bij de vlakte. Hij wist niet dat er aan de achterkant van de stad een hinderlaag lag."
+                    "text": "Toen de koning van Ai dat zag, maakten hij en de mannen van de stad zich haastig en vroeg klaar. Hij trok met al zijn volk Israël tegemoet om te strijden, op de afgesproken tijd, bij de vlakte. Hij wist niet dat er aan de achterkant van de stad een hinderlaag lag.",
+                    "html": "Toen de koning van Ai dat zag, maakten hij en de mannen van de stad zich haastig en vroeg klaar. Hij trok met al zijn volk Israël tegemoet om te strijden, op de afgesproken tijd, bij de vlakte. Hij wist niet dat er aan de achterkant van de stad een hinderlaag lag."
                 },
                 {
                     "verse": 15,
@@ -1216,8 +1216,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "De leiders zeiden verder: Laat hen leven. Zo werden zij houthakkers en waterdragers voor de hele gemeenschap, zoals de leiders hun gezegd hadden.",
-                    "html": "De leiders zeiden verder: <span class=\"direct-speech\"><i>Laat hen leven.</i></span> Zo werden zij houthakkers en waterdragers voor de hele gemeenschap, zoals de leiders hun gezegd hadden."
+                    "text": "De leiders zeiden verder: Laat hen leven, en laat hen houthakkers en waterdragers zijn voor de hele gemeenschap, zoals de leiders hun gezegd hebben.",
+                    "html": "De leiders zeiden verder: <span class=\"direct-speech\"><i>Laat hen leven, en laat hen houthakkers en waterdragers zijn voor de hele gemeenschap,</i></span> zoals de leiders hun gezegd hebben."
                 },
                 {
                     "verse": 22,
@@ -3514,8 +3514,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "De Rubenieten en de Gadieten noemden het altaar Getuige. Zij zeiden: Het is een getuige tussen ons dat de HEERE God is.",
-                    "html": "De Rubenieten en de Gadieten noemden het altaar Getuige. Zij zeiden: <span class=\"direct-speech\"><i>Het is een getuige tussen ons dat de HEERE God is.</i></span>"
+                    "text": "De Rubenieten en de Gadieten gaven het altaar deze naam: Laat het een getuige zijn tussen ons dat de HEERE God is.",
+                    "html": "De Rubenieten en de Gadieten gaven het altaar deze naam: <span class=\"direct-speech\"><i>Laat het een getuige zijn tussen ons dat de HEERE God is.</i></span>"
                 }
             ]
         },

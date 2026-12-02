@@ -1,5 +1,30 @@
 [
     {
+        "version": "1.0.24",
+        "publishedAt": "2026-12-02T15:22:27Z",
+        "message": "De titel Heere in OpenWoord: Heere waar de Statenvertaling de titel heeft (was HEERE), en Heere met een e (was Heer)."
+    },
+    {
+        "version": "1.0.23",
+        "publishedAt": "2026-12-02T15:21:31Z",
+        "message": "OpenWoord volgt de lezing van de Statenvertaling en haar kanttekening: nalezing van de verzen met een uitleggende kanttekening (tweede ronde)."
+    },
+    {
+        "version": "1.0.22",
+        "publishedAt": "2026-12-02T15:21:10Z",
+        "message": "OpenWoord volgt de lezing van de Statenvertaling en haar kanttekening: nalezing van de verzen met een uitleggende kanttekening (tweede ronde)."
+    },
+    {
+        "version": "1.0.21",
+        "publishedAt": "2026-12-02T15:09:27Z",
+        "message": "Naar de Statenvertaling: Psalm 60:8-10 en 108:8 (de dichter spreekt), Prediker kwelling van de geest, en de namen eenhoorn, sperwer, jenever, roerdomp."
+    },
+    {
+        "version": "1.0.20",
+        "publishedAt": "2026-12-02T15:06:15Z",
+        "message": "Vergelijking met de druk van 1637: dezelfde plaatsen als in de OpenVertaling, naar de lezing van de Statenvertaling van 1637 en de grondtekst."
+    },
+    {
         "version": "1.0.19",
         "publishedAt": "2026-12-02T14:47:41Z",
         "message": "Job: Zijn met een hoofdletter waar het naar God verwijst, zoals in de rest van OpenWoord."

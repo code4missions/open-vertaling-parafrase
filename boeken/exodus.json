@@ -1697,13 +1697,13 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zeg nu tegen het volk: Elke man moet zijn Egyptische buur om zilveren en gouden voorwerpen vragen. Elke vrouw moet haar Egyptische buurvrouw ook om zilveren en gouden voorwerpen vragen.",
-                    "html": "<span class=\"god-speaks\"><i>Zeg nu tegen het volk: Elke man moet zijn Egyptische buur om zilveren en gouden voorwerpen vragen. Elke vrouw moet haar Egyptische buurvrouw ook om zilveren en gouden voorwerpen vragen.</i></span>"
+                    "text": "Zeg nu tegen het volk: Elke man moet zijn buur om zilveren en gouden voorwerpen vragen. Elke vrouw moet haar buurvrouw ook om zilveren en gouden voorwerpen vragen.",
+                    "html": "<span class=\"god-speaks\"><i>Zeg nu tegen het volk: Elke man moet zijn buur om zilveren en gouden voorwerpen vragen. Elke vrouw moet haar buurvrouw ook om zilveren en gouden voorwerpen vragen.</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "De HEERE zorgde ervoor dat de Egyptenaren het volk gunstig behandelden. Ook stond Mozes in Egypte in zeer hoog aanzien bij Farao's dienaren en bij het Egyptische volk.",
-                    "html": "De HEERE zorgde ervoor dat de Egyptenaren het volk gunstig behandelden. Ook stond Mozes in Egypte in zeer hoog aanzien bij Farao&apos;s dienaren en bij het Egyptische volk."
+                    "text": "De HEERE zorgde ervoor dat de Egyptenaren het volk gunstig behandelden. Ook stond Mozes in Egypte in zeer hoog aanzien bij Farao's dienaren en bij het volk.",
+                    "html": "De HEERE zorgde ervoor dat de Egyptenaren het volk gunstig behandelden. Ook stond Mozes in Egypte in zeer hoog aanzien bij Farao's dienaren en bij het volk."
                 },
                 {
                     "verse": 4,
@@ -2062,8 +2062,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Wijd alle eerstgeboren mannetjes aan mij. Elke eerstgeboren zoon en elk eerstgeboren mannelijk dier van de Israëlieten behoort mij toe.",
-                    "html": "<span class=\"god-speaks\"><i>Wijd alle eerstgeboren mannetjes aan mij. Elke eerstgeboren zoon en elk eerstgeboren mannelijk dier van de Israëlieten behoort mij toe.</i></span>"
+                    "text": "Wijd alle eerstgeborenen aan mij. Alles wat bij de Israëlieten als eerste uit de moederschoot komt, van mensen en van dieren, behoort mij toe.",
+                    "html": "<span class=\"god-speaks\"><i>Wijd alle eerstgeborenen aan mij. Alles wat bij de Israëlieten als eerste uit de moederschoot komt, van mensen en van dieren, behoort mij toe.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -3456,13 +3456,13 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Als mannen vechten en daarbij een zwangere vrouw raken, waardoor haar kind te vroeg geboren wordt, maar moeder en kind niet sterven, volgt een boete. De dader betaalt het bedrag dat haar man oplegt en de rechters goedkeuren.",
-                    "html": "<span class=\"god-speaks\"><i>Als mannen vechten en daarbij een zwangere vrouw raken, waardoor haar kind te vroeg geboren wordt, maar moeder en kind niet sterven, volgt een boete. De dader betaalt het bedrag dat haar man oplegt en de rechters goedkeuren.</i></span>"
+                    "text": "Als mannen vechten en daarbij een zwangere vrouw raken, waardoor haar kind te vroeg geboren wordt, maar er geen dodelijk letsel is, volgt een boete. De dader betaalt het bedrag dat haar man oplegt en de rechters goedkeuren.",
+                    "html": "<span class=\"god-speaks\"><i>Als mannen vechten en daarbij een zwangere vrouw raken, waardoor haar kind te vroeg geboren wordt, maar er geen dodelijk letsel is, volgt een boete. De dader betaalt het bedrag dat haar man oplegt en de rechters goedkeuren.</i></span>"
                 },
                 {
                     "verse": 23,
-                    "text": "Maar sterft de moeder of het kind, dan geldt: leven voor leven,",
-                    "html": "<span class=\"god-speaks\"><i>Maar sterft de moeder of het kind, dan geldt: leven voor leven,</i></span>"
+                    "text": "Maar is er wel dodelijk letsel, dan geldt: leven voor leven,",
+                    "html": "<span class=\"god-speaks\"><i>Maar is er wel dodelijk letsel, dan geldt: leven voor leven,</i></span>"
                 },
                 {
                     "verse": 24,
@@ -3854,8 +3854,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Wees op jullie hoede in Zijn aanwezigheid en luister naar Zijn stem. Kom niet tegen Hem in opstand. Hij zal jullie overtredingen niet vergeven, want mijn naam is in Hem.",
-                    "html": "<span class=\"god-speaks\"><i>Wees op jullie hoede in Zijn aanwezigheid en luister naar Zijn stem. Kom niet tegen Hem in opstand. Hij zal jullie overtredingen niet vergeven, want mijn naam is in Hem.</i></span>"
+                    "text": "Wees op jullie hoede in Zijn aanwezigheid en luister naar Zijn stem. Verbitter Hem niet. Hij zal jullie overtredingen niet vergeven, want mijn naam is in Hem.",
+                    "html": "<span class=\"god-speaks\"><i>Wees op jullie hoede in Zijn aanwezigheid en luister naar Zijn stem. Verbitter Hem niet. Hij zal jullie overtredingen niet vergeven, want mijn naam is in Hem.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -4816,8 +4816,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "De plaat blijft op Aärons voorhoofd. Zo draagt Aäron de schuld die verbonden is aan alle heilige gaven van de Israëlieten. De plaat moet daar tijdens zijn dienst steeds zijn, zodat de HEERE hen aanvaardt.",
-                    "html": "<span class=\"god-speaks\"><i>De plaat blijft op Aärons voorhoofd. Zo draagt Aäron de schuld die verbonden is aan alle heilige gaven van de Israëlieten. De plaat moet daar tijdens zijn dienst steeds zijn, zodat de HEERE hen aanvaardt.</i></span>"
+                    "text": "De plaat blijft op Aärons voorhoofd. Zo draagt Aäron de schuld die verbonden is aan alle heilige gaven van de Israëlieten. De plaat moet daar steeds zijn, zodat de HEERE hen aanvaardt.",
+                    "html": "<span class=\"god-speaks\"><i>De plaat blijft op Aärons voorhoofd. Zo draagt Aäron de schuld die verbonden is aan alle heilige gaven van de Israëlieten. De plaat moet daar steeds zijn, zodat de HEERE hen aanvaardt.</i></span>"
                 },
                 {
                     "verse": 39,
@@ -5611,8 +5611,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "De Levieten deden wat Mozes had gezegd. Die dag werden drieduizend mannen uit het volk gedood.",
-                    "html": "De Levieten deden wat Mozes had gezegd. Die dag werden drieduizend mannen uit het volk gedood."
+                    "text": "De Levieten deden wat Mozes had gezegd. Die dag werden ongeveer drieduizend mannen uit het volk gedood.",
+                    "html": "De Levieten deden wat Mozes had gezegd. Die dag werden ongeveer drieduizend mannen uit het volk gedood."
                 },
                 {
                     "verse": 29,
@@ -5932,8 +5932,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Drie keer per jaar moeten alle mannen onder jullie voor de HEERE, de Heer en God van Israël, verschijnen.",
-                    "html": "<span class=\"god-speaks\"><i>Drie keer per jaar moeten alle mannen onder jullie voor de HEERE, de Heer en God van Israël, verschijnen.</i></span>"
+                    "text": "Drie keer per jaar moeten alle mannen onder jullie voor de HEERE, de Heere en God van Israël, verschijnen.",
+                    "html": "<span class=\"god-speaks\"><i>Drie keer per jaar moeten alle mannen onder jullie voor de HEERE, de Heere en God van Israël, verschijnen.</i></span>"
                 },
                 {
                     "verse": 24,

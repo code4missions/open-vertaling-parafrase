@@ -165,13 +165,13 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Toen zeiden de jonge mannen die de koning dienden: Laat men voor de koning jonge meisjes zoeken die mooi zijn om te zien.",
-                    "html": "Toen zeiden de jonge mannen die de koning dienden: <span class=\"direct-speech\"><i>Laat men voor de koning jonge meisjes zoeken die mooi zijn om te zien.</i></span>"
+                    "text": "Toen zeiden de jonge mannen die de koning dienden: Laat men voor de koning jonge meisjes zoeken, maagden die mooi zijn om te zien.",
+                    "html": "Toen zeiden de jonge mannen die de koning dienden: <span class=\"direct-speech\"><i>Laat men voor de koning jonge meisjes zoeken, maagden die mooi zijn om te zien.</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "Laat de koning in alle gewesten van zijn koninkrijk opzichters aanstellen. Zij moeten alle mooie jonge meisjes naar de burcht van Susan brengen, naar het vrouwenverblijf. Daar staan zij onder Hegai, de hofbeambte van de koning die over de vrouwen gaat, en krijgen zij hun schoonheidsmiddelen.",
-                    "html": "<span class=\"direct-speech\"><i>Laat de koning in alle gewesten van zijn koninkrijk opzichters aanstellen. Zij moeten alle mooie jonge meisjes naar de burcht van Susan brengen, naar het vrouwenverblijf. Daar staan zij onder Hegai, de hofbeambte van de koning die over de vrouwen gaat, en krijgen zij hun schoonheidsmiddelen.</i></span>"
+                    "text": "Laat de koning in alle gewesten van zijn koninkrijk opzichters aanstellen. Zij moeten alle jonge meisjes, maagden die mooi zijn om te zien, naar de burcht van Susan brengen, naar het vrouwenverblijf. Daar staan zij onder Hegai, de hofbeambte van de koning die over de vrouwen gaat, en krijgen zij hun schoonheidsmiddelen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de koning in alle gewesten van zijn koninkrijk opzichters aanstellen. Zij moeten alle jonge meisjes, maagden die mooi zijn om te zien, naar de burcht van Susan brengen, naar het vrouwenverblijf. Daar staan zij onder Hegai, de hofbeambte van de koning die over de vrouwen gaat, en krijgen zij hun schoonheidsmiddelen.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -245,8 +245,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Toen gaf de koning een groot feestmaal voor al zijn leiders en dienaren: het feestmaal van Esther. Hij gaf de gewesten kwijtschelding en deelde geschenken uit, zoals bij een koning past.",
-                    "html": "Toen gaf de koning een groot feestmaal voor al zijn leiders en dienaren: het feestmaal van Esther. Hij gaf de gewesten kwijtschelding en deelde geschenken uit, zoals bij een koning past."
+                    "text": "Toen gaf de koning een groot feestmaal voor al zijn leiders en dienaren: het feestmaal van Esther. Hij gaf de gewesten rust en deelde geschenken uit, zoals bij een koning past.",
+                    "html": "Toen gaf de koning een groot feestmaal voor al zijn leiders en dienaren: het feestmaal van Esther. Hij gaf de gewesten rust en deelde geschenken uit, zoals bij een koning past."
                 },
                 {
                     "verse": 19,
@@ -270,8 +270,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "De zaak werd onderzocht en klopte. Beide mannen werden aan een paal gehangen, en het werd in de kronieken opgeschreven waar de koning bij was.",
-                    "html": "De zaak werd onderzocht en klopte. Beide mannen werden aan een paal gehangen, en het werd in de kronieken opgeschreven waar de koning bij was."
+                    "text": "De zaak werd onderzocht en klopte. Beide mannen werden aan een galg gehangen, en het werd in de kronieken opgeschreven waar de koning bij was.",
+                    "html": "De zaak werd onderzocht en klopte. Beide mannen werden aan een galg gehangen, en het werd in de kronieken opgeschreven waar de koning bij was."
                 }
             ]
         },
@@ -340,8 +340,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Toen deed de koning zijn zegelring van zijn hand en gaf die aan Haman, de zoon van Hammedatha uit Agag, de vijand van de Joden.",
-                    "html": "Toen deed de koning zijn zegelring van zijn hand en gaf die aan Haman, de zoon van Hammedatha uit Agag, de vijand van de Joden."
+                    "text": "Toen deed de koning zijn zegelring van zijn hand en gaf die aan Haman, de zoon van Hammedatha, de Agagiet, de vijand van de Joden.",
+                    "html": "Toen deed de koning zijn zegelring van zijn hand en gaf die aan Haman, de zoon van Hammedatha, de Agagiet, de vijand van de Joden."
                 },
                 {
                     "verse": 11,
@@ -360,8 +360,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Een afschrift van het bevel moest in alle gewesten als wet worden uitgevaardigd en aan alle volken bekend worden gemaakt. Zo konden zij zich klaarmaken voor die dag.",
-                    "html": "Een afschrift van het bevel moest in alle gewesten als wet worden uitgevaardigd en aan alle volken bekend worden gemaakt. Zo konden zij zich klaarmaken voor die dag."
+                    "text": "De inhoud van het geschrift was dat er in alle gewesten een wet moest worden uitgevaardigd, bekendgemaakt aan alle volken, zodat zij klaar zouden zijn voor die dag.",
+                    "html": "De inhoud van het geschrift was dat er in alle gewesten een wet moest worden uitgevaardigd, bekendgemaakt aan alle volken, zodat zij klaar zouden zijn voor die dag."
                 },
                 {
                     "verse": 15,
@@ -507,8 +507,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "De koning zei: Haal Haman snel, zodat wij doen wat Esther vraagt. De koning kwam met Haman naar het maal dat Esther klaargemaakt had.",
-                    "html": "De koning zei: <span class=\"direct-speech\"><i>Haal Haman snel, zodat wij doen wat Esther vraagt.</i></span> De koning kwam met Haman naar het maal dat Esther klaargemaakt had."
+                    "text": "De koning zei: Haal Haman snel, zodat hij doet wat Esther vraagt. De koning kwam met Haman naar het maal dat Esther klaargemaakt had.",
+                    "html": "De koning zei: <span class=\"direct-speech\"><i>Haal Haman snel, zodat hij doet wat Esther vraagt.</i></span> De koning kwam met Haman naar het maal dat Esther klaargemaakt had."
                 },
                 {
                     "verse": 6,
@@ -552,8 +552,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen zeiden zijn vrouw Zeres en al zijn vrienden tegen hem: Laat een paal maken van 22,5 meter hoog. Zeg morgen tegen de koning dat men Mordechai daaraan moet hangen. Ga daarna vrolijk met de koning naar het maal. Dat advies beviel Haman, en hij liet de paal maken.",
-                    "html": "Toen zeiden zijn vrouw Zeres en al zijn vrienden tegen hem: <span class=\"direct-speech\"><i>Laat een paal maken van 22,5 meter hoog. Zeg morgen tegen de koning dat men Mordechai daaraan moet hangen. Ga daarna vrolijk met de koning naar het maal.</i></span> Dat advies beviel Haman, en hij liet de paal maken."
+                    "text": "Toen zeiden zijn vrouw Zeres en al zijn vrienden tegen hem: Laat een galg maken van 22,5 meter hoog. Zeg morgen tegen de koning dat men Mordechai daaraan moet hangen. Ga daarna vrolijk met de koning naar het maal. Dat advies beviel Haman, en hij liet de galg maken.",
+                    "html": "Toen zeiden zijn vrouw Zeres en al zijn vrienden tegen hem: <span class=\"direct-speech\"><i>Laat een galg maken van 22,5 meter hoog. Zeg morgen tegen de koning dat men Mordechai daaraan moet hangen. Ga daarna vrolijk met de koning naar het maal.</i></span> Dat advies beviel Haman, en hij liet de galg maken."
                 }
             ]
         },
@@ -618,8 +618,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Toen zei de koning tegen Haman: Haast je, neem dat kleed en dat paard. Doe zo met Mordechai, de Jood, die bij de poort van de koning zit. Laat niets weg van alles wat je gezegd hebt.",
-                    "html": "Toen zei de koning tegen Haman: <span class=\"direct-speech\"><i>Haast je, neem dat kleed en dat paard. Doe zo met Mordechai, de Jood, die bij de poort van de koning zit. Laat niets weg van alles wat je gezegd hebt.</i></span>"
+                    "text": "Toen zei de koning tegen Haman: Haast je, neem dat kleed en dat paard, zoals je gezegd hebt. Doe zo met Mordechai, de Jood, die bij de poort van de koning zit. Laat niets weg van alles wat je gezegd hebt.",
+                    "html": "Toen zei de koning tegen Haman: <span class=\"direct-speech\"><i>Haast je, neem dat kleed en dat paard, zoals je gezegd hebt. Doe zo met Mordechai, de Jood, die bij de poort van de koning zit. Laat niets weg van alles wat je gezegd hebt.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -674,8 +674,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wij zijn namelijk verkocht, ik en mijn volk, om vernietigd, gedood en uitgeroeid te worden. Als wij als slaven en slavinnen waren verkocht, zou ik gezwegen hebben. Maar deze schade kan de onderdrukker de koning nooit vergoeden.",
-                    "html": "<span class=\"direct-speech\"><i>Wij zijn namelijk verkocht, ik en mijn volk, om vernietigd, gedood en uitgeroeid te worden. Als wij als slaven en slavinnen waren verkocht, zou ik gezwegen hebben. Maar deze schade kan de onderdrukker de koning nooit vergoeden.</i></span>"
+                    "text": "Wij zijn namelijk verkocht, ik en mijn volk, om vernietigd, gedood en uitgeroeid te worden. Als wij als slaven en slavinnen waren verkocht, zou ik gezwegen hebben, al zou de onderdrukker de schade van de koning nooit kunnen vergoeden.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zijn namelijk verkocht, ik en mijn volk, om vernietigd, gedood en uitgeroeid te worden. Als wij als slaven en slavinnen waren verkocht, zou ik gezwegen hebben, al zou de onderdrukker de schade van de koning nooit kunnen vergoeden.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -699,13 +699,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Charbona, een van de hofbeambten die bij de koning stonden, zei: Kijk, bij het huis van Haman staat een paal van 22,5 meter. Hij heeft die gemaakt voor Mordechai, die goed voor de koning gesproken heeft. Toen zei de koning: Hang hem daaraan.",
-                    "html": "Charbona, een van de hofbeambten die bij de koning stonden, zei: <span class=\"direct-speech\"><i>Kijk, bij het huis van Haman staat een paal van 22,5 meter. Hij heeft die gemaakt voor Mordechai, die goed voor de koning gesproken heeft.</i></span> Toen zei de koning: <span class=\"direct-speech\"><i>Hang hem daaraan.</i></span>"
+                    "text": "Charbona, een van de hofbeambten die bij de koning stonden, zei: Kijk, bij het huis van Haman staat een galg van 22,5 meter. Hij heeft die gemaakt voor Mordechai, die goed voor de koning gesproken heeft. Toen zei de koning: Hang hem daaraan.",
+                    "html": "Charbona, een van de hofbeambten die bij de koning stonden, zei: <span class=\"direct-speech\"><i>Kijk, bij het huis van Haman staat een galg van 22,5 meter. Hij heeft die gemaakt voor Mordechai, die goed voor de koning gesproken heeft.</i></span> Toen zei de koning: <span class=\"direct-speech\"><i>Hang hem daaraan.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Zo hingen zij Haman aan de paal die hij voor Mordechai had laten maken. Toen zakte de woede van de koning.",
-                    "html": "Zo hingen zij Haman aan de paal die hij voor Mordechai had laten maken. Toen zakte de woede van de koning."
+                    "text": "Zo hingen zij Haman aan de galg die hij voor Mordechai had laten maken. Toen zakte de woede van de koning.",
+                    "html": "Zo hingen zij Haman aan de galg die hij voor Mordechai had laten maken. Toen zakte de woede van de koning."
                 }
             ]
         },
@@ -774,8 +774,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Men schreef het in de naam van koning Ahasveros en verzegelde het met zijn ring. De brieven gingen met bereden boden op snelle paarden uit de koninklijke stoeterij.",
-                    "html": "Men schreef het in de naam van koning Ahasveros en verzegelde het met zijn ring. De brieven gingen met bereden boden op snelle paarden uit de koninklijke stoeterij."
+                    "text": "Men schreef het in de naam van koning Ahasveros en verzegelde het met zijn ring. De brieven gingen met boden te paard, die op snelle kamelen en op muildieren reden, uit merries geboren.",
+                    "html": "Men schreef het in de naam van koning Ahasveros en verzegelde het met zijn ring. De brieven gingen met boden te paard, die op snelle kamelen en op muildieren reden, uit merries geboren."
                 },
                 {
                     "verse": 11,
@@ -789,8 +789,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Een afschrift van dit besluit moest in alle gewesten als wet worden uitgevaardigd en aan alle volken bekend worden gemaakt. Zo konden de Joden zich klaarmaken voor die dag om zich op hun vijanden te wreken.",
-                    "html": "Een afschrift van dit besluit moest in alle gewesten als wet worden uitgevaardigd en aan alle volken bekend worden gemaakt. Zo konden de Joden zich klaarmaken voor die dag om zich op hun vijanden te wreken."
+                    "text": "De inhoud van dit geschrift was dat er in alle gewesten een wet moest worden uitgevaardigd, bekendgemaakt aan alle volken, en dat de Joden klaar moesten zijn voor die dag om zich op hun vijanden te wreken.",
+                    "html": "De inhoud van dit geschrift was dat er in alle gewesten een wet moest worden uitgevaardigd, bekendgemaakt aan alle volken, en dat de Joden klaar moesten zijn voor die dag om zich op hun vijanden te wreken."
                 },
                 {
                     "verse": 14,
@@ -809,8 +809,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "In elk gewest en elke stad waar het woord en de wet van de koning aankwamen, was er blijdschap bij de Joden. Zij vierden vreugde met maaltijden en feestdagen. Veel mensen uit de volken van het land sloten zich bij de Joden aan, want de schrik voor de Joden was op hen gevallen.",
-                    "html": "In elk gewest en elke stad waar het woord en de wet van de koning aankwamen, was er blijdschap bij de Joden. Zij vierden vreugde met maaltijden en feestdagen. Veel mensen uit de volken van het land sloten zich bij de Joden aan, want de schrik voor de Joden was op hen gevallen."
+                    "text": "In elk gewest en elke stad waar het woord en de wet van de koning aankwamen, was er blijdschap bij de Joden. Zij vierden vreugde met maaltijden en feestdagen. Veel mensen uit de volken van het land werden Jood, want de schrik voor de Joden was op hen gevallen.",
+                    "html": "In elk gewest en elke stad waar het woord en de wet van de koning aankwamen, was er blijdschap bij de Joden. Zij vierden vreugde met maaltijden en feestdagen. Veel mensen uit de volken van het land werden Jood, want de schrik voor de Joden was op hen gevallen."
                 }
             ]
         },
@@ -879,8 +879,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Dat waren de tien zonen van Haman, de zoon van Hammedatha, de vijand van de Joden. Maar zij sloegen hun hand niet aan de buit.",
-                    "html": "Dat waren de tien zonen van Haman, de zoon van Hammedatha, de vijand van de Joden. Maar zij sloegen hun hand niet aan de buit."
+                    "text": "Deze tien zonen van Haman, de zoon van Hammedatha, de vijand van de Joden, doodden zij. Maar zij sloegen hun hand niet aan de buit.",
+                    "html": "Deze tien zonen van Haman, de zoon van Hammedatha, de vijand van de Joden, doodden zij. Maar zij sloegen hun hand niet aan de buit."
                 },
                 {
                     "verse": 11,
@@ -949,13 +949,13 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Haman, de zoon van Hammedatha uit Agag, de vijand van alle Joden, had hen willen ombrengen. Hij had het pur, dat is het lot, geworpen om hen te verslaan en om te brengen.",
-                    "html": "Haman, de zoon van Hammedatha uit Agag, de vijand van alle Joden, had hen willen ombrengen. Hij had het pur, dat is het lot, geworpen om hen te verslaan en om te brengen."
+                    "text": "Haman, de zoon van Hammedatha, de Agagiet, de vijand van alle Joden, had hen willen ombrengen. Hij had het pur, dat is het lot, geworpen om hen te verslaan en om te brengen.",
+                    "html": "Haman, de zoon van Hammedatha, de Agagiet, de vijand van alle Joden, had hen willen ombrengen. Hij had het pur, dat is het lot, geworpen om hen te verslaan en om te brengen."
                 },
                 {
                     "verse": 25,
-                    "text": "Maar toen de zaak bij de koning kwam, gaf hij schriftelijk bevel dat het kwade plan tegen de Joden op Hamans eigen hoofd zou terugkomen. Men heeft hem en zijn zonen aan de paal gehangen.",
-                    "html": "Maar toen de zaak bij de koning kwam, gaf hij schriftelijk bevel dat het kwade plan tegen de Joden op Hamans eigen hoofd zou terugkomen. Men heeft hem en zijn zonen aan de paal gehangen."
+                    "text": "Maar toen zij bij de koning kwam, gaf hij schriftelijk bevel dat het kwade plan tegen de Joden op Hamans eigen hoofd zou terugkomen. Men heeft hem en zijn zonen aan de galg gehangen.",
+                    "html": "Maar toen zij bij de koning kwam, gaf hij schriftelijk bevel dat het kwade plan tegen de Joden op Hamans eigen hoofd zou terugkomen. Men heeft hem en zijn zonen aan de galg gehangen."
                 },
                 {
                     "verse": 26,

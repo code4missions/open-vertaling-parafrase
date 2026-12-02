@@ -52,8 +52,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Wees alleen heel sterk en moedig. Houd je nauwkeurig aan heel de wet die mijn dienaar Mozes je heeft opgedragen. Wijk er niet van af naar rechts of naar links. Dan zal alles wat je doet, slagen.",
-                    "html": "<span class=\"god-speaks\"><i>Wees alleen heel sterk en moedig. Houd je nauwkeurig aan heel de wet die mijn dienaar Mozes je heeft opgedragen. Wijk er niet van af naar rechts of naar links. Dan zal alles wat je doet, slagen.</i></span>"
+                    "text": "Wees alleen heel sterk en moedig. Houd je nauwkeurig aan heel de wet die mijn dienaar Mozes je heeft opgedragen. Wijk er niet van af naar rechts of naar links. Dan zul je verstandig handelen, overal waar je gaat.",
+                    "html": "<span class=\"god-speaks\"><i>Wees alleen heel sterk en moedig. Houd je nauwkeurig aan heel de wet die mijn dienaar Mozes je heeft opgedragen. Wijk er niet van af naar rechts of naar links. Dan zul je verstandig handelen, overal waar je gaat.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -147,8 +147,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Maar de vrouw had de twee mannen meegenomen en verstopt. Zij zei: Ja, er zijn mannen bij mij gekomen, maar ik wist niet waar ze vandaan kwamen.",
-                    "html": "Maar de vrouw had de twee mannen meegenomen en verstopt. Zij zei: <span class=\"direct-speech\"><i>Ja, er zijn mannen bij mij gekomen, maar ik wist niet waar ze vandaan kwamen.</i></span>"
+                    "text": "Maar de vrouw had de twee mannen meegenomen en verstopt. Zij zei: Er zijn mannen bij mij gekomen, maar ik wist niet waar ze vandaan kwamen.",
+                    "html": "Maar de vrouw had de twee mannen meegenomen en verstopt. Zij zei: <span class=\"direct-speech\"><i>Er zijn mannen bij mij gekomen, maar ik wist niet waar ze vandaan kwamen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -202,8 +202,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Toen liet zij hen met een touw door het raam naar beneden zakken. Haar huis stond namelijk tegen de stadsmuur; zij woonde op de muur.",
-                    "html": "Toen liet zij hen met een touw door het raam naar beneden zakken. Haar huis stond namelijk tegen de stadsmuur; zij woonde op de muur."
+                    "text": "Toen liet zij hen met een touw door het raam naar beneden zakken. Haar huis stond namelijk op de stadsmuur; zij woonde op de muur.",
+                    "html": "Toen liet zij hen met een touw door het raam naar beneden zakken. Haar huis stond namelijk op de stadsmuur; zij woonde op de muur."
                 },
                 {
                     "verse": 16,
@@ -347,8 +347,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "bleef het water dat van boven kwam, staan. Het rees op tot een wal, heel ver weg, bij de stad Adam naast Zarthan. Het water dat naar de zee van de vlakte stroomde, de Zoutzee, werd helemaal afgesneden. Toen stak het volk over, tegenover Jericho.",
-                    "html": "bleef het water dat van boven kwam, staan. Het rees op tot een wal, heel ver weg, bij de stad Adam naast Zarthan. Het water dat naar de zee van de vlakte stroomde, de Zoutzee, werd helemaal afgesneden. Toen stak het volk over, tegenover Jericho."
+                    "text": "bleef het water dat van boven kwam, staan. Het rees op tot een wal, heel ver van de stad Adam af, die naast Zarthan ligt. Het water dat naar de zee van de vlakte stroomde, de Zoutzee, werd helemaal afgesneden. Toen stak het volk over, tegenover Jericho.",
+                    "html": "bleef het water dat van boven kwam, staan. Het rees op tot een wal, heel ver van de stad Adam af, die naast Zarthan ligt. Het water dat naar de zee van de vlakte stroomde, de Zoutzee, werd helemaal afgesneden. Toen stak het volk over, tegenover Jericho."
                 },
                 {
                     "verse": 17,
@@ -567,13 +567,13 @@
                 },
                 {
                     "verse": 11,
-                    "text": "De dag na het pascha aten zij van de opbrengst van het land: ongezuurde broden en geroosterd koren, op diezelfde dag.",
-                    "html": "De dag na het pascha aten zij van de opbrengst van het land: ongezuurde broden en geroosterd koren, op diezelfde dag."
+                    "text": "De dag na het pascha aten zij van het koren van het vorige jaar uit het land: ongezuurde broden en geroosterd koren, op diezelfde dag.",
+                    "html": "De dag na het pascha aten zij van het koren van het vorige jaar uit het land: ongezuurde broden en geroosterd koren, op diezelfde dag."
                 },
                 {
                     "verse": 12,
-                    "text": "De dag nadat zij van de opbrengst van het land gegeten hadden, hield het manna op. De Israëlieten hadden geen manna meer. Dat jaar aten zij van de opbrengst van het land Kanaän.",
-                    "html": "De dag nadat zij van de opbrengst van het land gegeten hadden, hield het manna op. De Israëlieten hadden geen manna meer. Dat jaar aten zij van de opbrengst van het land Kanaän."
+                    "text": "De dag nadat zij van het koren van het vorige jaar uit het land gegeten hadden, hield het manna op. De Israëlieten hadden geen manna meer. Dat jaar aten zij van de opbrengst van het land Kanaän.",
+                    "html": "De dag nadat zij van het koren van het vorige jaar uit het land gegeten hadden, hield het manna op. De Israëlieten hadden geen manna meer. Dat jaar aten zij van de opbrengst van het land Kanaän."
                 },
                 {
                     "verse": 13,
@@ -582,8 +582,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Hij antwoordde: Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen. Toen wierp Jozua zich met zijn gezicht ter aarde, boog zich neer en vroeg Hem: Wat zegt mijn Heere tegen Zijn dienaar?",
-                    "html": "Hij antwoordde: <span class=\"angel-speaks\"><i>Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen.</i></span> Toen wierp Jozua zich met zijn gezicht ter aarde, boog zich neer en vroeg Hem: <span class=\"direct-speech\"><i>Wat zegt mijn Heere tegen Zijn dienaar?</i></span>"
+                    "text": "Hij antwoordde: Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen. Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: Wat zegt mijn Heere tegen Zijn dienaar?",
+                    "html": "Hij antwoordde: <span class=\"angel-speaks\"><i>Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen.</i></span> Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: <span class=\"direct-speech\"><i>Wat zegt mijn Heere tegen Zijn dienaar?</i></span>"
                 },
                 {
                     "verse": 15,
@@ -991,8 +991,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Jozua en heel Israël deden alsof zij verslagen werden en vluchtten de weg naar de woestijn op.",
-                    "html": "Jozua en heel Israël deden alsof zij verslagen werden en vluchtten de weg naar de woestijn op."
+                    "text": "Jozua en heel Israël werden voor hun ogen verslagen en vluchtten de weg naar de woestijn op.",
+                    "html": "Jozua en heel Israël werden voor hun ogen verslagen en vluchtten de weg naar de woestijn op."
                 },
                 {
                     "verse": 16,
@@ -1076,8 +1076,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Daar schreef hij in het bijzijn van de Israëlieten een afschrift van de wet van Mozes op de stenen.",
-                    "html": "Daar schreef hij in het bijzijn van de Israëlieten een afschrift van de wet van Mozes op de stenen."
+                    "text": "Daar schreef hij in het bijzijn van de Israëlieten een afschrift van de wet van Mozes op stenen.",
+                    "html": "Daar schreef hij in het bijzijn van de Israëlieten een afschrift van de wet van Mozes op stenen."
                 },
                 {
                     "verse": 33,
@@ -1091,8 +1091,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Er was geen woord van alles wat Mozes opgedragen had, dat Jozua niet voorlas aan de hele gemeenschap van Israël. Ook de vrouwen, de kinderen en de vreemdelingen die bij hen woonden, hoorden het.",
-                    "html": "Er was geen woord van alles wat Mozes opgedragen had, dat Jozua niet voorlas aan de hele gemeenschap van Israël. Ook de vrouwen, de kinderen en de vreemdelingen die bij hen woonden, hoorden het."
+                    "text": "Er was geen woord van alles wat Mozes opgedragen had, dat Jozua niet voorlas aan de hele gemeente van Israël. Ook de vrouwen, de kinderen en de vreemdelingen die bij hen woonden, hoorden het.",
+                    "html": "Er was geen woord van alles wat Mozes opgedragen had, dat Jozua niet voorlas aan de hele gemeente van Israël. Ook de vrouwen, de kinderen en de vreemdelingen die bij hen woonden, hoorden het."
                 }
             ]
         },
@@ -1211,8 +1211,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Dit zullen wij met hen doen: wij laten hen in leven. Anders komt er toorn over ons vanwege de eed die wij hun gezworen hebben.",
-                    "html": "<span class=\"direct-speech\"><i>Dit zullen wij met hen doen: wij laten hen in leven. Anders komt er toorn over ons vanwege de eed die wij hun gezworen hebben.</i></span>"
+                    "text": "Dit zullen wij met hen doen: wij laten hen in leven. Anders komt er grote toorn over ons vanwege de eed die wij hun gezworen hebben.",
+                    "html": "<span class=\"direct-speech\"><i>Dit zullen wij met hen doen: wij laten hen in leven. Anders komt er grote toorn over ons vanwege de eed die wij hun gezworen hebben.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -1370,8 +1370,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Jozua en de Israëlieten brachten hun een zware nederlaag toe, tot zij bijna allemaal vernietigd waren. Alleen een paar overlevenden bereikten de versterkte steden.",
-                    "html": "Jozua en de Israëlieten brachten hun een zware nederlaag toe, tot zij bijna allemaal vernietigd waren. Alleen een paar overlevenden bereikten de versterkte steden."
+                    "text": "Jozua en de Israëlieten brachten hun een zware nederlaag toe, tot zij vernietigd waren. De overlevenden die van hen overgebleven waren, bereikten de versterkte steden.",
+                    "html": "Jozua en de Israëlieten brachten hun een zware nederlaag toe, tot zij vernietigd waren. De overlevenden die van hen overgebleven waren, bereikten de versterkte steden."
                 },
                 {
                     "verse": 21,
@@ -1455,8 +1455,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Zij namen haar in en doodden haar koning, de dorpen eromheen en alle inwoners met het zwaard. Hij liet niemand in leven, net als bij Eglon. Hij sloeg de stad en alle inwoners met de ban.",
-                    "html": "Zij namen haar in en doodden haar koning, de dorpen eromheen en alle inwoners met het zwaard. Hij liet niemand in leven, net als bij Eglon. Hij sloeg de stad en alle inwoners met de ban."
+                    "text": "Zij namen haar in en sloegen haar met het zwaard: haar koning, al haar steden en alle inwoners. Hij liet niemand in leven, net als bij Eglon. Hij sloeg de stad en alle inwoners met de ban.",
+                    "html": "Zij namen haar in en sloegen haar met het zwaard: haar koning, al haar steden en alle inwoners. Hij liet niemand in leven, net als bij Eglon. Hij sloeg de stad en alle inwoners met de ban."
                 },
                 {
                     "verse": 38,
@@ -1465,8 +1465,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Hij nam haar in, met haar koning en de dorpen eromheen. Zij doodden hen met het zwaard en sloegen alle inwoners met de ban. Hij liet niemand in leven. Met Debir en haar koning deed hij wat hij met Hebron en met Libna en hun koningen gedaan had.",
-                    "html": "Hij nam haar in, met haar koning en de dorpen eromheen. Zij doodden hen met het zwaard en sloegen alle inwoners met de ban. Hij liet niemand in leven. Met Debir en haar koning deed hij wat hij met Hebron en met Libna en hun koningen gedaan had."
+                    "text": "Hij nam haar in, met haar koning en al haar steden. Zij doodden hen met het zwaard en sloegen alle inwoners met de ban. Hij liet niemand in leven. Met Debir en haar koning deed hij wat hij met Hebron en met Libna en hun koningen gedaan had.",
+                    "html": "Hij nam haar in, met haar koning en al haar steden. Zij doodden hen met het zwaard en sloegen alle inwoners met de ban. Hij liet niemand in leven. Met Debir en haar koning deed hij wat hij met Hebron en met Libna en hun koningen gedaan had."
                 },
                 {
                     "verse": 40,
@@ -1605,8 +1605,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Want het kwam van de HEERE dat zij hun hart verhardden om tegen Israël ten strijde te trekken. Zo zou Hij hen met de ban slaan zonder genade. Zo zou Hij hen uitroeien, zoals de HEERE Mozes had opgedragen.",
-                    "html": "Want het kwam van de HEERE dat zij hun hart verhardden om tegen Israël ten strijde te trekken. Zo zou Hij hen met de ban slaan zonder genade. Zo zou Hij hen uitroeien, zoals de HEERE Mozes had opgedragen."
+                    "text": "Want het kwam van de HEERE dat Hij hun hart verhardde, zodat zij tegen Israël ten strijde trokken. Zo zou Israël hen met de ban slaan zonder genade en hen uitroeien, zoals de HEERE Mozes had opgedragen.",
+                    "html": "Want het kwam van de HEERE dat Hij hun hart verhardde, zodat zij tegen Israël ten strijde trokken. Zo zou Israël hen met de ban slaan zonder genade en hen uitroeien, zoals de HEERE Mozes had opgedragen."
                 },
                 {
                     "verse": 21,
@@ -1646,8 +1646,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Sihon, de koning van de Amorieten, woonde in Hesbon. Hij heerste vanaf Aroër aan de oever van de beek Arnon, en over het midden van het dal. Zijn gebied omvatte de helft van Gilead, tot aan de beek Jabbok, de grens van de Ammonieten.",
-                    "html": "Sihon, de koning van de Amorieten, woonde in Hesbon. Hij heerste vanaf Aroër aan de oever van de beek Arnon, en over het midden van het dal. Zijn gebied omvatte de helft van Gilead, tot aan de beek Jabbok, de grens van de Ammonieten."
+                    "text": "Sihon, de koning van de Amorieten, woonde in Hesbon. Hij heerste vanaf Aroër aan de oever van de beek Arnon, en over het midden van de beek. Zijn gebied omvatte de helft van Gilead, tot aan de beek Jabbok, de grens van de Ammonieten.",
+                    "html": "Sihon, de koning van de Amorieten, woonde in Hesbon. Hij heerste vanaf Aroër aan de oever van de beek Arnon, en over het midden van de beek. Zijn gebied omvatte de helft van Gilead, tot aan de beek Jabbok, de grens van de Ammonieten."
                 },
                 {
                     "verse": 3,
@@ -1799,8 +1799,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Het loopt van de Sichor ten oosten van Egypte tot aan het gebied van Ekron in het noorden, dat bij de Kanaänieten gerekend wordt. Het is het gebied van de vijf vorsten van de Filistijnen, in Gaza, Asdod, Askelon, Gath en Ekron, en van de Avvieten.",
-                    "html": "<span class=\"god-speaks\"><i>Het loopt van de Sichor ten oosten van Egypte tot aan het gebied van Ekron in het noorden, dat bij de Kanaänieten gerekend wordt. Het is het gebied van de vijf vorsten van de Filistijnen, in Gaza, Asdod, Askelon, Gath en Ekron, en van de Avvieten.</i></span>"
+                    "text": "Het loopt van de Sichor, die voor Egypte ligt, tot aan het gebied van Ekron in het noorden, dat bij de Kanaänieten gerekend wordt. Het is het gebied van de vijf vorsten van de Filistijnen, in Gaza, Asdod, Askelon, Gath en Ekron, en van de Avvieten.",
+                    "html": "<span class=\"god-speaks\"><i>Het loopt van de Sichor, die voor Egypte ligt, tot aan het gebied van Ekron in het noorden, dat bij de Kanaänieten gerekend wordt. Het is het gebied van de vijf vorsten van de Filistijnen, in Gaza, Asdod, Askelon, Gath en Ekron, en van de Avvieten.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -1829,8 +1829,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in het dal. Het omvatte de hele hoogvlakte van Medeba tot Dibon.",
-                    "html": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in het dal. Het omvatte de hele hoogvlakte van Medeba tot Dibon."
+                    "text": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in de beek. Het omvatte de hele hoogvlakte van Medeba tot Dibon.",
+                    "html": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in de beek. Het omvatte de hele hoogvlakte van Medeba tot Dibon."
                 },
                 {
                     "verse": 10,
@@ -1864,8 +1864,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in het dal, over de hele hoogvlakte bij Medeba.",
-                    "html": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in het dal, over de hele hoogvlakte bij Medeba."
+                    "text": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in de beek, over de hele hoogvlakte tot aan Medeba.",
+                    "html": "Hun gebied liep vanaf Aroër aan de oever van de beek Arnon en de stad midden in de beek, over de hele hoogvlakte tot aan Medeba."
                 },
                 {
                     "verse": 17,
@@ -1884,8 +1884,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Beth-Peor, de hellingen van de Pisga en Beth-Jesimoth.",
-                    "html": "Beth-Peor, de hellingen van de Pisga en Beth-Jesimoth."
+                    "text": "Beth-Peor, Asdoth-Pisga en Beth-Jesimoth.",
+                    "html": "Beth-Peor, Asdoth-Pisga en Beth-Jesimoth."
                 },
                 {
                     "verse": 21,
@@ -1919,8 +1919,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "In het dal omvatte het Beth-Haram, Beth-Nimra, Sukkoth en Zafon, de rest van het koninkrijk van Sihon, de koning van Hesbon. De Jordaan was de grens, tot aan het eind van het meer Kinnereth, aan de oostkant van de Jordaan.",
-                    "html": "In het dal omvatte het Beth-Haram, Beth-Nimra, Sukkoth en Zafon, de rest van het koninkrijk van Sihon, de koning van Hesbon. De Jordaan was de grens, tot aan het eind van het meer Kinnereth, aan de oostkant van de Jordaan."
+                    "text": "In het dal omvatte het Beth-Haram, Beth-Nimra, Sukkoth en Zefon, de rest van het koninkrijk van Sihon, de koning van Hesbon. De Jordaan was de grens, tot aan het eind van het meer Kinnereth, aan de oostkant van de Jordaan.",
+                    "html": "In het dal omvatte het Beth-Haram, Beth-Nimra, Sukkoth en Zefon, de rest van het koninkrijk van Sihon, de koning van Hesbon. De Jordaan was de grens, tot aan het eind van het meer Kinnereth, aan de oostkant van de Jordaan."
                 },
                 {
                     "verse": 28,
@@ -2295,8 +2295,8 @@
                 },
                 {
                     "verse": 47,
-                    "text": "Verder Asdod en Gaza, elk met de plaatsen en dorpen eromheen. Het gebied liep tot aan de beek van Egypte en de Grote Zee met de kust.",
-                    "html": "Verder Asdod en Gaza, elk met de plaatsen en dorpen eromheen. Het gebied liep tot aan de beek van Egypte en de Grote Zee met de kust."
+                    "text": "Verder Asdod en Gaza, elk met de plaatsen en dorpen eromheen. Het gebied liep tot aan de rivier van Egypte en de Grote Zee met de kust.",
+                    "html": "Verder Asdod en Gaza, elk met de plaatsen en dorpen eromheen. Het gebied liep tot aan de rivier van Egypte en de Grote Zee met de kust."
                 },
                 {
                     "verse": 48,
@@ -2375,8 +2375,8 @@
                 },
                 {
                     "verse": 63,
-                    "text": "Maar de Jebusieten, die in Jeruzalem woonden, konden de nakomelingen van Juda niet verdrijven. Zo wonen de Jebusieten tot vandaag samen met de nakomelingen van Juda in Jeruzalem.",
-                    "html": "Maar de Jebusieten, die in Jeruzalem woonden, konden de nakomelingen van Juda niet verdrijven. Zo wonen de Jebusieten tot vandaag samen met de nakomelingen van Juda in Jeruzalem."
+                    "text": "Maar de nakomelingen van Juda konden de Jebusieten, die in Jeruzalem woonden, niet verdrijven. Zo wonen de Jebusieten tot vandaag samen met de nakomelingen van Juda in Jeruzalem.",
+                    "html": "Maar de nakomelingen van Juda konden de Jebusieten, die in Jeruzalem woonden, niet verdrijven. Zo wonen de Jebusieten tot vandaag samen met de nakomelingen van Juda in Jeruzalem."
                 }
             ]
         },
@@ -2401,8 +2401,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Van Beth-El liep zij naar Luz en verder naar het gebied van de Archieten bij Ataroth.",
-                    "html": "Van Beth-El liep zij naar Luz en verder naar het gebied van de Archieten bij Ataroth."
+                    "text": "Van Beth-El liep zij naar Luz en verder naar het gebied van de Archieten, tot aan Ataroth.",
+                    "html": "Van Beth-El liep zij naar Luz en verder naar het gebied van de Archieten, tot aan Ataroth."
                 },
                 {
                     "verse": 3,
@@ -2441,8 +2441,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij verdreven de Kanaänieten die in Gezer woonden niet. Die wonen tot vandaag tussen de Efraïmieten, maar moeten dwangarbeid verrichten.",
-                    "html": "Zij verdreven de Kanaänieten die in Gezer woonden niet. Die wonen tot vandaag tussen de Efraïmieten, maar moeten dwangarbeid verrichten."
+                    "text": "Zij verdreven de Kanaänieten die in Gezer woonden niet. Die wonen tot vandaag tussen de Efraïmieten, maar zij zijn dienstbaar en moeten schatting betalen.",
+                    "html": "Zij verdreven de Kanaänieten die in Gezer woonden niet. Die wonen tot vandaag tussen de Efraïmieten, maar zij zijn dienstbaar en moeten schatting betalen."
                 }
             ]
         },
@@ -2516,8 +2516,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "In Issaschar en Aser had Manasse Beth-Sean en Jibleam, met de plaatsen eromheen. Het had ook de inwoners van Dor, Endor, Thaänach en Megiddo, met de plaatsen eromheen. Het waren drie heuvelstreken.",
-                    "html": "In Issaschar en Aser had Manasse Beth-Sean en Jibleam, met de plaatsen eromheen. Het had ook de inwoners van Dor, Endor, Thaänach en Megiddo, met de plaatsen eromheen. Het waren drie heuvelstreken."
+                    "text": "In Issaschar en Aser had Manasse Beth-Sean en Jibleam, met de plaatsen eromheen. Het had ook de inwoners van Dor, Endor, Thaänach en Megiddo, met de plaatsen eromheen. Het waren drie landstreken.",
+                    "html": "In Issaschar en Aser had Manasse Beth-Sean en Jibleam, met de plaatsen eromheen. Het had ook de inwoners van Dor, Endor, Thaänach en Megiddo, met de plaatsen eromheen. Het waren drie landstreken."
                 },
                 {
                     "verse": 12,
@@ -2526,8 +2526,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Toen de Israëlieten sterker werden, legden zij de Kanaänieten dwangarbeid op. Maar zij verdreven hen niet helemaal.",
-                    "html": "Toen de Israëlieten sterker werden, legden zij de Kanaänieten dwangarbeid op. Maar zij verdreven hen niet helemaal."
+                    "text": "Toen de Israëlieten sterker werden, maakten zij de Kanaänieten schatplichtig. Maar zij verdreven hen niet helemaal.",
+                    "html": "Toen de Israëlieten sterker werden, maakten zij de Kanaänieten schatplichtig. Maar zij verdreven hen niet helemaal."
                 },
                 {
                     "verse": 14,
@@ -2651,8 +2651,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar En-Rogel.",
-                    "html": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar En-Rogel."
+                    "text": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel.",
+                    "html": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel."
                 },
                 {
                     "verse": 17,
@@ -2772,8 +2772,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Ziklag, Beth-Markaboth, Hazar-Suza,",
-                    "html": "Ziklag, Beth-Markaboth, Hazar-Suza,"
+                    "text": "Ziklag, Beth-Hammerchaboth, Hazar-Suza,",
+                    "html": "Ziklag, Beth-Hammerchaboth, Hazar-Suza,"
                 },
                 {
                     "verse": 6,
@@ -2912,8 +2912,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Hun grens liep van Helef, van de eik bij Zaanannim, over Adami-Nekeb en Jabneël tot Lakkum, en eindigde bij de Jordaan.",
-                    "html": "Hun grens liep van Helef, van de eik bij Zaanannim, over Adami-Nekeb en Jabneël tot Lakkum, en eindigde bij de Jordaan."
+                    "text": "Hun grens liep van Helef, van Allon tot Zaanannim, over Adami-Nekeb en Jabneël tot Lakkum, en eindigde bij de Jordaan.",
+                    "html": "Hun grens liep van Helef, van Allon tot Zaanannim, over Adami-Nekeb en Jabneël tot Lakkum, en eindigde bij de Jordaan."
                 },
                 {
                     "verse": 34,
@@ -3058,8 +3058,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Aan de oostkant van de Jordaan, tegenover Jericho, wezen zij Bezer aan in de woestijn, op de hoogvlakte, uit de stam Ruben. Verder Ramoth in Gilead uit de stam Gad, en Golan in Bazan uit de stam Manasse.",
-                    "html": "Aan de oostkant van de Jordaan, tegenover Jericho, wezen zij Bezer aan in de woestijn, op de hoogvlakte, uit de stam Ruben. Verder Ramoth in Gilead uit de stam Gad, en Golan in Bazan uit de stam Manasse."
+                    "text": "Aan de oostkant van de Jordaan, tegenover Jericho, wezen zij Bezer aan in de woestijn, in de vlakte, uit de stam Ruben. Verder Ramoth in Gilead uit de stam Gad, en Golan in Bazan uit de stam Manasse.",
+                    "html": "Aan de oostkant van de Jordaan, tegenover Jericho, wezen zij Bezer aan in de woestijn, in de vlakte, uit de stam Ruben. Verder Ramoth in Gilead uit de stam Gad, en Golan in Bazan uit de stam Manasse."
                 },
                 {
                     "verse": 9,
@@ -3414,8 +3414,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Met hem gingen tien leiders mee, één voor elke familie uit alle stammen van Israël. Ieder van hen was het hoofd van zijn familie onder de duizenden van Israël.",
-                    "html": "Met hem gingen tien leiders mee, één voor elke familie uit alle stammen van Israël. Ieder van hen was het hoofd van zijn familie onder de duizenden van Israël."
+                    "text": "Met hem gingen tien vorsten mee, één voor elke familie uit alle stammen van Israël. Ieder van hen was het hoofd van zijn familie onder de duizenden van Israël.",
+                    "html": "Met hem gingen tien vorsten mee, één voor elke familie uit alle stammen van Israël. Ieder van hen was het hoofd van zijn familie onder de duizenden van Israël."
                 },
                 {
                     "verse": 15,
@@ -3599,8 +3599,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Weet dan zeker dat de HEERE, jullie God, deze volken niet meer voor jullie uit zal verdrijven. Dan worden zij voor jullie een valstrik en een net, een zweep op jullie rug en doorns in jullie ogen. Dat duurt tot jullie verdwenen zijn uit dit goede land dat de HEERE, jullie God, jullie gegeven heeft.",
-                    "html": "<span class=\"direct-speech\"><i>Weet dan zeker dat de HEERE, jullie God, deze volken niet meer voor jullie uit zal verdrijven. Dan worden zij voor jullie een valstrik en een net, een zweep op jullie rug en doorns in jullie ogen. Dat duurt tot jullie verdwenen zijn uit dit goede land dat de HEERE, jullie God, jullie gegeven heeft.</i></span>"
+                    "text": "Weet dan zeker dat de HEERE, jullie God, deze volken niet meer voor jullie uit zal verdrijven. Dan worden zij voor jullie een valstrik en een net, een zweep in jullie zijden en doorns in jullie ogen. Dat duurt tot jullie verdwenen zijn uit dit goede land dat de HEERE, jullie God, jullie gegeven heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Weet dan zeker dat de HEERE, jullie God, deze volken niet meer voor jullie uit zal verdrijven. Dan worden zij voor jullie een valstrik en een net, een zweep in jullie zijden en doorns in jullie ogen. Dat duurt tot jullie verdwenen zijn uit dit goede land dat de HEERE, jullie God, jullie gegeven heeft.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -3773,8 +3773,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Jozua zei tegen het hele volk: Kijk, deze steen zal een getuige tegen ons zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.",
-                    "html": "Jozua zei tegen het hele volk: <span class=\"direct-speech\"><i>Kijk, deze steen zal een getuige tegen ons zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.</i></span>"
+                    "text": "Jozua zei tegen het hele volk: Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.",
+                    "html": "Jozua zei tegen het hele volk: <span class=\"direct-speech\"><i>Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -3798,8 +3798,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "De beenderen van Jozef, die de Israëlieten uit Egypte hadden meegenomen, begroeven zij in Sichem. Dat was op het stuk land dat Jakob voor honderd zilverstukken had gekocht van de zonen van Hemor, de vader van Sichem. Het was het erfdeel van de nakomelingen van Jozef geworden.",
-                    "html": "De beenderen van Jozef, die de Israëlieten uit Egypte hadden meegenomen, begroeven zij in Sichem. Dat was op het stuk land dat Jakob voor honderd zilverstukken had gekocht van de zonen van Hemor, de vader van Sichem. Het was het erfdeel van de nakomelingen van Jozef geworden."
+                    "text": "De beenderen van Jozef, die de Israëlieten uit Egypte hadden meegenomen, begroeven zij in Sichem. Dat was op het stuk land dat Jakob voor honderd geldstukken had gekocht van de zonen van Hemor, de vader van Sichem. Het was het erfdeel van de nakomelingen van Jozef geworden.",
+                    "html": "De beenderen van Jozef, die de Israëlieten uit Egypte hadden meegenomen, begroeven zij in Sichem. Dat was op het stuk land dat Jakob voor honderd geldstukken had gekocht van de zonen van Hemor, de vader van Sichem. Het was het erfdeel van de nakomelingen van Jozef geworden."
                 },
                 {
                     "verse": 33,

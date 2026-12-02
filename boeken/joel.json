@@ -37,8 +37,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wat de knaagsprinkhaan overliet, heeft de gewone sprinkhaan opgegeten. Wat die overliet, heeft de jonge sprinkhaan opgegeten. En wat die overliet, heeft de kaalvreter opgegeten.",
-                    "html": "<span class=\"direct-speech\"><i>Wat de knaagsprinkhaan overliet, heeft de gewone sprinkhaan opgegeten. Wat die overliet, heeft de jonge sprinkhaan opgegeten. En wat die overliet, heeft de kaalvreter opgegeten.</i></span>"
+                    "text": "Wat de rups overliet, heeft de sprinkhaan opgegeten. Wat de sprinkhaan overliet, heeft de kever opgegeten. En wat de kever overliet, heeft de kruidworm opgegeten.",
+                    "html": "<span class=\"direct-speech\"><i>Wat de rups overliet, heeft de sprinkhaan opgegeten. Wat de sprinkhaan overliet, heeft de kever opgegeten. En wat de kever overliet, heeft de kruidworm opgegeten.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -47,13 +47,13 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Want een volk is opgetrokken tegen mijn land, machtig en niet te tellen. Zijn tanden zijn leeuwentanden en zijn kiezen die van een leeuwin.",
-                    "html": "<span class=\"direct-speech\"><i>Want een volk is opgetrokken tegen mijn land, machtig en niet te tellen. Zijn tanden zijn leeuwentanden en zijn kiezen die van een leeuwin.</i></span>"
+                    "text": "Want een volk is opgetrokken tegen mijn land, machtig en niet te tellen. Zijn tanden zijn leeuwentanden en zijn kiezen die van een oude leeuw.",
+                    "html": "<span class=\"direct-speech\"><i>Want een volk is opgetrokken tegen mijn land, machtig en niet te tellen. Zijn tanden zijn leeuwentanden en zijn kiezen die van een oude leeuw.</i></span>"
                 },
                 {
                     "verse": 7,
-                    "text": "Het heeft mijn wijnstok verwoest en mijn vijgenboom kaalgevreten. Het heeft hem helemaal geschild en omvergegooid; zijn takken zijn wit geworden.",
-                    "html": "<span class=\"direct-speech\"><i>Het heeft mijn wijnstok verwoest en mijn vijgenboom kaalgevreten. Het heeft hem helemaal geschild en omvergegooid; zijn takken zijn wit geworden.</i></span>"
+                    "text": "Het heeft mijn wijnstok verwoest en mijn vijgenboom tot schuim gemaakt. Het heeft hem helemaal ontbloot en omvergegooid; zijn takken zijn wit geworden.",
+                    "html": "<span class=\"direct-speech\"><i>Het heeft mijn wijnstok verwoest en mijn vijgenboom tot schuim gemaakt. Het heeft hem helemaal ontbloot en omvergegooid; zijn takken zijn wit geworden.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -221,8 +221,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Breng het volk bijeen en heilig de bijeenkomst. Roep de oudsten samen, breng de kinderen bijeen en de baby's aan de borst. Laat de bruidegom uit zijn kamer komen en de bruid uit haar slaapkamer.",
-                    "html": "<span class=\"direct-speech\"><i>Breng het volk bijeen en heilig de bijeenkomst. Roep de oudsten samen, breng de kinderen bijeen en de baby's aan de borst. Laat de bruidegom uit zijn kamer komen en de bruid uit haar slaapkamer.</i></span>"
+                    "text": "Breng het volk bijeen en heilig de gemeente. Roep de oudsten samen, breng de kinderen bijeen en de baby's aan de borst. Laat de bruidegom uit zijn kamer komen en de bruid uit haar slaapkamer.",
+                    "html": "<span class=\"direct-speech\"><i>Breng het volk bijeen en heilig de gemeente. Roep de oudsten samen, breng de kinderen bijeen en de baby's aan de borst. Laat de bruidegom uit zijn kamer komen en de bruid uit haar slaapkamer.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -326,8 +326,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Want kijk, in die dagen en in die tijd zal ik het lot van Juda en Jeruzalem keren.",
-                    "html": "<span class=\"god-speaks\"><i>Want kijk, in die dagen en in die tijd zal ik het lot van Juda en Jeruzalem keren.</i></span>"
+                    "text": "Want kijk, in die dagen en in die tijd zal ik de gevangenschap van Juda en Jeruzalem keren.",
+                    "html": "<span class=\"god-speaks\"><i>Want kijk, in die dagen en in die tijd zal ik de gevangenschap van Juda en Jeruzalem keren.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -371,8 +371,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Smeed jullie ploegen om tot zwaarden en jullie snoeimessen tot speren. Laat de zwakke zeggen: ik ben een held.",
-                    "html": "<span class=\"god-speaks\"><i>Smeed jullie ploegen om tot zwaarden en jullie snoeimessen tot speren. Laat de zwakke zeggen: <span class=\"direct-speech\"><i>ik ben een held.</i></span></i></span>"
+                    "text": "Smeed jullie spaden om tot zwaarden en jullie sikkels tot speren. Laat de zwakke zeggen: ik ben een held.",
+                    "html": "<span class=\"god-speaks\"><i>Smeed jullie spaden om tot zwaarden en jullie sikkels tot speren. Laat de zwakke zeggen: <span class=\"direct-speech\"><i>ik ben een held.</i></span></i></span>"
                 },
                 {
                     "verse": 11,
@@ -381,8 +381,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Laat de volken opstaan en optrekken naar het dal van Josafat. Want daar zal ik zitten om alle volken van rondom te oordelen.",
-                    "html": "<span class=\"god-speaks\"><i>Laat de volken opstaan en optrekken naar het dal van Josafat. Want daar zal ik zitten om alle volken van rondom te oordelen.</i></span>"
+                    "text": "De volken zullen opstaan en optrekken naar het dal van Josafat. Maar daar zal ik zitten om alle volken van rondom te oordelen.",
+                    "html": "<span class=\"god-speaks\"><i>De volken zullen opstaan en optrekken naar het dal van Josafat. Maar daar zal ik zitten om alle volken van rondom te oordelen.</i></span>"
                 },
                 {
                     "verse": 13,

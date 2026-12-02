@@ -22,8 +22,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in de burcht van Susan.",
-                    "html": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in de burcht van Susan."
+                    "text": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in het paleis in Susan.",
+                    "html": "Dit is de geschiedenis van Nehemia, de zoon van Hachalja. In de maand Chisleu, in het twintigste jaar, was ik in het paleis in Susan."
                 },
                 {
                     "verse": 2,
@@ -322,8 +322,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Na hem herstelden de priesters die in de omgeving woonden.",
-                    "html": "Na hem herstelden de priesters die in de omgeving woonden."
+                    "text": "Na hem herstelden de priesters die in de vlakke velden woonden.",
+                    "html": "Na hem herstelden de priesters die in de vlakke velden woonden."
                 },
                 {
                     "verse": 23,
@@ -457,8 +457,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de open plaatsen. Ik zette hen per familie op, met hun zwaarden, speren en bogen.",
-                    "html": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de open plaatsen. Ik zette hen per familie op, met hun zwaarden, speren en bogen."
+                    "text": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de hoogten. Ik zette hen per familie op, met hun zwaarden, speren en bogen.",
+                    "html": "Daarom stelde ik het volk op in de lage plekken achter de muur en op de hoogten. Ik zette hen per familie op, met hun zwaarden, speren en bogen."
                 },
                 {
                     "verse": 14,
@@ -577,8 +577,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Ook ik, mijn broers en mijn knechten lenen hun geld en graan. Laten wij deze schuldlast toch loslaten.",
-                    "html": "<span class=\"direct-speech\"><i>Ook ik, mijn broers en mijn knechten lenen hun geld en graan. Laten wij deze schuldlast toch loslaten.</i></span>"
+                    "text": "Ik, mijn broers en mijn knechten, eisen wij ook geld en graan van hen? Laten wij deze schuldlast toch loslaten.",
+                    "html": "<span class=\"direct-speech\"><i>Ik, mijn broers en mijn knechten, eisen wij ook geld en graan van hen? Laten wij deze schuldlast toch loslaten.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -672,8 +672,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Daarin stond: Onder de volken wordt gezegd, en Gasmu zegt het ook, dat jij en de Joden in opstand willen komen. Daarom bouw je de muur, en je wilt hun koning worden.",
-                    "html": "Daarin stond: <span class=\"direct-speech\"><i>Onder de volken wordt gezegd, en Gasmu zegt het ook, dat jij en de Joden in opstand willen komen. Daarom bouw je de muur, en je wilt hun koning worden.</i></span>"
+                    "text": "Daarin stond: Onder de volken wordt gezegd, en Gasmu zegt het ook, dat jij en de Joden in opstand willen komen. Daarom bouw je de muur, en je wilt hun koning worden, zoals het zich laat aanzien.",
+                    "html": "Daarin stond: <span class=\"direct-speech\"><i>Onder de volken wordt gezegd, en Gasmu zegt het ook, dat jij en de Joden in opstand willen komen. Daarom bouw je de muur, en je wilt hun koning worden, zoals het zich laat aanzien.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1240,8 +1240,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Sinds de dagen van Jozua, de zoon van Nun, hadden de Israëlieten dat niet meer gedaan. Er was heel grote blijdschap.",
-                    "html": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Sinds de dagen van Jozua, de zoon van Nun, hadden de Israëlieten dat niet meer gedaan. Er was heel grote blijdschap."
+                    "text": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Zo hadden de Israëlieten het niet gedaan sinds de dagen van Jesua, de zoon van Nun, tot op die dag. Er was heel grote blijdschap.",
+                    "html": "De hele vergadering van teruggekeerde ballingen maakte loofhutten en woonde daarin. Zo hadden de Israëlieten het niet gedaan sinds de dagen van Jesua, de zoon van Nun, tot op die dag. Er was heel grote blijdschap."
                 },
                 {
                     "verse": 19,
@@ -1299,8 +1299,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en alles wat daarin leeft. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.",
-                    "html": "<span class=\"direct-speech\"><i>U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en alles wat daarin leeft. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.</i></span>"
+                    "text": "U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en heel hun leger. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.",
+                    "html": "<span class=\"direct-speech\"><i>U alleen bent de HEERE. U hebt de hemel gemaakt, de hoogste hemel en heel hun leger. U maakte de aarde en alles wat daarop is, de zeeën en alles wat daarin is. U houdt dat alles in leven, en de hemelse legers aanbidden U.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1384,8 +1384,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land dat U aan hun voorouders beloofd had.",
-                    "html": "<span class=\"direct-speech\"><i>U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land dat U aan hun voorouders beloofd had.</i></span>"
+                    "text": "U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land waarvan U tegen hun voorouders gezegd had dat zij het zouden binnengaan om het in bezit te nemen.",
+                    "html": "<span class=\"direct-speech\"><i>U maakte hun kinderen zo talrijk als de sterren aan de hemel. U bracht hen in het land waarvan U tegen hun voorouders gezegd had dat zij het zouden binnengaan om het in bezit te nemen.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -1520,8 +1520,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï van de zonen van Henadad, en Kadmiël,",
-                    "html": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï van de zonen van Henadad, en Kadmiël,"
+                    "text": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï, en van de zonen van Henadad: Kadmiël,",
+                    "html": "De Levieten waren: Jesua, de zoon van Azanja, Binnuï, en van de zonen van Henadad: Kadmiël,"
                 },
                 {
                     "verse": 10,
@@ -1870,8 +1870,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Van de Levieten woonden sommige groepen uit Juda bij Benjamin.",
-                    "html": "Van de Levieten woonden sommige groepen uit Juda bij Benjamin."
+                    "text": "Van de Levieten woonden sommigen in de delen van Juda en van Benjamin.",
+                    "html": "Van de Levieten woonden sommigen in de delen van Juda en van Benjamin."
                 }
             ]
         },
@@ -2158,8 +2158,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de vergadering van God mochten komen.",
-                    "html": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de vergadering van God mochten komen."
+                    "text": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de gemeente van God mochten komen.",
+                    "html": "Op die dag las men uit het boek van Mozes voor aan het volk. Daarin stond geschreven dat Ammonieten en Moabieten nooit in de gemeente van God mochten komen."
                 },
                 {
                     "verse": 2,
@@ -2233,8 +2233,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Er woonden ook mensen uit Tyrus, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem.",
-                    "html": "Er woonden ook mensen uit Tyrus, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem."
+                    "text": "Er waren ook mensen uit Tyrus in de stad, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem.",
+                    "html": "Er waren ook mensen uit Tyrus in de stad, die vis en allerlei koopwaar aanvoerden. Zij verkochten dat op de sabbat aan de mensen van Juda en in Jeruzalem."
                 },
                 {
                     "verse": 17,

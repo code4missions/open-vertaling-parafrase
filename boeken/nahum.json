@@ -67,8 +67,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij zijn verstrengeld als doornen en dronken van de wijn. Toch worden zij helemaal verteerd als droge stoppels.",
-                    "html": "<span class=\"direct-speech\"><i>Zij zijn verstrengeld als doornen en dronken van de wijn. Toch worden zij helemaal verteerd als droge stoppels.</i></span>"
+                    "text": "Omdat zij verstrengeld zijn als doornen en dronken zijn, zoals zij gewoonlijk dronken zijn, worden zij helemaal verteerd als droge stoppels.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat zij verstrengeld zijn als doornen en dronken zijn, zoals zij gewoonlijk dronken zijn, worden zij helemaal verteerd als droge stoppels.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -77,8 +77,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij afgesneden en verdwijnen zij. Ik heb je vernederd, maar ik zal je niet meer vernederen.",
-                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij afgesneden en verdwijnen zij. Ik heb je vernederd, maar ik zal je niet meer vernederen.</i></span>"
+                    "text": "Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij geschoren en hij zal voorbijgaan. Ik heb je vernederd, maar ik zal je niet meer vernederen.",
+                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE: al zijn zij sterk en talrijk, toch worden zij geschoren en hij zal voorbijgaan. Ik heb je vernederd, maar ik zal je niet meer vernederen.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -158,13 +158,13 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten verbleken.",
-                    "html": "<span class=\"direct-speech\"><i>Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten verbleken.</i></span>"
+                    "text": "Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten betrekken als een pot.",
+                    "html": "<span class=\"direct-speech\"><i>Zij is leeggehaald, ja leeggeplunderd en uitgeput. Het hart smelt en de knieën knikken. Alle heupen beven van pijn en alle gezichten betrekken als een pot.</i></span>"
                 },
                 {
                     "verse": 11,
-                    "text": "Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de leeuwin en de welp, en niemand joeg hen schrik aan.",
-                    "html": "<span class=\"direct-speech\"><i>Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de leeuwin en de welp, en niemand joeg hen schrik aan.</i></span>"
+                    "text": "Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de oude leeuw en de leeuwenwelp, en niemand joeg hen schrik aan.",
+                    "html": "<span class=\"direct-speech\"><i>Waar is nu het hol van de leeuwen, de weide van de jonge leeuwen? Daar liepen de leeuw, de oude leeuw en de leeuwenwelp, en niemand joeg hen schrik aan.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -254,8 +254,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Kijk, je volk in je midden is krachteloos geworden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.",
-                    "html": "<span class=\"direct-speech\"><i>Kijk, je volk in je midden is krachteloos geworden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.</i></span>"
+                    "text": "Kijk, je volk in je midden zal als vrouwen worden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, je volk in je midden zal als vrouwen worden. De poorten van je land staan wijd open voor je vijanden. Het vuur verteert je grendels.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -284,8 +284,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Er is geen genezing voor je wond; je verwonding is dodelijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?",
-                    "html": "<span class=\"direct-speech\"><i>Er is geen genezing voor je wond; je verwonding is dodelijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?</i></span>"
+                    "text": "Er is geen genezing voor je wond; je verwonding is pijnlijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?",
+                    "html": "<span class=\"direct-speech\"><i>Er is geen genezing voor je wond; je verwonding is pijnlijk. Iedereen die het bericht over je hoort, klapt in de handen. Want over wie is jouw kwaad niet steeds heen gegaan?</i></span>"
                 }
             ]
         }

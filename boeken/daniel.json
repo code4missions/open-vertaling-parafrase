@@ -92,8 +92,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Na die tien dagen zag men dat zij er beter uitzagen. Zij waren gezonder dan alle jonge mannen die het eten van de koning aten.",
-                    "html": "Na die tien dagen zag men dat zij er beter uitzagen. Zij waren gezonder dan alle jonge mannen die het eten van de koning aten."
+                    "text": "Na die tien dagen zag men dat zij er beter uitzagen. Zij waren vetter dan alle jonge mannen die het eten van de koning aten.",
+                    "html": "Na die tien dagen zag men dat zij er beter uitzagen. Zij waren vetter dan alle jonge mannen die het eten van de koning aten."
                 },
                 {
                     "verse": 16,
@@ -161,8 +161,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De koning zei tegen hen: Ik heb een droom gehad. Mijn geest is onrustig, want ik wil weten wat die droom betekent.",
-                    "html": "De koning zei tegen hen: <span class=\"direct-speech\"><i>Ik heb een droom gehad. Mijn geest is onrustig, want ik wil weten wat die droom betekent.</i></span>"
+                    "text": "De koning zei tegen hen: Ik heb een droom gehad. Mijn geest is onrustig, want ik wil die droom weten.",
+                    "html": "De koning zei tegen hen: <span class=\"direct-speech\"><i>Ik heb een droom gehad. Mijn geest is onrustig, want ik wil die droom weten.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -306,8 +306,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Het hoofd van dit beeld was van zuiver goud, zijn borst en zijn armen van zilver, zijn buik en zijn heupen van brons.",
-                    "html": "<span class=\"direct-speech\"><i>Het hoofd van dit beeld was van zuiver goud, zijn borst en zijn armen van zilver, zijn buik en zijn heupen van brons.</i></span>"
+                    "text": "Het hoofd van dit beeld was van zuiver goud, zijn borst en zijn armen van zilver, zijn buik en zijn dijen van brons.",
+                    "html": "<span class=\"direct-speech\"><i>Het hoofd van dit beeld was van zuiver goud, zijn borst en zijn armen van zilver, zijn buik en zijn dijen van brons.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -361,8 +361,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "U zag ijzer vermengd met natte klei. Zij zullen zich wel door huwelijken vermengen, maar zij zullen niet aan elkaar hechten, net zoals ijzer zich niet met klei vermengt.",
-                    "html": "<span class=\"direct-speech\"><i>U zag ijzer vermengd met natte klei. Zij zullen zich wel door huwelijken vermengen, maar zij zullen niet aan elkaar hechten, net zoals ijzer zich niet met klei vermengt.</i></span>"
+                    "text": "U zag ijzer vermengd met natte klei. Zij zullen zich wel door menselijk zaad vermengen, maar zij zullen niet aan elkaar hechten, net zoals ijzer zich niet met klei vermengt.",
+                    "html": "<span class=\"direct-speech\"><i>U zag ijzer vermengd met natte klei. Zij zullen zich wel door menselijk zaad vermengen, maar zij zullen niet aan elkaar hechten, net zoals ijzer zich niet met klei vermengt.</i></span>"
                 },
                 {
                     "verse": 44,
@@ -376,8 +376,8 @@
                 },
                 {
                     "verse": 46,
-                    "text": "Toen viel koning Nebukadnezar op zijn gezicht en boog zich voor Daniël. Hij gaf bevel dat men hem een graanoffer en aangename wierook zou brengen.",
-                    "html": "Toen viel koning Nebukadnezar op zijn gezicht en boog zich voor Daniël. Hij gaf bevel dat men hem een graanoffer en aangename wierook zou brengen."
+                    "text": "Toen viel koning Nebukadnezar op zijn gezicht en aanbad Daniël. Hij gaf bevel dat men hem met een graanoffer en aangename wierook een drankoffer zou brengen.",
+                    "html": "Toen viel koning Nebukadnezar op zijn gezicht en aanbad Daniël. Hij gaf bevel dat men hem met een graanoffer en aangename wierook een drankoffer zou brengen."
                 },
                 {
                     "verse": 47,
@@ -436,8 +436,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Straks horen jullie het geluid van hoorn, fluit, citer, luit, harp, doedelzak en allerlei andere muziek. Dan moeten jullie neervallen en het gouden beeld aanbidden dat koning Nebukadnezar heeft neergezet.",
-                    "html": "<span class=\"direct-speech\"><i>Straks horen jullie het geluid van hoorn, fluit, citer, luit, harp, doedelzak en allerlei andere muziek. Dan moeten jullie neervallen en het gouden beeld aanbidden dat koning Nebukadnezar heeft neergezet.</i></span>"
+                    "text": "Straks horen jullie het geluid van hoorn, fluit, citer, vedel, harp, samenzang en allerlei andere muziek. Dan moeten jullie neervallen en het gouden beeld aanbidden dat koning Nebukadnezar heeft neergezet.",
+                    "html": "<span class=\"direct-speech\"><i>Straks horen jullie het geluid van hoorn, fluit, citer, vedel, harp, samenzang en allerlei andere muziek. Dan moeten jullie neervallen en het gouden beeld aanbidden dat koning Nebukadnezar heeft neergezet.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -446,8 +446,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Daarom vielen alle volken, naties en talen op dat moment neer. Zij hoorden het geluid van hoorn, fluit, citer, luit, harp en allerlei andere muziek. Zij aanbaden het gouden beeld dat koning Nebukadnezar had neergezet.",
-                    "html": "Daarom vielen alle volken, naties en talen op dat moment neer. Zij hoorden het geluid van hoorn, fluit, citer, luit, harp en allerlei andere muziek. Zij aanbaden het gouden beeld dat koning Nebukadnezar had neergezet."
+                    "text": "Daarom vielen alle volken, naties en talen op dat moment neer. Zij hoorden het geluid van hoorn, fluit, citer, vedel, harp en allerlei andere muziek. Zij aanbaden het gouden beeld dat koning Nebukadnezar had neergezet.",
+                    "html": "Daarom vielen alle volken, naties en talen op dat moment neer. Zij hoorden het geluid van hoorn, fluit, citer, vedel, harp en allerlei andere muziek. Zij aanbaden het gouden beeld dat koning Nebukadnezar had neergezet."
                 },
                 {
                     "verse": 8,
@@ -461,8 +461,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Koning, u hebt bevolen dat iedereen moet neervallen en het gouden beeld moet aanbidden. Dat moet zodra men het geluid hoort van hoorn, fluit, citer, luit, harp, doedelzak en allerlei andere muziek.",
-                    "html": "<span class=\"direct-speech\"><i>Koning, u hebt bevolen dat iedereen moet neervallen en het gouden beeld moet aanbidden. Dat moet zodra men het geluid hoort van hoorn, fluit, citer, luit, harp, doedelzak en allerlei andere muziek.</i></span>"
+                    "text": "Koning, u hebt bevolen dat iedereen moet neervallen en het gouden beeld moet aanbidden. Dat moet zodra men het geluid hoort van hoorn, fluit, citer, vedel, harp, samenzang en allerlei andere muziek.",
+                    "html": "<span class=\"direct-speech\"><i>Koning, u hebt bevolen dat iedereen moet neervallen en het gouden beeld moet aanbidden. Dat moet zodra men het geluid hoort van hoorn, fluit, citer, vedel, harp, samenzang en allerlei andere muziek.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -486,8 +486,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Welnu, straks horen jullie het geluid van de hoorn, de fluit, de citer, de vedel, de harp, het samenspel en allerlei soorten muziek. Als jullie dan klaarstaan om neer te vallen en het beeld te aanbidden dat ik gemaakt heb, dan is het goed. Maar als jullie het niet aanbidden, worden jullie op datzelfde moment in de brandende oven gegooid. En welke god zou jullie uit mijn handen kunnen redden?",
-                    "html": "<span class=\"direct-speech\"><i>Welnu, straks horen jullie het geluid van de hoorn, de fluit, de citer, de vedel, de harp, het samenspel en allerlei soorten muziek. Als jullie dan klaarstaan om neer te vallen en het beeld te aanbidden dat ik gemaakt heb, dan is het goed. Maar als jullie het niet aanbidden, worden jullie op datzelfde moment in de brandende oven gegooid. En welke god zou jullie uit mijn handen kunnen redden?</i></span>"
+                    "text": "Welnu, straks horen jullie het geluid van de hoorn, de fluit, de citer, de vedel, de harp, de samenzang en allerlei soorten muziek. Als jullie dan klaarstaan om neer te vallen en het beeld te aanbidden dat ik gemaakt heb, dan is het goed. Maar als jullie het niet aanbidden, worden jullie op datzelfde moment in de brandende oven gegooid. En welke god zou jullie uit mijn handen kunnen redden?",
+                    "html": "<span class=\"direct-speech\"><i>Welnu, straks horen jullie het geluid van de hoorn, de fluit, de citer, de vedel, de harp, de samenzang en allerlei soorten muziek. Als jullie dan klaarstaan om neer te vallen en het beeld te aanbidden dat ik gemaakt heb, dan is het goed. Maar als jullie het niet aanbidden, worden jullie op datzelfde moment in de brandende oven gegooid. En welke god zou jullie uit mijn handen kunnen redden?</i></span>"
                 },
                 {
                     "verse": 16,
@@ -726,8 +726,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Na twaalf maanden wandelde hij op het dak van het koninklijk paleis in Babel.",
-                    "html": "Na twaalf maanden wandelde hij op het dak van het koninklijk paleis in Babel."
+                    "text": "Na twaalf maanden wandelde hij op het koninklijk paleis van Babel.",
+                    "html": "Na twaalf maanden wandelde hij op het koninklijk paleis van Babel."
                 },
                 {
                     "verse": 30,
@@ -1007,8 +1007,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Toen Daniël hoorde dat het document ondertekend was, ging hij naar zijn huis. In zijn bovenkamer stonden de vensters open in de richting van Jeruzalem. Drie keer per dag knielde hij neer, bad hij en dankte hij zijn God, precies zoals hij daarvoor ook gedaan had.",
-                    "html": "Toen Daniël hoorde dat het document ondertekend was, ging hij naar zijn huis. In zijn bovenkamer stonden de vensters open in de richting van Jeruzalem. Drie keer per dag knielde hij neer, bad hij en dankte hij zijn God, precies zoals hij daarvoor ook gedaan had."
+                    "text": "Toen Daniël hoorde dat het document ondertekend was, ging hij naar zijn huis. In zijn bovenkamer stonden de vensters open in de richting van Jeruzalem. Drie keer per dag knielde hij neer, bad hij en deed hij belijdenis voor zijn God, precies zoals hij daarvoor ook gedaan had.",
+                    "html": "Toen Daniël hoorde dat het document ondertekend was, ging hij naar zijn huis. In zijn bovenkamer stonden de vensters open in de richting van Jeruzalem. Drie keer per dag knielde hij neer, bad hij en deed hij belijdenis voor zijn God, precies zoals hij daarvoor ook gedaan had."
                 },
                 {
                     "verse": 12,
@@ -1192,8 +1192,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Ik, Daniël, voelde mij diep verontrust en de beelden die ik zag, maakten mij bang.",
-                    "html": "<span class=\"direct-speech\"><i>Ik, Daniël, voelde mij diep verontrust en de beelden die ik zag, maakten mij bang.</i></span>"
+                    "text": "Bij mij, Daniël, werd de geest doorstoken midden in het lichaam, en de beelden die ik zag, maakten mij bang.",
+                    "html": "<span class=\"direct-speech\"><i>Bij mij, Daniël, werd de geest doorstoken midden in het lichaam, en de beelden die ik zag, maakten mij bang.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -1227,8 +1227,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Dat duurde tot de Oude van dagen kwam en het recht aan de heiligen van de Allerhoogste gegeven werd. Toen kwam de vastgestelde tijd dat de heiligen het Rijk bezaten.",
-                    "html": "<span class=\"direct-speech\"><i>Dat duurde tot de Oude van dagen kwam en het recht aan de heiligen van de Allerhoogste gegeven werd. Toen kwam de vastgestelde tijd dat de heiligen het Rijk bezaten.</i></span>"
+                    "text": "Dat duurde tot de Oude van dagen kwam en het recht aan de heiligen van de hoge plaatsen gegeven werd. Toen kwam de vastgestelde tijd dat de heiligen het Rijk bezaten.",
+                    "html": "<span class=\"direct-speech\"><i>Dat duurde tot de Oude van dagen kwam en het recht aan de heiligen van de hoge plaatsen gegeven werd. Toen kwam de vastgestelde tijd dat de heiligen het Rijk bezaten.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -1242,8 +1242,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Hij zal woorden spreken tegen de Allerhoogste. Hij zal de heiligen van de Allerhoogste onderdrukken. Hij zal proberen de tijden en de wet te veranderen. Zij zullen in zijn hand gegeven worden voor een tijd, twee tijden en een halve tijd.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal woorden spreken tegen de Allerhoogste. Hij zal de heiligen van de Allerhoogste onderdrukken. Hij zal proberen de tijden en de wet te veranderen. Zij zullen in zijn hand gegeven worden voor een tijd, twee tijden en een halve tijd.</i></span>"
+                    "text": "Hij zal woorden spreken tegen de Allerhoogste. Hij zal de heiligen van de hoge plaatsen onderdrukken. Hij zal proberen de tijden en de wet te veranderen. Zij zullen in zijn hand gegeven worden voor een tijd, tijden en een deel van een tijd.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal woorden spreken tegen de Allerhoogste. Hij zal de heiligen van de hoge plaatsen onderdrukken. Hij zal proberen de tijden en de wet te veranderen. Zij zullen in zijn hand gegeven worden voor een tijd, tijden en een deel van een tijd.</i></span>"
                 },
                 {
                     "verse": 26,
@@ -1252,8 +1252,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Maar het rijk, de macht en de grootheid van alle koninkrijken onder de hemel worden gegeven aan het volk van de Allerhoogste, aan Zijn heiligen. Hun Rijk zal een eeuwig Rijk zijn en alle machten zullen Hem eren en gehoorzamen.",
-                    "html": "<span class=\"direct-speech\"><i>Maar het rijk, de macht en de grootheid van alle koninkrijken onder de hemel worden gegeven aan het volk van de Allerhoogste, aan Zijn heiligen. Hun Rijk zal een eeuwig Rijk zijn en alle machten zullen Hem eren en gehoorzamen.</i></span>"
+                    "text": "Maar het rijk, de macht en de grootheid van alle koninkrijken onder de hemel worden gegeven aan het volk van de heiligen van de hoge plaatsen. Hun Rijk zal een eeuwig Rijk zijn en alle machten zullen Hem eren en gehoorzamen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar het rijk, de macht en de grootheid van alle koninkrijken onder de hemel worden gegeven aan het volk van de heiligen van de hoge plaatsen. Hun Rijk zal een eeuwig Rijk zijn en alle machten zullen Hem eren en gehoorzamen.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -1288,8 +1288,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Ik keek op en zag, en kijk, er stond een ram bij het kanaal. Hij had twee hoorns. Die twee hoorns waren hoog, maar de een was hoger dan de ander. De hoogste kwam als laatste op.",
-                    "html": "<span class=\"direct-speech\"><i>Ik keek op en zag, en kijk, er stond een ram bij het kanaal. Hij had twee hoorns. Die twee hoorns waren hoog, maar de een was hoger dan de ander. De hoogste kwam als laatste op.</i></span>"
+                    "text": "Ik keek op en zag, en kijk, er stond een ram bij de rivier. Hij had twee hoorns. Die twee hoorns waren hoog, maar de een was hoger dan de ander. De hoogste kwam als laatste op.",
+                    "html": "<span class=\"direct-speech\"><i>Ik keek op en zag, en kijk, er stond een ram bij de rivier. Hij had twee hoorns. Die twee hoorns waren hoog, maar de een was hoger dan de ander. De hoogste kwam als laatste op.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -1303,8 +1303,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Hij kwam bij de ram met de twee hoorns die ik bij het kanaal had zien staan. Hij rende woedend en met volle kracht op hem af.",
-                    "html": "<span class=\"direct-speech\"><i>Hij kwam bij de ram met de twee hoorns die ik bij het kanaal had zien staan. Hij rende woedend en met volle kracht op hem af.</i></span>"
+                    "text": "Hij kwam bij de ram met de twee hoorns die ik bij de rivier had zien staan. Hij rende woedend en met volle kracht op hem af.",
+                    "html": "<span class=\"direct-speech\"><i>Hij kwam bij de ram met de twee hoorns die ik bij de rivier had zien staan. Hij rende woedend en met volle kracht op hem af.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1343,8 +1343,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Hij zei tegen mij: Tot tweeduizend driehonderd avonden en morgens. Dan zal het heiligdom weer in ere hersteld worden.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zei tegen mij: <span class=\"angel-speaks\"><i>Tot tweeduizend driehonderd avonden en morgens. Dan zal het heiligdom weer in ere hersteld worden.</i></span></i></span>"
+                    "text": "Hij zei tegen mij: Tot tweeduizend driehonderd avonden en morgens. Dan zal het heiligdom gerechtvaardigd worden.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zei tegen mij: <span class=\"angel-speaks\"><i>Tot tweeduizend driehonderd avonden en morgens. Dan zal het heiligdom gerechtvaardigd worden.</i></span></i></span>"
                 },
                 {
                     "verse": 15,
@@ -1353,8 +1353,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Ik hoorde over het kanaal de Ulai een mensenstem die riep: Gabriël, laat deze man het visioen begrijpen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik hoorde over het kanaal de Ulai een mensenstem die riep: <span class=\"direct-speech\"><i>Gabriël, laat deze man het visioen begrijpen.</i></span></i></span>"
+                    "text": "Ik hoorde over de Ulai een mensenstem die riep: Gabriël, laat deze man het visioen begrijpen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik hoorde over de Ulai een mensenstem die riep: <span class=\"direct-speech\"><i>Gabriël, laat deze man het visioen begrijpen.</i></span></i></span>"
                 },
                 {
                     "verse": 17,
@@ -1388,8 +1388,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Aan het einde van hun heerschappij, als de afvalligen de maat vol gemaakt hebben, zal er een koning opstaan. Hij zal brutaal zijn en bedreven in listen.",
-                    "html": "<span class=\"direct-speech\"><i>Aan het einde van hun heerschappij, als de afvalligen de maat vol gemaakt hebben, zal er een koning opstaan. Hij zal brutaal zijn en bedreven in listen.</i></span>"
+                    "text": "Aan het einde van hun heerschappij, als de afvalligen de maat vol gemaakt hebben, zal er een koning opstaan. Hij zal brutaal zijn en raadsels begrijpen.",
+                    "html": "<span class=\"direct-speech\"><i>Aan het einde van hun heerschappij, als de afvalligen de maat vol gemaakt hebben, zal er een koning opstaan. Hij zal brutaal zijn en raadsels begrijpen.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -1483,8 +1483,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Heel Israël heeft Uw wet overtreden en is afgeweken. Zij luisterden niet naar Uw stem. Daarom is over ons de vloek uitgestort die opgeschreven staat in de wet van Mozes, de knecht van God. Want wij hebben tegen Hem gezondigd.",
-                    "html": "<span class=\"direct-speech\"><i>Heel Israël heeft Uw wet overtreden en is afgeweken. Zij luisterden niet naar Uw stem. Daarom is over ons de vloek uitgestort die opgeschreven staat in de wet van Mozes, de knecht van God. Want wij hebben tegen Hem gezondigd.</i></span>"
+                    "text": "Heel Israël heeft Uw wet overtreden en is afgeweken. Zij luisterden niet naar Uw stem. Daarom zijn over ons de vloek en de eed uitgestort die opgeschreven staan in de wet van Mozes, de knecht van God. Want wij hebben tegen Hem gezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Heel Israël heeft Uw wet overtreden en is afgeweken. Zij luisterden niet naar Uw stem. Daarom zijn over ons de vloek en de eed uitgestort die opgeschreven staan in de wet van Mozes, de knecht van God. Want wij hebben tegen Hem gezondigd.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -1599,13 +1599,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Op de vierentwintigste dag van de eerste maand stond ik aan de oever van de grote rivier, de Tigris.",
-                    "html": "<span class=\"direct-speech\"><i>Op de vierentwintigste dag van de eerste maand stond ik aan de oever van de grote rivier, de Tigris.</i></span>"
+                    "text": "Op de vierentwintigste dag van de eerste maand stond ik aan de oever van de grote rivier, de Hiddekel.",
+                    "html": "<span class=\"direct-speech\"><i>Op de vierentwintigste dag van de eerste maand stond ik aan de oever van de grote rivier, de Hiddekel.</i></span>"
                 },
                 {
                     "verse": 5,
-                    "text": "Ik keek op en zag, en kijk, daar stond een Man in linnen kleren. Zijn middel was omgord met goud uit Ufaz.",
-                    "html": "<span class=\"direct-speech\"><i>Ik keek op en zag, en kijk, daar stond een Man in linnen kleren. Zijn middel was omgord met goud uit Ufaz.</i></span>"
+                    "text": "Ik keek op en zag, en kijk, daar stond een Man in linnen kleren. Zijn middel was omgord met fijn goud uit Ufaz.",
+                    "html": "<span class=\"direct-speech\"><i>Ik keek op en zag, en kijk, daar stond een Man in linnen kleren. Zijn middel was omgord met fijn goud uit Ufaz.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -1619,8 +1619,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Ik bleef alleen achter en zag dit grote visioen. Er bleef geen kracht in mij over. Mijn gezicht werd lijkbleek en ik hield geen kracht meer.",
-                    "html": "<span class=\"direct-speech\"><i>Ik bleef alleen achter en zag dit grote visioen. Er bleef geen kracht in mij over. Mijn gezicht werd lijkbleek en ik hield geen kracht meer.</i></span>"
+                    "text": "Ik bleef alleen achter en zag dit grote visioen. Er bleef geen kracht in mij over. Mijn schoonheid veranderde in verderf en ik hield geen kracht meer.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bleef alleen achter en zag dit grote visioen. Er bleef geen kracht in mij over. Mijn schoonheid veranderde in verderf en ik hield geen kracht meer.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -1684,8 +1684,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Maar ik zal je vertellen wat opgeschreven staat in het boek van de waarheid. Er is niemand die mij daarbij helpt, behalve Michaël, jullie vorst.",
-                    "html": "<span class=\"direct-speech\"><i>Maar ik zal je vertellen wat opgeschreven staat in het boek van de waarheid. Er is niemand die mij daarbij helpt, behalve Michaël, jullie vorst.</i></span>"
+                    "text": "Maar ik zal je vertellen wat opgeschreven staat in het boek van de waarheid. Er is niemand die mij tegen hen helpt, behalve Michaël, jullie vorst.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik zal je vertellen wat opgeschreven staat in het boek van de waarheid. Er is niemand die mij tegen hen helpt, behalve Michaël, jullie vorst.</i></span>"
                 }
             ]
         },
@@ -1753,8 +1753,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "De koning van het Noorden zal het koninkrijk van het Zuiden binnenvallen, maar hij zal naar zijn eigen land terugkeren.",
-                    "html": "<span class=\"angel-speaks\"><i>De koning van het Noorden zal het koninkrijk van het Zuiden binnenvallen, maar hij zal naar zijn eigen land terugkeren.</i></span>"
+                    "text": "Zo zal de koning van het Zuiden in het koninkrijk komen, en hij zal naar zijn eigen land terugkeren.",
+                    "html": "<span class=\"angel-speaks\"><i>Zo zal de koning van het Zuiden in het koninkrijk komen, en hij zal naar zijn eigen land terugkeren.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -1808,8 +1808,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "In zijn plaats zal iemand opstaan die een belastingambtenaar rondstuurt door het pronkstuk van zijn rijk. Maar binnen een paar dagen zal hij gebroken worden, niet door woede en niet door oorlog.",
-                    "html": "<span class=\"angel-speaks\"><i>In zijn plaats zal iemand opstaan die een belastingambtenaar rondstuurt door het pronkstuk van zijn rijk. Maar binnen een paar dagen zal hij gebroken worden, niet door woede en niet door oorlog.</i></span>"
+                    "text": "In zijn plaats zal iemand opstaan die een geldeiser laat rondtrekken, in koninklijke heerlijkheid. Maar binnen een paar dagen zal hij gebroken worden, niet door woede en niet door oorlog.",
+                    "html": "<span class=\"angel-speaks\"><i>In zijn plaats zal iemand opstaan die een geldeiser laat rondtrekken, in koninklijke heerlijkheid. Maar binnen een paar dagen zal hij gebroken worden, niet door woede en niet door oorlog.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -1883,8 +1883,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Van de leraars zullen sommigen vallen. Zo worden zij gelouterd, gereinigd en wit gemaakt, tot de tijd van het einde. Want die komt pas op de vastgestelde tijd.",
-                    "html": "<span class=\"angel-speaks\"><i>Van de leraars zullen sommigen vallen. Zo worden zij gelouterd, gereinigd en wit gemaakt, tot de tijd van het einde. Want die komt pas op de vastgestelde tijd.</i></span>"
+                    "text": "Van de leraars zullen sommigen vallen. Zo worden zij gelouterd, gereinigd en wit gemaakt, tot de tijd van het einde. Want het zal nog voor een vastgestelde tijd zijn.",
+                    "html": "<span class=\"angel-speaks\"><i>Van de leraars zullen sommigen vallen. Zo worden zij gelouterd, gereinigd en wit gemaakt, tot de tijd van het einde. Want het zal nog voor een vastgestelde tijd zijn.</i></span>"
                 },
                 {
                     "verse": 36,
@@ -1954,8 +1954,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "In die tijd zal Michaël opstaan, de grote vorst die de zonen van je volk beschermt. Het zal een tijd van benauwdheid zijn zoals er nooit geweest is, sinds er volken bestaan. Maar in die tijd zal je volk gered worden, iedereen van wie de naam in het boek geschreven staat.",
-                    "html": "<span class=\"angel-speaks\"><i>In die tijd zal Michaël opstaan, de grote vorst die de zonen van je volk beschermt. Het zal een tijd van benauwdheid zijn zoals er nooit geweest is, sinds er volken bestaan. Maar in die tijd zal je volk gered worden, iedereen van wie de naam in het boek geschreven staat.</i></span>"
+                    "text": "In die tijd zal Michaël opstaan, de grote vorst die de zonen van je volk beschermt. Het zal een tijd van benauwdheid zijn zoals er nooit geweest is, sinds er volken bestaan, tot op die tijd toe. Maar in die tijd zal je volk gered worden, iedereen van wie de naam in het boek geschreven staat.",
+                    "html": "<span class=\"angel-speaks\"><i>In die tijd zal Michaël opstaan, de grote vorst die de zonen van je volk beschermt. Het zal een tijd van benauwdheid zijn zoals er nooit geweest is, sinds er volken bestaan, tot op die tijd toe. Maar in die tijd zal je volk gered worden, iedereen van wie de naam in het boek geschreven staat.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -1974,8 +1974,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Toen zag ik, Daniël, en kijk, er stonden twee anderen. De een stond aan deze kant van de oever en de ander aan de overkant.",
-                    "html": "<span class=\"angel-speaks\"><i>Toen zag ik, Daniël, en kijk, er stonden twee anderen. De een stond aan deze kant van de oever en de ander aan de overkant.</i></span>"
+                    "text": "Toen zag ik, Daniël, en kijk, er stonden twee anderen. De een stond aan deze kant op de oever van de rivier en de ander aan de overkant op de oever van de rivier.",
+                    "html": "<span class=\"angel-speaks\"><i>Toen zag ik, Daniël, en kijk, er stonden twee anderen. De een stond aan deze kant op de oever van de rivier en de ander aan de overkant op de oever van de rivier.</i></span>"
                 },
                 {
                     "verse": 6,

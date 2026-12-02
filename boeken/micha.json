@@ -52,18 +52,18 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Al haar gesneden beelden zullen verbrijzeld worden. Al haar geschenken zullen met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want zij verzamelde ze van ontrouw en tot ontrouw zullen zij terugkeren.",
-                    "html": "<span class=\"direct-speech\"><i>Al haar gesneden beelden zullen verbrijzeld worden. Al haar geschenken zullen met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want zij verzamelde ze van ontrouw en tot ontrouw zullen zij terugkeren.</i></span>"
+                    "text": "Al haar gesneden beelden zullen verbrijzeld worden. Al het loon van haar ontrouw zal met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want van het loon van ontrouw verzamelde zij ze en tot loon van ontrouw zullen zij terugkeren.",
+                    "html": "<span class=\"direct-speech\"><i>Al haar gesneden beelden zullen verbrijzeld worden. Al het loon van haar ontrouw zal met vuur verbrand worden. Al haar afgoden zal ik tot een woestenij maken. Want van het loon van ontrouw verzamelde zij ze en tot loon van ontrouw zullen zij terugkeren.</i></span>"
                 },
                 {
                     "verse": 8,
-                    "text": "Daarom zal ik klagen en jammeren. Ik zal blootsvoets en naakt rondlopen. Ik zal huilen als de draken en treuren als de struisvogels.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom zal ik klagen en jammeren. Ik zal blootsvoets en naakt rondlopen. Ik zal huilen als de draken en treuren als de struisvogels.</i></span>"
+                    "text": "Daarom zal ik klagen en jammeren. Ik zal beroofd en naakt rondlopen. Ik zal huilen als de draken en treuren als de struisvogels.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal ik klagen en jammeren. Ik zal beroofd en naakt rondlopen. Ik zal huilen als de draken en treuren als de struisvogels.</i></span>"
                 },
                 {
                     "verse": 9,
-                    "text": "Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. De plaag heeft de poort van mijn volk bereikt, tot aan Jeruzalem.",
-                    "html": "<span class=\"direct-speech\"><i>Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. De plaag heeft de poort van mijn volk bereikt, tot aan Jeruzalem.</i></span>"
+                    "text": "Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. Hij heeft de poort van mijn volk bereikt, tot aan Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>Want haar wonden zijn dodelijk. Zij zijn zelfs tot Juda gekomen. Hij heeft de poort van mijn volk bereikt, tot aan Jeruzalem.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -133,8 +133,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: wij zijn helemaal verwoest. Hij verdeelt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.",
-                    "html": "<span class=\"god-speaks\"><i>Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: <span class=\"direct-speech\"><i>wij zijn helemaal verwoest. Hij verdeelt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.</i></span></i></span>"
+                    "text": "Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: wij zijn helemaal verwoest. Hij verwisselt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag zal men een spreekwoord over jullie zeggen. Men zal een bitter klaaglied aanheffen: <span class=\"direct-speech\"><i>wij zijn helemaal verwoest. Hij verwisselt het deel van mijn volk. Hoe neemt Hij het van mij weg! Hij verdeelt onze akkers aan een ander.</i></span></i></span>"
                 },
                 {
                     "verse": 5,
@@ -173,8 +173,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen in de kooi, als een kudde in de wei. Het zal er gonzen van de mensen.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen in de kooi, als een kudde in de wei. Het zal er gonzen van de mensen.</i></span>"
+                    "text": "Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen van Bozra, als een kudde midden in haar kooi. Het zal er gonzen van de mensen.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal jou zeker helemaal verzamelen, Jakob. Ik zal zeker bijeenbrengen wat er van Israël over is. Ik zal hen samenbrengen als schapen van Bozra, als een kudde midden in haar kooi. Het zal er gonzen van de mensen.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -204,8 +204,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zij haten het goede en houden van het kwade. Zij stropen de huid van mijn volk af en het vlees van hun botten.",
-                    "html": "<span class=\"direct-speech\"><i>Zij haten het goede en houden van het kwade. Zij stropen de huid van mijn volk af en het vlees van hun botten.</i></span>"
+                    "text": "Zij haten het goede en houden van het kwade. Zij stropen hun de huid af en het vlees van hun botten.",
+                    "html": "<span class=\"direct-speech\"><i>Zij haten het goede en houden van het kwade. Zij stropen hun de huid af en het vlees van hun botten.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -219,8 +219,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Dit zegt de HEERE over de profeten die mijn volk misleiden. Als zij iets te bijten krijgen, roepen zij: vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog.",
-                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE over de profeten die mijn volk misleiden. Als zij iets te bijten krijgen, roepen zij:</i></span> vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog."
+                    "text": "Dit zegt de HEERE over de profeten die mijn volk misleiden. Zij bijten met hun tanden en roepen: vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog.",
+                    "html": "<span class=\"direct-speech\"><i>Dit zegt de HEERE over de profeten die mijn volk misleiden. Zij bijten met hun tanden en roepen:</i></span> vrede! Maar wie hun niets in de mond geeft, tegen hem verklaren zij de oorlog."
                 },
                 {
                     "verse": 6,
@@ -285,8 +285,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot ploegen en hun speren tot snoeimessen. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot ploegen en hun speren tot snoeimessen. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.</i></span>"
+                    "text": "Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot spaden en hun speren tot sikkels. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal rechtspreken tussen grote volken en machtige volken straffen, tot ver weg. Zij zullen hun zwaarden omsmeden tot spaden en hun speren tot sikkels. Het ene volk zal geen zwaard meer opheffen tegen het andere. Zij zullen de oorlog niet meer leren.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -366,13 +366,13 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn verwanten over zijn, terugkeren bij de Israëlieten.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn verwanten over zijn, terugkeren bij de Israëlieten.</i></span>"
+                    "text": "Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn broeders over zijn, zich bekeren, samen met de Israëlieten.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom zal Hij hen prijsgeven tot de tijd dat zij die baren moet, gebaard heeft. Dan zullen wie van Zijn broeders over zijn, zich bekeren, samen met de Israëlieten.</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen veilig wonen, want dan zal Hij groot zijn tot aan de einden van de aarde.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen veilig wonen, want dan zal Hij groot zijn tot aan de einden van de aarde.</i></span>"
+                    "text": "Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen wonen, want nu zal Hij groot zijn tot aan de einden van de aarde.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal staan en weiden in de kracht van de HEERE, in de verhevenheid van de naam van de HEERE, Zijn God. Zij zullen wonen, want nu zal Hij groot zijn tot aan de einden van de aarde.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -391,8 +391,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Ja, wat er van Jakob over is, zal onder de volken zijn als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.",
-                    "html": "<span class=\"direct-speech\"><i>Ja, wat er van Jakob over is, zal onder de volken zijn als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.</i></span>"
+                    "text": "Ja, wat er van Jakob over is, zal onder de volken zijn, te midden van veel volken, als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, wat er van Jakob over is, zal onder de volken zijn, te midden van veel volken, als een leeuw tussen de dieren van het bos. Het zal zijn als een jonge leeuw tussen de schaapskudden. Als hij erdoorheen gaat, vertrapt en verscheurt hij, en niemand kan redden.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -416,8 +416,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Ik zal je gesneden beelden en je gedenkstenen uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal je gesneden beelden en je gedenkstenen uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.</i></span>"
+                    "text": "Ik zal je gesneden beelden en je opgerichte beelden uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal je gesneden beelden en je opgerichte beelden uit je midden uitroeien. Dan zul je je niet meer buigen voor het werk van je handen.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -622,8 +622,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "De volken zullen het zien en beschaamd staan, ondanks al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.",
-                    "html": "<span class=\"direct-speech\"><i>De volken zullen het zien en beschaamd staan, ondanks al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.</i></span>"
+                    "text": "De volken zullen het zien en beschaamd staan, vanwege al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.",
+                    "html": "<span class=\"direct-speech\"><i>De volken zullen het zien en beschaamd staan, vanwege al hun macht. Zij zullen hun hand op hun mond leggen en hun oren zullen doof worden.</i></span>"
                 },
                 {
                     "verse": 17,

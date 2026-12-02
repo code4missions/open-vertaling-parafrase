@@ -26,8 +26,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "In mijn eerste boek heb ik geschreven over alles wat Jezus deed en leerde, beste Theofilus.",
-                    "html": "In mijn eerste boek heb ik geschreven over alles wat Jezus deed en leerde, beste Theofilus."
+                    "text": "In mijn eerste boek heb ik geschreven over alles wat Jezus begonnen is te doen en te leren, beste Theofilus.",
+                    "html": "In mijn eerste boek heb ik geschreven over alles wat Jezus begonnen is te doen en te leren, beste Theofilus."
                 },
                 {
                     "verse": 2,
@@ -61,8 +61,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Maar jullie zullen kracht ontvangen als de Heilige Geest over jullie komt. Dan zullen jullie mijn getuigen zijn in Jeruzalem, in heel Judea en Samaria, en tot aan het einde van de aarde.",
-                    "html": "<span class=\"god-speaks\"><i>Maar jullie zullen kracht ontvangen als de Heilige Geest over jullie komt. Dan zullen jullie mijn getuigen zijn in Jeruzalem, in heel Judea en Samaria, en tot aan het einde van de aarde.</i></span>"
+                    "text": "Maar jullie zullen de kracht ontvangen van de Heilige Geest, die over jullie zal komen. Jullie zullen mijn getuigen zijn in Jeruzalem, in heel Judea en Samaria, en tot aan het einde van de aarde.",
+                    "html": "<span class=\"god-speaks\"><i>Maar jullie zullen de kracht ontvangen van de Heilige Geest, die over jullie zal komen. Jullie zullen mijn getuigen zijn in Jeruzalem, in heel Judea en Samaria, en tot aan het einde van de aarde.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -86,8 +86,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Zij kwamen in de stad en gingen naar de bovenzaal waar zij verbleven. Daar waren Petrus en Jakobus, Johannes en Andreas, Filippus en Thomas, Bartholomeüs en Mattheüs. Ook Jakobus, de zoon van Alfeüs, Simon de Zeloot en Judas, de broer van Jakobus, waren er.",
-                    "html": "Zij kwamen in de stad en gingen naar de bovenzaal waar zij verbleven. Daar waren Petrus en Jakobus, Johannes en Andreas, Filippus en Thomas, Bartholomeüs en Mattheüs. Ook Jakobus, de zoon van Alfeüs, Simon de Zeloot en Judas, de broer van Jakobus, waren er."
+                    "text": "Toen zij binnengekomen waren, gingen zij naar de bovenzaal waar zij verbleven. Daar waren Petrus en Jakobus, Johannes en Andreas, Filippus en Thomas, Bartholomeüs en Mattheüs. Ook Jakobus, de zoon van Alfeüs, Simon de Zeloot en Judas, de broer van Jakobus, waren er.",
+                    "html": "Toen zij binnengekomen waren, gingen zij naar de bovenzaal waar zij verbleven. Daar waren Petrus en Jakobus, Johannes en Andreas, Filippus en Thomas, Bartholomeüs en Mattheüs. Ook Jakobus, de zoon van Alfeüs, Simon de Zeloot en Judas, de broer van Jakobus, waren er."
                 },
                 {
                     "verse": 14,
@@ -96,8 +96,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "In die dagen stond Petrus op tussen de gelovigen. Er was een groep van ongeveer 120 mensen bij elkaar. Hij zei:",
-                    "html": "In die dagen stond Petrus op tussen de gelovigen. Er was een groep van ongeveer 120 mensen bij elkaar. Hij zei:"
+                    "text": "In die dagen stond Petrus op tussen de leerlingen. Er was een groep van ongeveer 120 mensen bij elkaar. Hij zei:",
+                    "html": "In die dagen stond Petrus op tussen de leerlingen. Er was een groep van ongeveer 120 mensen bij elkaar. Hij zei:"
                 },
                 {
                     "verse": 16,
@@ -241,8 +241,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen ging Petrus staan met de elf anderen. Hij verhief zijn stem en zei: Joodse mannen en alle inwoners van Jeruzalem, luister goed naar mijn woorden.",
-                    "html": "Toen ging Petrus staan met de elf anderen. Hij verhief zijn stem en zei: <span class=\"direct-speech\"><i>Joodse mannen en alle inwoners van Jeruzalem, luister goed naar mijn woorden.</i></span>"
+                    "text": "Toen ging Petrus staan met de elf anderen. Hij verhief zijn stem en zei: Joodse mannen en alle inwoners van Jeruzalem, dit moeten jullie weten. Luister goed naar mijn woorden.",
+                    "html": "Toen ging Petrus staan met de elf anderen. Hij verhief zijn stem en zei: <span class=\"direct-speech\"><i>Joodse mannen en alle inwoners van Jeruzalem, dit moeten jullie weten. Luister goed naar mijn woorden.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -281,8 +281,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Israëlieten, luister naar deze woorden. Jezus uit Nazareth was een man die God aan jullie bekendmaakte. Dat deed Hij door krachten, wonderen en tekenen, die God door Hem onder jullie gedaan heeft. Dat weten jullie zelf.",
-                    "html": "<span class=\"direct-speech\"><i>Israëlieten, luister naar deze woorden. Jezus uit Nazareth was een man die God aan jullie bekendmaakte. Dat deed Hij door krachten, wonderen en tekenen, die God door Hem onder jullie gedaan heeft. Dat weten jullie zelf.</i></span>"
+                    "text": "Israëlieten, luister naar deze woorden. Jezus uit Nazareth was een man van God. Dat is bij jullie bewezen door krachten, wonderen en tekenen, die God door Hem onder jullie gedaan heeft. Dat weten jullie zelf.",
+                    "html": "<span class=\"direct-speech\"><i>Israëlieten, luister naar deze woorden. Jezus uit Nazareth was een man van God. Dat is bij jullie bewezen door krachten, wonderen en tekenen, die God door Hem onder jullie gedaan heeft. Dat weten jullie zelf.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -291,8 +291,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Maar God heeft Hem opgewekt. Hij maakte een einde aan de weeën van de dood, want het was niet mogelijk dat de dood Hem vasthield.",
-                    "html": "<span class=\"direct-speech\"><i>Maar God heeft Hem opgewekt. Hij maakte een einde aan de weeën van de dood, want het was niet mogelijk dat de dood Hem vasthield.</i></span>"
+                    "text": "Maar God heeft Hem opgewekt. Hij maakte een einde aan de smarten van de dood, want het was niet mogelijk dat de dood Hem vasthield.",
+                    "html": "<span class=\"direct-speech\"><i>Maar God heeft Hem opgewekt. Hij maakte een einde aan de smarten van de dood, want het was niet mogelijk dat de dood Hem vasthield.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -306,8 +306,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Want U zult mij niet achterlaten in het dodenrijk. U zult Uw Heilige niet overgeven om ontbinding te zien.",
-                    "html": "<span class=\"direct-speech\"><i>Want U zult mij niet achterlaten in het dodenrijk. U zult Uw Heilige niet overgeven om ontbinding te zien.</i></span>"
+                    "text": "Want U zult mij niet achterlaten in de hel. U zult Uw Heilige niet overgeven om ontbinding te zien.",
+                    "html": "<span class=\"direct-speech\"><i>Want U zult mij niet achterlaten in de hel. U zult Uw Heilige niet overgeven om ontbinding te zien.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -326,8 +326,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "David zag dat vooruit en sprak over de opstanding van Christus. Zijn ziel is niet achtergelaten in het dodenrijk, en Zijn lichaam heeft het graf niet gezien.",
-                    "html": "<span class=\"direct-speech\"><i>David zag dat vooruit en sprak over de opstanding van Christus. Zijn ziel is niet achtergelaten in het dodenrijk, en Zijn lichaam heeft het graf niet gezien.</i></span>"
+                    "text": "David zag dat vooruit en sprak over de opstanding van Christus. Zijn ziel is niet achtergelaten in de hel, en Zijn lichaam heeft het bederf niet gezien.",
+                    "html": "<span class=\"direct-speech\"><i>David zag dat vooruit en sprak over de opstanding van Christus. Zijn ziel is niet achtergelaten in de hel, en Zijn lichaam heeft het bederf niet gezien.</i></span>"
                 },
                 {
                     "verse": 32,
@@ -376,8 +376,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "Wie zijn woord aannam, liet zich dopen. Die dag kwamen er ongeveer 3.000 mensen bij.",
-                    "html": "Wie zijn woord aannam, liet zich dopen. Die dag kwamen er ongeveer 3.000 mensen bij."
+                    "text": "Wie zijn woord graag aannam, liet zich dopen. Die dag kwamen er ongeveer 3.000 mensen bij.",
+                    "html": "Wie zijn woord graag aannam, liet zich dopen. Die dag kwamen er ongeveer 3.000 mensen bij."
                 },
                 {
                     "verse": 42,
@@ -427,8 +427,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Petrus en Johannes gingen samen naar de tempel. Het was het uur van het gebed, het negende uur volgens de oude dagtelling.",
-                    "html": "Petrus en Johannes gingen samen naar de tempel. Het was het uur van het gebed, het negende uur volgens de oude dagtelling."
+                    "text": "Petrus en Johannes gingen samen naar de tempel, tegen het uur van het gebed, het negende uur.",
+                    "html": "Petrus en Johannes gingen samen naar de tempel, tegen het uur van het gebed, het negende uur."
                 },
                 {
                     "verse": 2,
@@ -477,8 +477,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "De man die genezen was, hield Petrus en Johannes vast. Het hele volk liep verbaasd naar hen toe in de zuilengang die de zuilengang van Salomo heet.",
-                    "html": "De man die genezen was, hield Petrus en Johannes vast. Het hele volk liep verbaasd naar hen toe in de zuilengang die de zuilengang van Salomo heet."
+                    "text": "De kreupele die genezen was, hield Petrus en Johannes vast. Het hele volk liep verbaasd naar hen toe in het voorhof dat het voorhof van Salomo heet.",
+                    "html": "De kreupele die genezen was, hield Petrus en Johannes vast. Het hele volk liep verbaasd naar hen toe in het voorhof dat het voorhof van Salomo heet."
                 },
                 {
                     "verse": 12,
@@ -487,8 +487,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "De God van Abraham, Izak en Jakob, de God van onze voorouders, heeft Zijn dienaar Jezus verheerlijkt. Jullie hebben Hem uitgeleverd en verloochend bij Pilatus, die had besloten Hem los te laten.",
-                    "html": "<span class=\"direct-speech\"><i>De God van Abraham, Izak en Jakob, de God van onze voorouders, heeft Zijn dienaar Jezus verheerlijkt. Jullie hebben Hem uitgeleverd en verloochend bij Pilatus, die had besloten Hem los te laten.</i></span>"
+                    "text": "De God van Abraham, Izak en Jakob, de God van onze voorouders, heeft Zijn Kind Jezus verheerlijkt. Jullie hebben Hem uitgeleverd en verloochend bij Pilatus, die had besloten Hem los te laten.",
+                    "html": "<span class=\"direct-speech\"><i>De God van Abraham, Izak en Jakob, de God van onze voorouders, heeft Zijn Kind Jezus verheerlijkt. Jullie hebben Hem uitgeleverd en verloochend bij Pilatus, die had besloten Hem los te laten.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -542,8 +542,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Ook alle profeten vanaf Samuël, en die na hem kwamen, hebben over deze dagen gesproken.",
-                    "html": "<span class=\"direct-speech\"><i>Ook alle profeten vanaf Samuël, en die na hem kwamen, hebben over deze dagen gesproken.</i></span>"
+                    "text": "Ook alle profeten vanaf Samuël, en die na hem kwamen, allen die gesproken hebben, hebben deze dagen van tevoren aangekondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Ook alle profeten vanaf Samuël, en die na hem kwamen, allen die gesproken hebben, hebben deze dagen van tevoren aangekondigd.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -552,8 +552,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "God heeft Zijn dienaar Jezus laten opstaan en Hem eerst naar jullie gestuurd. Hij zegent jullie door ieder van jullie af te brengen van zijn slechte daden.",
-                    "html": "<span class=\"direct-speech\"><i>God heeft Zijn dienaar Jezus laten opstaan en Hem eerst naar jullie gestuurd. Hij zegent jullie door ieder van jullie af te brengen van zijn slechte daden.</i></span>"
+                    "text": "God heeft Zijn Kind Jezus laten opstaan en Hem eerst naar jullie gestuurd. Hij zegent jullie door ieder van jullie af te brengen van zijn slechte daden.",
+                    "html": "<span class=\"direct-speech\"><i>God heeft Zijn Kind Jezus laten opstaan en Hem eerst naar jullie gestuurd. Hij zegent jullie door ieder van jullie af te brengen van zijn slechte daden.</i></span>"
                 }
             ]
         },
@@ -696,13 +696,13 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Toen de anderen dat hoorden, riepen zij eensgezind tot God. Zij zeiden: Heere, U hebt de hemel, de aarde en de zee gemaakt, met alles wat daarin is.",
-                    "html": "Toen de anderen dat hoorden, riepen zij eensgezind tot God. Zij zeiden: <span class=\"direct-speech\"><i>Heere, U hebt de hemel, de aarde en de zee gemaakt, met alles wat daarin is.</i></span>"
+                    "text": "Toen de anderen dat hoorden, riepen zij eensgezind tot God. Zij zeiden: Heere, U bent de God die de hemel, de aarde en de zee gemaakt heeft, met alles wat daarin is.",
+                    "html": "Toen de anderen dat hoorden, riepen zij eensgezind tot God. Zij zeiden: <span class=\"direct-speech\"><i>Heere, U bent de God die de hemel, de aarde en de zee gemaakt heeft, met alles wat daarin is.</i></span>"
                 },
                 {
                     "verse": 25,
-                    "text": "Door de Heilige Geest hebt U bij monde van onze voorvader David, Uw dienaar, gezegd: Waarom razen de volken en smeden zij zinloze plannen?",
-                    "html": "<span class=\"direct-speech\"><i>Door de Heilige Geest hebt U bij monde van onze voorvader David, Uw dienaar, gezegd: Waarom razen de volken en smeden zij zinloze plannen?</i></span>"
+                    "text": "U hebt bij monde van David, Uw dienaar, gezegd: Waarom razen de volken en smeden zij zinloze plannen?",
+                    "html": "<span class=\"direct-speech\"><i>U hebt bij monde van David, Uw dienaar, gezegd: Waarom razen de volken en smeden zij zinloze plannen?</i></span>"
                 },
                 {
                     "verse": 26,
@@ -711,8 +711,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Werkelijk, in deze stad hebben Herodes en Pontius Pilatus samengespannen tegen Uw heilige dienaar Jezus, die U gezalfd hebt. Zij deden dat samen met de volken en met Israël.",
-                    "html": "<span class=\"direct-speech\"><i>Werkelijk, in deze stad hebben Herodes en Pontius Pilatus samengespannen tegen Uw heilige dienaar Jezus, die U gezalfd hebt. Zij deden dat samen met de volken en met Israël.</i></span>"
+                    "text": "Werkelijk, in deze stad hebben Herodes en Pontius Pilatus samengespannen tegen Uw heilige Kind Jezus, die U gezalfd hebt. Zij deden dat samen met de volken en met Israël.",
+                    "html": "<span class=\"direct-speech\"><i>Werkelijk, in deze stad hebben Herodes en Pontius Pilatus samengespannen tegen Uw heilige Kind Jezus, die U gezalfd hebt. Zij deden dat samen met de volken en met Israël.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -726,8 +726,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Strek Uw hand uit om te genezen. Laat tekenen en wonderen gebeuren door de Naam van Uw heilige dienaar Jezus.",
-                    "html": "<span class=\"direct-speech\"><i>Strek Uw hand uit om te genezen. Laat tekenen en wonderen gebeuren door de Naam van Uw heilige dienaar Jezus.</i></span>"
+                    "text": "Strek Uw hand uit om te genezen. Laat tekenen en wonderen gebeuren door de Naam van Uw heilige Kind Jezus.",
+                    "html": "<span class=\"direct-speech\"><i>Strek Uw hand uit om te genezen. Laat tekenen en wonderen gebeuren door de Naam van Uw heilige Kind Jezus.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -746,13 +746,13 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Niemand onder hen leed gebrek. Wie land of huizen bezat, verkocht dat en bracht de opbrengst mee.",
-                    "html": "Niemand onder hen leed gebrek. Wie land of huizen bezat, verkocht dat en bracht de opbrengst mee."
+                    "text": "Niemand onder hen leed gebrek. Wie land of huizen bezat, verkocht dat, bracht de opbrengst mee en legde die aan de voeten van de apostelen.",
+                    "html": "Niemand onder hen leed gebrek. Wie land of huizen bezat, verkocht dat, bracht de opbrengst mee en legde die aan de voeten van de apostelen."
                 },
                 {
                     "verse": 35,
-                    "text": "Zij legden het geld aan de voeten van de apostelen. Iedereen kreeg wat hij nodig had.",
-                    "html": "Zij legden het geld aan de voeten van de apostelen. Iedereen kreeg wat hij nodig had."
+                    "text": "Iedereen kreeg wat hij nodig had.",
+                    "html": "Iedereen kreeg wat hij nodig had."
                 },
                 {
                     "verse": 36,
@@ -840,8 +840,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Grote angst kwam over de hele gemeenschap van gelovigen en over iedereen die dit hoorde.",
-                    "html": "Grote angst kwam over de hele gemeenschap van gelovigen en over iedereen die dit hoorde."
+                    "text": "Grote angst kwam over de hele gemeente en over iedereen die dit hoorde.",
+                    "html": "Grote angst kwam over de hele gemeente en over iedereen die dit hoorde."
                 },
                 {
                     "verse": 12,
@@ -935,8 +935,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "De God van onze voorouders heeft Jezus opgewekt. Jullie hebben Hem gedood door Hem aan een kruishout te hangen.",
-                    "html": "<span class=\"direct-speech\"><i>De God van onze voorouders heeft Jezus opgewekt. Jullie hebben Hem gedood door Hem aan een kruishout te hangen.</i></span>"
+                    "text": "De God van onze voorouders heeft Jezus opgewekt. Jullie hebben Hem gedood door Hem aan het hout te hangen.",
+                    "html": "<span class=\"direct-speech\"><i>De God van onze voorouders heeft Jezus opgewekt. Jullie hebben Hem gedood door Hem aan het hout te hangen.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -950,8 +950,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Toen zij dit hoorden, barstten zij van woede. Zij wilden hen doden.",
-                    "html": "Toen zij dit hoorden, barstten zij van woede. Zij wilden hen doden."
+                    "text": "Toen zij dit hoorden, barstten zij van woede. Zij overlegden om hen te doden.",
+                    "html": "Toen zij dit hoorden, barstten zij van woede. Zij overlegden om hen te doden."
                 },
                 {
                     "verse": 34,
@@ -965,8 +965,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Niet lang geleden stond Theudas op. Hij zei dat hij iemand was, en ongeveer 400 mannen sloten zich bij hem aan. Hij is gedood, en al zijn aanhangers zijn uiteengevallen en verdwenen.",
-                    "html": "<span class=\"direct-speech\"><i>Niet lang geleden stond Theudas op. Hij zei dat hij iemand was, en ongeveer 400 mannen sloten zich bij hem aan. Hij is gedood, en al zijn aanhangers zijn uiteengevallen en verdwenen.</i></span>"
+                    "text": "Vóór deze dagen stond Theudas op. Hij zei dat hij iemand was, en ongeveer 400 mannen sloten zich bij hem aan. Hij is gedood, en al zijn aanhangers zijn uiteengevallen en verdwenen.",
+                    "html": "<span class=\"direct-speech\"><i>Vóór deze dagen stond Theudas op. Hij zei dat hij iemand was, en ongeveer 400 mannen sloten zich bij hem aan. Hij is gedood, en al zijn aanhangers zijn uiteengevallen en verdwenen.</i></span>"
                 },
                 {
                     "verse": 37,
@@ -1195,8 +1195,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "De tijd kwam dichterbij dat God zijn belofte aan Abraham zou vervullen. Het volk groeide en werd talrijk in Egypte.",
-                    "html": "<span class=\"direct-speech\"><i>De tijd kwam dichterbij dat God zijn belofte aan Abraham zou vervullen. Het volk groeide en werd talrijk in Egypte.</i></span>"
+                    "text": "De tijd van de belofte die God aan Abraham gezworen had, kwam dichterbij. Het volk groeide en werd talrijk in Egypte.",
+                    "html": "<span class=\"direct-speech\"><i>De tijd van de belofte die God aan Abraham gezworen had, kwam dichterbij. Het volk groeide en werd talrijk in Egypte.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -1315,8 +1315,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "In die dagen maakten zij een kalf. Zij brachten een offer aan dat beeld en waren blij met het werk van hun eigen handen.",
-                    "html": "<span class=\"direct-speech\"><i>In die dagen maakten zij een kalf. Zij brachten een offer aan dat beeld en waren blij met het werk van hun eigen handen.</i></span>"
+                    "text": "In die dagen maakten zij een kalf. Zij brachten een offer aan de afgod en waren blij met het werk van hun eigen handen.",
+                    "html": "<span class=\"direct-speech\"><i>In die dagen maakten zij een kalf. Zij brachten een offer aan de afgod en waren blij met het werk van hun eigen handen.</i></span>"
                 },
                 {
                     "verse": 42,
@@ -1350,8 +1350,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "Toch woont de Allerhoogste niet in huizen die met handen gemaakt zijn. Want de profeet zegt:",
-                    "html": "<span class=\"direct-speech\"><i>Toch woont de Allerhoogste niet in huizen die met handen gemaakt zijn. Want de profeet zegt:</i></span>"
+                    "text": "Toch woont de Allerhoogste niet in tempels die met handen gemaakt zijn, zoals de profeet zegt:",
+                    "html": "<span class=\"direct-speech\"><i>Toch woont de Allerhoogste niet in tempels die met handen gemaakt zijn, zoals de profeet zegt:</i></span>"
                 },
                 {
                     "verse": 49,
@@ -1435,8 +1435,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Saulus was het eens met zijn dood. Op die dag brak er een zware vervolging uit tegen de gemeenschap van gelovigen in Jeruzalem. Iedereen werd verspreid over Judea en Samaria, behalve de apostelen.",
-                    "html": "Saulus was het eens met zijn dood. Op die dag brak er een zware vervolging uit tegen de gemeenschap van gelovigen in Jeruzalem. Iedereen werd verspreid over Judea en Samaria, behalve de apostelen."
+                    "text": "Saulus was het eens met zijn dood. Op die dag brak er een zware vervolging uit tegen de gemeente in Jeruzalem. Iedereen werd verspreid over Judea en Samaria, behalve de apostelen.",
+                    "html": "Saulus was het eens met zijn dood. Op die dag brak er een zware vervolging uit tegen de gemeente in Jeruzalem. Iedereen werd verspreid over Judea en Samaria, behalve de apostelen."
                 },
                 {
                     "verse": 2,
@@ -1445,8 +1445,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Saulus probeerde de gemeenschap van gelovigen te vernietigen. Hij ging de huizen binnen, sleepte mannen en vrouwen naar buiten en leverde hen uit aan de gevangenis.",
-                    "html": "Saulus probeerde de gemeenschap van gelovigen te vernietigen. Hij ging de huizen binnen, sleepte mannen en vrouwen naar buiten en leverde hen uit aan de gevangenis."
+                    "text": "Saulus probeerde de gemeente te vernietigen. Hij ging de huizen binnen, sleepte mannen en vrouwen naar buiten en leverde hen uit aan de gevangenis.",
+                    "html": "Saulus probeerde de gemeente te vernietigen. Hij ging de huizen binnen, sleepte mannen en vrouwen naar buiten en leverde hen uit aan de gevangenis."
                 },
                 {
                     "verse": 4,
@@ -1694,8 +1694,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Saulus stond op van de grond. Toen hij zijn ogen opendeed, zag hij niets. Zij namen hem bij de hand en brachten hem naar Damaskus.",
-                    "html": "Saulus stond op van de grond. Toen hij zijn ogen opendeed, zag hij niets. Zij namen hem bij de hand en brachten hem naar Damaskus."
+                    "text": "Saulus stond op van de grond. Toen hij zijn ogen opendeed, zag hij niemand. Zij namen hem bij de hand en brachten hem naar Damaskus.",
+                    "html": "Saulus stond op van de grond. Toen hij zijn ogen opendeed, zag hij niemand. Zij namen hem bij de hand en brachten hem naar Damaskus."
                 },
                 {
                     "verse": 9,
@@ -1714,8 +1714,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "In een visioen heeft hij een man gezien die Ananias heet. Die kwam binnen en legde hem de handen op, zodat hij weer kon zien.",
-                    "html": "<span class=\"god-speaks\"><i>In een visioen heeft hij een man gezien die Ananias heet. Die kwam binnen en legde hem de handen op, zodat hij weer kon zien.</i></span>"
+                    "text": "In een visioen heeft hij een man gezien die Ananias heet. Die kwam binnen en legde hem de hand op, zodat hij weer kon zien.",
+                    "html": "<span class=\"god-speaks\"><i>In een visioen heeft hij een man gezien die Ananias heet. Die kwam binnen en legde hem de hand op, zodat hij weer kon zien.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -1809,8 +1809,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "De gemeenschappen in heel Judea, Galilea en Samaria hadden nu vrede. Zij werden opgebouwd en leefden in ontzag voor de Heere. Door de bemoediging van de Heilige Geest groeiden zij in aantal.",
-                    "html": "De gemeenschappen in heel Judea, Galilea en Samaria hadden nu vrede. Zij werden opgebouwd en leefden in ontzag voor de Heere. Door de bemoediging van de Heilige Geest groeiden zij in aantal."
+                    "text": "De gemeenten in heel Judea, Galilea en Samaria hadden nu vrede. Zij werden opgebouwd en leefden in ontzag voor de Heere. Door de bemoediging van de Heilige Geest groeiden zij in aantal.",
+                    "html": "De gemeenten in heel Judea, Galilea en Samaria hadden nu vrede. Zij werden opgebouwd en leefden in ontzag voor de Heere. Door de bemoediging van de Heilige Geest groeiden zij in aantal."
                 },
                 {
                     "verse": 32,
@@ -1948,8 +1948,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Hij zag de hemel open. Er kwam iets naar beneden als een groot linnen kleed, dat aan de vier hoeken naar de aarde werd neergelaten.",
-                    "html": "Hij zag de hemel open. Er kwam iets naar beneden als een groot linnen kleed, dat aan de vier hoeken naar de aarde werd neergelaten."
+                    "text": "Hij zag de hemel open. Er daalde iets naar hem af als een groot linnen kleed, dat aan de vier hoeken vastgebonden was en naar de aarde werd neergelaten.",
+                    "html": "Hij zag de hemel open. Er daalde iets naar hem af als een groot linnen kleed, dat aan de vier hoeken vastgebonden was en naar de aarde werd neergelaten."
                 },
                 {
                     "verse": 12,
@@ -2003,8 +2003,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Zij zeiden: Cornelius, een officier over honderd man, heeft ons gestuurd. Hij is rechtvaardig, heeft ontzag voor God en staat goed bekend bij het hele Joodse volk. Een heilige engel heeft hem opgedragen u bij hem thuis te laten komen en naar uw woorden te luisteren.",
-                    "html": "Zij zeiden: <span class=\"direct-speech\"><i>Cornelius, een officier over honderd man, heeft ons gestuurd. Hij is rechtvaardig, heeft ontzag voor God en staat goed bekend bij het hele Joodse volk. Een heilige engel heeft hem opgedragen u bij hem thuis te laten komen en naar uw woorden te luisteren.</i></span>"
+                    "text": "Zij zeiden: Cornelius, een officier over honderd man, heeft ons gestuurd. Hij is rechtvaardig, heeft ontzag voor God en staat goed bekend bij het hele Joodse volk. Een heilige engel heeft hem opgedragen u bij hem thuis te laten komen en van u woorden van redding te horen.",
+                    "html": "Zij zeiden: <span class=\"direct-speech\"><i>Cornelius, een officier over honderd man, heeft ons gestuurd. Hij is rechtvaardig, heeft ontzag voor God en staat goed bekend bij het hele Joodse volk. Een heilige engel heeft hem opgedragen u bij hem thuis te laten komen en van u woorden van redding te horen.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -2088,8 +2088,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Wij zijn getuigen van alles wat Hij gedaan heeft in het Joodse land en in Jeruzalem. Zij hebben Hem gedood door Hem aan een kruishout te hangen.",
-                    "html": "<span class=\"direct-speech\"><i>Wij zijn getuigen van alles wat Hij gedaan heeft in het Joodse land en in Jeruzalem. Zij hebben Hem gedood door Hem aan een kruishout te hangen.</i></span>"
+                    "text": "Wij zijn getuigen van alles wat Hij gedaan heeft in het Joodse land en in Jeruzalem. Zij hebben Hem gedood door Hem aan het hout te hangen.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zijn getuigen van alles wat Hij gedaan heeft in het Joodse land en in Jeruzalem. Zij hebben Hem gedood door Hem aan het hout te hangen.</i></span>"
                 },
                 {
                     "verse": 40,
@@ -2103,8 +2103,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Hij heeft ons opgedragen dit aan het volk te verkondigen. Wij getuigen dat God Hem aangesteld heeft als Rechter over levenden en doden.",
-                    "html": "<span class=\"direct-speech\"><i>Hij heeft ons opgedragen dit aan het volk te verkondigen. Wij getuigen dat God Hem aangesteld heeft als Rechter over levenden en doden.</i></span>"
+                    "text": "Hij heeft ons opgedragen aan het volk te verkondigen en te getuigen dat Hij het is die door God is aangesteld als Rechter over levenden en doden.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft ons opgedragen aan het volk te verkondigen en te getuigen dat Hij het is die door God is aangesteld als Rechter over levenden en doden.</i></span>"
                 },
                 {
                     "verse": 43,
@@ -2249,8 +2249,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Maar sommigen van hen kwamen uit Cyprus en Cyrene. Toen die in Antiochië kwamen, spraken zij ook met de Grieken en verkondigden hun de Heere Jezus.",
-                    "html": "Maar sommigen van hen kwamen uit Cyprus en Cyrene. Toen die in Antiochië kwamen, spraken zij ook met de Grieken en verkondigden hun de Heere Jezus."
+                    "text": "Maar sommigen van hen kwamen uit Cyprus en Cyrene. Toen die in Antiochië kwamen, spraken zij met de Griekssprekenden en verkondigden hun de Heere Jezus.",
+                    "html": "Maar sommigen van hen kwamen uit Cyprus en Cyrene. Toen die in Antiochië kwamen, spraken zij met de Griekssprekenden en verkondigden hun de Heere Jezus."
                 },
                 {
                     "verse": 21,
@@ -2259,8 +2259,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Het bericht daarover kwam ook bij de gelovigen in Jeruzalem. Zij stuurden Barnabas naar Antiochië.",
-                    "html": "Het bericht daarover kwam ook bij de gelovigen in Jeruzalem. Zij stuurden Barnabas naar Antiochië."
+                    "text": "Het bericht daarover kwam ook bij de gemeente in Jeruzalem. Zij stuurden Barnabas naar Antiochië.",
+                    "html": "Het bericht daarover kwam ook bij de gemeente in Jeruzalem. Zij stuurden Barnabas naar Antiochië."
                 },
                 {
                     "verse": 23,
@@ -2279,8 +2279,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Een heel jaar lang kwamen zij daar samen met de gelovigen en gaven zij een grote groep onderwijs. In Antiochië werden de leerlingen voor het eerst christenen genoemd.",
-                    "html": "Een heel jaar lang kwamen zij daar samen met de gelovigen en gaven zij een grote groep onderwijs. In Antiochië werden de leerlingen voor het eerst christenen genoemd."
+                    "text": "Een heel jaar lang kwamen zij daar samen in de gemeente en gaven zij een grote groep onderwijs. In Antiochië werden de leerlingen voor het eerst christenen genoemd.",
+                    "html": "Een heel jaar lang kwamen zij daar samen in de gemeente en gaven zij een grote groep onderwijs. In Antiochië werden de leerlingen voor het eerst christenen genoemd."
                 },
                 {
                     "verse": 27,
@@ -2324,8 +2324,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Rond die tijd greep koning Herodes een paar mensen uit de gemeenschap van gelovigen om hen kwaad te doen.",
-                    "html": "Rond die tijd greep koning Herodes een paar mensen uit de gemeenschap van gelovigen om hen kwaad te doen."
+                    "text": "Rond die tijd greep koning Herodes een paar mensen uit de gemeente om hen kwaad te doen.",
+                    "html": "Rond die tijd greep koning Herodes een paar mensen uit de gemeente om hen kwaad te doen."
                 },
                 {
                     "verse": 2,
@@ -2344,8 +2344,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Zo werd Petrus in de gevangenis bewaakt. Maar de gemeenschap van gelovigen bad voortdurend voor hem tot God.",
-                    "html": "Zo werd Petrus in de gevangenis bewaakt. Maar de gemeenschap van gelovigen bad voortdurend voor hem tot God."
+                    "text": "Zo werd Petrus in de gevangenis bewaakt. Maar de gemeente bad voortdurend voor hem tot God.",
+                    "html": "Zo werd Petrus in de gevangenis bewaakt. Maar de gemeente bad voortdurend voor hem tot God."
                 },
                 {
                     "verse": 6,
@@ -2419,8 +2419,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Herodes was woedend op de mensen van Tyrus en Sidon. Zij kwamen eensgezind naar hem toe. Zij haalden Blastus over, de kamerheer van de koning, en vroegen om vrede. Hun land werd namelijk vanuit het gebied van de koning van voedsel voorzien.",
-                    "html": "Herodes was woedend op de mensen van Tyrus en Sidon. Zij kwamen eensgezind naar hem toe. Zij haalden Blastus over, de kamerheer van de koning, en vroegen om vrede. Hun land werd namelijk vanuit het gebied van de koning van voedsel voorzien."
+                    "text": "Herodes was van plan oorlog te voeren tegen de mensen van Tyrus en Sidon. Maar zij kwamen eensgezind naar hem toe. Zij haalden Blastus over, de kamerheer van de koning, en vroegen om vrede. Hun land werd namelijk vanuit het gebied van de koning van voedsel voorzien.",
+                    "html": "Herodes was van plan oorlog te voeren tegen de mensen van Tyrus en Sidon. Maar zij kwamen eensgezind naar hem toe. Zij haalden Blastus over, de kamerheer van de koning, en vroegen om vrede. Hun land werd namelijk vanuit het gebied van de koning van voedsel voorzien."
                 },
                 {
                     "verse": 21,
@@ -2469,8 +2469,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "In Antiochië waren bij de gelovigen profeten en leraren. Dat waren Barnabas, Simeon die Niger heette, Lucius uit Cyrene, Manahen die samen met Herodes de viervorst was opgevoed, en Saulus.",
-                    "html": "In Antiochië waren bij de gelovigen profeten en leraren. Dat waren Barnabas, Simeon die Niger heette, Lucius uit Cyrene, Manahen die samen met Herodes de viervorst was opgevoed, en Saulus."
+                    "text": "In de gemeente in Antiochië waren profeten en leraren. Dat waren Barnabas, Simeon die Niger heette, Lucius uit Cyrene, Manahen die samen met Herodes de viervorst was opgevoed, en Saulus.",
+                    "html": "In de gemeente in Antiochië waren profeten en leraren. Dat waren Barnabas, Simeon die Niger heette, Lucius uit Cyrene, Manahen die samen met Herodes de viervorst was opgevoed, en Saulus."
                 },
                 {
                     "verse": 2,
@@ -2559,13 +2559,13 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Hij roeide zeven volken uit in Kanaän en gaf hun dat land in bezit.",
-                    "html": "<span class=\"direct-speech\"><i>Hij roeide zeven volken uit in Kanaän en gaf hun dat land in bezit.</i></span>"
+                    "text": "Hij roeide zeven volken uit in Kanaän en verdeelde hun land door het lot onder hen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij roeide zeven volken uit in Kanaän en verdeelde hun land door het lot onder hen.</i></span>"
                 },
                 {
                     "verse": 20,
-                    "text": "Dat duurde ongeveer 450 jaar. Daarna gaf Hij hun richters, tot aan de profeet Samuël.",
-                    "html": "<span class=\"direct-speech\"><i>Dat duurde ongeveer 450 jaar. Daarna gaf Hij hun richters, tot aan de profeet Samuël.</i></span>"
+                    "text": "Daarna gaf Hij hun ongeveer 450 jaar lang richters, tot aan de profeet Samuël.",
+                    "html": "<span class=\"direct-speech\"><i>Daarna gaf Hij hun ongeveer 450 jaar lang richters, tot aan de profeet Samuël.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -2579,8 +2579,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Uit zijn nageslacht heeft God, zoals Hij beloofd had, voor Israël de Redder Jezus laten komen.",
-                    "html": "<span class=\"direct-speech\"><i>Uit zijn nageslacht heeft God, zoals Hij beloofd had, voor Israël de Redder Jezus laten komen.</i></span>"
+                    "text": "Uit zijn nageslacht heeft God, zoals Hij beloofd had, voor Israël de Redder Jezus laten opstaan.",
+                    "html": "<span class=\"direct-speech\"><i>Uit zijn nageslacht heeft God, zoals Hij beloofd had, voor Israël de Redder Jezus laten opstaan.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -2594,8 +2594,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Broeders, kinderen uit het geslacht van Abraham, en jullie die ontzag voor God hebben: naar ons is het woord van deze redding gestuurd.",
-                    "html": "<span class=\"direct-speech\"><i>Broeders, kinderen uit het geslacht van Abraham, en jullie die ontzag voor God hebben: naar ons is het woord van deze redding gestuurd.</i></span>"
+                    "text": "Broeders, kinderen uit het geslacht van Abraham, en jullie die ontzag voor God hebben: naar jullie is het woord van deze redding gestuurd.",
+                    "html": "<span class=\"direct-speech\"><i>Broeders, kinderen uit het geslacht van Abraham, en jullie die ontzag voor God hebben: naar jullie is het woord van deze redding gestuurd.</i></span>"
                 },
                 {
                     "verse": 27,
@@ -2619,18 +2619,18 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Vele dagen lang is Hij gezien door de mensen die met Hem van Galilea naar Jeruzalem waren gegaan. Zij zijn nu Zijn getuigen bij het volk.",
-                    "html": "<span class=\"direct-speech\"><i>Vele dagen lang is Hij gezien door de mensen die met Hem van Galilea naar Jeruzalem waren gegaan. Zij zijn nu Zijn getuigen bij het volk.</i></span>"
+                    "text": "Vele dagen lang is Hij gezien door de mensen die met Hem van Galilea naar Jeruzalem waren gegaan. Zij zijn Zijn getuigen bij het volk.",
+                    "html": "<span class=\"direct-speech\"><i>Vele dagen lang is Hij gezien door de mensen die met Hem van Galilea naar Jeruzalem waren gegaan. Zij zijn Zijn getuigen bij het volk.</i></span>"
                 },
                 {
                     "verse": 32,
-                    "text": "Wij verkondigen jullie de belofte die aan onze voorouders gedaan is.",
-                    "html": "<span class=\"direct-speech\"><i>Wij verkondigen jullie de belofte die aan onze voorouders gedaan is.</i></span>"
+                    "text": "Wij verkondigen jullie de belofte die aan onze voorouders gedaan is: God heeft die aan ons, hun kinderen, vervuld door Jezus te laten komen.",
+                    "html": "<span class=\"direct-speech\"><i>Wij verkondigen jullie de belofte die aan onze voorouders gedaan is: God heeft die aan ons, hun kinderen, vervuld door Jezus te laten komen.</i></span>"
                 },
                 {
                     "verse": 33,
-                    "text": "God heeft die belofte aan ons, hun kinderen, vervuld door Jezus te laten opstaan. Zo staat het ook in de tweede psalm: U bent mijn Zoon, vandaag heb ik U verwekt.",
-                    "html": "<span class=\"direct-speech\"><i>God heeft die belofte aan ons, hun kinderen, vervuld door Jezus te laten opstaan. Zo staat het ook in de tweede psalm: U bent mijn Zoon, vandaag heb ik U verwekt.</i></span>"
+                    "text": "Zo staat het ook in de tweede psalm: U bent mijn Zoon, vandaag heb ik U verwekt.",
+                    "html": "<span class=\"direct-speech\"><i>Zo staat het ook in de tweede psalm: U bent mijn Zoon, vandaag heb ik U verwekt.</i></span>"
                 },
                 {
                     "verse": 34,
@@ -2674,8 +2674,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Toen de Joden uit de synagoge weggingen, vroegen de andere mensen om op de volgende sabbat weer over deze dingen te spreken.",
-                    "html": "Toen de Joden uit de synagoge weggingen, vroegen de andere mensen om op de volgende sabbat weer over deze dingen te spreken."
+                    "text": "Toen de Joden uit de synagoge weggingen, vroegen de mensen uit de andere volken om op de volgende sabbat weer over deze dingen te spreken.",
+                    "html": "Toen de Joden uit de synagoge weggingen, vroegen de mensen uit de andere volken om op de volgende sabbat weer over deze dingen te spreken."
                 },
                 {
                     "verse": 43,
@@ -2754,8 +2754,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Maar de Joden die niet geloofden, hitsten de andere volken op en maakten hen vijandig tegen de gelovigen.",
-                    "html": "Maar de Joden die niet geloofden, hitsten de andere volken op en maakten hen vijandig tegen de gelovigen."
+                    "text": "Maar de Joden die ongehoorzaam waren, hitsten de andere volken op en maakten hen vijandig tegen de gelovigen.",
+                    "html": "Maar de Joden die ongehoorzaam waren, hitsten de andere volken op en maakten hen vijandig tegen de gelovigen."
                 },
                 {
                     "verse": 3,
@@ -2784,8 +2784,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "In Lystre zat een man die geen kracht in zijn voeten had. Hij was vanaf zijn geboorte verlamd en had nooit gelopen.",
-                    "html": "In Lystre zat een man die geen kracht in zijn voeten had. Hij was vanaf zijn geboorte verlamd en had nooit gelopen."
+                    "text": "In Lystre zat een man die geen kracht in zijn voeten had. Hij was vanaf zijn geboorte kreupel en had nooit gelopen.",
+                    "html": "In Lystre zat een man die geen kracht in zijn voeten had. Hij was vanaf zijn geboorte kreupel en had nooit gelopen."
                 },
                 {
                     "verse": 9,
@@ -2804,8 +2804,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zij noemden Barnabas Zeus en Paulus Hermes, omdat hij het woord voerde.",
-                    "html": "Zij noemden Barnabas Zeus en Paulus Hermes, omdat hij het woord voerde."
+                    "text": "Zij noemden Barnabas Jupiter en Paulus Mercurius, omdat hij het woord voerde.",
+                    "html": "Zij noemden Barnabas Jupiter en Paulus Mercurius, omdat hij het woord voerde."
                 },
                 {
                     "verse": 13,
@@ -2829,8 +2829,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Toch heeft Hij zich niet onbetuigd gelaten. Hij deed goed en gaf regen uit de hemel en vruchtbare tijden. Hij vulde jullie hart met eten en vreugde.",
-                    "html": "<span class=\"direct-speech\"><i>Toch heeft Hij zich niet onbetuigd gelaten. Hij deed goed en gaf regen uit de hemel en vruchtbare tijden. Hij vulde jullie hart met eten en vreugde.</i></span>"
+                    "text": "Toch heeft Hij zich niet onbetuigd gelaten. Hij deed goed uit de hemel en gaf ons regen en vruchtbare tijden. Hij vulde ons hart met eten en vreugde.",
+                    "html": "<span class=\"direct-speech\"><i>Toch heeft Hij zich niet onbetuigd gelaten. Hij deed goed uit de hemel en gaf ons regen en vruchtbare tijden. Hij vulde ons hart met eten en vreugde.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -2859,8 +2859,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "In elke plaats kozen zij oudsten voor de gelovigen. Zij baden en vastten en vertrouwden hen toe aan de Heere, in wie zij geloofd hadden.",
-                    "html": "In elke plaats kozen zij oudsten voor de gelovigen. Zij baden en vastten en vertrouwden hen toe aan de Heere, in wie zij geloofd hadden."
+                    "text": "In elke gemeente kozen zij met het opsteken van de handen oudsten. Zij baden en vastten en vertrouwden hen toe aan de Heere, in wie zij geloofd hadden.",
+                    "html": "In elke gemeente kozen zij met het opsteken van de handen oudsten. Zij baden en vastten en vertrouwden hen toe aan de Heere, in wie zij geloofd hadden."
                 },
                 {
                     "verse": 24,
@@ -2923,8 +2923,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De gelovigen deden hen uitgeleide. Zij reisden door Fenicië en Samaria en vertelden over de bekering van de andere volken. Dat maakte alle gelovigen erg blij.",
-                    "html": "De gelovigen deden hen uitgeleide. Zij reisden door Fenicië en Samaria en vertelden over de bekering van de andere volken. Dat maakte alle gelovigen erg blij."
+                    "text": "De gemeente deed hen uitgeleide. Zij reisden door Fenicië en Samaria en vertelden over de bekering van de andere volken. Dat maakte alle gelovigen erg blij.",
+                    "html": "De gemeente deed hen uitgeleide. Zij reisden door Fenicië en Samaria en vertelden over de bekering van de andere volken. Dat maakte alle gelovigen erg blij."
                 },
                 {
                     "verse": 4,
@@ -2943,8 +2943,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Er ontstond veel discussie. Toen stond Petrus op en zei tegen hen: Broeders, jullie weten dat God mij lang geleden onder jullie uitgekozen heeft. Door mijn mond zouden de andere volken het woord van het evangelie horen en geloven.",
-                    "html": "Er ontstond veel discussie. Toen stond Petrus op en zei tegen hen: <span class=\"direct-speech\"><i>Broeders, jullie weten dat God mij lang geleden onder jullie uitgekozen heeft. Door mijn mond zouden de andere volken het woord van het evangelie horen en geloven.</i></span>"
+                    "text": "Er ontstond veel discussie. Toen stond Petrus op en zei tegen hen: Broeders, jullie weten dat God mij lang geleden onder ons uitgekozen heeft. Door mijn mond zouden de andere volken het woord van het evangelie horen en geloven.",
+                    "html": "Er ontstond veel discussie. Toen stond Petrus op en zei tegen hen: <span class=\"direct-speech\"><i>Broeders, jullie weten dat God mij lang geleden onder ons uitgekozen heeft. Door mijn mond zouden de andere volken het woord van het evangelie horen en geloven.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -3028,8 +3028,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Wij hebben gehoord dat sommigen van ons jullie met hun woorden in verwarring gebracht hebben. Zij maakten jullie onzeker en zeiden dat jullie je moeten laten besnijden en de wet moeten houden. Dat hebben wij hun niet opgedragen.",
-                    "html": "<span class=\"direct-speech\"><i>Wij hebben gehoord dat sommigen van ons jullie met hun woorden in verwarring gebracht hebben. Zij maakten jullie onzeker en zeiden dat jullie je moeten laten besnijden en de wet moeten houden. Dat hebben wij hun niet opgedragen.</i></span>"
+                    "text": "Wij hebben gehoord dat sommigen die van ons zijn uitgegaan, jullie met hun woorden in verwarring gebracht hebben. Zij maakten jullie onzeker en zeiden dat jullie je moeten laten besnijden en de wet moeten houden. Dat hebben wij hun niet opgedragen.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben gehoord dat sommigen die van ons zijn uitgegaan, jullie met hun woorden in verwarring gebracht hebben. Zij maakten jullie onzeker en zeiden dat jullie je moeten laten besnijden en de wet moeten houden. Dat hebben wij hun niet opgedragen.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -3068,8 +3068,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Judas en Silas waren zelf ook profeten. Met veel woorden bemoedigden en versterkten zij de gelovigen.",
-                    "html": "Judas en Silas waren zelf ook profeten. Met veel woorden bemoedigden en versterkten zij de gelovigen."
+                    "text": "Judas en Silas waren zelf ook profeten. Met veel woorden vermaanden en versterkten zij de gelovigen.",
+                    "html": "Judas en Silas waren zelf ook profeten. Met veel woorden vermaanden en versterkten zij de gelovigen."
                 },
                 {
                     "verse": 33,
@@ -3093,8 +3093,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Barnabas wilde ook Johannes meenemen, die Markus heet.",
-                    "html": "Barnabas wilde ook Johannes meenemen, die Markus heet."
+                    "text": "Barnabas raadde aan om Johannes mee te nemen, die Markus heet.",
+                    "html": "Barnabas raadde aan om Johannes mee te nemen, die Markus heet."
                 },
                 {
                     "verse": 38,
@@ -3113,8 +3113,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "Hij reisde door Syrië en Cilicië en versterkte de gemeenschappen van gelovigen.",
-                    "html": "Hij reisde door Syrië en Cilicië en versterkte de gemeenschappen van gelovigen."
+                    "text": "Hij reisde door Syrië en Cilicië en versterkte de gemeenten.",
+                    "html": "Hij reisde door Syrië en Cilicië en versterkte de gemeenten."
                 }
             ]
         },
@@ -3162,8 +3162,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Zo werden de gemeenschappen sterker in het geloof, en elke dag kwamen er meer mensen bij.",
-                    "html": "Zo werden de gemeenschappen sterker in het geloof, en elke dag kwamen er meer mensen bij."
+                    "text": "Zo werden de gemeenten sterker in het geloof, en elke dag kwamen er meer mensen bij.",
+                    "html": "Zo werden de gemeenten sterker in het geloof, en elke dag kwamen er meer mensen bij."
                 },
                 {
                     "verse": 6,
@@ -3172,8 +3172,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Bij Mysië probeerden zij naar Bithynië te gaan, maar de Geest van Jezus liet het niet toe.",
-                    "html": "Bij Mysië probeerden zij naar Bithynië te gaan, maar de Geest van Jezus liet het niet toe."
+                    "text": "Bij Mysië probeerden zij naar Bithynië te gaan, maar de Geest liet het hun niet toe.",
+                    "html": "Bij Mysië probeerden zij naar Bithynië te gaan, maar de Geest liet het hun niet toe."
                 },
                 {
                     "verse": 8,
@@ -3197,8 +3197,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Vandaar gingen wij naar Filippi, de belangrijkste stad van dat deel van Macedonië en een kolonie. In die stad bleven wij een paar dagen.",
-                    "html": "Vandaar gingen wij naar Filippi, de belangrijkste stad van dat deel van Macedonië en een kolonie. In die stad bleven wij een paar dagen."
+                    "text": "Vandaar gingen wij naar Filippi, de eerste stad van dat deel van Macedonië en een kolonie. In die stad bleven wij een paar dagen.",
+                    "html": "Vandaar gingen wij naar Filippi, de eerste stad van dat deel van Macedonië en een kolonie. In die stad bleven wij een paar dagen."
                 },
                 {
                     "verse": 13,
@@ -3397,8 +3397,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Zo brachten zij de menigte en de stadsbestuurders in verwarring.",
-                    "html": "Zo brachten zij de menigte en de stadsbestuurders in verwarring."
+                    "text": "Zo brachten zij de menigte in verwarring, en ook de stadsbestuurders, die dit hoorden.",
+                    "html": "Zo brachten zij de menigte in verwarring, en ook de stadsbestuurders, die dit hoorden."
                 },
                 {
                     "verse": 9,
@@ -3437,8 +3437,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Terwijl Paulus in Athene op hen wachtte, werd hij diep geraakt. Hij zag dat de stad vol afgodsbeelden stond.",
-                    "html": "Terwijl Paulus in Athene op hen wachtte, werd hij diep geraakt. Hij zag dat de stad vol afgodsbeelden stond."
+                    "text": "Terwijl Paulus in Athene op hen wachtte, werd hij diep geraakt. Hij zag dat de stad zo afgodisch was.",
+                    "html": "Terwijl Paulus in Athene op hen wachtte, werd hij diep geraakt. Hij zag dat de stad zo afgodisch was."
                 },
                 {
                     "verse": 17,
@@ -3487,13 +3487,13 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Uit één mens heeft Hij het hele menselijke geslacht gemaakt om op de aarde te wonen. Hij bepaalde de tijden en de grenzen van hun woonplaatsen.",
-                    "html": "<span class=\"direct-speech\"><i>Uit één mens heeft Hij het hele menselijke geslacht gemaakt om op de aarde te wonen. Hij bepaalde de tijden en de grenzen van hun woonplaatsen.</i></span>"
+                    "text": "Uit één bloed heeft Hij het hele menselijke geslacht gemaakt om op de hele aarde te wonen. Hij bepaalde de tijden die Hij van tevoren had vastgesteld, en de grenzen van hun woonplaatsen.",
+                    "html": "<span class=\"direct-speech\"><i>Uit één bloed heeft Hij het hele menselijke geslacht gemaakt om op de hele aarde te wonen. Hij bepaalde de tijden die Hij van tevoren had vastgesteld, en de grenzen van hun woonplaatsen.</i></span>"
                 },
                 {
                     "verse": 27,
-                    "text": "Zo zouden zij God zoeken en Hem misschien tastend vinden. Toch is Hij niet ver van ieder van ons.",
-                    "html": "<span class=\"direct-speech\"><i>Zo zouden zij God zoeken en Hem misschien tastend vinden. Toch is Hij niet ver van ieder van ons.</i></span>"
+                    "text": "Zo zouden zij de Heere zoeken en Hem misschien tastend vinden. Toch is Hij niet ver van ieder van ons.",
+                    "html": "<span class=\"direct-speech\"><i>Zo zouden zij de Heere zoeken en Hem misschien tastend vinden. Toch is Hij niet ver van ieder van ons.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -3502,8 +3502,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Wij zijn dus van Gods geslacht. Dan moeten wij niet denken dat God lijkt op goud, zilver of steen, gemaakt door mensenhanden.",
-                    "html": "<span class=\"direct-speech\"><i>Wij zijn dus van Gods geslacht. Dan moeten wij niet denken dat God lijkt op goud, zilver of steen, gemaakt door mensenhanden.</i></span>"
+                    "text": "Wij zijn dus van Gods geslacht. Dan moeten wij niet denken dat de Godheid lijkt op goud, zilver of steen, bewerkt door de kunst en het bedenksel van mensen.",
+                    "html": "<span class=\"direct-speech\"><i>Wij zijn dus van Gods geslacht. Dan moeten wij niet denken dat de Godheid lijkt op goud, zilver of steen, bewerkt door de kunst en het bedenksel van mensen.</i></span>"
                 },
                 {
                     "verse": 30,
@@ -3567,8 +3567,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Elke sabbat sprak hij in de synagoge en probeerde hij Joden en Grieken te overtuigen.",
-                    "html": "Elke sabbat sprak hij in de synagoge en probeerde hij Joden en Grieken te overtuigen."
+                    "text": "Elke sabbat sprak hij in de synagoge en bewoog hij Joden en Grieken tot het geloof.",
+                    "html": "Elke sabbat sprak hij in de synagoge en bewoog hij Joden en Grieken tot het geloof."
                 },
                 {
                     "verse": 5,
@@ -3657,8 +3657,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Hij kwam aan in Cesarea, ging op naar Jeruzalem en groette de gelovigen. Daarna ging hij naar Antiochië.",
-                    "html": "Hij kwam aan in Cesarea, ging op naar Jeruzalem en groette de gelovigen. Daarna ging hij naar Antiochië."
+                    "text": "Hij kwam aan in Cesarea, ging op naar Jeruzalem en groette de gemeente. Daarna ging hij naar Antiochië.",
+                    "html": "Hij kwam aan in Cesarea, ging op naar Jeruzalem en groette de gemeente. Daarna ging hij naar Antiochië."
                 },
                 {
                     "verse": 23,
@@ -3732,8 +3732,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Toen zij dat hoorden, lieten zij zich dopen in de Naam van de Heere Jezus.",
-                    "html": "Toen zij dat hoorden, lieten zij zich dopen in de Naam van de Heere Jezus."
+                    "text": "En wie hem hoorden, werden gedoopt in de Naam van de Heere Jezus.",
+                    "html": "En wie hem hoorden, werden gedoopt in de Naam van de Heere Jezus."
                 },
                 {
                     "verse": 6,
@@ -3787,8 +3787,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "De man met de boze geest sprong op hen af. Hij overmeesterde hen allemaal, zodat zij naakt en gewond uit dat huis vluchtten.",
-                    "html": "De man met de boze geest sprong op hen af. Hij overmeesterde hen allemaal, zodat zij naakt en gewond uit dat huis vluchtten."
+                    "text": "De man met de boze geest sprong op hen af. Hij overmeesterde hen en kreeg de overhand over hen, zodat zij naakt en gewond uit dat huis vluchtten.",
+                    "html": "De man met de boze geest sprong op hen af. Hij overmeesterde hen en kreeg de overhand over hen, zodat zij naakt en gewond uit dat huis vluchtten."
                 },
                 {
                     "verse": 17,
@@ -3852,8 +3852,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "De hele stad raakte in verwarring. Zij liepen met veel lawaai naar het theater en sleepten Gajus en Aristarchus mee, twee Macedoniërs die met Paulus meereisden.",
-                    "html": "De hele stad raakte in verwarring. Zij liepen met veel lawaai naar het theater en sleepten Gajus en Aristarchus mee, twee Macedoniërs die met Paulus meereisden."
+                    "text": "De hele stad raakte in verwarring. Zij liepen allemaal samen met veel lawaai naar het theater en sleepten Gajus en Aristarchus mee, twee Macedoniërs die met Paulus meereisden.",
+                    "html": "De hele stad raakte in verwarring. Zij liepen allemaal samen met veel lawaai naar het theater en sleepten Gajus en Aristarchus mee, twee Macedoniërs die met Paulus meereisden."
                 },
                 {
                     "verse": 30,
@@ -3892,8 +3892,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Jullie hebben deze mannen hierheen gebracht, terwijl zij geen tempelrovers zijn en onze godin niet lasteren.",
-                    "html": "<span class=\"direct-speech\"><i>Jullie hebben deze mannen hierheen gebracht, terwijl zij geen tempelrovers zijn en onze godin niet lasteren.</i></span>"
+                    "text": "Jullie hebben deze mannen hierheen gebracht, terwijl zij geen tempelrovers zijn en jullie godin niet lasteren.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie hebben deze mannen hierheen gebracht, terwijl zij geen tempelrovers zijn en jullie godin niet lasteren.</i></span>"
                 },
                 {
                     "verse": 38,
@@ -3937,8 +3937,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen de onrust voorbij was, riep Paulus de leerlingen bij zich. Hij bemoedigde hen, nam afscheid en vertrok naar Macedonië.",
-                    "html": "Toen de onrust voorbij was, riep Paulus de leerlingen bij zich. Hij bemoedigde hen, nam afscheid en vertrok naar Macedonië."
+                    "text": "Toen de onrust voorbij was, riep Paulus de leerlingen bij zich. Hij groette hen en vertrok naar Macedonië.",
+                    "html": "Toen de onrust voorbij was, riep Paulus de leerlingen bij zich. Hij groette hen en vertrok naar Macedonië."
                 },
                 {
                     "verse": 2,
@@ -4007,8 +4007,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Vandaar voeren wij verder. De volgende dag kwamen wij tegenover Chios, de dag daarna legden wij aan bij Samos, en weer een dag later kwamen wij in Milete.",
-                    "html": "Vandaar voeren wij verder. De volgende dag kwamen wij tegenover Chios, de dag daarna legden wij aan bij Samos, en weer een dag later kwamen wij in Milete."
+                    "text": "Vandaar voeren wij verder. De volgende dag kwamen wij tegenover Chios, de dag daarna legden wij aan bij Samos en bleven wij in Trogyllion, en weer een dag later kwamen wij in Milete.",
+                    "html": "Vandaar voeren wij verder. De volgende dag kwamen wij tegenover Chios, de dag daarna legden wij aan bij Samos en bleven wij in Trogyllion, en weer een dag later kwamen wij in Milete."
                 },
                 {
                     "verse": 16,
@@ -4017,13 +4017,13 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Vanuit Milete stuurde hij een bericht naar Efeze en liet de oudsten van de gemeenschap komen.",
-                    "html": "Vanuit Milete stuurde hij een bericht naar Efeze en liet de oudsten van de gemeenschap komen."
+                    "text": "Vanuit Milete stuurde hij een bericht naar Efeze en liet de oudsten van de gemeente komen.",
+                    "html": "Vanuit Milete stuurde hij een bericht naar Efeze en liet de oudsten van de gemeente komen."
                 },
                 {
                     "verse": 18,
-                    "text": "Toen zij bij hem gekomen waren, zei hij: Jullie weten hoe ik bij jullie geleefd heb, vanaf de eerste dag in Asia.",
-                    "html": "Toen zij bij hem gekomen waren, zei hij: <span class=\"direct-speech\"><i>Jullie weten hoe ik bij jullie geleefd heb, vanaf de eerste dag in Asia.</i></span>"
+                    "text": "Toen zij bij hem gekomen waren, zei hij: Jullie weten hoe ik de hele tijd bij jullie geleefd heb, vanaf de eerste dag dat ik in Asia aankwam.",
+                    "html": "Toen zij bij hem gekomen waren, zei hij: <span class=\"direct-speech\"><i>Jullie weten hoe ik de hele tijd bij jullie geleefd heb, vanaf de eerste dag dat ik in Asia aankwam.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -4072,8 +4072,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Let goed op jezelf en op de hele kudde. De Heilige Geest heeft jullie als opzieners aangesteld om de gemeenschap van God te weiden, die Hij verworven heeft door Zijn eigen bloed.",
-                    "html": "<span class=\"direct-speech\"><i>Let goed op jezelf en op de hele kudde. De Heilige Geest heeft jullie als opzieners aangesteld om de gemeenschap van God te weiden, die Hij verworven heeft door Zijn eigen bloed.</i></span>"
+                    "text": "Let goed op jezelf en op de hele kudde. De Heilige Geest heeft jullie als opzieners aangesteld om de gemeente van God te weiden, die Hij verworven heeft door Zijn eigen bloed.",
+                    "html": "<span class=\"direct-speech\"><i>Let goed op jezelf en op de hele kudde. De Heilige Geest heeft jullie als opzieners aangesteld om de gemeente van God te weiden, die Hij verworven heeft door Zijn eigen bloed.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -4092,8 +4092,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "En nu vertrouw ik jullie toe aan God en aan het woord van Zijn genade. Dat kan jullie opbouwen en jullie een erfdeel geven onder alle heiligen.",
-                    "html": "<span class=\"direct-speech\"><i>En nu vertrouw ik jullie toe aan God en aan het woord van Zijn genade. Dat kan jullie opbouwen en jullie een erfdeel geven onder alle heiligen.</i></span>"
+                    "text": "En nu, broeders, vertrouw ik jullie toe aan God en aan het woord van Zijn genade. Hij kan jullie opbouwen en jullie een erfdeel geven onder alle heiligen.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, broeders, vertrouw ik jullie toe aan God en aan het woord van Zijn genade. Hij kan jullie opbouwen en jullie een erfdeel geven onder alle heiligen.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -4177,8 +4177,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Wij voeren van Tyrus verder en kwamen aan in Ptolemaïs. Daar groetten wij de gelovigen en bleven een dag bij hen.",
-                    "html": "Wij voeren van Tyrus verder en kwamen aan in Ptolemaïs. Daar groetten wij de gelovigen en bleven een dag bij hen."
+                    "text": "Wij voeren van Tyrus verder en kwamen aan in Ptolemaïs. Daar groetten wij de broeders en bleven een dag bij hen.",
+                    "html": "Wij voeren van Tyrus verder en kwamen aan in Ptolemaïs. Daar groetten wij de broeders en bleven een dag bij hen."
                 },
                 {
                     "verse": 8,
@@ -4222,13 +4222,13 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Een paar leerlingen uit Cesarea gingen met ons mee. Zij brachten ons bij Mnason uit Cyprus, een leerling van het eerste uur, bij wie wij zouden logeren.",
-                    "html": "Een paar leerlingen uit Cesarea gingen met ons mee. Zij brachten ons bij Mnason uit Cyprus, een leerling van het eerste uur, bij wie wij zouden logeren."
+                    "text": "Een paar leerlingen uit Cesarea gingen met ons mee. Zij brachten een zekere Mnason uit Cyprus mee, een oude leerling, bij wie wij zouden logeren.",
+                    "html": "Een paar leerlingen uit Cesarea gingen met ons mee. Zij brachten een zekere Mnason uit Cyprus mee, een oude leerling, bij wie wij zouden logeren."
                 },
                 {
                     "verse": 17,
-                    "text": "Toen wij in Jeruzalem aankwamen, ontvingen de gelovigen ons blij.",
-                    "html": "Toen wij in Jeruzalem aankwamen, ontvingen de gelovigen ons blij."
+                    "text": "Toen wij in Jeruzalem aankwamen, ontvingen de broeders ons blij.",
+                    "html": "Toen wij in Jeruzalem aankwamen, ontvingen de broeders ons blij."
                 },
                 {
                     "verse": 18,
@@ -4247,8 +4247,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Over jou hebben zij gehoord dat je alle Joden onder de andere volken leert om Mozes los te laten. Jij zou zeggen dat zij hun kinderen niet moeten besnijden en niet naar de gebruiken moeten leven.",
-                    "html": "<span class=\"direct-speech\"><i>Over jou hebben zij gehoord dat je alle Joden onder de andere volken leert om Mozes los te laten. Jij zou zeggen dat zij hun kinderen niet moeten besnijden en niet naar de gebruiken moeten leven.</i></span>"
+                    "text": "Over jou hebben zij gehoord dat je alle Joden onder de andere volken leert om Mozes los te laten. Jij zou zeggen dat zij hun kinderen niet moeten besnijden en niet naar de gebruiken van de wet moeten leven.",
+                    "html": "<span class=\"direct-speech\"><i>Over jou hebben zij gehoord dat je alle Joden onder de andere volken leert om Mozes los te laten. Jij zou zeggen dat zij hun kinderen niet moeten besnijden en niet naar de gebruiken van de wet moeten leven.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -4262,8 +4262,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Neem hen mee, reinig je samen met hen en betaal de kosten voor hen, zodat zij hun hoofd kunnen laten scheren. Dan weet iedereen dat er niets waar is van wat zij over jou gehoord hebben, en dat je zelf ook de wet houdt.",
-                    "html": "<span class=\"direct-speech\"><i>Neem hen mee, reinig je samen met hen en betaal de kosten voor hen, zodat zij hun hoofd kunnen laten scheren. Dan weet iedereen dat er niets waar is van wat zij over jou gehoord hebben, en dat je zelf ook de wet houdt.</i></span>"
+                    "text": "Neem hen mee, heilig je samen met hen en betaal de kosten voor hen, zodat zij hun hoofd kunnen laten scheren. Dan weet iedereen dat er niets waar is van wat zij over jou gehoord hebben, en dat je zelf ook de wet houdt.",
+                    "html": "<span class=\"direct-speech\"><i>Neem hen mee, heilig je samen met hen en betaal de kosten voor hen, zodat zij hun hoofd kunnen laten scheren. Dan weet iedereen dat er niets waar is van wat zij over jou gehoord hebben, en dat je zelf ook de wet houdt.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -4272,8 +4272,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "De volgende dag nam Paulus de mannen mee en reinigde zich samen met hen. Hij ging de tempel binnen en maakte bekend wanneer de dagen van de reiniging voorbij zouden zijn. Hij bleef daar tot voor ieder van hen het offer gebracht was.",
-                    "html": "De volgende dag nam Paulus de mannen mee en reinigde zich samen met hen. Hij ging de tempel binnen en maakte bekend wanneer de dagen van de reiniging voorbij zouden zijn. Hij bleef daar tot voor ieder van hen het offer gebracht was."
+                    "text": "De volgende dag nam Paulus de mannen mee en heiligde zich samen met hen. Hij ging de tempel binnen en maakte bekend dat de dagen van de heiliging vervuld waren. Hij bleef daar tot voor ieder van hen het offer gebracht was.",
+                    "html": "De volgende dag nam Paulus de mannen mee en heiligde zich samen met hen. Hij ging de tempel binnen en maakte bekend dat de dagen van de heiliging vervuld waren. Hij bleef daar tot voor ieder van hen het offer gebracht was."
                 },
                 {
                     "verse": 27,
@@ -4403,8 +4403,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "De mensen die bij mij waren, zagen wel het licht en werden erg bang. Maar de stem van Hem die tot mij sprak, verstonden zij niet.",
-                    "html": "<span class=\"direct-speech\"><i>De mensen die bij mij waren, zagen wel het licht en werden erg bang. Maar de stem van Hem die tot mij sprak, verstonden zij niet.</i></span>"
+                    "text": "De mensen die bij mij waren, zagen wel het licht en werden erg bang. Maar de stem van Hem die tot mij sprak, hoorden zij niet.",
+                    "html": "<span class=\"direct-speech\"><i>De mensen die bij mij waren, zagen wel het licht en werden erg bang. Maar de stem van Hem die tot mij sprak, hoorden zij niet.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -4478,8 +4478,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Daarom gaf de commandant bevel hem naar de kazerne te brengen. Hij liet hem geselen om te weten te komen waarom zij zo over hem schreeuwden.",
-                    "html": "Daarom gaf de commandant bevel hem naar de kazerne te brengen. Hij liet hem geselen om te weten te komen waarom zij zo over hem schreeuwden."
+                    "text": "Daarom gaf de commandant bevel hem naar de kazerne te brengen. Hij zei dat men hem met geselslagen moest verhoren, om te weten te komen waarom zij zo over hem schreeuwden.",
+                    "html": "Daarom gaf de commandant bevel hem naar de kazerne te brengen. Hij zei dat men hem met geselslagen moest verhoren, om te weten te komen waarom zij zo over hem schreeuwden."
                 },
                 {
                     "verse": 25,
@@ -4553,13 +4553,13 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Paulus zei: Broeders, ik wist niet dat het de hogepriester was. Er staat namelijk geschreven: Over een leider van je volk mag je geen kwaad spreken.",
-                    "html": "Paulus zei: <span class=\"direct-speech\"><i>Broeders, ik wist niet dat het de hogepriester was. Er staat namelijk geschreven: Over een leider van je volk mag je geen kwaad spreken.</i></span>"
+                    "text": "Paulus zei: Broeders, ik wist niet dat het de hogepriester was. Er staat namelijk geschreven: De leider van je volk mag je niet vervloeken.",
+                    "html": "Paulus zei: <span class=\"direct-speech\"><i>Broeders, ik wist niet dat het de hogepriester was. Er staat namelijk geschreven: De leider van je volk mag je niet vervloeken.</i></span>"
                 },
                 {
                     "verse": 6,
-                    "text": "Paulus wist dat een deel Sadduceeën waren en een ander deel Farizeeën. Daarom riep hij in de Raad: Broeders, ik ben een Farizeeër, zoon van Farizeeën. Ik word geoordeeld om de hoop en de opstanding van de doden.",
-                    "html": "Paulus wist dat een deel Sadduceeën waren en een ander deel Farizeeën. Daarom riep hij in de Raad: <span class=\"direct-speech\"><i>Broeders, ik ben een Farizeeër, zoon van Farizeeën. Ik word geoordeeld om de hoop en de opstanding van de doden.</i></span>"
+                    "text": "Paulus wist dat een deel Sadduceeën waren en een ander deel Farizeeën. Daarom riep hij in de Raad: Broeders, ik ben een Farizeeër, zoon van een Farizeeër. Ik word geoordeeld om de hoop en de opstanding van de doden.",
+                    "html": "Paulus wist dat een deel Sadduceeën waren en een ander deel Farizeeën. Daarom riep hij in de Raad: <span class=\"direct-speech\"><i>Broeders, ik ben een Farizeeër, zoon van een Farizeeër. Ik word geoordeeld om de hoop en de opstanding van de doden.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -4573,8 +4573,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Er ontstond luid geschreeuw. Een paar schriftgeleerden van de kant van de Farizeeën stonden op en zeiden fel: Wij vinden niets verkeerds in deze man. Misschien heeft een geest of een engel tot hem gesproken; laten wij niet tegen God strijden.",
-                    "html": "Er ontstond luid geschreeuw. Een paar schriftgeleerden van de kant van de Farizeeën stonden op en zeiden fel: <span class=\"direct-speech\"><i>Wij vinden niets verkeerds in deze man. Misschien heeft een geest of een engel tot hem gesproken; laten wij niet tegen God strijden.</i></span>"
+                    "text": "Er ontstond luid geschreeuw. De schriftgeleerden van de kant van de Farizeeën stonden op en zeiden fel: Wij vinden niets verkeerds in deze man. Misschien heeft een geest of een engel tot hem gesproken; laten wij niet tegen God strijden.",
+                    "html": "Er ontstond luid geschreeuw. De schriftgeleerden van de kant van de Farizeeën stonden op en zeiden fel: <span class=\"direct-speech\"><i>Wij vinden niets verkeerds in deze man. Misschien heeft een geest of een engel tot hem gesproken; laten wij niet tegen God strijden.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -4678,8 +4678,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Men vertelde mij dat er een aanslag op deze man beraamd zou worden. Daarom stuur ik hem meteen naar u. Ik heb zijn aanklagers opgedragen bij u te zeggen wat zij tegen hem hebben. Het ga u goed.",
-                    "html": "<span class=\"direct-speech\"><i>Men vertelde mij dat er een aanslag op deze man beraamd zou worden. Daarom stuur ik hem meteen naar u. Ik heb zijn aanklagers opgedragen bij u te zeggen wat zij tegen hem hebben. Het ga u goed.</i></span>"
+                    "text": "Men vertelde mij dat de Joden een aanslag op deze man zouden beramen. Daarom stuur ik hem meteen naar u. Ik heb zijn aanklagers opgedragen bij u te zeggen wat zij tegen hem hebben. Het ga u goed.",
+                    "html": "<span class=\"direct-speech\"><i>Men vertelde mij dat de Joden een aanslag op deze man zouden beramen. Daarom stuur ik hem meteen naar u. Ik heb zijn aanklagers opgedragen bij u te zeggen wat zij tegen hem hebben. Het ga u goed.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -4738,8 +4738,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zeer geachte Felix, dankzij u hebben wij veel vrede, en door uw beleid gaat het dit volk beter. Dat aanvaarden wij altijd en overal met grote dankbaarheid.",
-                    "html": "<span class=\"direct-speech\"><i>Zeer geachte Felix, dankzij u hebben wij veel vrede, en door uw beleid gaat het dit volk beter. Dat aanvaarden wij altijd en overal met grote dankbaarheid.</i></span>"
+                    "text": "Zeer geachte Felix, dankzij u hebben wij veel vrede, en door uw beleid worden voor dit volk veel prijzenswaardige dingen gedaan. Dat aanvaarden wij altijd en overal met grote dankbaarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Zeer geachte Felix, dankzij u hebben wij veel vrede, en door uw beleid worden voor dit volk veel prijzenswaardige dingen gedaan. Dat aanvaarden wij altijd en overal met grote dankbaarheid.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -4748,8 +4748,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Wij hebben gemerkt dat deze man een gevaar is. Hij zet alle Joden in de hele wereld tot opstand aan en is een leider van de partij van de Nazoreeërs.",
-                    "html": "<span class=\"direct-speech\"><i>Wij hebben gemerkt dat deze man een gevaar is. Hij zet alle Joden in de hele wereld tot opstand aan en is een leider van de partij van de Nazoreeërs.</i></span>"
+                    "text": "Wij hebben gemerkt dat deze man een gevaar is. Hij zet alle Joden in de hele wereld tot opstand aan en is een leider van de partij van de Nazareners.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben gemerkt dat deze man een gevaar is. Hij zet alle Joden in de hele wereld tot opstand aan en is een leider van de partij van de Nazareners.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -4813,8 +4813,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Daarmee was ik bezig in de tempel, nadat ik mij gereinigd had. Er was geen menigte en geen opstootje. Maar een paar Joden uit Asia zagen mij.",
-                    "html": "<span class=\"direct-speech\"><i>Daarmee was ik bezig in de tempel, nadat ik mij gereinigd had. Er was geen menigte en geen opstootje. Maar een paar Joden uit Asia zagen mij.</i></span>"
+                    "text": "Daarmee was ik bezig in de tempel, nadat ik mij geheiligd had. Er was geen menigte en geen opstootje. Maar een paar Joden uit Asia zagen mij.",
+                    "html": "<span class=\"direct-speech\"><i>Daarmee was ik bezig in de tempel, nadat ik mij geheiligd had. Er was geen menigte en geen opstootje. Maar een paar Joden uit Asia zagen mij.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -4963,8 +4963,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zij kwamen hier samen met mij. Ik heb geen uitstel genomen, maar ging de volgende dag op de rechterstoel zitten en liet de man voorleiden.",
-                    "html": "<span class=\"direct-speech\"><i>Zij kwamen hier samen met mij. Ik heb geen uitstel genomen, maar ging de volgende dag op de rechterstoel zitten en liet de man voorleiden.</i></span>"
+                    "text": "Zij kwamen dus samen hierheen. Ik heb geen uitstel genomen, maar ging de volgende dag op de rechterstoel zitten en liet de man voorleiden.",
+                    "html": "<span class=\"direct-speech\"><i>Zij kwamen dus samen hierheen. Ik heb geen uitstel genomen, maar ging de volgende dag op de rechterstoel zitten en liet de man voorleiden.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -5108,8 +5108,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Ik zei: Wie bent U, Heere? De Heere zei: Ik ben Jezus, die jij vervolgt.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zei: Wie bent U, Heere? De Heere zei: Ik ben Jezus, die jij vervolgt.</i></span>"
+                    "text": "Ik zei: Wie bent U, Heere? Hij zei: Ik ben Jezus, die jij vervolgt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zei: Wie bent U, Heere? Hij zei: Ik ben Jezus, die jij vervolgt.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -5123,8 +5123,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Je moet hun ogen openen. Zij moeten zich bekeren van de duisternis tot het licht, en van de macht van de satan tot God. Dan krijgen zij vergeving van zonden en een erfdeel onder de geheiligden, door het geloof in mij.",
-                    "html": "<span class=\"direct-speech\"><i>Je moet hun ogen openen. Zij moeten zich bekeren van de duisternis tot het licht, en van de macht van de satan tot God. Dan krijgen zij vergeving van zonden en een erfdeel onder de geheiligden, door het geloof in mij.</i></span>"
+                    "text": "Je moet hun ogen openen en hen bekeren van de duisternis tot het licht, en van de macht van de satan tot God. Dan krijgen zij vergeving van zonden en een erfdeel onder de geheiligden, door het geloof in mij.",
+                    "html": "<span class=\"direct-speech\"><i>Je moet hun ogen openen en hen bekeren van de duisternis tot het licht, en van de macht van de satan tot God. Dan krijgen zij vergeving van zonden en een erfdeel onder de geheiligden, door het geloof in mij.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -5133,8 +5133,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Ik heb eerst in Damaskus en in Jeruzalem gepredikt, daarna in heel Judea en aan de andere volken. Ik riep hen op zich te bekeren tot God en daden te doen die bij de bekering passen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik heb eerst in Damaskus en in Jeruzalem gepredikt, daarna in heel Judea en aan de andere volken. Ik riep hen op zich te bekeren tot God en daden te doen die bij de bekering passen.</i></span>"
+                    "text": "Ik heb eerst in Damaskus en in Jeruzalem gepredikt, daarna in heel Judea en aan de andere volken. Ik riep hen op zich te beteren en zich tot God te bekeren, en daden te doen die bij de bekering passen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb eerst in Damaskus en in Jeruzalem gepredikt, daarna in heel Judea en aan de andere volken. Ik riep hen op zich te beteren en zich tot God te bekeren, en daden te doen die bij de bekering passen.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -5173,8 +5173,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Agrippa zei tegen Paulus: U wilt mij wel erg snel tot christen maken.",
-                    "html": "Agrippa zei tegen Paulus: <span class=\"direct-speech\"><i>U wilt mij wel erg snel tot christen maken.</i></span>"
+                    "text": "Agrippa zei tegen Paulus: Je beweegt mij bijna om een christen te worden.",
+                    "html": "Agrippa zei tegen Paulus: <span class=\"direct-speech\"><i>Je beweegt mij bijna om een christen te worden.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -5183,8 +5183,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Toen stond de koning op, en ook de stadhouder, Bernice en de mensen die bij hen zaten.",
-                    "html": "Toen stond de koning op, en ook de stadhouder, Bernice en de mensen die bij hen zaten."
+                    "text": "Toen hij dit gezegd had, stond de koning op, en ook de stadhouder, Bernice en de mensen die bij hen zaten.",
+                    "html": "Toen hij dit gezegd had, stond de koning op, en ook de stadhouder, Bernice en de mensen die bij hen zaten."
                 },
                 {
                     "verse": 31,
@@ -5223,8 +5223,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Wij gingen aan boord van een schip uit Adramyttium, dat de havens langs Asia zou aandoen. Zo voeren wij weg. Aristarchus, een Macedoniër uit Thessalonica, was bij ons.",
-                    "html": "Wij gingen aan boord van een schip uit Adramyttium, dat de havens langs Asia zou aandoen. Zo voeren wij weg. Aristarchus, een Macedoniër uit Thessalonica, was bij ons."
+                    "text": "Wij gingen aan boord van een schip uit Adramyttium, omdat wij de havens langs Asia zouden aandoen. Zo voeren wij weg. Aristarchus, een Macedoniër uit Thessalonica, was bij ons.",
+                    "html": "Wij gingen aan boord van een schip uit Adramyttium, omdat wij de havens langs Asia zouden aandoen. Zo voeren wij weg. Aristarchus, een Macedoniër uit Thessalonica, was bij ons."
                 },
                 {
                     "verse": 3,
@@ -5358,8 +5358,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Zij waren bang dat wij ergens op de rotsen zouden lopen. Daarom gooiden zij vier ankers van het achterschip uit en verlangden naar de dag.",
-                    "html": "Zij waren bang dat wij ergens op de rotsen zouden lopen. Daarom gooiden zij vier ankers van het achterschip uit en verlangden naar de dag."
+                    "text": "Zij waren bang dat zij ergens op de rotsen zouden lopen. Daarom gooiden zij vier ankers van het achterschip uit en verlangden naar de dag.",
+                    "html": "Zij waren bang dat zij ergens op de rotsen zouden lopen. Daarom gooiden zij vier ankers van het achterschip uit en verlangden naar de dag."
                 },
                 {
                     "verse": 30,
@@ -5413,13 +5413,13 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Zij kapten de ankers en lieten die in zee. Tegelijk maakten zij de riemen van de roeren los. Zij hesen het voorzeil in de wind en hielden aan op het strand.",
-                    "html": "Zij kapten de ankers en lieten die in zee. Tegelijk maakten zij de riemen van de roeren los. Zij hesen het voorzeil in de wind en hielden aan op het strand."
+                    "text": "Zij haalden de ankers op en gaven het schip over aan de zee. Tegelijk maakten zij de riemen van de roeren los. Zij hesen het voorzeil in de wind en hielden aan op het strand.",
+                    "html": "Zij haalden de ankers op en gaven het schip over aan de zee. Tegelijk maakten zij de riemen van de roeren los. Zij hesen het voorzeil in de wind en hielden aan op het strand."
                 },
                 {
                     "verse": 41,
-                    "text": "Maar zij kwamen op een zandbank tussen twee stromen en zetten het schip daarop vast. Het voorschip zat muurvast, maar het achterschip brak door het geweld van de golven.",
-                    "html": "Maar zij kwamen op een zandbank tussen twee stromen en zetten het schip daarop vast. Het voorschip zat muurvast, maar het achterschip brak door het geweld van de golven."
+                    "text": "Maar zij kwamen op een plaats die aan beide kanten zee had, en zetten het schip daarop vast. Het voorschip zat muurvast, maar het achterschip brak door het geweld van de golven.",
+                    "html": "Maar zij kwamen op een plaats die aan beide kanten zee had, en zetten het schip daarop vast. Het voorschip zat muurvast, maar het achterschip brak door het geweld van de golven."
                 },
                 {
                     "verse": 42,
@@ -5458,8 +5458,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Toen wij veilig waren, hoorden wij dat het eiland Malta heette.",
-                    "html": "Toen wij veilig waren, hoorden wij dat het eiland Malta heette."
+                    "text": "Toen zij veilig waren, hoorden zij dat het eiland Malta heette.",
+                    "html": "Toen zij veilig waren, hoorden zij dat het eiland Malta heette."
                 },
                 {
                     "verse": 2,
@@ -5508,8 +5508,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had de Tweelingbroeders als boegbeeld.",
-                    "html": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had de Tweelingbroeders als boegbeeld."
+                    "text": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had Castor en Pollux als teken.",
+                    "html": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had Castor en Pollux als teken."
                 },
                 {
                     "verse": 12,
@@ -5558,8 +5558,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Zij zeiden tegen hem: Wij hebben over jou geen brieven uit Judea gekregen. Ook heeft geen van de gelovigen die hier kwam, iets slechts over jou verteld.",
-                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wij hebben over jou geen brieven uit Judea gekregen. Ook heeft geen van de gelovigen die hier kwam, iets slechts over jou verteld.</i></span>"
+                    "text": "Zij zeiden tegen hem: Wij hebben over jou geen brieven uit Judea gekregen. Ook heeft geen van de broeders die hier kwam, iets slechts over jou verteld.",
+                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wij hebben over jou geen brieven uit Judea gekregen. Ook heeft geen van de broeders die hier kwam, iets slechts over jou verteld.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -5588,8 +5588,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Want het hart van dit volk is ongevoelig geworden. Zij hebben hun oren dichtgestopt en hun ogen gesloten. Anders zouden zij met hun ogen zien, met hun oren horen en met hun hart begrijpen. Dan zouden zij zich bekeren en zou ik hen genezen.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Want het hart van dit volk is ongevoelig geworden. Zij hebben hun oren dichtgestopt en hun ogen gesloten. Anders zouden zij met hun ogen zien, met hun oren horen en met hun hart begrijpen. Dan zouden zij zich bekeren en zou ik hen genezen.</i></span></i></span>"
+                    "text": "Want het hart van dit volk is ongevoelig geworden. Met hun oren hebben zij slecht gehoord en hun ogen hebben zij gesloten. Anders zouden zij met hun ogen zien, met hun oren horen en met hun hart begrijpen. Dan zouden zij zich bekeren en zou ik hen genezen.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Want het hart van dit volk is ongevoelig geworden. Met hun oren hebben zij slecht gehoord en hun ogen hebben zij gesloten. Anders zouden zij met hun ogen zien, met hun oren horen en met hun hart begrijpen. Dan zouden zij zich bekeren en zou ik hen genezen.</i></span></i></span>"
                 },
                 {
                     "verse": 28,

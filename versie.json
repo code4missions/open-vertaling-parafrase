@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.24",
-    "publishedAt": "2026-12-02T15:22:27Z",
-    "message": "De titel Heere in OpenWoord: Heere waar de Statenvertaling de titel heeft (was HEERE), en Heere met een e (was Heer).",
+    "version": "1.0.32",
+    "publishedAt": "2026-12-02T16:26:51Z",
+    "message": "OpenWoord volgt de Statenvertaling: nalezing van de apocriefe boeken.",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

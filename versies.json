@@ -1,5 +1,45 @@
 [
     {
+        "version": "1.0.32",
+        "publishedAt": "2026-12-02T16:26:51Z",
+        "message": "OpenWoord volgt de Statenvertaling: nalezing van de apocriefe boeken."
+    },
+    {
+        "version": "1.0.31",
+        "publishedAt": "2026-12-02T16:26:45Z",
+        "message": "OpenWoord volgt de Statenvertaling: nalezing van de apocriefe boeken."
+    },
+    {
+        "version": "1.0.30",
+        "publishedAt": "2026-12-02T16:25:35Z",
+        "message": "OpenWoord volgt de Statenvertaling: nalezing van de overige verzen van het Oude en Nieuwe Testament (derde ronde)."
+    },
+    {
+        "version": "1.0.29",
+        "publishedAt": "2026-12-02T16:25:10Z",
+        "message": "OpenWoord volgt de Statenvertaling: nalezing van de overige verzen van het Oude en Nieuwe Testament (derde ronde)."
+    },
+    {
+        "version": "1.0.28",
+        "publishedAt": "2026-12-02T16:03:51Z",
+        "message": "OpenWoord volgt de Statenvertaling: vaste weergaven (gevangenschap keren, Kind Jezus, wet, heiligen, vorst, tergen, huichelaar, hel, graf, kinderen van God, ongeleerde, koning, den, meetlatten) en de tweede lezing van de onzekere meldingen en twijfelgevallen."
+    },
+    {
+        "version": "1.0.27",
+        "publishedAt": "2026-12-02T16:03:51Z",
+        "message": "Vaste weergave naar de Statenvertaling: gemeente (was: gemeenschap, gemeenschap van gelovigen)."
+    },
+    {
+        "version": "1.0.26",
+        "publishedAt": "2026-12-02T16:03:38Z",
+        "message": "OpenWoord volgt de Statenvertaling: vaste weergaven (gevangenschap keren, Kind Jezus, wet, heiligen, vorst, tergen, huichelaar, hel, graf, kinderen van God, ongeleerde, koning, den, meetlatten) en de tweede lezing van de onzekere meldingen en twijfelgevallen."
+    },
+    {
+        "version": "1.0.25",
+        "publishedAt": "2026-12-02T15:52:52Z",
+        "message": "Vergelijking met de druk van 1637: dezelfde plaatsen als in de OpenVertaling, naar de lezing van de Statenvertaling van 1637 en de grondtekst."
+    },
+    {
         "version": "1.0.24",
         "publishedAt": "2026-12-02T15:22:27Z",
         "message": "De titel Heere in OpenWoord: Heere waar de Statenvertaling de titel heeft (was HEERE), en Heere met een e (was Heer)."

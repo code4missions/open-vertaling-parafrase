@@ -235,13 +235,13 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Terwijl hij nog sprak, kwam Jonathan binnen, de zoon van de priester Abjathar. Adonia zei: Kom binnen, want jij bent een betrouwbaar man en brengt vast goed nieuws.",
-                    "html": "Terwijl hij nog sprak, kwam Jonathan binnen, de zoon van de priester Abjathar. Adonia zei: <span class=\"direct-speech\"><i>Kom binnen, want jij bent een betrouwbaar man en brengt vast goed nieuws.</i></span>"
+                    "text": "Terwijl hij nog sprak, kwam Jonathan binnen, de zoon van de priester Abjathar. Adonia zei: Kom binnen, want jij bent een dapper man en brengt vast goed nieuws.",
+                    "html": "Terwijl hij nog sprak, kwam Jonathan binnen, de zoon van de priester Abjathar. Adonia zei: <span class=\"direct-speech\"><i>Kom binnen, want jij bent een dapper man en brengt vast goed nieuws.</i></span>"
                 },
                 {
                     "verse": 43,
-                    "text": "Maar Jonathan antwoordde Adonia: Nee, onze heer koning David heeft Salomo koning gemaakt.",
-                    "html": "Maar Jonathan antwoordde Adonia: <span class=\"direct-speech\"><i>Nee, onze heer koning David heeft Salomo koning gemaakt.</i></span>"
+                    "text": "Jonathan antwoordde Adonia: Ja, maar onze heer koning David heeft Salomo koning gemaakt.",
+                    "html": "Jonathan antwoordde Adonia: <span class=\"direct-speech\"><i>Ja, maar onze heer koning David heeft Salomo koning gemaakt.</i></span>"
                 },
                 {
                     "verse": 44,
@@ -260,8 +260,8 @@
                 },
                 {
                     "verse": 47,
-                    "text": "De dienaren van de koning zijn onze heer koning David ook al komen feliciteren. Zij zeiden: Laat uw God de naam van Salomo nog beroemder maken dan uw naam, en zijn troon groter dan uw troon! En de koning boog zich op zijn bed neer.",
-                    "html": "<span class=\"direct-speech\"><i>De dienaren van de koning zijn onze heer koning David ook al komen feliciteren. Zij zeiden: Laat uw God de naam van Salomo nog beroemder maken dan uw naam, en zijn troon groter dan uw troon! En de koning boog zich op zijn bed neer.</i></span>"
+                    "text": "De dienaren van de koning zijn onze heer koning David ook al komen feliciteren. Zij zeiden: Laat uw God de naam van Salomo nog beroemder maken dan uw naam, en zijn troon groter dan uw troon! En de koning aanbad op zijn bed.",
+                    "html": "<span class=\"direct-speech\"><i>De dienaren van de koning zijn onze heer koning David ook al komen feliciteren. Zij zeiden: Laat uw God de naam van Salomo nog beroemder maken dan uw naam, en zijn troon groter dan uw troon! En de koning aanbad op zijn bed.</i></span>"
                 },
                 {
                     "verse": 48,
@@ -480,8 +480,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Toen ging Benaja, de zoon van Jojada, naar boven, viel hem aan en doodde hem. Hij werd begraven bij zijn huis in de woestijn.",
-                    "html": "Toen ging Benaja, de zoon van Jojada, naar boven, viel hem aan en doodde hem. Hij werd begraven bij zijn huis in de woestijn."
+                    "text": "Toen ging Benaja, de zoon van Jojada, naar boven, viel hem aan en doodde hem. Hij werd begraven in zijn huis in de woestijn.",
+                    "html": "Toen ging Benaja, de zoon van Jojada, naar boven, viel hem aan en doodde hem. Hij werd begraven in zijn huis in de woestijn."
                 },
                 {
                     "verse": 35,
@@ -576,8 +576,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "De koning ging naar Gibeon om daar te offeren, want dat was de belangrijkste hoogte. Op dat altaar bracht Salomo duizend brandoffers.",
-                    "html": "De koning ging naar Gibeon om daar te offeren, want dat was de belangrijkste hoogte. Op dat altaar bracht Salomo duizend brandoffers."
+                    "text": "De koning ging naar Gibeon om daar te offeren, want die hoogte was groot. Op dat altaar bracht Salomo duizend brandoffers.",
+                    "html": "De koning ging naar Gibeon om daar te offeren, want die hoogte was groot. Op dat altaar bracht Salomo duizend brandoffers."
                 },
                 {
                     "verse": 5,
@@ -586,8 +586,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Salomo zei: U hebt Uw dienaar David, mijn vader, grote goedheid bewezen, omdat hij in trouw, gerechtigheid en met een oprecht hart met U leefde. U hebt hem die grote goedheid blijven bewijzen. U hebt hem een zoon gegeven die vandaag op zijn troon zit.",
-                    "html": "Salomo zei: <span class=\"direct-speech\"><i>U hebt Uw dienaar David, mijn vader, grote goedheid bewezen, omdat hij in trouw, gerechtigheid en met een oprecht hart met U leefde. U hebt hem die grote goedheid blijven bewijzen. U hebt hem een zoon gegeven die vandaag op zijn troon zit.</i></span>"
+                    "text": "Salomo zei: U hebt Uw dienaar David, mijn vader, grote goedheid bewezen, omdat hij in waarheid, gerechtigheid en met een oprecht hart met U leefde. U hebt hem die grote goedheid blijven bewijzen. U hebt hem een zoon gegeven die vandaag op zijn troon zit.",
+                    "html": "Salomo zei: <span class=\"direct-speech\"><i>U hebt Uw dienaar David, mijn vader, grote goedheid bewezen, omdat hij in waarheid, gerechtigheid en met een oprecht hart met U leefde. U hebt hem die grote goedheid blijven bewijzen. U hebt hem een zoon gegeven die vandaag op zijn troon zit.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -686,8 +686,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Maar de vrouw van wie het levende kind was, werd overmand door liefde voor haar zoon. Zij zei tegen de koning: Ach, mijn heer, geef het levende kind aan haar, en dood het in geen geval! Maar de ander zei: Het is niet van mij en niet van jou. Snijd het maar door!",
-                    "html": "Maar de vrouw van wie het levende kind was, werd overmand door liefde voor haar zoon. Zij zei tegen de koning: <span class=\"direct-speech\"><i>Ach, mijn heer, geef het levende kind aan haar, en dood het in geen geval!</i></span> Maar de ander zei: <span class=\"direct-speech\"><i>Het is niet van mij en niet van jou. Snijd het maar door!</i></span>"
+                    "text": "Maar de vrouw van wie het levende kind was, werd overmand door liefde voor haar zoon. Zij zei tegen de koning: Ach, mijn heer, geef het levende kind aan haar, en dood het in geen geval! Maar de ander zei: Laat het niet van jou en niet van mij zijn. Snijd het maar door!",
+                    "html": "Maar de vrouw van wie het levende kind was, werd overmand door liefde voor haar zoon. Zij zei tegen de koning: <span class=\"direct-speech\"><i>Ach, mijn heer, geef het levende kind aan haar, en dood het in geen geval!</i></span> Maar de ander zei: <span class=\"direct-speech\"><i>Laat het niet van jou en niet van mij zijn. Snijd het maar door!</i></span>"
                 },
                 {
                     "verse": 27,
@@ -726,13 +726,13 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Dit waren zijn hoogste dienaren: Azaria, de zoon van Zadok, was de eerste minister.",
-                    "html": "Dit waren zijn hoogste dienaren: Azaria, de zoon van Zadok, was de eerste minister."
+                    "text": "Dit waren de vorsten die hij had: Azaria, de zoon van Zadok, was de eerste minister.",
+                    "html": "Dit waren de vorsten die hij had: Azaria, de zoon van Zadok, was de eerste minister."
                 },
                 {
                     "verse": 3,
-                    "text": "Elihoref en Ahia, de zonen van Sisa, waren schrijvers. Josafat, de zoon van Ahilud, was kanselier.",
-                    "html": "Elihoref en Ahia, de zonen van Sisa, waren schrijvers. Josafat, de zoon van Ahilud, was kanselier."
+                    "text": "Elihoref en Ahia, de zoon van Sisa, waren schrijvers. Josafat, de zoon van Ahilud, was kanselier.",
+                    "html": "Elihoref en Ahia, de zoon van Sisa, waren schrijvers. Josafat, de zoon van Ahilud, was kanselier."
                 },
                 {
                     "verse": 4,
@@ -821,8 +821,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Salomo heerste over alle koninkrijken van de rivier de Eufraat tot het land van de Filistijnen en tot de grens van Egypte. Zij brachten hem schatting en dienden Salomo zijn hele leven.",
-                    "html": "Salomo heerste over alle koninkrijken van de rivier de Eufraat tot het land van de Filistijnen en tot de grens van Egypte. Zij brachten hem schatting en dienden Salomo zijn hele leven."
+                    "text": "Salomo heerste over alle koninkrijken van de rivier tot het land van de Filistijnen en tot de grens van Egypte. Zij brachten hem geschenken en dienden Salomo zijn hele leven.",
+                    "html": "Salomo heerste over alle koninkrijken van de rivier tot het land van de Filistijnen en tot de grens van Egypte. Zij brachten hem geschenken en dienden Salomo zijn hele leven."
                 },
                 {
                     "verse": 22,
@@ -831,13 +831,13 @@
                 },
                 {
                     "verse": 23,
-                    "text": "tien gemeste runderen, twintig runderen van de weide en honderd schapen. Daarnaast nog herten, reeën, gazellen en gemest gevogelte.",
-                    "html": "tien gemeste runderen, twintig runderen van de weide en honderd schapen. Daarnaast nog herten, reeën, gazellen en gemest gevogelte."
+                    "text": "tien gemeste runderen, twintig runderen van de weide en honderd schapen. Daarnaast nog herten, reeën, buffels en gemest gevogelte.",
+                    "html": "tien gemeste runderen, twintig runderen van de weide en honderd schapen. Daarnaast nog herten, reeën, buffels en gemest gevogelte."
                 },
                 {
                     "verse": 24,
-                    "text": "Want hij heerste over alles aan deze kant van de rivier, van Tifsah tot Gaza, over alle koningen aan deze kant van de rivier. Hij had vrede met alle volken rondom.",
-                    "html": "Want hij heerste over alles aan deze kant van de rivier, van Tifsah tot Gaza, over alle koningen aan deze kant van de rivier. Hij had vrede met alle volken rondom."
+                    "text": "Want hij heerste over alles aan deze kant van de rivier, van Tifsah tot Gaza, over alle koningen aan deze kant van de rivier. Hij had vrede aan alle kanten rondom.",
+                    "html": "Want hij heerste over alles aan deze kant van de rivier, van Tifsah tot Gaza, over alle koningen aan deze kant van de rivier. Hij had vrede aan alle kanten rondom."
                 },
                 {
                     "verse": 25,
@@ -917,8 +917,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "U weet dat mijn vader David geen huis kon bouwen voor de naam van de HEERE, zijn God. Dat kwam door de oorlogen die zijn vijanden rondom hem voerden, tot de HEERE hen onder zijn voeten legde.",
-                    "html": "<span class=\"direct-speech\"><i>U weet dat mijn vader David geen huis kon bouwen voor de naam van de HEERE, zijn God. Dat kwam door de oorlogen die zijn vijanden rondom hem voerden, tot de HEERE hen onder zijn voeten legde.</i></span>"
+                    "text": "U weet dat mijn vader David geen huis kon bouwen voor de naam van de HEERE, zijn God. Dat kwam door de oorlog die zijn vijanden rondom hem voerden, tot de HEERE hen onder zijn voeten legde.",
+                    "html": "<span class=\"direct-speech\"><i>U weet dat mijn vader David geen huis kon bouwen voor de naam van de HEERE, zijn God. Dat kwam door de oorlog die zijn vijanden rondom hem voerden, tot de HEERE hen onder zijn voeten legde.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -977,8 +977,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Ook had Salomo 70.000 lastdragers en 80.000 steenhouwers in het bergland.",
-                    "html": "Ook had Salomo 70.000 lastdragers en 80.000 steenhouwers in het bergland."
+                    "text": "Ook had Salomo 70.000 lastdragers en 80.000 houwers in het bergland.",
+                    "html": "Ook had Salomo 70.000 lastdragers en 80.000 houwers in het bergland."
                 },
                 {
                     "verse": 16,
@@ -987,8 +987,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Op bevel van de koning haalden zij grote, kostbare stenen uit de groeve. Het waren gehouwen stenen voor de fundering van het huis.",
-                    "html": "Op bevel van de koning haalden zij grote, kostbare stenen uit de groeve. Het waren gehouwen stenen voor de fundering van het huis."
+                    "text": "Op bevel van de koning voerden zij grote, kostbare stenen aan. Het waren gehouwen stenen voor de fundering van het huis.",
+                    "html": "Op bevel van de koning voerden zij grote, kostbare stenen aan. Het waren gehouwen stenen voor de fundering van het huis."
                 },
                 {
                     "verse": 18,
@@ -1097,8 +1097,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Het huis ervoor, de grote zaal, was ongeveer 18 meter lang.",
-                    "html": "Het huis ervoor, de grote zaal, was ongeveer 18 meter lang."
+                    "text": "Het huis, namelijk de tempel die vooraan was, was ongeveer 18 meter lang.",
+                    "html": "Het huis, namelijk de tempel die vooraan was, was ongeveer 18 meter lang."
                 },
                 {
                     "verse": 18,
@@ -1177,8 +1177,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Zo maakte hij ook voor de ingang van de grote zaal deurposten van olijfhout, die een vierde van de muur besloegen.",
-                    "html": "Zo maakte hij ook voor de ingang van de grote zaal deurposten van olijfhout, die een vierde van de muur besloegen."
+                    "text": "Zo maakte hij ook voor de ingang van de tempel deurposten van olijfhout, die een vierde van de muur besloegen.",
+                    "html": "Zo maakte hij ook voor de ingang van de tempel deurposten van olijfhout, die een vierde van de muur besloegen."
                 },
                 {
                     "verse": 34,
@@ -1247,18 +1247,18 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Alle deuren en deurposten waren rechthoekig, en venster lag tegenover venster, drie keer.",
-                    "html": "Alle deuren en deurposten waren rechthoekig, en venster lag tegenover venster, drie keer."
+                    "text": "Alle deuren en deurposten waren rechthoekig en hadden hetzelfde uitzicht, en venster lag tegenover venster, in drie rijen.",
+                    "html": "Alle deuren en deurposten waren rechthoekig en hadden hetzelfde uitzicht, en venster lag tegenover venster, in drie rijen."
                 },
                 {
                     "verse": 6,
-                    "text": "Daarna maakte hij de zuilenhal, ongeveer 22,5 meter lang en 13,5 meter breed. Daarvoor lag nog een voorhal met zuilen en een afdak.",
-                    "html": "Daarna maakte hij de zuilenhal, ongeveer 22,5 meter lang en 13,5 meter breed. Daarvoor lag nog een voorhal met zuilen en een afdak."
+                    "text": "Daarna maakte hij de zuilenhal, ongeveer 22,5 meter lang en 13,5 meter breed. Deze hal lag daartegenover, en de zuilen met de dikke balken stonden daartegenover.",
+                    "html": "Daarna maakte hij de zuilenhal, ongeveer 22,5 meter lang en 13,5 meter breed. Deze hal lag daartegenover, en de zuilen met de dikke balken stonden daartegenover."
                 },
                 {
                     "verse": 7,
-                    "text": "Ook maakte hij de troonzaal, waar hij recht sprak, de hal van het gericht. Die was van de vloer tot het plafond met ceder bekleed.",
-                    "html": "Ook maakte hij de troonzaal, waar hij recht sprak, de hal van het gericht. Die was van de vloer tot het plafond met ceder bekleed."
+                    "text": "Ook maakte hij de troonzaal, waar hij recht sprak, de hal van het gericht. Die was met ceder bedekt, van vloer tot vloer.",
+                    "html": "Ook maakte hij de troonzaal, waar hij recht sprak, de hal van het gericht. Die was met ceder bedekt, van vloer tot vloer."
                 },
                 {
                     "verse": 8,
@@ -1267,8 +1267,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dat alles was gebouwd van kostbare stenen, op maat gehouwen en aan de binnen- en buitenkant met de zaag gezaagd. Dat gold van de fundering tot aan de dakrand, en van buiten tot aan de grote hof.",
-                    "html": "Dat alles was gebouwd van kostbare stenen, op maat gehouwen en aan de binnen- en buitenkant met de zaag gezaagd. Dat gold van de fundering tot aan de dakrand, en van buiten tot aan de grote hof."
+                    "text": "Dat alles was gebouwd van kostbare stenen, op maat gehouwen en aan de binnen- en buitenkant met de zaag gezaagd. Dat gold van de fundering tot aan de stenen van de dakrand, een handbreedte breed, en van buiten tot aan de grote hof.",
+                    "html": "Dat alles was gebouwd van kostbare stenen, op maat gehouwen en aan de binnen- en buitenkant met de zaag gezaagd. Dat gold van de fundering tot aan de stenen van de dakrand, een handbreedte breed, en van buiten tot aan de grote hof."
                 },
                 {
                     "verse": 10,
@@ -1367,8 +1367,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Op de panelen tussen de lijsten waren leeuwen, runderen en cherubs. Boven en onder de leeuwen en runderen waren hangende sierranden.",
-                    "html": "Op de panelen tussen de lijsten waren leeuwen, runderen en cherubs. Boven en onder de leeuwen en runderen waren hangende sierranden."
+                    "text": "Op de panelen tussen de lijsten waren leeuwen, runderen en cherubs. Op de lijsten was bovenaan een voetstuk, en onder de leeuwen en runderen waren hangende sierranden.",
+                    "html": "Op de panelen tussen de lijsten waren leeuwen, runderen en cherubs. Op de lijsten was bovenaan een voetstuk, en onder de leeuwen en runderen waren hangende sierranden."
                 },
                 {
                     "verse": 30,
@@ -1422,8 +1422,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Hiram maakte ook de potten, de scheppen en de sprengbekkens. Zo voltooide Hiram al het werk dat hij voor koning Salomo aan het huis van de HEERE deed:",
-                    "html": "Hiram maakte ook de potten, de scheppen en de sprengbekkens. Zo voltooide Hiram al het werk dat hij voor koning Salomo aan het huis van de HEERE deed:"
+                    "text": "Hiram maakte ook de wasvaten, de scheppen en de sprengbekkens. Zo voltooide Hiram al het werk dat hij voor koning Salomo aan het huis van de HEERE deed:",
+                    "html": "Hiram maakte ook de wasvaten, de scheppen en de sprengbekkens. Zo voltooide Hiram al het werk dat hij voor koning Salomo aan het huis van de HEERE deed:"
                 },
                 {
                     "verse": 41,
@@ -1691,8 +1691,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Hoor dan elk gebed en elke smeekbede van ieder mens uit heel Uw volk Israël. Ieder kent de nood van zijn eigen hart, en spreidt zijn handen uit naar dit huis.",
-                    "html": "<span class=\"direct-speech\"><i>Hoor dan elk gebed en elke smeekbede van ieder mens uit heel Uw volk Israël. Ieder kent de nood van zijn eigen hart, en spreidt zijn handen uit naar dit huis.</i></span>"
+                    "text": "Hoor dan elk gebed en elke smeekbede van ieder mens uit heel Uw volk Israël. Ieder kent de nood van zijn eigen hart, en spreidt zijn handen uit in dit huis.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor dan elk gebed en elke smeekbede van ieder mens uit heel Uw volk Israël. Ieder kent de nood van zijn eigen hart, en spreidt zijn handen uit in dit huis.</i></span>"
                 },
                 {
                     "verse": 39,
@@ -1826,8 +1826,8 @@
                 },
                 {
                     "verse": 65,
-                    "text": "In die tijd vierde Salomo het feest met heel Israël, een grote gemeenschap, van Lebo-Hamath tot aan de beek van Egypte. Zij vierden voor de HEERE, onze God, zeven dagen en nog eens zeven dagen, veertien dagen in totaal.",
-                    "html": "In die tijd vierde Salomo het feest met heel Israël, een grote gemeenschap, van Lebo-Hamath tot aan de beek van Egypte. Zij vierden voor de HEERE, onze God, zeven dagen en nog eens zeven dagen, veertien dagen in totaal."
+                    "text": "In die tijd vierde Salomo het feest met heel Israël, een grote gemeenschap, van de ingang van Hamath tot aan de rivier van Egypte. Zij vierden voor de HEERE, onze God, zeven dagen en nog eens zeven dagen, veertien dagen in totaal.",
+                    "html": "In die tijd vierde Salomo het feest met heel Israël, een grote gemeenschap, van de ingang van Hamath tot aan de rivier van Egypte. Zij vierden voor de HEERE, onze God, zeven dagen en nog eens zeven dagen, veertien dagen in totaal."
                 },
                 {
                     "verse": 66,
@@ -1927,8 +1927,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Farao, de koning van Egypte, had Gezer aangevallen en ingenomen en in brand gestoken. Hij had de Kanaänieten die in de stad woonden, gedood. Toen had hij de stad als bruidsgeschenk gegeven aan zijn dochter, de vrouw van Salomo.",
-                    "html": "Farao, de koning van Egypte, had Gezer aangevallen en ingenomen en in brand gestoken. Hij had de Kanaänieten die in de stad woonden, gedood. Toen had hij de stad als bruidsgeschenk gegeven aan zijn dochter, de vrouw van Salomo."
+                    "text": "Farao, de koning van Egypte, had Gezer aangevallen en ingenomen en in brand gestoken. Hij had de Kanaänieten die in de stad woonden, gedood. Toen had hij de stad als geschenk gegeven aan zijn dochter, de vrouw van Salomo.",
+                    "html": "Farao, de koning van Egypte, had Gezer aangevallen en ingenomen en in brand gestoken. Hij had de Kanaänieten die in de stad woonden, gedood. Toen had hij de stad als geschenk gegeven aan zijn dochter, de vrouw van Salomo."
                 },
                 {
                     "verse": 17,
@@ -1957,8 +1957,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Maar van de Israëlieten maakte Salomo niemand tot slaaf. Zij waren strijders, dienaren, bevelhebbers en officieren, en aanvoerders van zijn wagens en ruiters.",
-                    "html": "Maar van de Israëlieten maakte Salomo niemand tot slaaf. Zij waren strijders, dienaren, bevelhebbers en officieren, en aanvoerders van zijn wagens en ruiters."
+                    "text": "Maar van de Israëlieten maakte Salomo niemand tot slaaf. Zij waren strijders, zijn dienaren, zijn vorsten en zijn officieren, en de aanvoerders van zijn wagens en ruiters.",
+                    "html": "Maar van de Israëlieten maakte Salomo niemand tot slaaf. Zij waren strijders, zijn dienaren, zijn vorsten en zijn officieren, en de aanvoerders van zijn wagens en ruiters."
                 },
                 {
                     "verse": 23,
@@ -2098,13 +2098,13 @@
                 },
                 {
                     "verse": 19,
-                    "text": "De troon had zes treden, en de rugleuning was van boven rond. Aan beide kanten van de zitting waren armleuningen, en naast die armleuningen stonden twee leeuwen.",
-                    "html": "De troon had zes treden, en de rugleuning was van boven rond. Aan beide kanten van de zitting waren armleuningen, en naast die armleuningen stonden twee leeuwen."
+                    "text": "De troon had zes treden, en de rugleuning was van achteren rond. Aan beide kanten van de zitting waren armleuningen, en naast die armleuningen stonden twee leeuwen.",
+                    "html": "De troon had zes treden, en de rugleuning was van achteren rond. Aan beide kanten van de zitting waren armleuningen, en naast die armleuningen stonden twee leeuwen."
                 },
                 {
                     "verse": 20,
-                    "text": "Op de zes treden stonden twaalf leeuwen, aan elke kant zes. Zoiets was in geen enkel koninkrijk gemaakt.",
-                    "html": "Op de zes treden stonden twaalf leeuwen, aan elke kant zes. Zoiets was in geen enkel koninkrijk gemaakt."
+                    "text": "Op de zes treden stonden twaalf leeuwen, aan beide kanten. Zoiets was in geen enkel koninkrijk gemaakt.",
+                    "html": "Op de zes treden stonden twaalf leeuwen, aan beide kanten. Zoiets was in geen enkel koninkrijk gemaakt."
                 },
                 {
                     "verse": 21,
@@ -2497,8 +2497,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Toen stuurde koning Rehabeam Adoram, die over de dwangarbeid stond. Maar heel Israël stenigde hem, zodat hij stierf. Koning Rehabeam wist nog snel op zijn wagen te springen en naar Jeruzalem te vluchten.",
-                    "html": "Toen stuurde koning Rehabeam Adoram, die over de dwangarbeid stond. Maar heel Israël stenigde hem, zodat hij stierf. Koning Rehabeam wist nog snel op zijn wagen te springen en naar Jeruzalem te vluchten."
+                    "text": "Toen stuurde koning Rehabeam Adoram, die over de belasting ging. Maar heel Israël stenigde hem, zodat hij stierf. Koning Rehabeam wist nog snel op zijn wagen te springen en naar Jeruzalem te vluchten.",
+                    "html": "Toen stuurde koning Rehabeam Adoram, die over de belasting ging. Maar heel Israël stenigde hem, zodat hij stierf. Koning Rehabeam wist nog snel op zijn wagen te springen en naar Jeruzalem te vluchten."
                 },
                 {
                     "verse": 19,
@@ -2608,8 +2608,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen de koning hoorde wat de man van God tegen het altaar in Beth-El riep, strekte Jerobeam vanaf het altaar zijn hand uit. Hij zei: Grijp hem! Maar de hand die hij naar hem uitstrekte, verstijfde, zodat hij hem niet meer kon terugtrekken.",
-                    "html": "Toen de koning hoorde wat de man van God tegen het altaar in Beth-El riep, strekte Jerobeam vanaf het altaar zijn hand uit. Hij zei: <span class=\"direct-speech\"><i>Grijp hem!</i></span> Maar de hand die hij naar hem uitstrekte, verstijfde, zodat hij hem niet meer kon terugtrekken."
+                    "text": "Toen de koning hoorde wat de man van God tegen het altaar in Beth-El riep, strekte Jerobeam vanaf het altaar zijn hand uit. Hij zei: Grijp hem! Maar de hand die hij naar hem uitstrekte, verdorde, zodat hij hem niet meer kon terugtrekken.",
+                    "html": "Toen de koning hoorde wat de man van God tegen het altaar in Beth-El riep, strekte Jerobeam vanaf het altaar zijn hand uit. Hij zei: <span class=\"direct-speech\"><i>Grijp hem!</i></span> Maar de hand die hij naar hem uitstrekte, verdorde, zodat hij hem niet meer kon terugtrekken."
                 },
                 {
                     "verse": 5,
@@ -2643,8 +2643,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "In Beth-El woonde een oude profeet. Zijn zonen kwamen hem alles vertellen wat de man van God die dag in Beth-El gedaan had. Ook vertelden zij hun vader wat hij tegen de koning gezegd had.",
-                    "html": "In Beth-El woonde een oude profeet. Zijn zonen kwamen hem alles vertellen wat de man van God die dag in Beth-El gedaan had. Ook vertelden zij hun vader wat hij tegen de koning gezegd had."
+                    "text": "In Beth-El woonde een oude profeet. Zijn zoon kwam hem alles vertellen wat de man van God die dag in Beth-El gedaan had. Ook vertelden zij hun vader wat hij tegen de koning gezegd had.",
+                    "html": "In Beth-El woonde een oude profeet. Zijn zoon kwam hem alles vertellen wat de man van God die dag in Beth-El gedaan had. Ook vertelden zij hun vader wat hij tegen de koning gezegd had."
                 },
                 {
                     "verse": 12,
@@ -2819,13 +2819,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Maar u hebt meer kwaad gedaan dan allen die vóór u waren. U bent andere goden gaan dienen en hebt gegoten beelden voor uzelf gemaakt om mij te tergen. Mij hebt u achter uw rug geworpen.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Maar u hebt meer kwaad gedaan dan allen die vóór u waren. U bent andere goden gaan dienen en hebt gegoten beelden voor uzelf gemaakt om mij te tergen. Mij hebt u achter uw rug geworpen.</i></span></i></span>"
+                    "text": "Maar u hebt meer kwaad gedaan dan allen die vóór u waren. U bent heengegaan en hebt andere goden en gegoten beelden voor uzelf gemaakt om mij te tergen. Mij hebt u achter uw rug geworpen.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Maar u hebt meer kwaad gedaan dan allen die vóór u waren. U bent heengegaan en hebt andere goden en gegoten beelden voor uzelf gemaakt om mij te tergen. Mij hebt u achter uw rug geworpen.</i></span></i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Daarom zal ik onheil brengen over het huis van Jerobeam. Ik zal van Jerobeam elke man uitroeien, slaaf of vrij, in Israël. Ik zal de nakomelingen van het huis van Jerobeam wegvegen, zoals men mest wegveegt, tot het helemaal weg is.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Daarom zal ik onheil brengen over het huis van Jerobeam. Ik zal van Jerobeam elke man uitroeien, slaaf of vrij, in Israël. Ik zal de nakomelingen van het huis van Jerobeam wegvegen, zoals men mest wegveegt, tot het helemaal weg is.</i></span></i></span>"
+                    "text": "Daarom zal ik onheil brengen over het huis van Jerobeam. Ik zal van Jerobeam elke man uitroeien, wie ingesloten en wie verlaten is in Israël. Ik zal de nakomelingen van het huis van Jerobeam wegvegen, zoals men mest wegveegt, tot het helemaal weg is.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Daarom zal ik onheil brengen over het huis van Jerobeam. Ik zal van Jerobeam elke man uitroeien, wie ingesloten en wie verlaten is in Israël. Ik zal de nakomelingen van het huis van Jerobeam wegvegen, zoals men mest wegveegt, tot het helemaal weg is.</i></span></i></span>"
                 },
                 {
                     "verse": 11,
@@ -3038,8 +3038,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Baësa, de koning van Israël, trok op tegen Juda en versterkte Rama. Zo wilde hij verhinderen dat iemand bij Asa, de koning van Juda, kon komen of van hem kon weggaan.",
-                    "html": "Baësa, de koning van Israël, trok op tegen Juda en versterkte Rama. Zo wilde hij verhinderen dat iemand bij Asa, de koning van Juda, kon komen of van hem kon weggaan."
+                    "text": "Baësa, de koning van Israël, trok op tegen Juda en bouwde Rama. Zo wilde hij verhinderen dat iemand bij Asa, de koning van Juda, kon komen of van hem kon weggaan.",
+                    "html": "Baësa, de koning van Israël, trok op tegen Juda en bouwde Rama. Zo wilde hij verhinderen dat iemand bij Asa, de koning van Juda, kon komen of van hem kon weggaan."
                 },
                 {
                     "verse": 18,
@@ -3058,8 +3058,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Toen Baësa dat hoorde, stopte hij met de versterking van Rama en bleef in Thirza.",
-                    "html": "Toen Baësa dat hoorde, stopte hij met de versterking van Rama en bleef in Thirza."
+                    "text": "Toen Baësa dat hoorde, stopte hij met het bouwen van Rama en bleef in Thirza.",
+                    "html": "Toen Baësa dat hoorde, stopte hij met het bouwen van Rama en bleef in Thirza."
                 },
                 {
                     "verse": 22,
@@ -3352,8 +3352,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Ga hier weg, trek naar het oosten en verberg je bij de beek Krith, ten oosten van de Jordaan.",
-                    "html": "<span class=\"god-speaks\"><i>Ga hier weg, trek naar het oosten en verberg je bij de beek Krith, ten oosten van de Jordaan.</i></span>"
+                    "text": "Ga hier weg, trek naar het oosten en verberg je bij de beek Krith, die vóór de Jordaan ligt.",
+                    "html": "<span class=\"god-speaks\"><i>Ga hier weg, trek naar het oosten en verberg je bij de beek Krith, die vóór de Jordaan ligt.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -3362,8 +3362,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Hij ging en deed wat de HEERE gezegd had. Hij ging wonen bij de beek Krith, ten oosten van de Jordaan.",
-                    "html": "Hij ging en deed wat de HEERE gezegd had. Hij ging wonen bij de beek Krith, ten oosten van de Jordaan."
+                    "text": "Hij ging en deed wat de HEERE gezegd had. Hij ging wonen bij de beek Krith, die vóór de Jordaan ligt.",
+                    "html": "Hij ging en deed wat de HEERE gezegd had. Hij ging wonen bij de beek Krith, die vóór de Jordaan ligt."
                 },
                 {
                     "verse": 6,
@@ -3427,8 +3427,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zij zei tegen Elia: Wat heb ik met u te maken, man van God? Bent u bij mij gekomen om mijn schuld aan het licht te brengen en mijn zoon te doden?",
-                    "html": "Zij zei tegen Elia: <span class=\"direct-speech\"><i>Wat heb ik met u te maken, man van God? Bent u bij mij gekomen om mijn schuld aan het licht te brengen en mijn zoon te doden?</i></span>"
+                    "text": "Zij zei tegen Elia: Wat heb ik met u te maken, man van God? Bent u bij mij gekomen om mijn schuld in herinnering te brengen en mijn zoon te doden?",
+                    "html": "Zij zei tegen Elia: <span class=\"direct-speech\"><i>Wat heb ik met u te maken, man van God? Bent u bij mij gekomen om mijn schuld in herinnering te brengen en mijn zoon te doden?</i></span>"
                 },
                 {
                     "verse": 19,
@@ -3622,8 +3622,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Toen de middag voorbij was, bleven zij in vervoering roepen tot de tijd van het avondoffer. Maar er kwam geen geluid, geen antwoord en geen enkele reactie.",
-                    "html": "Toen de middag voorbij was, bleven zij in vervoering roepen tot de tijd van het avondoffer. Maar er kwam geen geluid, geen antwoord en geen enkele reactie."
+                    "text": "Toen de middag voorbij was, bleven zij in vervoering roepen tot de tijd dat men het graanoffer brengt. Maar er kwam geen geluid, geen antwoord en geen enkele reactie.",
+                    "html": "Toen de middag voorbij was, bleven zij in vervoering roepen tot de tijd dat men het graanoffer brengt. Maar er kwam geen geluid, geen antwoord en geen enkele reactie."
                 },
                 {
                     "verse": 30,
@@ -3637,8 +3637,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Met die stenen bouwde hij het altaar in de naam van de HEERE. Rondom het altaar maakte hij een greppel, zo ruim als een veld voor twee maten zaad.",
-                    "html": "Met die stenen bouwde hij het altaar in de naam van de HEERE. Rondom het altaar maakte hij een greppel, zo ruim als een veld voor twee maten zaad."
+                    "text": "Met die stenen bouwde hij het altaar in de naam van de HEERE. Rondom het altaar maakte hij een greppel, zo wijd als twee maten zaad.",
+                    "html": "Met die stenen bouwde hij het altaar in de naam van de HEERE. Rondom het altaar maakte hij een greppel, zo wijd als twee maten zaad."
                 },
                 {
                     "verse": 33,
@@ -3657,8 +3657,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Op de tijd van het avondoffer kwam de profeet Elia naar voren. Hij zei: HEERE, God van Abraham, Izak en Israël, laat vandaag bekend worden dat U God bent in Israël. Laat bekend worden dat ik Uw dienaar ben en dit alles op Uw woord gedaan heb.",
-                    "html": "Op de tijd van het avondoffer kwam de profeet Elia naar voren. Hij zei: <span class=\"direct-speech\"><i>HEERE, God van Abraham, Izak en Israël, laat vandaag bekend worden dat U God bent in Israël. Laat bekend worden dat ik Uw dienaar ben en dit alles op Uw woord gedaan heb.</i></span>"
+                    "text": "Op de tijd dat men het spijsoffer bracht, kwam de profeet Elia naar voren. Hij zei: HEERE, God van Abraham, Izak en Israël, laat vandaag bekend worden dat U God bent in Israël. Laat bekend worden dat ik Uw dienaar ben en dit alles op Uw woord gedaan heb.",
+                    "html": "Op de tijd dat men het spijsoffer bracht, kwam de profeet Elia naar voren. Hij zei: <span class=\"direct-speech\"><i>HEERE, God van Abraham, Izak en Israël, laat vandaag bekend worden dat U God bent in Israël. Laat bekend worden dat ik Uw dienaar ben en dit alles op Uw woord gedaan heb.</i></span>"
                 },
                 {
                     "verse": 37,
@@ -3747,8 +3747,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Maar hij ging zelf een dagreis de woestijn in. Daar ging hij onder een jeneverstruik zitten en wenste dat hij zou sterven. Hij zei: Het is genoeg. HEERE, neem nu mijn leven, want ik ben niet beter dan mijn vaders.",
-                    "html": "Maar hij ging zelf een dagreis de woestijn in. Daar ging hij onder een jeneverstruik zitten en wenste dat hij zou sterven. Hij zei: <span class=\"direct-speech\"><i>Het is genoeg. HEERE, neem nu mijn leven, want ik ben niet beter dan mijn vaders.</i></span>"
+                    "text": "Maar hij ging zelf een dagreis de woestijn in. Daar ging hij onder een jeneverstruik zitten en bad dat hij zou sterven. Hij zei: Het is genoeg. HEERE, neem nu mijn leven, want ik ben niet beter dan mijn vaders.",
+                    "html": "Maar hij ging zelf een dagreis de woestijn in. Daar ging hij onder een jeneverstruik zitten en bad dat hij zou sterven. Hij zei: <span class=\"direct-speech\"><i>Het is genoeg. HEERE, neem nu mijn leven, want ik ben niet beter dan mijn vaders.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -4022,8 +4022,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Benhadad zei tegen hem: De steden die mijn vader van uw vader heeft afgenomen, zal ik teruggeven. U mag in Damaskus handelsstraten voor uzelf aanleggen, zoals mijn vader in Samaria deed. Achab zei: Op grond van dit verbond laat ik je gaan. Zo sloot hij een verbond met hem en liet hem gaan.",
-                    "html": "Benhadad zei tegen hem: <span class=\"direct-speech\"><i>De steden die mijn vader van uw vader heeft afgenomen, zal ik teruggeven. U mag in Damaskus handelsstraten voor uzelf aanleggen, zoals mijn vader in Samaria deed.</i></span> Achab zei: <span class=\"direct-speech\"><i>Op grond van dit verbond laat ik je gaan.</i></span> Zo sloot hij een verbond met hem en liet hem gaan."
+                    "text": "Benhadad zei tegen hem: De steden die mijn vader van uw vader heeft afgenomen, zal ik teruggeven. U mag in Damaskus straten voor uzelf aanleggen, zoals mijn vader in Samaria deed. Achab zei: Op grond van dit verbond laat ik je gaan. Zo sloot hij een verbond met hem en liet hem gaan.",
+                    "html": "Benhadad zei tegen hem: <span class=\"direct-speech\"><i>De steden die mijn vader van uw vader heeft afgenomen, zal ik teruggeven. U mag in Damaskus straten voor uzelf aanleggen, zoals mijn vader in Samaria deed.</i></span> Achab zei: <span class=\"direct-speech\"><i>Op grond van dit verbond laat ik je gaan.</i></span> Zo sloot hij een verbond met hem en liet hem gaan."
                 },
                 {
                     "verse": 35,
@@ -4163,8 +4163,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Toen Achab hoorde dat Naboth dood was, stond hij op. Hij ging naar de wijngaard van Naboth uit Jizreël te gaan en die in bezit te nemen.",
-                    "html": "Toen Achab hoorde dat Naboth dood was, stond hij op. Hij ging naar de wijngaard van Naboth uit Jizreël te gaan en die in bezit te nemen."
+                    "text": "Toen Achab hoorde dat Naboth dood was, stond hij op om naar de wijngaard van Naboth uit Jizreël te gaan en die in bezit te nemen.",
+                    "html": "Toen Achab hoorde dat Naboth dood was, stond hij op om naar de wijngaard van Naboth uit Jizreël te gaan en die in bezit te nemen."
                 },
                 {
                     "verse": 17,
@@ -4213,8 +4213,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Hij deed zeer gruwelijke dingen door de drekgoden te volgen. Hij deed alles wat de Amorieten gedaan hadden, die de HEERE voor de Israëlieten uit het land had verdreven.",
-                    "html": "Hij deed zeer gruwelijke dingen door de drekgoden te volgen. Hij deed alles wat de Amorieten gedaan hadden, die de HEERE voor de Israëlieten uit het land had verdreven."
+                    "text": "Hij deed zeer gruwelijke dingen door de drekgoden te volgen. Hij deed alles wat de Amorieten gedaan hadden, die God voor de Israëlieten uit het land had verdreven.",
+                    "html": "Hij deed zeer gruwelijke dingen door de drekgoden te volgen. Hij deed alles wat de Amorieten gedaan hadden, die God voor de Israëlieten uit het land had verdreven."
                 },
                 {
                     "verse": 27,
@@ -4282,8 +4282,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen riep de koning van Israël de profeten bijeen, ongeveer 400 man. Hij vroeg hun: Zal ik ten strijde trekken tegen Ramoth in Gilead, of zal ik het laten? Zij zeiden: Trek op, want de Heere zal het in de macht van de koning geven.",
-                    "html": "Toen riep de koning van Israël de profeten bijeen, ongeveer 400 man. Hij vroeg hun: <span class=\"direct-speech\"><i>Zal ik ten strijde trekken tegen Ramoth in Gilead, of zal ik het laten?</i></span> Zij zeiden: <span class=\"direct-speech\"><i>Trek op, want de Heere zal het in de macht van de koning geven.</i></span>"
+                    "text": "Toen riep de koning van Israël de profeten bijeen, ongeveer 400 man. Hij vroeg hun: Zal ik ten strijde trekken tegen Ramoth in Gilead, of zal ik het laten? Zij zeiden: Trek op, want de HEERE zal het in de macht van de koning geven.",
+                    "html": "Toen riep de koning van Israël de profeten bijeen, ongeveer 400 man. Hij vroeg hun: <span class=\"direct-speech\"><i>Zal ik ten strijde trekken tegen Ramoth in Gilead, of zal ik het laten?</i></span> Zij zeiden: <span class=\"direct-speech\"><i>Trek op, want de HEERE zal het in de macht van de koning geven.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -4312,8 +4312,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Alle profeten profeteerden hetzelfde. Zij zeiden: Trek op naar Ramoth in Gilead, en u zult slagen. Want de HEERE zal het in de macht van de koning geven.",
-                    "html": "Alle profeten profeteerden hetzelfde. Zij zeiden: <span class=\"direct-speech\"><i>Trek op naar Ramoth in Gilead, en u zult slagen. Want de HEERE zal het in de macht van de koning geven.</i></span>"
+                    "text": "Alle profeten profeteerden hetzelfde. Zij zeiden: Trek op naar Ramoth in Gilead, en u zult slagen. Want de HEERE zal hen in de macht van de koning geven.",
+                    "html": "Alle profeten profeteerden hetzelfde. Zij zeiden: <span class=\"direct-speech\"><i>Trek op naar Ramoth in Gilead, en u zult slagen. Want de HEERE zal hen in de macht van de koning geven.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -4402,8 +4402,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "De koning van Israël zei tegen Josafat: Ik vermom mij en ga zo de strijd in. Maar jij, trek je koninklijke kleren aan. Zo vermomde de koning van Israël zich en ging de strijd in.",
-                    "html": "De koning van Israël zei tegen Josafat: <span class=\"direct-speech\"><i>Ik vermom mij en ga zo de strijd in. Maar jij, trek je koninklijke kleren aan.</i></span> Zo vermomde de koning van Israël zich en ging de strijd in."
+                    "text": "De koning van Israël zei tegen Josafat: Ik vermom mij en ga zo de strijd in. Maar jij, trek je kleren aan. Zo vermomde de koning van Israël zich en ging de strijd in.",
+                    "html": "De koning van Israël zei tegen Josafat: <span class=\"direct-speech\"><i>Ik vermom mij en ga zo de strijd in. Maar jij, trek je kleren aan.</i></span> Zo vermomde de koning van Israël zich en ging de strijd in."
                 },
                 {
                     "verse": 31,

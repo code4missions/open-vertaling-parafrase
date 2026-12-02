@@ -82,8 +82,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Voor de tweede keer kwam het woord van de HEERE tot mij: Wat zie je? Ik zei: Ik zie een kokende pot, die vanuit het noorden overhelt.",
-                    "html": "Voor de tweede keer kwam het woord van de HEERE tot mij: <span class=\"god-speaks\"><i>Wat zie je?</i></span> Ik zei: <span class=\"direct-speech\"><i>Ik zie een kokende pot, die vanuit het noorden overhelt.</i></span>"
+                    "text": "Voor de tweede keer kwam het woord van de HEERE tot mij: Wat zie je? Ik zei: Ik zie een kokende pot, waarvan de voorkant naar het noorden gericht is.",
+                    "html": "Voor de tweede keer kwam het woord van de HEERE tot mij: <span class=\"god-speaks\"><i>Wat zie je?</i></span> Ik zei: <span class=\"direct-speech\"><i>Ik zie een kokende pot, waarvan de voorkant naar het noorden gericht is.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -222,13 +222,13 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En nu, wat heb je te zoeken op de weg naar Egypte, om het water van de Nijl te drinken? Wat heb je te zoeken op de weg naar Assur, om het water van de rivier te drinken?",
-                    "html": "<span class=\"god-speaks\"><i>En nu, wat heb je te zoeken op de weg naar Egypte, om het water van de Nijl te drinken? Wat heb je te zoeken op de weg naar Assur, om het water van de rivier te drinken?</i></span>"
+                    "text": "En nu, wat heb je te zoeken op de weg naar Egypte, om het water van de Sihor te drinken? Wat heb je te zoeken op de weg naar Assur, om het water van de rivier te drinken?",
+                    "html": "<span class=\"god-speaks\"><i>En nu, wat heb je te zoeken op de weg naar Egypte, om het water van de Sihor te drinken? Wat heb je te zoeken op de weg naar Assur, om het water van de rivier te drinken?</i></span>"
                 },
                 {
                     "verse": 19,
-                    "text": "Je eigen boosheid zal je straffen en je afkeer zal je terechtwijzen. Weet dan en zie hoe kwaad en bitter het is dat je de HEERE, je God, verlaat. Je hebt geen ontzag voor mij, zegt de Heere, de HEERE van de legermachten.",
-                    "html": "<span class=\"god-speaks\"><i>Je eigen boosheid zal je straffen en je afkeer zal je terechtwijzen. Weet dan en zie hoe kwaad en bitter het is dat je de HEERE, je God, verlaat. Je hebt geen ontzag voor mij, zegt de Heere, de HEERE van de legermachten.</i></span>"
+                    "text": "Je eigen boosheid zal je straffen en je afdwalingen zullen je terechtwijzen. Weet dan en zie hoe kwaad en bitter het is dat je de HEERE, je God, verlaat. Je hebt geen ontzag voor mij, zegt de Heere, de HEERE van de legermachten.",
+                    "html": "<span class=\"god-speaks\"><i>Je eigen boosheid zal je straffen en je afdwalingen zullen je terechtwijzen. Weet dan en zie hoe kwaad en bitter het is dat je de HEERE, je God, verlaat. Je hebt geen ontzag voor mij, zegt de Heere, de HEERE van de legermachten.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -287,8 +287,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Jullie van deze tijd, let op het woord van de HEERE! Ben ik voor Israël een woestijn geweest of een land van diepe duisternis? Waarom zegt mijn volk dan: wij gaan onze eigen gang, wij komen niet meer bij U?",
-                    "html": "<span class=\"god-speaks\"><i>Jullie van deze tijd, let op het woord van de HEERE! Ben ik voor Israël een woestijn geweest of een land van diepe duisternis? Waarom zegt mijn volk dan: wij gaan onze eigen gang, wij komen niet meer bij U?</i></span>"
+                    "text": "Jullie van deze tijd, let op het woord van de HEERE! Ben ik voor Israël een woestijn geweest of een land van diepe duisternis? Waarom zegt mijn volk dan: wij zijn heren, wij komen niet meer bij U?",
+                    "html": "<span class=\"god-speaks\"><i>Jullie van deze tijd, let op het woord van de HEERE! Ben ik voor Israël een woestijn geweest of een land van diepe duisternis? Waarom zegt mijn volk dan: wij zijn heren, wij komen niet meer bij U?</i></span>"
                 },
                 {
                     "verse": 32,
@@ -372,8 +372,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Ik dacht dat zij na dit alles naar mij zou terugkeren, maar zij keerde niet terug. Dat zag de trouweloze Juda, haar zus.",
-                    "html": "<span class=\"god-speaks\"><i>Ik dacht dat zij na dit alles naar mij zou terugkeren, maar zij keerde niet terug. Dat zag de trouweloze Juda, haar zus.</i></span>"
+                    "text": "Ik zei, nadat zij dit alles gedaan had: Keer terug naar mij. Maar zij keerde niet terug. Dat zag de trouweloze Juda, haar zus.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zei, nadat zij dit alles gedaan had: Keer terug naar mij. Maar zij keerde niet terug. Dat zag de trouweloze Juda, haar zus.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -452,8 +452,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Werkelijk, tevergeefs verwacht men het van de heuvels en het rumoer op de bergen. Werkelijk, in de HEERE, onze God, ligt de redding van Israël.",
-                    "html": "<span class=\"direct-speech\"><i>Werkelijk, tevergeefs verwacht men het van de heuvels en het rumoer op de bergen. Werkelijk, in de HEERE, onze God, ligt de redding van Israël.</i></span>"
+                    "text": "Werkelijk, tevergeefs verwacht men het van de heuvels en de menigte van de bergen. Werkelijk, in de HEERE, onze God, ligt de redding van Israël.",
+                    "html": "<span class=\"direct-speech\"><i>Werkelijk, tevergeefs verwacht men het van de heuvels en de menigte van de bergen. Werkelijk, in de HEERE, onze God, ligt de redding van Israël.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -487,8 +487,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Als je terugkeert, Israël, zegt de HEERE, keer dan terug naar mij. Als je je gruwelen voor mijn ogen wegdoet, hoef je niet meer te zwerven.",
-                    "html": "<span class=\"god-speaks\"><i>Als je terugkeert, Israël, zegt de HEERE, keer dan terug naar mij. Als je je gruwelen voor mijn ogen wegdoet, hoef je niet meer te zwerven.</i></span>"
+                    "text": "Als je terugkeert, Israël, zegt de HEERE, keer dan terug naar mij. Als je je gruwelen voor mijn ogen wegdoet, zwerf dan niet rond.",
+                    "html": "<span class=\"god-speaks\"><i>Als je terugkeert, Israël, zegt de HEERE, keer dan terug naar mij. Als je je gruwelen voor mijn ogen wegdoet, zwerf dan niet rond.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -577,8 +577,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Mijn binnenste, mijn binnenste! Ik krimp van pijn. Mijn hart bonst in mij, ik kan niet zwijgen. Want mijn ziel hoort het geluid van de bazuin en het krijgsgeschreeuw.",
-                    "html": "Mijn binnenste, mijn binnenste! Ik krimp van pijn. Mijn hart bonst in mij, ik kan niet zwijgen. Want mijn ziel hoort het geluid van de bazuin en het krijgsgeschreeuw."
+                    "text": "Mijn binnenste, mijn binnenste! Ik krimp van pijn. O wanden van mijn hart! Mijn hart bonst in mij, ik kan niet zwijgen. Want mijn ziel hoort het geluid van de bazuin en het krijgsgeschreeuw.",
+                    "html": "Mijn binnenste, mijn binnenste! Ik krimp van pijn. O wanden van mijn hart! Mijn hart bonst in mij, ik kan niet zwijgen. Want mijn ziel hoort het geluid van de bazuin en het krijgsgeschreeuw."
                 },
                 {
                     "verse": 20,
@@ -869,8 +869,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dit zegt de HEERE van de legermachten: men zal de rest van Israël zorgvuldig nalezen als een wijnstok. Strek je hand nog eens uit naar de ranken, als een druivenplukker.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten: men zal de rest van Israël zorgvuldig nalezen als een wijnstok. Strek je hand nog eens uit naar de ranken, als een druivenplukker.</i></span>"
+                    "text": "Dit zegt de HEERE van de legermachten: men zal de rest van Israël zorgvuldig nalezen als een wijnstok. Breng je hand weer naar de manden, als een druivenplukker.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten: men zal de rest van Israël zorgvuldig nalezen als een wijnstok. Breng je hand weer naar de manden, als een druivenplukker.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -1190,8 +1190,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zij zullen ze uitspreiden voor de zon, de maan en heel het leger van de hemel. Die hadden zij lief en dienden zij, die liepen zij achterna en aanbaden zij. Zij worden niet verzameld en niet begraven; zij worden mest op de aardbodem.",
-                    "html": "<span class=\"god-speaks\"><i>Zij zullen ze uitspreiden voor de zon, de maan en heel het leger van de hemel. Die hadden zij lief en dienden zij, die liepen zij achterna en aanbaden zij. Zij worden niet verzameld en niet begraven; zij worden mest op de aardbodem.</i></span>"
+                    "text": "Zij zullen ze uitspreiden voor de zon, de maan en heel het leger van de hemel. Die hadden zij lief en dienden zij, die liepen zij achterna, die zochten zij en daarvoor bogen zij zich neer. Zij worden niet verzameld en niet begraven; zij worden mest op de aardbodem.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen ze uitspreiden voor de zon, de maan en heel het leger van de hemel. Die hadden zij lief en dienden zij, die liepen zij achterna, die zochten zij en daarvoor bogen zij zich neer. Zij worden niet verzameld en niet begraven; zij worden mest op de aardbodem.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -1356,8 +1356,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Ik zal huilen en klagen over de bergen en een klaaglied zingen over de weiden in de woestijn. Want zij zijn verbrand, zodat niemand er doorheen trekt. Men hoort er geen vee, en vogels en dieren zijn weggetrokken.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal huilen en klagen over de bergen en een klaaglied zingen over de weiden in de woestijn. Want zij zijn verbrand, zodat niemand er doorheen trekt. Men hoort er geen vee, en vogels en dieren zijn weggetrokken.</i></span>"
+                    "text": "Ik zal huilen en klagen over de bergen en een klaaglied zingen over de herdershutten in de woestijn. Want zij zijn verbrand, zodat niemand er doorheen trekt. Men hoort er geen vee, en vogels en dieren zijn weggetrokken.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal huilen en klagen over de bergen en een klaaglied zingen over de herdershutten in de woestijn. Want zij zijn verbrand, zodat niemand er doorheen trekt. Men hoort er geen vee, en vogels en dieren zijn weggetrokken.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -1376,8 +1376,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zij volgden hun eigen koppige hart en de Baäls, zoals hun vaderen hun geleerd hadden.",
-                    "html": "<span class=\"god-speaks\"><i>Zij volgden hun eigen koppige hart en de Baäls, zoals hun vaderen hun geleerd hadden.</i></span>"
+                    "text": "Zij volgden het goeddunken van hun hart en de Baäls, zoals hun vaderen hun geleerd hadden.",
+                    "html": "<span class=\"god-speaks\"><i>Zij volgden het goeddunken van hun hart en de Baäls, zoals hun vaderen hun geleerd hadden.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -1537,8 +1537,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Raap je bundel van de grond, jij die in de belegerde stad woont.",
-                    "html": "Raap je bundel van de grond, jij die in de belegerde stad woont."
+                    "text": "Haal je koopwaar weg uit het land, jij die in de vesting woont.",
+                    "html": "Haal je koopwaar weg uit het land, jij die in de vesting woont."
                 },
                 {
                     "verse": 18,
@@ -1919,8 +1919,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zeg tegen de koning en de koningin-moeder: ga lager zitten, want jullie prachtige kroon is van je hoofd gevallen.",
-                    "html": "<span class=\"god-speaks\"><i>Zeg tegen de koning en de koningin-moeder: ga lager zitten, want jullie prachtige kroon is van je hoofd gevallen.</i></span>"
+                    "text": "Zeg tegen de koning en de koningin: verneder u en ga laag zitten, want heel uw hoofdsieraad, uw prachtige kroon, is neergedaald.",
+                    "html": "<span class=\"god-speaks\"><i>Zeg tegen de koning en de koningin: verneder u en ga laag zitten, want heel uw hoofdsieraad, uw prachtige kroon, is neergedaald.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -2010,8 +2010,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De wilde ezels staan op de kale hoogten en snuiven de wind op als draken. Hun ogen bezwijken, omdat er geen groen is.",
-                    "html": "De wilde ezels staan op de kale hoogten en snuiven de wind op als draken. Hun ogen bezwijken, omdat er geen groen is."
+                    "text": "De wilde ezels staan op de hoge plaatsen en snuiven de wind op als draken. Hun ogen bezwijken, omdat er geen groen is.",
+                    "html": "De wilde ezels staan op de hoge plaatsen en snuiven de wind op als draken. Hun ogen bezwijken, omdat er geen groen is."
                 },
                 {
                     "verse": 7,
@@ -2242,13 +2242,13 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Want dit zegt de HEERE over de zonen en dochters die op deze plaats geboren worden, en over hun moeders en vaders in dit land.",
-                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE over de zonen en dochters die op deze plaats geboren worden, en over hun moeders en vaders in dit land.</i></span>"
+                    "text": "Want dit zegt de HEERE over de zonen en dochters die op deze plaats geboren worden, en over hun moeders die hen baren en hun vaders die hen verwekken in dit land.",
+                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE over de zonen en dochters die op deze plaats geboren worden, en over hun moeders die hen baren en hun vaders die hen verwekken in dit land.</i></span>"
                 },
                 {
                     "verse": 4,
-                    "text": "Zij zullen aan pijnlijke ziekten sterven. Men zal niet om hen rouwen en hen niet begraven; zij worden mest op de aardbodem. Zij zullen omkomen door zwaard en honger, en hun lijken worden voedsel voor de vogels en de dieren.",
-                    "html": "<span class=\"god-speaks\"><i>Zij zullen aan pijnlijke ziekten sterven. Men zal niet om hen rouwen en hen niet begraven; zij worden mest op de aardbodem. Zij zullen omkomen door zwaard en honger, en hun lijken worden voedsel voor de vogels en de dieren.</i></span>"
+                    "text": "Zij zullen een pijnlijke dood sterven. Men zal niet om hen rouwen en hen niet begraven; zij worden mest op de aardbodem. Zij zullen omkomen door zwaard en honger, en hun lijken worden voedsel voor de vogels en de dieren.",
+                    "html": "<span class=\"god-speaks\"><i>Zij zullen een pijnlijke dood sterven. Men zal niet om hen rouwen en hen niet begraven; zij worden mest op de aardbodem. Zij zullen omkomen door zwaard en honger, en hun lijken worden voedsel voor de vogels en de dieren.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -2523,8 +2523,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Het voorwerp dat hij van klei maakte, mislukte in zijn hand. Toen maakte hij er een ander voorwerp van, zoals het goed leek in de ogen van de pottenbakker.",
-                    "html": "Het voorwerp dat hij van klei maakte, mislukte in zijn hand. Toen maakte hij er een ander voorwerp van, zoals het goed leek in de ogen van de pottenbakker."
+                    "text": "Het voorwerp dat hij maakte, mislukte, zoals klei in de hand van de pottenbakker. Toen maakte hij er een ander voorwerp van, zoals het goed leek in de ogen van de pottenbakker.",
+                    "html": "Het voorwerp dat hij maakte, mislukte, zoals klei in de hand van de pottenbakker. Toen maakte hij er een ander voorwerp van, zoals het goed leek in de ogen van de pottenbakker."
                 },
                 {
                     "verse": 5,
@@ -2533,8 +2533,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Hij zei: Zou ik met jullie niet kunnen doen als deze pottenbakker, huis van Israël? Kijk, zoals klei in de hand van de pottenbakker, zo zijn jullie in mijn hand, huis van Israël.",
-                    "html": "Hij zei: <span class=\"god-speaks\"><i>Zou ik met jullie niet kunnen doen als deze pottenbakker, huis van Israël? Kijk, zoals klei in de hand van de pottenbakker, zo zijn jullie in mijn hand, huis van Israël.</i></span>"
+                    "text": "Hij zei: Zou ik met jullie niet kunnen doen als deze pottenbakker, huis van Israël? zegt de HEERE. Kijk, zoals klei in de hand van de pottenbakker, zo zijn jullie in mijn hand, huis van Israël.",
+                    "html": "Hij zei: <span class=\"god-speaks\"><i>Zou ik met jullie niet kunnen doen als deze pottenbakker, huis van Israël? zegt de HEERE. Kijk, zoals klei in de hand van de pottenbakker, zo zijn jullie in mijn hand, huis van Israël.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -2644,8 +2644,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ga naar het dal van de zoon van Hinnom, bij de ingang van de Scherfpoort. Roep daar de woorden uit die ik tegen je zeg.",
-                    "html": "<span class=\"god-speaks\"><i>Ga naar het dal van de zoon van Hinnom, bij de ingang van de Scherfpoort. Roep daar de woorden uit die ik tegen je zeg.</i></span>"
+                    "text": "Ga naar het dal van de zoon van Hinnom, bij de ingang van de Zonnepoort. Roep daar de woorden uit die ik tegen je zeg.",
+                    "html": "<span class=\"god-speaks\"><i>Ga naar het dal van de zoon van Hinnom, bij de ingang van de Zonnepoort. Roep daar de woorden uit die ik tegen je zeg.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -2679,8 +2679,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Ik zal hen het vlees van hun zonen en dochters laten eten. Ieder zal het vlees van zijn naaste eten, in de belegering en de benauwdheid waarmee hun vijanden hen benauwen.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal hen het vlees van hun zonen en dochters laten eten. Ieder zal het vlees van zijn naaste eten, in de belegering en de benauwdheid waarmee hun vijanden hen benauwen.</i></span>"
+                    "text": "Ik zal hen het vlees van hun zonen en dochters laten eten. Ieder zal het vlees van zijn naaste eten, in de belegering en de benauwdheid waarmee hun vijanden en wie hun leven zoeken, hen benauwen.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal hen het vlees van hun zonen en dochters laten eten. Ieder zal het vlees van zijn naaste eten, in de belegering en de benauwdheid waarmee hun vijanden en wie hun leven zoeken, hen benauwen.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -2740,8 +2740,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De volgende dag haalde Pashur Jeremia uit het blok. Toen zei Jeremia tegen hem: De HEERE noemt je niet Pashur, maar Magor-Missabib.",
-                    "html": "De volgende dag haalde Pashur Jeremia uit het blok. Toen zei Jeremia tegen hem: <span class=\"direct-speech\"><i>De HEERE noemt je niet Pashur, maar Magor-Missabib.</i></span>"
+                    "text": "De volgende dag haalde Pashur Jeremia uit de gevangenis. Toen zei Jeremia tegen hem: De HEERE noemt je niet Pashur, maar Magor-Missabib.",
+                    "html": "De volgende dag haalde Pashur Jeremia uit de gevangenis. Toen zei Jeremia tegen hem: <span class=\"direct-speech\"><i>De HEERE noemt je niet Pashur, maar Magor-Missabib.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -2805,8 +2805,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Laat die man zijn als de steden die de HEERE omkeerde zonder spijt. Laat hem in de morgen geschreeuw horen en op de middag krijgsgeschreeuw.",
-                    "html": "<span class=\"direct-speech\"><i>Laat die man zijn als de steden die de HEERE omkeerde zonder spijt. Laat hem in de morgen geschreeuw horen en op de middag krijgsgeschreeuw.</i></span>"
+                    "text": "Laat die man zijn als de steden die de HEERE omkeerde zonder spijt. Laat hem in de morgen geroep horen en op de middag geschreeuw.",
+                    "html": "<span class=\"direct-speech\"><i>Laat die man zijn als de steden die de HEERE omkeerde zonder spijt. Laat hem in de morgen geroep horen en op de middag geschreeuw.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -2851,8 +2851,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Dit zegt de HEERE, de God van Israël. Kijk, ik keer de wapens in jullie hand om. Daarmee strijden jullie tegen de koning van Babel en tegen de Chaldeeën die jullie belegeren. Ik verzamel ze midden in deze stad.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE, de God van Israël. Kijk, ik keer de wapens in jullie hand om. Daarmee strijden jullie tegen de koning van Babel en tegen de Chaldeeën die jullie belegeren. Ik verzamel ze midden in deze stad.</i></span>"
+                    "text": "Dit zegt de HEERE, de God van Israël. Kijk, ik keer de wapens in jullie hand om. Daarmee strijden jullie tegen de koning van Babel en tegen de Chaldeeën die jullie belegeren, buiten de muur. Ik verzamel ze midden in deze stad.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE, de God van Israël. Kijk, ik keer de wapens in jullie hand om. Daarmee strijden jullie tegen de koning van Babel en tegen de Chaldeeën die jullie belegeren, buiten de muur. Ik verzamel ze midden in deze stad.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -2896,8 +2896,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Kijk, ik kom naar je toe, bewoner van het dal, rots van de vlakte, zegt de HEERE. Jullie zeggen: wie zou op ons afkomen, wie zou onze woningen binnendringen?",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, ik kom naar je toe, bewoner van het dal, rots van de vlakte, zegt de HEERE. Jullie zeggen: wie zou op ons afkomen, wie zou onze woningen binnendringen?</i></span>"
+                    "text": "Kijk, ik keer mij tegen je, bewoner van het dal, rots van de vlakte, zegt de HEERE. Jullie zeggen: wie zou op ons afkomen, wie zou onze woningen binnendringen?",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik keer mij tegen je, bewoner van het dal, rots van de vlakte, zegt de HEERE. Jullie zeggen: wie zou op ons afkomen, wie zou onze woningen binnendringen?</i></span>"
                 },
                 {
                     "verse": 14,
@@ -3061,8 +3061,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Is deze man Chonia dan een veracht en gebroken beeld? Is hij een pot waar niemand iets aan vindt? Waarom zijn hij en zijn nageslacht weggeworpen in een land dat zij niet kennen?",
-                    "html": "<span class=\"god-speaks\"><i>Is deze man Chonia dan een veracht en gebroken beeld? Is hij een pot waar niemand iets aan vindt? Waarom zijn hij en zijn nageslacht weggeworpen in een land dat zij niet kennen?</i></span>"
+                    "text": "Is deze man Chonia dan een veracht, verstrooid afgodsbeeld? Is hij een pot waar niemand iets aan vindt? Waarom zijn hij en zijn nageslacht weggeworpen in een land dat zij niet kennen?",
+                    "html": "<span class=\"god-speaks\"><i>Is deze man Chonia dan een veracht, verstrooid afgodsbeeld? Is hij een pot waar niemand iets aan vindt? Waarom zijn hij en zijn nageslacht weggeworpen in een land dat zij niet kennen?</i></span>"
                 },
                 {
                     "verse": 29,
@@ -3106,8 +3106,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zelf zal ik de rest van mijn schapen verzamelen uit alle landen waarheen ik hen verdreven heb. Ik breng hen terug naar hun weiden, en zij zullen vruchtbaar zijn en talrijk worden.",
-                    "html": "<span class=\"god-speaks\"><i>Zelf zal ik de rest van mijn schapen verzamelen uit alle landen waarheen ik hen verdreven heb. Ik breng hen terug naar hun weiden, en zij zullen vruchtbaar zijn en talrijk worden.</i></span>"
+                    "text": "Zelf zal ik de rest van mijn schapen verzamelen uit alle landen waarheen ik hen verdreven heb. Ik breng hen terug naar hun kooien, en zij zullen vruchtbaar zijn en talrijk worden.",
+                    "html": "<span class=\"god-speaks\"><i>Zelf zal ik de rest van mijn schapen verzamelen uit alle landen waarheen ik hen verdreven heb. Ik breng hen terug naar hun kooien, en zij zullen vruchtbaar zijn en talrijk worden.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -3211,8 +3211,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Zou iemand zich zo kunnen verbergen dat ik hem niet zie? zegt de HEERE. Vul ik de hemel en de aarde niet? zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Zou iemand zich zo kunnen verbergen dat ik hem niet zie? zegt de HEERE. Vul ik de hemel en de aarde niet? zegt de HEERE.</i></span>"
+                    "text": "Zou iemand zich op verborgen plaatsen kunnen verbergen, zodat ik hem niet zie? zegt de HEERE. Vul ik de hemel en de aarde niet? zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Zou iemand zich op verborgen plaatsen kunnen verbergen, zodat ik hem niet zie? zegt de HEERE. Vul ik de hemel en de aarde niet? zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -3251,8 +3251,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Kijk, ik keer mij tegen wie valse dromen profeteren, zegt de HEERE, en die vertellen. Zij misleiden mijn volk met hun leugens en hun grootspraak. Ik heb hen niet gestuurd en hun niets bevolen, en zij doen dit volk geen enkel nut, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, ik keer mij tegen wie valse dromen profeteren, zegt de HEERE, en die vertellen. Zij misleiden mijn volk met hun leugens en hun grootspraak. Ik heb hen niet gestuurd en hun niets bevolen, en zij doen dit volk geen enkel nut, zegt de HEERE.</i></span>"
+                    "text": "Kijk, ik keer mij tegen wie valse dromen profeteren, zegt de HEERE, en die vertellen. Zij misleiden mijn volk met hun leugens en hun lichtzinnigheid. Ik heb hen niet gestuurd en hun niets bevolen, en zij doen dit volk geen enkel nut, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik keer mij tegen wie valse dromen profeteren, zegt de HEERE, en die vertellen. Zij misleiden mijn volk met hun leugens en hun lichtzinnigheid. Ik heb hen niet gestuurd en hun niets bevolen, en zij doen dit volk geen enkel nut, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -3352,8 +3352,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Ik zal hen tot een schrikbeeld maken voor alle koninkrijken op aarde, tot smaad, spreekwoord, spot en vloek op alle plaatsen waarheen ik hen verdrijf.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal hen tot een schrikbeeld maken voor alle koninkrijken op aarde, tot smaad, spreekwoord, spot en vloek op alle plaatsen waarheen ik hen verdrijf.</i></span>"
+                    "text": "Ik zal hen tot een schrikbeeld maken, ten kwade, voor alle koninkrijken op aarde, tot smaad, spreekwoord, spot en vloek op alle plaatsen waarheen ik hen verdrijf.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal hen tot een schrikbeeld maken, ten kwade, voor alle koninkrijken op aarde, tot smaad, spreekwoord, spot en vloek op alle plaatsen waarheen ik hen verdrijf.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -3567,8 +3567,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Als een jonge leeuw heeft Hij Zijn schuilplaats verlaten. Hun land is een woestenij geworden door het zwaard van de verdrukker en door Zijn brandende toorn.",
-                    "html": "Als een jonge leeuw heeft Hij Zijn schuilplaats verlaten. Hun land is een woestenij geworden door het zwaard van de verdrukker en door Zijn brandende toorn."
+                    "text": "Als een jonge leeuw heeft Hij Zijn schuilplaats verlaten. Hun land is een woestenij geworden door de woede van de verdrukker, ja, door Zijn brandende toorn.",
+                    "html": "Als een jonge leeuw heeft Hij Zijn schuilplaats verlaten. Hun land is een woestenij geworden door de woede van de verdrukker, ja, door Zijn brandende toorn."
                 }
             ]
         },
@@ -3612,8 +3612,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "en als jullie niet luisteren naar de woorden van mijn knechten, de profeten, die ik steeds opnieuw naar jullie stuurde,",
-                    "html": "<span class=\"god-speaks\"><i>en als jullie niet luisteren naar de woorden van mijn knechten, de profeten, die ik steeds opnieuw naar jullie stuurde,</i></span>"
+                    "text": "en als jullie niet luisteren naar de woorden van mijn knechten, de profeten, die ik steeds opnieuw naar jullie stuurde, maar jullie hebben niet geluisterd,",
+                    "html": "<span class=\"god-speaks\"><i>en als jullie niet luisteren naar de woorden van mijn knechten, de profeten, die ik steeds opnieuw naar jullie stuurde, maar jullie hebben niet geluisterd,</i></span>"
                 },
                 {
                     "verse": 6,
@@ -3743,8 +3743,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Draag hun op om tegen hun heren te zeggen: dit zegt de HEERE van de legermachten, de God van Israël.",
-                    "html": "<span class=\"god-speaks\"><i>Draag hun op om tegen hun heren te zeggen: dit zegt de HEERE van de legermachten, de God van Israël.</i></span>"
+                    "text": "Draag hun op om tegen hun heren te zeggen: dit zegt de HEERE van de legermachten, de God van Israël. Dit moeten jullie tegen je heren zeggen:",
+                    "html": "<span class=\"god-speaks\"><i>Draag hun op om tegen hun heren te zeggen: dit zegt de HEERE van de legermachten, de God van Israël. Dit moeten jullie tegen je heren zeggen:</i></span>"
                 },
                 {
                     "verse": 5,
@@ -3778,8 +3778,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Maar het volk dat zijn hals onder het juk van de koning van Babel brengt en hem dient, laat ik in zijn eigen land. Het zal het land bebouwen en er wonen.",
-                    "html": "<span class=\"god-speaks\"><i>Maar het volk dat zijn hals onder het juk van de koning van Babel brengt en hem dient, laat ik in zijn eigen land. Het zal het land bebouwen en er wonen.</i></span>"
+                    "text": "Maar het volk dat zijn hals onder het juk van de koning van Babel brengt en hem dient, laat ik in zijn eigen land, zegt de HEERE. Het zal het land bebouwen en er wonen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar het volk dat zijn hals onder het juk van de koning van Babel brengt en hem dient, laat ik in zijn eigen land, zegt de HEERE. Het zal het land bebouwen en er wonen.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -3813,8 +3813,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Als zij werkelijk profeten zijn en het woord van de HEERE bij hen is, laat hen dan bidden tot de HEERE van de legermachten. Laten zij bidden voor de voorwerpen die nog over zijn in het huis van de HEERE, in het paleis en in Jeruzalem. Die moeten niet naar Babel gaan.",
-                    "html": "<span class=\"direct-speech\"><i>Als zij werkelijk profeten zijn en het woord van de HEERE bij hen is, laat hen dan bidden tot de HEERE van de legermachten. Laten zij bidden voor de voorwerpen die nog over zijn in het huis van de HEERE, in het paleis en in Jeruzalem. Die moeten niet naar Babel gaan.</i></span>"
+                    "text": "Als zij werkelijk profeten zijn en het woord van de HEERE bij hen is, laat hen dan bidden tot de HEERE van de legermachten. Laten zij bidden voor de voorwerpen die nog over zijn in het huis van de HEERE, in het paleis van de koning van Juda en in Jeruzalem. Die moeten niet naar Babel gaan.",
+                    "html": "<span class=\"direct-speech\"><i>Als zij werkelijk profeten zijn en het woord van de HEERE bij hen is, laat hen dan bidden tot de HEERE van de legermachten. Laten zij bidden voor de voorwerpen die nog over zijn in het huis van de HEERE, in het paleis van de koning van Juda en in Jeruzalem. Die moeten niet naar Babel gaan.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -3823,13 +3823,13 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Nebukadnezar, de koning van Babel, nam ze niet mee. Hij voerde toen Jechonia, de zoon van Jojakim, de koning van Juda, uit Jeruzalem naar Babel weg, met alle edelen van Juda.",
-                    "html": "<span class=\"direct-speech\"><i>Nebukadnezar, de koning van Babel, nam ze niet mee. Hij voerde toen Jechonia, de zoon van Jojakim, de koning van Juda, uit Jeruzalem naar Babel weg, met alle edelen van Juda.</i></span>"
+                    "text": "Nebukadnezar, de koning van Babel, nam ze niet mee. Hij voerde toen Jechonia, de zoon van Jojakim, de koning van Juda, uit Jeruzalem naar Babel weg, met alle edelen van Juda en Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>Nebukadnezar, de koning van Babel, nam ze niet mee. Hij voerde toen Jechonia, de zoon van Jojakim, de koning van Juda, uit Jeruzalem naar Babel weg, met alle edelen van Juda en Jeruzalem.</i></span>"
                 },
                 {
                     "verse": 21,
-                    "text": "Ja, dit zegt de HEERE van de legermachten, de God van Israël. Hij spreekt over de voorwerpen die zijn overgebleven in het huis van de HEERE, in het paleis en in Jeruzalem.",
-                    "html": "<span class=\"direct-speech\"><i>Ja, dit zegt de HEERE van de legermachten, de God van Israël. Hij spreekt over de voorwerpen die zijn overgebleven in het huis van de HEERE, in het paleis en in Jeruzalem.</i></span>"
+                    "text": "Ja, dit zegt de HEERE van de legermachten, de God van Israël. Hij spreekt over de voorwerpen die zijn overgebleven in het huis van de HEERE, in het paleis van de koning van Juda en in Jeruzalem.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, dit zegt de HEERE van de legermachten, de God van Israël. Hij spreekt over de voorwerpen die zijn overgebleven in het huis van de HEERE, in het paleis van de koning van Juda en in Jeruzalem.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -3959,13 +3959,13 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Dit zijn de woorden van de brief die de profeet Jeremia uit Jeruzalem stuurde. Hij stuurde die aan de overgebleven oudsten van de ballingen, aan de priesters, de profeten en heel het volk dat Nebukadnezar naar Babel had weggevoerd.",
-                    "html": "Dit zijn de woorden van de brief die de profeet Jeremia uit Jeruzalem stuurde. Hij stuurde die aan de overgebleven oudsten van de ballingen, aan de priesters, de profeten en heel het volk dat Nebukadnezar naar Babel had weggevoerd."
+                    "text": "Dit zijn de woorden van de brief die de profeet Jeremia uit Jeruzalem stuurde. Hij stuurde die aan de overgebleven oudsten van de ballingen, aan de priesters, de profeten en heel het volk dat Nebukadnezar uit Jeruzalem naar Babel had weggevoerd.",
+                    "html": "Dit zijn de woorden van de brief die de profeet Jeremia uit Jeruzalem stuurde. Hij stuurde die aan de overgebleven oudsten van de ballingen, aan de priesters, de profeten en heel het volk dat Nebukadnezar uit Jeruzalem naar Babel had weggevoerd."
                 },
                 {
                     "verse": 2,
-                    "text": "Dat was nadat koning Jechonia en de koningin-moeder waren weggegaan. Ook de hovelingen, de vorsten van Juda en Jeruzalem en de timmerlieden en smeden waren vertrokken.",
-                    "html": "Dat was nadat koning Jechonia en de koningin-moeder waren weggegaan. Ook de hovelingen, de vorsten van Juda en Jeruzalem en de timmerlieden en smeden waren vertrokken."
+                    "text": "Dat was nadat koning Jechonia en de koningin waren weggegaan. Ook de hovelingen, de vorsten van Juda en Jeruzalem en de timmerlieden en smeden van Jeruzalem waren vertrokken.",
+                    "html": "Dat was nadat koning Jechonia en de koningin waren weggegaan. Ook de hovelingen, de vorsten van Juda en Jeruzalem en de timmerlieden en smeden van Jeruzalem waren vertrokken."
                 },
                 {
                     "verse": 3,
@@ -3994,8 +3994,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want dit zegt de HEERE van de legermachten, de God van Israël: laat je profeten en waarzeggers onder jullie je niet bedriegen. Luister niet naar de dromen die jullie laten dromen.",
-                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE van de legermachten, de God van Israël: laat je profeten en waarzeggers onder jullie je niet bedriegen. Luister niet naar de dromen die jullie laten dromen.</i></span>"
+                    "text": "Want dit zegt de HEERE van de legermachten, de God van Israël: laat je profeten en waarzeggers onder jullie je niet bedriegen. Luister niet naar jullie dromers, die jullie laten dromen.",
+                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE van de legermachten, de God van Israël: laat je profeten en waarzeggers onder jullie je niet bedriegen. Luister niet naar jullie dromers, die jullie laten dromen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -4009,8 +4009,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Want ik weet welke gedachten ik over jullie heb, zegt de HEERE: gedachten van vrede en niet van kwaad. Ik geef jullie toekomst en hoop.",
-                    "html": "<span class=\"god-speaks\"><i>Want ik weet welke gedachten ik over jullie heb, zegt de HEERE: gedachten van vrede en niet van kwaad. Ik geef jullie toekomst en hoop.</i></span>"
+                    "text": "Want ik weet welke gedachten ik over jullie heb, zegt de HEERE: gedachten van vrede en niet van kwaad, om jullie het einde en de verwachting te geven.",
+                    "html": "<span class=\"god-speaks\"><i>Want ik weet welke gedachten ik over jullie heb, zegt de HEERE: gedachten van vrede en niet van kwaad, om jullie het einde en de verwachting te geven.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -4024,8 +4024,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Ik zal mij door jullie laten vinden, zegt de HEERE. Ik zal jullie lot keren en jullie verzamelen uit alle volken en plaatsen waarheen ik jullie verdreven heb. Ik breng jullie terug naar de plaats vanwaar ik jullie heb laten wegvoeren.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal mij door jullie laten vinden, zegt de HEERE. Ik zal jullie lot keren en jullie verzamelen uit alle volken en plaatsen waarheen ik jullie verdreven heb. Ik breng jullie terug naar de plaats vanwaar ik jullie heb laten wegvoeren.</i></span>"
+                    "text": "Ik zal mij door jullie laten vinden, zegt de HEERE. Ik zal jullie gevangenschap keren en jullie verzamelen uit alle volken en plaatsen waarheen ik jullie verdreven heb. Ik breng jullie terug naar de plaats vanwaar ik jullie heb laten wegvoeren.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal mij door jullie laten vinden, zegt de HEERE. Ik zal jullie gevangenschap keren en jullie verzamelen uit alle volken en plaatsen waarheen ik jullie verdreven heb. Ik breng jullie terug naar de plaats vanwaar ik jullie heb laten wegvoeren.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -4145,8 +4145,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Want kijk, er komen dagen, zegt de HEERE, dat ik het lot van mijn volk Israël en Juda zal keren. Ik breng hen terug in het land dat ik hun vaderen gegeven heb, en zij zullen het bezitten.",
-                    "html": "<span class=\"god-speaks\"><i>Want kijk, er komen dagen, zegt de HEERE, dat ik het lot van mijn volk Israël en Juda zal keren. Ik breng hen terug in het land dat ik hun vaderen gegeven heb, en zij zullen het bezitten.</i></span>"
+                    "text": "Want kijk, er komen dagen, zegt de HEERE, dat ik de gevangenschap van mijn volk Israël en Juda zal keren. Ik breng hen terug in het land dat ik hun vaderen gegeven heb, en zij zullen het bezitten.",
+                    "html": "<span class=\"god-speaks\"><i>Want kijk, er komen dagen, zegt de HEERE, dat ik de gevangenschap van mijn volk Israël en Juda zal keren. Ik breng hen terug in het land dat ik hun vaderen gegeven heb, en zij zullen het bezitten.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -4220,8 +4220,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Dit zegt de HEERE: kijk, ik keer het lot van de tenten van Jakob en ontferm mij over hun woningen. De stad wordt herbouwd op haar puinheuvel en het paleis komt op zijn plaats te staan.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE: kijk, ik keer het lot van de tenten van Jakob en ontferm mij over hun woningen. De stad wordt herbouwd op haar puinheuvel en het paleis komt op zijn plaats te staan.</i></span>"
+                    "text": "Dit zegt de HEERE: kijk, ik keer de gevangenschap van de tenten van Jakob en ontferm mij over hun woningen. De stad wordt herbouwd op haar puinheuvel en het paleis komt op zijn plaats te staan.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE: kijk, ik keer de gevangenschap van de tenten van Jakob en ontferm mij over hun woningen. De stad wordt herbouwd op haar puinheuvel en het paleis komt op zijn plaats te staan.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -4230,8 +4230,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Hun zonen zullen zijn als vroeger en hun vergadering zal voor mijn aangezicht vaststaan. Ik zal al hun onderdrukkers bezoeken.",
-                    "html": "<span class=\"god-speaks\"><i>Hun zonen zullen zijn als vroeger en hun vergadering zal voor mijn aangezicht vaststaan. Ik zal al hun onderdrukkers bezoeken.</i></span>"
+                    "text": "Hun zonen zullen zijn als vroeger en hun gemeente zal voor mijn aangezicht vaststaan. Ik zal al hun onderdrukkers bezoeken.",
+                    "html": "<span class=\"god-speaks\"><i>Hun zonen zullen zijn als vroeger en hun gemeente zal voor mijn aangezicht vaststaan. Ik zal al hun onderdrukkers bezoeken.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -4245,8 +4245,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Kijk, een storm van de HEERE, een woede is uitgegaan, een aanhoudende storm. Die zal neerkomen op het hoofd van de goddelozen.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, een storm van de HEERE, een woede is uitgegaan, een aanhoudende storm. Die zal neerkomen op het hoofd van de goddelozen.</i></span>"
+                    "text": "Kijk, een storm van de HEERE, een woede is uitgegaan, een aanhoudende storm. Die zal blijven op het hoofd van de goddelozen.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, een storm van de HEERE, een woede is uitgegaan, een aanhoudende storm. Die zal blijven op het hoofd van de goddelozen.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -4385,8 +4385,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Dit zegt de HEERE van de legermachten, de God van Israël. Als ik hun lot keer, zal men in het land van Juda opnieuw zeggen: de HEERE zegene je, woning van gerechtigheid, heilige berg.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten, de God van Israël. Als ik hun lot keer, zal men in het land van Juda opnieuw zeggen: de HEERE zegene je, woning van gerechtigheid, heilige berg.</i></span>"
+                    "text": "Dit zegt de HEERE van de legermachten, de God van Israël. Als ik hun gevangenschap keer, zal men in het land van Juda en in zijn steden opnieuw zeggen: de HEERE zegene je, woning van gerechtigheid, heilige berg.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten, de God van Israël. Als ik hun gevangenschap keer, zal men in het land van Juda en in zijn steden opnieuw zeggen: de HEERE zegene je, woning van gerechtigheid, heilige berg.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -4410,8 +4410,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Ik waakte over hen om uit te rukken, af te breken, om te halen en te vernietigen. Zo zal ik over hen waken om te bouwen en te planten, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Ik waakte over hen om uit te rukken, af te breken, om te halen en te vernietigen. Zo zal ik over hen waken om te bouwen en te planten, zegt de HEERE.</i></span>"
+                    "text": "Ik waakte over hen om uit te rukken, af te breken, om te halen, te vernietigen en kwaad te doen. Zo zal ik over hen waken om te bouwen en te planten, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ik waakte over hen om uit te rukken, af te breken, om te halen, te vernietigen en kwaad te doen. Zo zal ik over hen waken om te bouwen en te planten, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -4450,8 +4450,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Zou die vaste orde ooit voor mij wijken, zegt de HEERE? Dan pas zou het nageslacht van Israël ophouden een volk voor mij te zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Zou die vaste orde ooit voor mij wijken, zegt de HEERE? Dan pas zou het nageslacht van Israël ophouden een volk voor mij te zijn.</i></span>"
+                    "text": "Zou die vaste orde ooit voor mij wijken, zegt de HEERE? Dan pas zou het nageslacht van Israël ophouden een volk voor mij te zijn, alle dagen.",
+                    "html": "<span class=\"god-speaks\"><i>Zou die vaste orde ooit voor mij wijken, zegt de HEERE? Dan pas zou het nageslacht van Israël ophouden een volk voor mij te zijn, alle dagen.</i></span>"
                 },
                 {
                     "verse": 37,
@@ -4535,8 +4535,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dus kocht ik van Hanameël, de zoon van mijn oom, de akker bij Anathoth. Ik woog hem het geld af: zeventien zilverstukken.",
-                    "html": "Dus kocht ik van Hanameël, de zoon van mijn oom, de akker bij Anathoth. Ik woog hem het geld af: zeventien zilverstukken."
+                    "text": "Dus kocht ik van Hanameël, de zoon van mijn oom, de akker bij Anathoth. Ik woog hem het geld af: zeventien zilveren sikkels.",
+                    "html": "Dus kocht ik van Hanameël, de zoon van mijn oom, de akker bij Anathoth. Ik woog hem het geld af: zeventien zilveren sikkels."
                 },
                 {
                     "verse": 10,
@@ -4545,8 +4545,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ik nam de koopakte, de verzegelde met de bepalingen en de open akte.",
-                    "html": "Ik nam de koopakte, de verzegelde met de bepalingen en de open akte."
+                    "text": "Ik nam de koopakte die verzegeld was volgens het gebod en de voorschriften, en de open akte.",
+                    "html": "Ik nam de koopakte die verzegeld was volgens het gebod en de voorschriften, en de open akte."
                 },
                 {
                     "verse": 12,
@@ -4675,8 +4675,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Kijk, ik zal hen verzamelen uit alle landen waarheen ik hen verdreven heb in mijn toorn en mijn grote woede. Ik breng hen terug naar deze plaats en laat hen veilig wonen.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal hen verzamelen uit alle landen waarheen ik hen verdreven heb in mijn toorn en mijn grote woede. Ik breng hen terug naar deze plaats en laat hen veilig wonen.</i></span>"
+                    "text": "Kijk, ik zal hen verzamelen uit alle landen waarheen ik hen verdreven heb in mijn toorn, in mijn woede en in grote verontwaardiging. Ik breng hen terug naar deze plaats en laat hen veilig wonen.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal hen verzamelen uit alle landen waarheen ik hen verdreven heb in mijn toorn, in mijn woede en in grote verontwaardiging. Ik breng hen terug naar deze plaats en laat hen veilig wonen.</i></span>"
                 },
                 {
                     "verse": 38,
@@ -4710,8 +4710,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Men zal akkers voor geld kopen, akten ondertekenen en verzegelen en getuigen laten tekenen. Dat gebeurt in het gebied van Benjamin, rondom Jeruzalem, in de steden van Juda, in het bergland, in de laagte en in het zuiden. Want ik zal hun lot keren, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Men zal akkers voor geld kopen, akten ondertekenen en verzegelen en getuigen laten tekenen. Dat gebeurt in het gebied van Benjamin, rondom Jeruzalem, in de steden van Juda, in het bergland, in de laagte en in het zuiden. Want ik zal hun lot keren, zegt de HEERE.</i></span>"
+                    "text": "Men zal akkers voor geld kopen, akten ondertekenen en verzegelen en getuigen laten tekenen. Dat gebeurt in het gebied van Benjamin, rondom Jeruzalem, in de steden van Juda, in het bergland, in de laagte en in het zuiden. Want ik zal hun gevangenschap keren, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Men zal akkers voor geld kopen, akten ondertekenen en verzegelen en getuigen laten tekenen. Dat gebeurt in het gebied van Benjamin, rondom Jeruzalem, in de steden van Juda, in het bergland, in de laagte en in het zuiden. Want ik zal hun gevangenschap keren, zegt de HEERE.</i></span>"
                 }
             ]
         },
@@ -4756,13 +4756,13 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Kijk, ik zal haar herstel en genezing brengen. Ik zal hen genezen en hun overvloed van vrede en trouw laten zien.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal haar herstel en genezing brengen. Ik zal hen genezen en hun overvloed van vrede en trouw laten zien.</i></span>"
+                    "text": "Kijk, ik zal haar herstel en genezing brengen. Ik zal hen genezen en hun overvloed van vrede en waarheid laten zien.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, ik zal haar herstel en genezing brengen. Ik zal hen genezen en hun overvloed van vrede en waarheid laten zien.</i></span>"
                 },
                 {
                     "verse": 7,
-                    "text": "Ik zal het lot van Juda en het lot van Israël keren en hen opbouwen als vroeger.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal het lot van Juda en het lot van Israël keren en hen opbouwen als vroeger.</i></span>"
+                    "text": "Ik zal de gevangenschap van Juda en de gevangenschap van Israël keren en hen opbouwen als vroeger.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal de gevangenschap van Juda en de gevangenschap van Israël keren en hen opbouwen als vroeger.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -4771,23 +4771,23 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dan zal deze stad voor mij een naam van vreugde zijn, een lof en een sieraad bij alle volken op aarde. Zij zullen horen van al het goede dat ik hun doe. Zij zullen beven en sidderen om al het goede en de vrede die ik haar geef.",
-                    "html": "<span class=\"god-speaks\"><i>Dan zal deze stad voor mij een naam van vreugde zijn, een lof en een sieraad bij alle volken op aarde. Zij zullen horen van al het goede dat ik hun doe. Zij zullen beven en sidderen om al het goede en de vrede die ik haar geef.</i></span>"
+                    "text": "Dan zal het voor mij een naam van vreugde zijn, een lof en een sieraad bij alle volken op aarde. Zij zullen horen van al het goede dat ik hun doe. Zij zullen beven en sidderen om al het goede en de vrede die ik hun geef.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal het voor mij een naam van vreugde zijn, een lof en een sieraad bij alle volken op aarde. Zij zullen horen van al het goede dat ik hun doe. Zij zullen beven en sidderen om al het goede en de vrede die ik hun geef.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Dit zegt de HEERE over deze plaats, waarvan jullie zeggen dat zij verwoest is, zonder mens of dier. In de steden van Juda en op de straten van Jeruzalem, die zo verwoest zijn, zal weer gehoord worden:",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE over deze plaats, waarvan jullie zeggen dat zij verwoest is, zonder mens of dier. In de steden van Juda en op de straten van Jeruzalem, die zo verwoest zijn, zal weer gehoord worden:</i></span>"
+                    "text": "Dit zegt de HEERE: In deze plaats, waarvan jullie zeggen dat zij verwoest is, zonder mens of dier, in de steden van Juda en op de straten van Jeruzalem, die zo verwoest zijn dat er geen mens, geen inwoner en geen dier meer is, zal weer gehoord worden:",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE: In deze plaats, waarvan jullie zeggen dat zij verwoest is, zonder mens of dier, in de steden van Juda en op de straten van Jeruzalem, die zo verwoest zijn dat er geen mens, geen inwoner en geen dier meer is, zal weer gehoord worden:</i></span>"
                 },
                 {
                     "verse": 11,
-                    "text": "de stem van vrolijkheid en blijdschap, de stem van bruidegom en bruid. Men zal horen hoe men zegt: prijs de HEERE van de legermachten, want de HEERE is goed en Zijn goedheid duurt eeuwig. Men brengt dankoffers naar het huis van de HEERE. Want ik zal het lot van het land keren als vroeger, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>de stem van vrolijkheid en blijdschap, de stem van bruidegom en bruid. Men zal horen hoe men zegt: prijs de HEERE van de legermachten, want de HEERE is goed en Zijn goedheid duurt eeuwig. Men brengt dankoffers naar het huis van de HEERE. Want ik zal het lot van het land keren als vroeger, zegt de HEERE.</i></span>"
+                    "text": "de stem van vrolijkheid en blijdschap, de stem van bruidegom en bruid. Men zal horen hoe men zegt: prijs de HEERE van de legermachten, want de HEERE is goed en Zijn goedheid duurt eeuwig. Men brengt dankoffers naar het huis van de HEERE. Want ik zal de gevangenschap van het land keren als vroeger, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>de stem van vrolijkheid en blijdschap, de stem van bruidegom en bruid. Men zal horen hoe men zegt: prijs de HEERE van de legermachten, want de HEERE is goed en Zijn goedheid duurt eeuwig. Men brengt dankoffers naar het huis van de HEERE. Want ik zal de gevangenschap van het land keren als vroeger, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 12,
-                    "text": "Dit zegt de HEERE van de legermachten. Deze plaats is verwoest, zonder mens of dier. Toch zullen hier en in al haar steden weer weiden zijn van herders die hun kudden laten rusten.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten. Deze plaats is verwoest, zonder mens of dier. Toch zullen hier en in al haar steden weer weiden zijn van herders die hun kudden laten rusten.</i></span>"
+                    "text": "Dit zegt de HEERE van de legermachten. Deze plaats is verwoest, zonder mens of dier. Toch zullen hier en in al haar steden weer woonplaatsen zijn van herders die hun kudden laten rusten.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE van de legermachten. Deze plaats is verwoest, zonder mens of dier. Toch zullen hier en in al haar steden weer woonplaatsen zijn van herders die hun kudden laten rusten.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -4806,8 +4806,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "In die dagen zal Juda verlost worden en Jeruzalem veilig wonen. Men zal haar noemen: de HEERE, onze gerechtigheid.",
-                    "html": "<span class=\"god-speaks\"><i>In die dagen zal Juda verlost worden en Jeruzalem veilig wonen. Men zal haar noemen: de HEERE, onze gerechtigheid.</i></span>"
+                    "text": "In die dagen zal Juda verlost worden en Jeruzalem veilig wonen. En Hij is het die haar zal roepen: de HEERE, onze GERECHTIGHEID.",
+                    "html": "<span class=\"god-speaks\"><i>In die dagen zal Juda verlost worden en Jeruzalem veilig wonen. En Hij is het die haar zal roepen: de HEERE, onze GERECHTIGHEID.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -4856,8 +4856,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "dan zou ik ook het nageslacht van Jakob en van mijn knecht David verwerpen. Dan zou ik uit zijn nageslacht geen heerser nemen over het nageslacht van Abraham, Izak en Jakob. Maar ik zal hun lot keren en mij over hen ontfermen.",
-                    "html": "<span class=\"god-speaks\"><i>dan zou ik ook het nageslacht van Jakob en van mijn knecht David verwerpen. Dan zou ik uit zijn nageslacht geen heerser nemen over het nageslacht van Abraham, Izak en Jakob. Maar ik zal hun lot keren en mij over hen ontfermen.</i></span>"
+                    "text": "dan zou ik ook het nageslacht van Jakob en van mijn knecht David verwerpen. Dan zou ik uit zijn nageslacht geen heerser nemen over het nageslacht van Abraham, Izak en Jakob. Maar ik zal hun gevangenschap keren en mij over hen ontfermen.",
+                    "html": "<span class=\"god-speaks\"><i>dan zou ik ook het nageslacht van Jakob en van mijn knecht David verwerpen. Dan zou ik uit zijn nageslacht geen heerser nemen over het nageslacht van Abraham, Izak en Jakob. Maar ik zal hun gevangenschap keren en mij over hen ontfermen.</i></span>"
                 }
             ]
         },
@@ -4917,8 +4917,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Ieder moest zijn slaaf en zijn slavin laten gaan, als die een Hebreeuwse man of vrouw was. Niemand mocht nog een Judeeër als slaaf houden.",
-                    "html": "Ieder moest zijn slaaf en zijn slavin laten gaan, als die een Hebreeuwse man of vrouw was. Niemand mocht nog een Judeeër als slaaf houden."
+                    "text": "Ieder moest zijn slaaf en zijn slavin laten gaan, als die een Hebreeuwse man of vrouw was. Niemand mocht nog een Judeeër, zijn broeder, als slaaf houden.",
+                    "html": "Ieder moest zijn slaaf en zijn slavin laten gaan, als die een Hebreeuwse man of vrouw was. Niemand mocht nog een Judeeër, zijn broeder, als slaaf houden."
                 },
                 {
                     "verse": 10,
@@ -4942,8 +4942,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "na zeven jaar moet ieder zijn Hebreeuwse verwant laten gaan die zich aan hem verkocht heeft en hem zes jaar gediend heeft. Je moet hem vrijlaten. Maar jullie vaderen luisterden niet naar mij en neigden hun oor niet.",
-                    "html": "<span class=\"god-speaks\"><i>na zeven jaar moet ieder zijn Hebreeuwse verwant laten gaan die zich aan hem verkocht heeft en hem zes jaar gediend heeft. Je moet hem vrijlaten. Maar jullie vaderen luisterden niet naar mij en neigden hun oor niet.</i></span>"
+                    "text": "na zeven jaar moet ieder zijn Hebreeuwse verwant laten gaan die aan hem verkocht is en hem zes jaar gediend heeft. Je moet hem vrijlaten. Maar jullie vaderen luisterden niet naar mij en neigden hun oor niet.",
+                    "html": "<span class=\"god-speaks\"><i>na zeven jaar moet ieder zijn Hebreeuwse verwant laten gaan die aan hem verkocht is en hem zes jaar gediend heeft. Je moet hem vrijlaten. Maar jullie vaderen luisterden niet naar mij en neigden hun oor niet.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -4967,8 +4967,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Dat zijn de vorsten van Juda en van Jeruzalem, de hovelingen en de priesters. Ook heel het volk van het land ging tussen de stukken van het kalf door.",
-                    "html": "<span class=\"god-speaks\"><i>Dat zijn de vorsten van Juda en van Jeruzalem, de hovelingen en de priesters. Ook heel het volk van het land ging tussen de stukken van het kalf door.</i></span>"
+                    "text": "Dat zijn de vorsten van Juda en van Jeruzalem, de hovelingen, de priesters en heel het volk van het land, die tussen de stukken van het kalf zijn doorgegaan.",
+                    "html": "<span class=\"god-speaks\"><i>Dat zijn de vorsten van Juda en van Jeruzalem, de hovelingen, de priesters en heel het volk van het land, die tussen de stukken van het kalf zijn doorgegaan.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -5123,8 +5123,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Neem een boekrol en schrijf daarop alle woorden die ik tot je gesproken heb over Israël, over Juda en over alle volken. Schrijf alles op vanaf de dagen van Josia tot vandaag toe.",
-                    "html": "<span class=\"god-speaks\"><i>Neem een boekrol en schrijf daarop alle woorden die ik tot je gesproken heb over Israël, over Juda en over alle volken. Schrijf alles op vanaf de dagen van Josia tot vandaag toe.</i></span>"
+                    "text": "Neem een boekrol en schrijf daarop alle woorden die ik tot je gesproken heb over Israël, over Juda en over alle volken. Schrijf alles op vanaf de dag dat ik tot je gesproken heb, vanaf de dagen van Josia tot vandaag toe.",
+                    "html": "<span class=\"god-speaks\"><i>Neem een boekrol en schrijf daarop alle woorden die ik tot je gesproken heb over Israël, over Juda en over alle volken. Schrijf alles op vanaf de dag dat ik tot je gesproken heb, vanaf de dagen van Josia tot vandaag toe.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -5133,8 +5133,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Toen riep Jeremia Baruch, de zoon van Nerija. Baruch schreef uit de mond van Jeremia alle woorden van de HEERE op een boekrol.",
-                    "html": "Toen riep Jeremia Baruch, de zoon van Nerija. Baruch schreef uit de mond van Jeremia alle woorden van de HEERE op een boekrol."
+                    "text": "Toen riep Jeremia Baruch, de zoon van Nerija. Baruch schreef uit de mond van Jeremia alle woorden van de HEERE die Hij tot hem gesproken had, op een boekrol.",
+                    "html": "Toen riep Jeremia Baruch, de zoon van Nerija. Baruch schreef uit de mond van Jeremia alle woorden van de HEERE die Hij tot hem gesproken had, op een boekrol."
                 },
                 {
                     "verse": 5,
@@ -5183,8 +5183,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen stuurden alle vorsten Jehudi naar Baruch. Jehudi was de zoon van Nethanja, de zoon van Selemja, de zoon van Cuschi. Hij moest zeggen: Neem de rol waaruit je voorgelezen hebt in je hand en kom. Baruch, de zoon van Nerija, nam de rol in zijn hand en kwam bij hen.",
-                    "html": "Toen stuurden alle vorsten Jehudi naar Baruch. Jehudi was de zoon van Nethanja, de zoon van Selemja, de zoon van Cuschi. Hij moest zeggen: <span class=\"direct-speech\"><i>Neem de rol waaruit je voorgelezen hebt in je hand en kom.</i></span> Baruch, de zoon van Nerija, nam de rol in zijn hand en kwam bij hen."
+                    "text": "Toen stuurden alle vorsten Jehudi naar Baruch. Jehudi was de zoon van Nethanja, de zoon van Selemja, de zoon van Cuschi. Hij moest zeggen: Neem de rol waaruit je voor het volk voorgelezen hebt in je hand en kom. Baruch, de zoon van Nerija, nam de rol in zijn hand en kwam bij hen.",
+                    "html": "Toen stuurden alle vorsten Jehudi naar Baruch. Jehudi was de zoon van Nethanja, de zoon van Selemja, de zoon van Cuschi. Hij moest zeggen: <span class=\"direct-speech\"><i>Neem de rol waaruit je voor het volk voorgelezen hebt in je hand en kom.</i></span> Baruch, de zoon van Nerija, nam de rol in zijn hand en kwam bij hen."
                 },
                 {
                     "verse": 15,
@@ -5248,8 +5248,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Toen kwam het woord van de HEERE tot Jeremia, nadat de koning de rol met de woorden van Baruch verbrand had.",
-                    "html": "Toen kwam het woord van de HEERE tot Jeremia, nadat de koning de rol met de woorden van Baruch verbrand had."
+                    "text": "Toen kwam het woord van de HEERE tot Jeremia, nadat de koning de rol verbrand had met de woorden die Baruch uit de mond van Jeremia geschreven had.",
+                    "html": "Toen kwam het woord van de HEERE tot Jeremia, nadat de koning de rol verbrand had met de woorden die Baruch uit de mond van Jeremia geschreven had."
                 },
                 {
                     "verse": 28,
@@ -5349,8 +5349,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Jeremia ging uit Jeruzalem weg om naar het gebied van Benjamin te gaan en daar zijn deel in ontvangst te nemen tussen het volk.",
-                    "html": "Jeremia ging uit Jeruzalem weg om naar het gebied van Benjamin te gaan en daar zijn deel in ontvangst te nemen tussen het volk."
+                    "text": "Jeremia ging uit Jeruzalem weg om naar het gebied van Benjamin te gaan en vandaar weg te gaan te midden van het volk.",
+                    "html": "Jeremia ging uit Jeruzalem weg om naar het gebied van Benjamin te gaan en vandaar weg te gaan te midden van het volk."
                 },
                 {
                     "verse": 13,
@@ -5440,8 +5440,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Toen namen zij Jeremia en gooiden hem in de put van Malchia, de zoon van de koning, die in de wachtplaats lag. Zij lieten Jeremia met touwen zakken. In de put was geen water, maar modder, en Jeremia zonk weg in de modder.",
-                    "html": "Toen namen zij Jeremia en gooiden hem in de put van Malchia, de zoon van de koning, die in de wachtplaats lag. Zij lieten Jeremia met touwen zakken. In de put was geen water, maar modder, en Jeremia zonk weg in de modder."
+                    "text": "Toen namen zij Jeremia en gooiden hem in de put van Malchia, de zoon van Hammelech, die in de wachtplaats lag. Zij lieten Jeremia met touwen zakken. In de put was geen water, maar modder, en Jeremia zonk weg in de modder.",
+                    "html": "Toen namen zij Jeremia en gooiden hem in de put van Malchia, de zoon van Hammelech, die in de wachtplaats lag. Zij lieten Jeremia met touwen zakken. In de put was geen water, maar modder, en Jeremia zonk weg in de modder."
                 },
                 {
                     "verse": 7,
@@ -5455,8 +5455,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Mijn heer de koning, deze mannen hebben verkeerd gehandeld met de profeet Jeremia. Zij hebben hem in de put gegooid. Daar zal hij van honger sterven, want er is geen brood meer in de stad.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn heer de koning, deze mannen hebben verkeerd gehandeld met de profeet Jeremia. Zij hebben hem in de put gegooid. Daar zal hij van honger sterven, want er is geen brood meer in de stad.</i></span>"
+                    "text": "Mijn heer de koning, deze mannen hebben verkeerd gehandeld met de profeet Jeremia. Zij hebben hem in de put gegooid. Hij zou op zijn plaats toch al van honger gestorven zijn, want er is geen brood meer in de stad.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn heer de koning, deze mannen hebben verkeerd gehandeld met de profeet Jeremia. Zij hebben hem in de put gegooid. Hij zou op zijn plaats toch al van honger gestorven zijn, want er is geen brood meer in de stad.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -5611,8 +5611,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "De rest van het volk dat in de stad was overgebleven, en de overlopers die naar hem waren gegaan, voerde Nebuzaradan weg naar Babel. Hij was de bevelhebber van de lijfwacht.",
-                    "html": "De rest van het volk dat in de stad was overgebleven, en de overlopers die naar hem waren gegaan, voerde Nebuzaradan weg naar Babel. Hij was de bevelhebber van de lijfwacht."
+                    "text": "De rest van het volk dat in de stad was overgebleven, de overlopers die naar hem waren gegaan, en de rest van het volk dat was overgebleven, voerde Nebuzaradan weg naar Babel. Hij was de bevelhebber van de lijfwacht.",
+                    "html": "De rest van het volk dat in de stad was overgebleven, de overlopers die naar hem waren gegaan, en de rest van het volk dat was overgebleven, voerde Nebuzaradan weg naar Babel. Hij was de bevelhebber van de lijfwacht."
                 },
                 {
                     "verse": 10,
@@ -5631,8 +5631,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Zo stuurden Nebuzaradan, de bevelhebber van de lijfwacht, en Nebuschazban en Nergal-Sarezer en alle bevelhebbers van de koning van Babel een bericht.",
-                    "html": "Zo stuurden Nebuzaradan, de bevelhebber van de lijfwacht, en Nebuschazban en Nergal-Sarezer en alle bevelhebbers van de koning van Babel een bericht."
+                    "text": "Zo stuurden Nebuzaradan, de bevelhebber van de lijfwacht, en Nebuschazban Rab-Saris en Nergal-Sarezer Rab-Mag en alle bevelhebbers van de koning van Babel een bericht.",
+                    "html": "Zo stuurden Nebuzaradan, de bevelhebber van de lijfwacht, en Nebuschazban Rab-Saris en Nergal-Sarezer Rab-Mag en alle bevelhebbers van de koning van Babel een bericht."
                 },
                 {
                     "verse": 14,
@@ -5818,8 +5818,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Ismaël voerde heel de rest van het volk in Mizpa weg, ook de dochters van de koning. Dat was al het volk dat in Mizpa was achtergebleven en dat Nebuzaradan aan Gedalja had toevertrouwd. Ismaël voerde hen weg en trok op naar de Ammonieten.",
-                    "html": "Ismaël voerde heel de rest van het volk in Mizpa weg, ook de dochters van de koning. Dat was al het volk dat in Mizpa was achtergebleven en dat Nebuzaradan aan Gedalja had toevertrouwd. Ismaël voerde hen weg en trok op naar de Ammonieten."
+                    "text": "Ismaël voerde heel de rest van het volk in Mizpa weg, ook de dochters van de koning. Dat was al het volk dat in Mizpa was achtergebleven en dat Nebuzaradan, de bevelhebber van de lijfwacht, aan Gedalja, de zoon van Ahikam, had toevertrouwd. Ismaël, de zoon van Nethanja, voerde hen weg en ging op weg om over te steken naar de Ammonieten.",
+                    "html": "Ismaël voerde heel de rest van het volk in Mizpa weg, ook de dochters van de koning. Dat was al het volk dat in Mizpa was achtergebleven en dat Nebuzaradan, de bevelhebber van de lijfwacht, aan Gedalja, de zoon van Ahikam, had toevertrouwd. Ismaël, de zoon van Nethanja, voerde hen weg en ging op weg om over te steken naar de Ammonieten."
                 },
                 {
                     "verse": 11,
@@ -5964,8 +5964,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Want dit zegt de HEERE van de legermachten, de God van Israël. Zoals mijn toorn en mijn woede over de inwoners van Jeruzalem is uitgestort, zo wordt mijn woede over jullie uitgestort als jullie in Egypte komen. Jullie zullen een vervloeking, een schrikbeeld en een smaad worden, en deze plaats niet meer zien.",
-                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE van de legermachten, de God van Israël. Zoals mijn toorn en mijn woede over de inwoners van Jeruzalem is uitgestort, zo wordt mijn woede over jullie uitgestort als jullie in Egypte komen. Jullie zullen een vervloeking, een schrikbeeld en een smaad worden, en deze plaats niet meer zien.</i></span>"
+                    "text": "Want dit zegt de HEERE van de legermachten, de God van Israël. Zoals mijn toorn en mijn woede over de inwoners van Jeruzalem is uitgestort, zo wordt mijn woede over jullie uitgestort als jullie in Egypte komen. Jullie zullen een vervloeking, een schrikbeeld, een vloek en een smaad worden, en deze plaats niet meer zien.",
+                    "html": "<span class=\"god-speaks\"><i>Want dit zegt de HEERE van de legermachten, de God van Israël. Zoals mijn toorn en mijn woede over de inwoners van Jeruzalem is uitgestort, zo wordt mijn woede over jullie uitgestort als jullie in Egypte komen. Jullie zullen een vervloeking, een schrikbeeld, een vloek en een smaad worden, en deze plaats niet meer zien.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -6030,8 +6030,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Zij namen de mannen, de vrouwen, de kinderen en de dochters van de koning mee. Ook namen zij iedereen mee die Nebuzaradan, de bevelhebber van de lijfwacht, bij Gedalja had gelaten. Ook de profeet Jeremia en Baruch, de zoon van Nerija, gingen mee.",
-                    "html": "Zij namen de mannen, de vrouwen, de kinderen en de dochters van de koning mee. Ook namen zij iedereen mee die Nebuzaradan, de bevelhebber van de lijfwacht, bij Gedalja had gelaten. Ook de profeet Jeremia en Baruch, de zoon van Nerija, gingen mee."
+                    "text": "Zij namen de mannen, de vrouwen, de kinderen en de dochters van de koning mee. Ook namen zij iedereen mee die Nebuzaradan, de bevelhebber van de lijfwacht, bij Gedalja, de zoon van Ahikam, de zoon van Safan, had gelaten. Ook de profeet Jeremia en Baruch, de zoon van Nerija, gingen mee.",
+                    "html": "Zij namen de mannen, de vrouwen, de kinderen en de dochters van de koning mee. Ook namen zij iedereen mee die Nebuzaradan, de bevelhebber van de lijfwacht, bij Gedalja, de zoon van Ahikam, de zoon van Safan, had gelaten. Ook de profeet Jeremia en Baruch, de zoon van Nerija, gingen mee."
                 },
                 {
                     "verse": 7,
@@ -6045,8 +6045,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Neem grote stenen in je hand en verberg ze in de klei van het plaveisel bij de ingang van het paleis van Farao in Tachpanhes. Doe dat voor de ogen van de mannen van Juda.",
-                    "html": "<span class=\"god-speaks\"><i>Neem grote stenen in je hand en verberg ze in de klei van het plaveisel bij de ingang van het paleis van Farao in Tachpanhes. Doe dat voor de ogen van de mannen van Juda.</i></span>"
+                    "text": "Neem grote stenen in je hand en verberg ze in de klei in de steenoven bij de ingang van het paleis van Farao in Tachpanhes. Doe dat voor de ogen van de mannen van Juda.",
+                    "html": "<span class=\"god-speaks\"><i>Neem grote stenen in je hand en verberg ze in de klei in de steenoven bij de ingang van het paleis van Farao in Tachpanhes. Doe dat voor de ogen van de mannen van Juda.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -6060,8 +6060,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Ik zal een vuur aansteken in de tempels van de goden van Egypte. Hij zal ze verbranden en de beelden wegvoeren. Hij zal Egypte om zich heen slaan zoals een herder zijn kleed omslaat, en hij zal daar ongehinderd wegtrekken.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal een vuur aansteken in de tempels van de goden van Egypte. Hij zal ze verbranden en de beelden wegvoeren. Hij zal Egypte om zich heen slaan zoals een herder zijn kleed omslaat, en hij zal daar ongehinderd wegtrekken.</i></span>"
+                    "text": "Ik zal een vuur aansteken in de tempels van de goden van Egypte. Hij zal ze verbranden en gevangen wegvoeren. Hij zal Egypte om zich heen slaan zoals een herder zijn kleed omslaat, en hij zal daar ongehinderd wegtrekken.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal een vuur aansteken in de tempels van de goden van Egypte. Hij zal ze verbranden en gevangen wegvoeren. Hij zal Egypte om zich heen slaan zoals een herder zijn kleed omslaat, en hij zal daar ongehinderd wegtrekken.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -6141,8 +6141,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Ik zal de rest van Juda wegnemen die besloten heeft naar Egypte te gaan om daar te wonen. Zij zullen allemaal in Egypte omkomen. Zij vallen door het zwaard en komen om van honger, van klein tot groot. Zij zullen een vervloeking, een schrikbeeld en een smaad worden.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal de rest van Juda wegnemen die besloten heeft naar Egypte te gaan om daar te wonen. Zij zullen allemaal in Egypte omkomen. Zij vallen door het zwaard en komen om van honger, van klein tot groot. Zij zullen een vervloeking, een schrikbeeld en een smaad worden.</i></span>"
+                    "text": "Ik zal de rest van Juda wegnemen die besloten heeft naar Egypte te gaan om daar te wonen. Zij zullen allemaal in Egypte omkomen. Zij vallen door het zwaard en komen om van honger, van klein tot groot. Door zwaard en honger zullen zij sterven. Zij zullen een vervloeking, een schrikbeeld, een vloek en een smaad worden.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal de rest van Juda wegnemen die besloten heeft naar Egypte te gaan om daar te wonen. Zij zullen allemaal in Egypte omkomen. Zij vallen door het zwaard en komen om van honger, van klein tot groot. Door zwaard en honger zullen zij sterven. Zij zullen een vervloeking, een schrikbeeld, een vloek en een smaad worden.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -6231,8 +6231,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Dit zegt de HEERE: kijk, ik geef Farao Hofra, de koning van Egypte, in de hand van zijn vijanden en van wie zijn leven zoeken. Zo gaf ik ook Zedekia, de koning van Juda, in de hand van Nebukadrezar, de koning van Babel, zijn vijand.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE: kijk, ik geef Farao Hofra, de koning van Egypte, in de hand van zijn vijanden en van wie zijn leven zoeken. Zo gaf ik ook Zedekia, de koning van Juda, in de hand van Nebukadrezar, de koning van Babel, zijn vijand.</i></span>"
+                    "text": "Dit zegt de HEERE: kijk, ik geef Farao Hofra, de koning van Egypte, in de hand van zijn vijanden en van wie zijn leven zoeken. Zo gaf ik ook Zedekia, de koning van Juda, in de hand van Nebukadrezar, de koning van Babel, zijn vijand, die zijn leven zocht.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zegt de HEERE: kijk, ik geef Farao Hofra, de koning van Egypte, in de hand van zijn vijanden en van wie zijn leven zoeken. Zo gaf ik ook Zedekia, de koning van Juda, in de hand van Nebukadrezar, de koning van Babel, zijn vijand, die zijn leven zocht.</i></span>"
                 }
             ]
         },
@@ -6319,8 +6319,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Wie is dat, die opkomt als de Nijl, met water dat golft als rivieren?",
-                    "html": "<span class=\"god-speaks\"><i>Wie is dat, die opkomt als de Nijl, met water dat golft als rivieren?</i></span>"
+                    "text": "Wie is dat, die opkomt als een stroom, met water dat golft als rivieren?",
+                    "html": "<span class=\"god-speaks\"><i>Wie is dat, die opkomt als een stroom, met water dat golft als rivieren?</i></span>"
                 },
                 {
                     "verse": 8,
@@ -6344,8 +6344,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "De volken hebben van je schande gehoord en het land is vol van je geschreeuw. Want held struikelde over held; samen zijn zij gevallen.",
-                    "html": "<span class=\"god-speaks\"><i>De volken hebben van je schande gehoord en het land is vol van je geschreeuw. Want held struikelde over held; samen zijn zij gevallen.</i></span>"
+                    "text": "De volken hebben van je schande gehoord en het land is vol van je geschreeuw. Want held stootte tegen held; samen zijn zij beiden gevallen.",
+                    "html": "<span class=\"god-speaks\"><i>De volken hebben van je schande gehoord en het land is vol van je geschreeuw. Want held stootte tegen held; samen zijn zij beiden gevallen.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -6500,8 +6500,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Over Moab zegt de HEERE van de legermachten, de God van Israël, dit: Wee over Nebo, want zij is verwoest. Kirjathaim staat beschaamd en is ingenomen. De hoge burcht is beschaamd en verschrikt.",
-                    "html": "Over Moab zegt de HEERE van de legermachten, de God van Israël, dit: <span class=\"god-speaks\"><i>Wee over Nebo, want zij is verwoest. Kirjathaim staat beschaamd en is ingenomen. De hoge burcht is beschaamd en verschrikt.</i></span>"
+                    "text": "Tegen Moab zegt de HEERE van de legermachten, de God van Israël, dit: Wee over Nebo, want zij is verwoest. Kirjathaim staat beschaamd en is ingenomen. De hoge burcht is beschaamd en verschrikt.",
+                    "html": "Tegen Moab zegt de HEERE van de legermachten, de God van Israël, dit: <span class=\"god-speaks\"><i>Wee over Nebo, want zij is verwoest. Kirjathaim staat beschaamd en is ingenomen. De hoge burcht is beschaamd en verschrikt.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -6555,8 +6555,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Daarom, kijk, de dagen komen, zegt de HEERE, dat ik hem tappers zal sturen. Zij zullen hem uitgieten, zijn vaten leegmaken en hun kruiken stukslaan.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom, kijk, de dagen komen, zegt de HEERE, dat ik hem tappers zal sturen. Zij zullen hem uitgieten, zijn vaten leegmaken en hun kruiken stukslaan.</i></span>"
+                    "text": "Daarom, kijk, de dagen komen, zegt de HEERE, dat ik vreemde gasten op hem af zal sturen. Zij zullen hem naar vreemde plaatsen voeren, zijn vaten leegmaken en hun kruiken stukslaan.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom, kijk, de dagen komen, zegt de HEERE, dat ik vreemde gasten op hem af zal sturen. Zij zullen hem naar vreemde plaatsen voeren, zijn vaten leegmaken en hun kruiken stukslaan.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -6660,13 +6660,13 @@
                 },
                 {
                     "verse": 33,
-                    "text": "De blijdschap en de vreugde zijn weggenomen uit de boomgaard, uit het land van Moab. Ik heb de wijn uit de perskuipen laten ophouden. Niemand zal nog druiven treden met vreugdegeroep. Er klinkt geroep, maar het is geen vreugdegeroep.",
-                    "html": "<span class=\"god-speaks\"><i>De blijdschap en de vreugde zijn weggenomen uit de boomgaard, uit het land van Moab. Ik heb de wijn uit de perskuipen laten ophouden. Niemand zal nog druiven treden met vreugdegeroep. Er klinkt geroep, maar het is geen vreugdegeroep.</i></span>"
+                    "text": "De blijdschap en de vreugde zijn weggenomen uit het vruchtbare veld, uit het land van Moab. Ik heb de wijn uit de perskuipen laten ophouden. Niemand zal nog druiven treden met vreugdegeroep. Er klinkt geroep, maar het is geen vreugdegeroep.",
+                    "html": "<span class=\"god-speaks\"><i>De blijdschap en de vreugde zijn weggenomen uit het vruchtbare veld, uit het land van Moab. Ik heb de wijn uit de perskuipen laten ophouden. Niemand zal nog druiven treden met vreugdegeroep. Er klinkt geroep, maar het is geen vreugdegeroep.</i></span>"
                 },
                 {
                     "verse": 34,
-                    "text": "Zij schreeuwden vanuit Hesbon tot aan Eleale en tot aan Jahaz. Van Zoar tot Horonaim en Eglath-Selisia verhieven zij hun stem. Ook het water van Nimrim zal opdrogen.",
-                    "html": "<span class=\"god-speaks\"><i>Zij schreeuwden vanuit Hesbon tot aan Eleale en tot aan Jahaz. Van Zoar tot Horonaim en Eglath-Selisia verhieven zij hun stem. Ook het water van Nimrim zal opdrogen.</i></span>"
+                    "text": "Zij schreeuwden vanuit Hesbon tot aan Eleale en tot aan Jahaz. Van Zoar tot Horonaim, die driejarige vaars, verhieven zij hun stem. Ook het water van Nimrim zal een woestenij worden.",
+                    "html": "<span class=\"god-speaks\"><i>Zij schreeuwden vanuit Hesbon tot aan Eleale en tot aan Jahaz. Van Zoar tot Horonaim, die driejarige vaars, verhieven zij hun stem. Ook het water van Nimrim zal een woestenij worden.</i></span>"
                 },
                 {
                     "verse": 35,
@@ -6730,8 +6730,8 @@
                 },
                 {
                     "verse": 47,
-                    "text": "Maar aan het einde van de dagen zal ik het lot van Moab keren, zegt de HEERE. Tot zover het oordeel over Moab.",
-                    "html": "<span class=\"god-speaks\"><i>Maar aan het einde van de dagen zal ik het lot van Moab keren, zegt de HEERE. Tot zover het oordeel over Moab.</i></span>"
+                    "text": "Maar aan het einde van de dagen zal ik de gevangenschap van Moab keren, zegt de HEERE. Tot zover het oordeel over Moab.",
+                    "html": "<span class=\"god-speaks\"><i>Maar aan het einde van de dagen zal ik de gevangenschap van Moab keren, zegt de HEERE. Tot zover het oordeel over Moab.</i></span>"
                 }
             ]
         },
@@ -6784,8 +6784,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Maar daarna zal ik het lot van de Ammonieten keren, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Maar daarna zal ik het lot van de Ammonieten keren, zegt de HEERE.</i></span>"
+                    "text": "Maar daarna zal ik de gevangenschap van de Ammonieten keren, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Maar daarna zal ik de gevangenschap van de Ammonieten keren, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -6904,8 +6904,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Vlucht, ga snel weg, verstop je diep, inwoners van Hazor, zegt de HEERE. Want Nebukadrezar, de koning van Babel, heeft een plan tegen jullie gemaakt en iets tegen jullie bedacht.",
-                    "html": "<span class=\"god-speaks\"><i>Vlucht, ga snel weg, verstop je diep, inwoners van Hazor, zegt de HEERE. Want Nebukadrezar, de koning van Babel, heeft een plan tegen jullie gemaakt en iets tegen jullie bedacht.</i></span>"
+                    "text": "Vlucht, ga snel weg, verstop je diep, inwoners van Hazor, zegt de HEERE. Want Nebukadrezar, de koning van Babel, heeft een plan tegen jullie gemaakt en iets tegen hen bedacht.",
+                    "html": "<span class=\"god-speaks\"><i>Vlucht, ga snel weg, verstop je diep, inwoners van Hazor, zegt de HEERE. Want Nebukadrezar, de koning van Babel, heeft een plan tegen jullie gemaakt en iets tegen hen bedacht.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -6949,8 +6949,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Maar aan het einde van de dagen zal ik het lot van Elam keren, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Maar aan het einde van de dagen zal ik het lot van Elam keren, zegt de HEERE.</i></span>"
+                    "text": "Maar aan het einde van de dagen zal ik de gevangenschap van Elam keren, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Maar aan het einde van de dagen zal ik de gevangenschap van Elam keren, zegt de HEERE.</i></span>"
                 }
             ]
         },
@@ -7064,8 +7064,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Ik zal Israël terugbrengen naar zijn eigen weide. Hij zal grazen op de Karmel en in Bazan. In het bergland van Efraïm en in Gilead zal hij genoeg te eten hebben.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal Israël terugbrengen naar zijn eigen weide. Hij zal grazen op de Karmel en in Bazan. In het bergland van Efraïm en in Gilead zal hij genoeg te eten hebben.</i></span>"
+                    "text": "Ik zal Israël terugbrengen naar zijn woning. Hij zal grazen op de Karmel en in Bazan. In het bergland van Efraïm en in Gilead zal hij genoeg te eten hebben.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal Israël terugbrengen naar zijn woning. Hij zal grazen op de Karmel en in Bazan. In het bergland van Efraïm en in Gilead zal hij genoeg te eten hebben.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -7094,8 +7094,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "De HEERE heeft Zijn wapenkamer geopend en de wapens van Zijn toorn tevoorschijn gehaald. Want dit is een werk van de Heere HEERE van de legermachten, in het land van de Chaldeeën.",
-                    "html": "<span class=\"god-speaks\"><i>De HEERE heeft Zijn wapenkamer geopend en de wapens van Zijn toorn tevoorschijn gehaald. Want dit is een werk van de Heere HEERE van de legermachten, in het land van de Chaldeeën.</i></span>"
+                    "text": "De HEERE heeft Zijn schatkamer geopend en de werktuigen van Zijn toorn tevoorschijn gehaald. Want dit is een werk van de Heere HEERE van de legermachten, in het land van de Chaldeeën.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE heeft Zijn schatkamer geopend en de werktuigen van Zijn toorn tevoorschijn gehaald. Want dit is een werk van de Heere HEERE van de legermachten, in het land van de Chaldeeën.</i></span>"
                 },
                 {
                     "verse": 26,
@@ -7114,13 +7114,13 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Roep de schutters op tegen Babel, allen die de boog spannen. Sla het beleg om haar heen en laat niemand ontkomen. Vergeld haar naar haar werk en doe met haar alles wat zij gedaan heeft. Want zij was hoogmoedig tegen de HEERE, tegen de Heilige van Israël.",
-                    "html": "<span class=\"god-speaks\"><i>Roep de schutters op tegen Babel, allen die de boog spannen. Sla het beleg om haar heen en laat niemand ontkomen. Vergeld haar naar haar werk en doe met haar alles wat zij gedaan heeft. Want zij was hoogmoedig tegen de HEERE, tegen de Heilige van Israël.</i></span>"
+                    "text": "Laat je horen tegen Babel, schutters, allen die de boog spannen. Sla het beleg om haar heen en laat niemand ontkomen. Vergeld haar naar haar werk en doe met haar alles wat zij gedaan heeft. Want zij was hoogmoedig tegen de HEERE, tegen de Heilige van Israël.",
+                    "html": "<span class=\"god-speaks\"><i>Laat je horen tegen Babel, schutters, allen die de boog spannen. Sla het beleg om haar heen en laat niemand ontkomen. Vergeld haar naar haar werk en doe met haar alles wat zij gedaan heeft. Want zij was hoogmoedig tegen de HEERE, tegen de Heilige van Israël.</i></span>"
                 },
                 {
                     "verse": 30,
-                    "text": "Daarom zullen haar jonge mannen op haar pleinen vallen. Al haar soldaten worden op die dag uitgeroeid, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom zullen haar jonge mannen op haar pleinen vallen. Al haar soldaten worden op die dag uitgeroeid, zegt de HEERE.</i></span>"
+                    "text": "Daarom zullen haar jonge mannen op haar straten vallen. Al haar soldaten worden op die dag uitgeroeid, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zullen haar jonge mannen op haar straten vallen. Al haar soldaten worden op die dag uitgeroeid, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -7149,13 +7149,13 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Het zwaard komt over de leugenprofeten, zodat zij dwaas worden. Het zwaard komt over haar helden, zodat zij bezwijken.",
-                    "html": "<span class=\"god-speaks\"><i>Het zwaard komt over de leugenprofeten, zodat zij dwaas worden. Het zwaard komt over haar helden, zodat zij bezwijken.</i></span>"
+                    "text": "Het zwaard komt over de leugenaars, zodat zij dwaas worden. Het zwaard komt over haar helden, zodat zij de moed verliezen.",
+                    "html": "<span class=\"god-speaks\"><i>Het zwaard komt over de leugenaars, zodat zij dwaas worden. Het zwaard komt over haar helden, zodat zij de moed verliezen.</i></span>"
                 },
                 {
                     "verse": 37,
-                    "text": "Het zwaard komt over zijn paarden en zijn wagens en over al het vreemde volk in haar midden, zodat zij krachteloos worden. Het zwaard komt over haar schatten, zodat die geplunderd worden.",
-                    "html": "<span class=\"god-speaks\"><i>Het zwaard komt over zijn paarden en zijn wagens en over al het vreemde volk in haar midden, zodat zij krachteloos worden. Het zwaard komt over haar schatten, zodat die geplunderd worden.</i></span>"
+                    "text": "Het zwaard komt over zijn paarden en zijn wagens en over al het vreemde volk in haar midden, zodat zij als vrouwen worden. Het zwaard komt over haar schatten, zodat die geplunderd worden.",
+                    "html": "<span class=\"god-speaks\"><i>Het zwaard komt over zijn paarden en zijn wagens en over al het vreemde volk in haar midden, zodat zij als vrouwen worden. Het zwaard komt over haar schatten, zodat die geplunderd worden.</i></span>"
                 },
                 {
                     "verse": 38,
@@ -7194,8 +7194,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "Hoor daarom het besluit van de HEERE over Babel en Zijn plannen met het land van de Chaldeeën. Zeker, de kleinsten van de kudde zullen hen wegslepen. Zeker, hun weide zal met hen vergaan.",
-                    "html": "<span class=\"god-speaks\"><i>Hoor daarom het besluit van de HEERE over Babel en Zijn plannen met het land van de Chaldeeën. Zeker, de kleinsten van de kudde zullen hen wegslepen. Zeker, hun weide zal met hen vergaan.</i></span>"
+                    "text": "Hoor daarom het besluit van de HEERE over Babel en Zijn plannen met het land van de Chaldeeën. Zeker, de kleinsten van de kudde zullen hen wegslepen. Zeker, hij zal de woning boven hen verwoesten.",
+                    "html": "<span class=\"god-speaks\"><i>Hoor daarom het besluit van de HEERE over Babel en Zijn plannen met het land van de Chaldeeën. Zeker, de kleinsten van de kudde zullen hen wegslepen. Zeker, hij zal de woning boven hen verwoesten.</i></span>"
                 },
                 {
                     "verse": 46,
@@ -7247,8 +7247,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Laat de gedoden liggen in het land van de Chaldeeën en de doorstokenen op haar pleinen.",
-                    "html": "<span class=\"god-speaks\"><i>Laat de gedoden liggen in het land van de Chaldeeën en de doorstokenen op haar pleinen.</i></span>"
+                    "text": "Laat de gedoden liggen in het land van de Chaldeeën en de doorstokenen op haar straten.",
+                    "html": "<span class=\"god-speaks\"><i>Laat de gedoden liggen in het land van de Chaldeeën en de doorstokenen op haar straten.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -7297,8 +7297,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "De HEERE van de legermachten heeft bij zichzelf gezworen: ik heb je gevuld met mensen als een zwerm sprinkhanen. Toch zal men over jou juichen.",
-                    "html": "<span class=\"god-speaks\"><i>De HEERE van de legermachten heeft bij zichzelf gezworen: ik heb je gevuld met mensen als een zwerm sprinkhanen. Toch zal men over jou juichen.</i></span>"
+                    "text": "De HEERE van de legermachten heeft bij zichzelf gezworen: ook al heb ik je gevuld met mensen als met kevers, toch zullen zij elkaar een vreugdekreet over jou toeroepen.",
+                    "html": "<span class=\"god-speaks\"><i>De HEERE van de legermachten heeft bij zichzelf gezworen: ook al heb ik je gevuld met mensen als met kevers, toch zullen zij elkaar een vreugdekreet over jou toeroepen.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -7317,8 +7317,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Ze zijn niets, belachelijk werk. Als de tijd komt dat zij bezocht worden, vergaan zij.",
-                    "html": "<span class=\"god-speaks\"><i>Ze zijn niets, belachelijk werk. Als de tijd komt dat zij bezocht worden, vergaan zij.</i></span>"
+                    "text": "Ze zijn niets, een werk van bedrog. Als de tijd komt dat zij bezocht worden, vergaan zij.",
+                    "html": "<span class=\"god-speaks\"><i>Ze zijn niets, een werk van bedrog. Als de tijd komt dat zij bezocht worden, vergaan zij.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -7367,8 +7367,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Roep de volken tegen haar op, de koningen van Medië, hun landvoogden en al hun bestuurders, ja heel het gebied van hun heerschappij.",
-                    "html": "<span class=\"god-speaks\"><i>Roep de volken tegen haar op, de koningen van Medië, hun landvoogden en al hun bestuurders, ja heel het gebied van hun heerschappij.</i></span>"
+                    "text": "Heilig de volken tegen haar, de koningen van Medië, hun landvoogden en al hun bestuurders, ja heel het gebied van hun heerschappij.",
+                    "html": "<span class=\"god-speaks\"><i>Heilig de volken tegen haar, de koningen van Medië, hun landvoogden en al hun bestuurders, ja heel het gebied van hun heerschappij.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -7377,8 +7377,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "De helden van Babel zijn opgehouden met vechten. Zij zitten in de vestingen en hun kracht is op; zij zijn krachteloos geworden. Haar huizen zijn in brand gestoken en haar grendels zijn gebroken.",
-                    "html": "<span class=\"god-speaks\"><i>De helden van Babel zijn opgehouden met vechten. Zij zitten in de vestingen en hun kracht is op; zij zijn krachteloos geworden. Haar huizen zijn in brand gestoken en haar grendels zijn gebroken.</i></span>"
+                    "text": "De helden van Babel zijn opgehouden met vechten. Zij zitten in de vestingen en hun kracht is op; zij zijn als vrouwen geworden. Haar huizen zijn in brand gestoken en haar grendels zijn gebroken.",
+                    "html": "<span class=\"god-speaks\"><i>De helden van Babel zijn opgehouden met vechten. Zij zitten in de vestingen en hun kracht is op; zij zijn als vrouwen geworden. Haar huizen zijn in brand gestoken en haar grendels zijn gebroken.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -7532,8 +7532,8 @@
                 },
                 {
                     "verse": 61,
-                    "text": "Jeremia zei tegen Seraja: Als je in Babel komt, zorg dan dat je al deze woorden hardop leest.",
-                    "html": "Jeremia zei tegen Seraja: <span class=\"direct-speech\"><i>Als je in Babel komt, zorg dan dat je al deze woorden hardop leest.</i></span>"
+                    "text": "Jeremia zei tegen Seraja: Als je in Babel komt, moet je al deze woorden zien en lezen.",
+                    "html": "Jeremia zei tegen Seraja: <span class=\"direct-speech\"><i>Als je in Babel komt, moet je al deze woorden zien en lezen.</i></span>"
                 },
                 {
                     "verse": 62,
@@ -7602,8 +7602,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Toen werd er een bres in de stadsmuur geslagen. Alle soldaten vluchtten en trokken 's nachts de stad uit, door de poort tussen de twee muren bij de koninklijke tuin. De Chaldeeën lagen rondom de stad. Zij namen de weg naar de Jordaanvlakte.",
-                    "html": "Toen werd er een bres in de stadsmuur geslagen. Alle soldaten vluchtten en trokken &apos;s nachts de stad uit, door de poort tussen de twee muren bij de koninklijke tuin. De Chaldeeën lagen rondom de stad. Zij namen de weg naar de Jordaanvlakte."
+                    "text": "Toen werd er een bres in de stadsmuur geslagen. Alle soldaten vluchtten en trokken 's nachts de stad uit, door de poort tussen de twee muren bij de koninklijke tuin. De Chaldeeën lagen rondom de stad. Zij namen de weg naar het vlakke veld.",
+                    "html": "Toen werd er een bres in de stadsmuur geslagen. Alle soldaten vluchtten en trokken 's nachts de stad uit, door de poort tussen de twee muren bij de koninklijke tuin. De Chaldeeën lagen rondom de stad. Zij namen de weg naar het vlakke veld."
                 },
                 {
                     "verse": 8,
@@ -7667,8 +7667,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Dan waren er nog de twee zuilen, de ene zee en de twaalf bronzen runderen onder de onderstellen. Koning Salomo had die voor het huis van de HEERE laten maken. Het brons van al deze voorwerpen was niet te wegen.",
-                    "html": "Dan waren er nog de twee zuilen, de ene zee en de twaalf bronzen runderen onder de onderstellen. Koning Salomo had die voor het huis van de HEERE laten maken. Het brons van al deze voorwerpen was niet te wegen."
+                    "text": "Dan waren er nog de twee zuilen, de ene zee en de twaalf bronzen runderen op de plaats van de onderstellen. Koning Salomo had die voor het huis van de HEERE laten maken. Het brons van al deze voorwerpen was niet te wegen.",
+                    "html": "Dan waren er nog de twee zuilen, de ene zee en de twaalf bronzen runderen op de plaats van de onderstellen. Koning Salomo had die voor het huis van de HEERE laten maken. Het brons van al deze voorwerpen was niet te wegen."
                 },
                 {
                     "verse": 21,

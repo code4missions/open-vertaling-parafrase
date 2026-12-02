@@ -62,8 +62,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Mijn vriendin, ik vergelijk je met een merrie voor de wagens van Farao.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn vriendin, ik vergelijk je met een merrie voor de wagens van Farao.</i></span>"
+                    "text": "Mijn vriendin, ik vergelijk je met de paarden voor de wagens van Farao.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn vriendin, ik vergelijk je met de paarden voor de wagens van Farao.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -92,8 +92,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duiven.",
-                    "html": "<span class=\"direct-speech\"><i>Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duiven.</i></span>"
+                    "text": "Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duivenogen.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, je bent mooi, mijn vriendin. Kijk, je bent mooi. Je ogen zijn duivenogen.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -128,8 +128,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Als een lelie tussen de distels, zo is mijn vriendin tussen de meisjes.",
-                    "html": "<span class=\"direct-speech\"><i>Als een lelie tussen de distels, zo is mijn vriendin tussen de meisjes.</i></span>"
+                    "text": "Als een lelie tussen de doornen, zo is mijn vriendin tussen de meisjes.",
+                    "html": "<span class=\"direct-speech\"><i>Als een lelie tussen de doornen, zo is mijn vriendin tussen de meisjes.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -148,8 +148,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.",
-                    "html": "<span class=\"direct-speech\"><i>Zijn linkerhand ligt onder mijn hoofd, en zijn rechterhand omhelst mij.</i></span>"
+                    "text": "Laat zijn linkerhand onder mijn hoofd liggen, en laat zijn rechterhand mij omhelzen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat zijn linkerhand onder mijn hoofd liggen, en laat zijn rechterhand mij omhelzen.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -163,8 +163,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en tuurt door de traliën.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en tuurt door de traliën.</i></span>"
+                    "text": "Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en blinkt door de traliën.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn liefste lijkt op een gazelle of een jong hert. Kijk, hij staat achter onze muur. Hij kijkt door de vensters en blinkt door de traliën.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -224,8 +224,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.",
-                    "html": "<span class=\"direct-speech\"><i>In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet.</i></span>"
+                    "text": "In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet. Ik zei:",
+                    "html": "<span class=\"direct-speech\"><i>In de nacht zocht ik op mijn bed hem van wie ik zoveel houd. Ik zocht hem, maar ik vond hem niet. Ik zei:</i></span>"
                 },
                 {
                     "verse": 2,
@@ -239,13 +239,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan. Zo bracht ik hem in het huis van mijn moeder, in de kamer van wie mij gebaard heeft.",
-                    "html": "<span class=\"direct-speech\"><i>Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan. Zo bracht ik hem in het huis van mijn moeder, in de kamer van wie mij gebaard heeft.</i></span>"
+                    "text": "Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan, totdat ik hem in het huis van mijn moeder gebracht had, in de binnenste kamer van wie mij gebaard heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Nauwelijks was ik hun voorbij, of ik vond hem van wie ik zoveel houd. Ik hield hem vast en liet hem niet gaan, totdat ik hem in het huis van mijn moeder gebracht had, in de binnenste kamer van wie mij gebaard heeft.</i></span>"
                 },
                 {
                     "verse": 5,
-                    "text": "Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.",
-                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: maak de liefde niet wakker voordat zij het zelf wil.</i></span>"
+                    "text": "Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: wek de liefde niet op en maak haar niet wakker voordat zij het zelf wil.",
+                    "html": "<span class=\"direct-speech\"><i>Ik bezweer jullie, meisjes van Jeruzalem, bij de gazellen en de hinden van het veld: wek de liefde niet op en maak haar niet wakker voordat zij het zelf wil.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -350,8 +350,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Je bent een afgesloten tuin, mijn bruid, een afgesloten bron, een verzegelde put.",
-                    "html": "<span class=\"direct-speech\"><i>Je bent een afgesloten tuin, mijn bruid, een afgesloten bron, een verzegelde put.</i></span>"
+                    "text": "Mijn zuster, mijn bruid, je bent een afgesloten tuin, een afgesloten bron, een verzegelde put.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn zuster, mijn bruid, je bent een afgesloten tuin, een afgesloten bron, een verzegelde put.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -360,8 +360,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "met nardus en saffraan, kalmoes en kaneel, met allerlei geurige bomen, mirre en aloë, met de fijnste specerijen.",
-                    "html": "<span class=\"direct-speech\"><i>met nardus en saffraan, kalmoes en kaneel, met allerlei geurige bomen, mirre en aloë, met de fijnste specerijen.</i></span>"
+                    "text": "met nardus en saffraan, kalmoes en kaneel, met allerlei wierookbomen, mirre en aloë, met de fijnste specerijen.",
+                    "html": "<span class=\"direct-speech\"><i>met nardus en saffraan, kalmoes en kaneel, met allerlei wierookbomen, mirre en aloë, met de fijnste specerijen.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -441,8 +441,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Zijn hoofd is van het zuiverste goud. Zijn haren zijn gekruld en zwart als een raaf.",
-                    "html": "<span class=\"direct-speech\"><i>Zijn hoofd is van het zuiverste goud. Zijn haren zijn gekruld en zwart als een raaf.</i></span>"
+                    "text": "Zijn hoofd is van het zuiverste goud, van het dichtste goud. Zijn haren zijn gekruld en zwart als een raaf.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn hoofd is van het zuiverste goud, van het dichtste goud. Zijn haren zijn gekruld en zwart als een raaf.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -512,13 +512,13 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.",
-                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze gaan twee aan twee, en niet één ontbreekt.</i></span>"
+                    "text": "Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze krijgen allemaal tweelingen, en niet één is zonder jongen.",
+                    "html": "<span class=\"direct-speech\"><i>Je tanden zijn als een kudde schapen die uit het waterbad komen. Ze krijgen allemaal tweelingen, en niet één is zonder jongen.</i></span>"
                 },
                 {
                     "verse": 7,
-                    "text": "Je slapen achter je sluier zijn als een halve granaatappel.",
-                    "html": "<span class=\"direct-speech\"><i>Je slapen achter je sluier zijn als een halve granaatappel.</i></span>"
+                    "text": "Je wangen zijn als een stuk van een granaatappel tussen je vlechten.",
+                    "html": "<span class=\"direct-speech\"><i>Je wangen zijn als een stuk van een granaatappel tussen je vlechten.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -527,8 +527,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de lieveling van wie haar gebaard heeft. De meisjes zagen haar en prezen haar gelukkig. De koninginnen en de bijvrouwen roemden haar.",
-                    "html": "<span class=\"direct-speech\"><i>Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de lieveling van wie haar gebaard heeft. De meisjes zagen haar en prezen haar gelukkig. De koninginnen en de bijvrouwen roemden haar.</i></span>"
+                    "text": "Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de zuivere van wie haar gebaard heeft. Als de meisjes haar zien, zullen zij haar gelukkig prijzen, de koninginnen en de bijvrouwen, en zij zullen haar roemen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar één is mijn duif, mijn volmaakte, de enige van haar moeder, de zuivere van wie haar gebaard heeft. Als de meisjes haar zien, zullen zij haar gelukkig prijzen, de koninginnen en de bijvrouwen, en zij zullen haar roemen.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -598,13 +598,13 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Je gestalte lijkt op een palmboom, en je borsten op de trossen.",
-                    "html": "<span class=\"direct-speech\"><i>Je gestalte lijkt op een palmboom, en je borsten op de trossen.</i></span>"
+                    "text": "Je gestalte lijkt op een palmboom, en je borsten op druiventrossen.",
+                    "html": "<span class=\"direct-speech\"><i>Je gestalte lijkt op een palmboom, en je borsten op druiventrossen.</i></span>"
                 },
                 {
                     "verse": 8,
-                    "text": "Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Laat je borsten dan zijn als druiventrossen en de geur van je adem als appels.",
-                    "html": "<span class=\"direct-speech\"><i>Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Laat je borsten dan zijn als druiventrossen en de geur van je adem als appels.</i></span>"
+                    "text": "Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Dan zullen je borsten zijn als druiventrossen aan de wijnstok en de geur van je neus als appels.",
+                    "html": "<span class=\"direct-speech\"><i>Ik dacht: ik wil in die palmboom klimmen en zijn takken grijpen. Dan zullen je borsten zijn als druiventrossen aan de wijnstok en de geur van je neus als appels.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -618,8 +618,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Kom, mijn liefste, laten wij het veld in gaan en overnachten tussen de hennabloemen.",
-                    "html": "<span class=\"direct-speech\"><i>Kom, mijn liefste, laten wij het veld in gaan en overnachten tussen de hennabloemen.</i></span>"
+                    "text": "Kom, mijn liefste, laten wij het veld in gaan en overnachten in de dorpen.",
+                    "html": "<span class=\"direct-speech\"><i>Kom, mijn liefste, laten wij het veld in gaan en overnachten in de dorpen.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -679,8 +679,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem alleen maar uitlachen.",
-                    "html": "<span class=\"direct-speech\"><i>Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem alleen maar uitlachen.</i></span>"
+                    "text": "Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem volkomen verachten.",
+                    "html": "<span class=\"direct-speech\"><i>Veel water kan de liefde niet blussen, en rivieren spoelen haar niet weg. Als iemand al zijn bezit voor de liefde gaf, zou men hem volkomen verachten.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -689,8 +689,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Is zij een muur, dan bouwen wij een zilveren kanteel op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.",
-                    "html": "<span class=\"direct-speech\"><i>Is zij een muur, dan bouwen wij een zilveren kanteel op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.</i></span>"
+                    "text": "Is zij een muur, dan bouwen wij een zilveren paleis op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.",
+                    "html": "<span class=\"direct-speech\"><i>Is zij een muur, dan bouwen wij een zilveren paleis op haar. Is zij een deur, dan zetten wij er planken van cederhout tegenaan.</i></span>"
                 },
                 {
                     "verse": 10,

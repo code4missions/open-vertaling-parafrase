@@ -22,7 +22,7 @@
 <verse osisID="1Chr.1.1">Adam, Seth, Enos,</verse>
 <verse osisID="1Chr.1.2">Kenan, Mahalal-El, Jered,</verse>
 <verse osisID="1Chr.1.3">Henoch, Methusalah, Lamech,</verse>
-<verse osisID="1Chr.1.4">Noach, en zijn zonen Sem, Cham en Jafeth.</verse>
+<verse osisID="1Chr.1.4">Noach, Sem, Cham en Jafeth.</verse>
 <title canonical="false">De zonen van Jafeth</title>
 <verse osisID="1Chr.1.5">De zonen van Jafeth waren Gomer, Magog, Madai, Javan, Tubal, Mesech en Thiras.</verse>
 <verse osisID="1Chr.1.6">De zonen van Gomer waren Askenaz, Difath en Togarma.</verse>
@@ -60,7 +60,7 @@
 <verse osisID="1Chr.1.34">Abraham kreeg Izak. De zonen van Izak waren Ezau en Israël.</verse>
 <title canonical="false">De zonen van Ezau en de bewoners van Seïr</title>
 <verse osisID="1Chr.1.35">De zonen van Ezau waren Elifaz, Rehuël, Jehus, Jaëlam en Korah.</verse>
-<verse osisID="1Chr.1.36">De zonen van Elifaz waren Theman, Omar, Zefi, Gaetam en Kenaz, en bij Timna kreeg hij Amalek.</verse>
+<verse osisID="1Chr.1.36">De zonen van Elifaz waren Theman, Omar, Zefi, Gaetam, Kenaz, Timna en Amalek.</verse>
 <verse osisID="1Chr.1.37">De zonen van Rehuël waren Nahath, Zerah, Samma en Mizza.</verse>
 <verse osisID="1Chr.1.38">De zonen van Seïr waren Lotan, Sobal, Zibeon, Ana, Dison, Ezer en Disan.</verse>
 <verse osisID="1Chr.1.39">De zonen van Lotan waren Hori en Homam. De zus van Lotan heette Timna.</verse>
@@ -98,7 +98,7 @@
 <verse osisID="1Chr.2.10">Ram kreeg Amminadab, en Amminadab kreeg Nahesson, de leider van de stam Juda.</verse>
 <verse osisID="1Chr.2.11">Nahesson kreeg Salma, en Salma kreeg Boaz.</verse>
 <verse osisID="1Chr.2.12">Boaz kreeg Obed, en Obed kreeg Isaï.</verse>
-<verse osisID="1Chr.2.13">Isaï kreeg Eliab, zijn oudste zoon, daarna Abinadab en Simea,</verse>
+<verse osisID="1Chr.2.13">Isaï kreeg Eliab, zijn oudste zoon, Abinadab, de tweede, Simea, de derde,</verse>
 <verse osisID="1Chr.2.14">daarna Nethaneël en Raddai,</verse>
 <verse osisID="1Chr.2.15">daarna Ozem, en als zevende David.</verse>
 <verse osisID="1Chr.2.16">Hun zussen waren Zeruja en Abigaïl. Zeruja had drie zonen: Abisai, Joab en Asahel.</verse>
@@ -137,12 +137,12 @@
 <verse osisID="1Chr.2.46">Efa, de bijvrouw van Kaleb, kreeg Haran, Moza en Gazez. Haran kreeg ook een zoon die Gazez heette.</verse>
 <verse osisID="1Chr.2.47">De zonen van Jochdai waren Regem, Jotham, Gesan, Pelet, Efa en Saäf.</verse>
 <verse osisID="1Chr.2.48">Bij zijn bijvrouw Maächa kreeg Kaleb Seber en Tirhana.</verse>
-<verse osisID="1Chr.2.49">Zij kreeg ook Saäf, de vader van Madmanna, en Seva, de vader van Machbena en van Gibea. De dochter van Kaleb heette Achsa.</verse>
+<verse osisID="1Chr.2.49">De vrouw van Saäf, de vader van Madmanna, kreeg Seva, de vader van Machbena en de vader van Gibea. De dochter van Kaleb heette Achsa.</verse>
 <verse osisID="1Chr.2.50">Dit waren de nakomelingen van Kaleb, de zoon van Hur, de oudste zoon van Efratha: Sobal, de vader van Kirjath-Jearim,</verse>
-<verse osisID="1Chr.2.51">Salma, de vader van Bethlehem, en Haref, de vader van Beth-Gader.</verse>
+<verse osisID="1Chr.2.51">Salma, de vader van de Bethlehemieten, en Haref, de vader van Beth-Gader.</verse>
 <verse osisID="1Chr.2.52">Sobal, de vader van Kirjath-Jearim, had als nakomelingen Haroe en Hazihammenuchoth.</verse>
 <verse osisID="1Chr.2.53">De families van Kirjath-Jearim waren de Jithrieten, de Futhieten, de Sumathieten en de Misraïeten. Van hen stammen de Zoraïeten en de Esthaolieten af.</verse>
-<verse osisID="1Chr.2.54">De nakomelingen van Salma waren Bethlehem, de Netofathieten, Atroth-Beth-Joab, de helft van de Manathieten en de Zorieten.</verse>
+<verse osisID="1Chr.2.54">De nakomelingen van Salma waren de Bethlehemieten, de Netofathieten, Atroth, Beth-Joab, de helft van de Manathieten en de Zorieten.</verse>
 <verse osisID="1Chr.2.55">In Jabes woonden families van schrijvers: de Tirathieten, de Simeathieten en de Suchathieten. Dat zijn de Kenieten, die afstammen van Hammath, de vader van de familie Rechab.</verse>
 </chapter>
 <chapter osisID="1Chr.3">
@@ -159,17 +159,17 @@
 <verse osisID="1Chr.3.9">Dat waren allemaal zonen van David. Daarnaast had hij nog zonen bij zijn bijvrouwen. Thamar was hun zus.</verse>
 <title canonical="false">De koningen na Salomo</title>
 <verse osisID="1Chr.3.10">De zoon van Salomo was Rehabeam. Zijn zoon was Abia, diens zoon was Asa, en diens zoon was Josafat.</verse>
-<verse osisID="1Chr.3.11">Daarna volgden Joram, Ahazia en Joas.</verse>
+<verse osisID="1Chr.3.11">Diens zoon was Joram, diens zoon was Ahazia, en diens zoon was Joas.</verse>
 <verse osisID="1Chr.3.12">Daarna volgden Amazia, Azaria en Jotham.</verse>
-<verse osisID="1Chr.3.13">Daarna volgden Achaz, Hizkia en Manasse.</verse>
-<verse osisID="1Chr.3.14">Daarna volgden Amon en Josia.</verse>
+<verse osisID="1Chr.3.13">Diens zoon was Achaz, diens zoon was Hizkia, en diens zoon was Manasse.</verse>
+<verse osisID="1Chr.3.14">Diens zoon was Amon, en diens zoon was Josia.</verse>
 <verse osisID="1Chr.3.15">De zonen van Josia waren Johanan, de oudste, daarna Jojakim, daarna Zedekia en daarna Sallum.</verse>
 <verse osisID="1Chr.3.16">De zoon van Jojakim was Jechonia, en diens zoon was Zedekia.</verse>
 <title canonical="false">De nakomelingen na de ballingschap</title>
 <verse osisID="1Chr.3.17">De zonen van Jechonia waren Assir en diens zoon Sealthiël.</verse>
-<verse osisID="1Chr.3.18">Verder had Jechonia nog Malchiram, Pedaja, Senazar, Jekamja, Hosama en Nedabja.</verse>
+<verse osisID="1Chr.3.18">Diens zonen waren Malchiram, Pedaja, Senazar, Jekamja, Hosama en Nedabja.</verse>
 <verse osisID="1Chr.3.19">De zonen van Pedaja waren Zerubbabel en Simeï. De zonen van Zerubbabel waren Mesullam en Hananja. Selomith was hun zus.</verse>
-<verse osisID="1Chr.3.20">Verder had Zerubbabel nog vijf kinderen: Hasuba, Ohel, Berechja, Hasadja en Jusabhesed.</verse>
+<verse osisID="1Chr.3.20">Verder waren er Hasuba, Ohel, Berechja, Hasadja en Jusabhesed: vijf.</verse>
 <verse osisID="1Chr.3.21">De zonen van Hananja waren Pelatja en Jesaja. Verder waren er de families van Refaja, Arnan, Obadja en Sechanja.</verse>
 <verse osisID="1Chr.3.22">De zoon van Sechanja was Semaja. De zonen van Semaja waren Hattus, Jigeal, Bariah, Nearja en Safat: zes in totaal.</verse>
 <verse osisID="1Chr.3.23">De zonen van Nearja waren Eljoënai, Hizkia en Azrikam: drie in totaal.</verse>
@@ -197,7 +197,7 @@
 <verse osisID="1Chr.4.15">De zonen van Kaleb, de zoon van Jefunne, waren Iru, Ela en Naäm. De zoon van Ela was Kenaz.</verse>
 <verse osisID="1Chr.4.16">De zonen van Jehalelel waren Zif, Zifa, Thirea en Asareël.</verse>
 <verse osisID="1Chr.4.17">De zonen van Ezra waren Jether, Mered, Efer en Jalon. Zijn vrouw kreeg Mirjam, Sammai en Isbah, de vader van Esthemoa.</verse>
-<verse osisID="1Chr.4.18">Zijn Joodse vrouw kreeg Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah. De andere zonen waren van Bitja, de dochter van de koning van Egypte, met wie Mered getrouwd was.</verse>
+<verse osisID="1Chr.4.18">Zijn Joodse vrouw kreeg Jered, de vader van Gedor, en Heber, de vader van Socho, en Jekuthiël, de vader van Zanoah. De andere zonen waren van Bitja, de dochter van Farao, met wie Mered getrouwd was.</verse>
 <verse osisID="1Chr.4.19">De zonen van de vrouw van Hodija, de zus van Naham, waren Abi-Kehila, de Garmiet, en Esthemoa, de Maächathiet.</verse>
 <verse osisID="1Chr.4.20">De zonen van Simon waren Amnon, Rinna, Ben-Hanan en Tilon. De zonen van Iseï waren Zoheth en Ben-Zoheth.</verse>
 <verse osisID="1Chr.4.21">Sela was een zoon van Juda. Zijn nakomelingen waren Er, de vader van Lecha, en Lada, de vader van Maresa, en de families van de linnenwevers in Beth-Asbea.</verse>
@@ -222,7 +222,7 @@
 <verse osisID="1Chr.4.38">Deze mannen maakten naam. Zij waren de leiders van hun families, en die families werden groot.</verse>
 <verse osisID="1Chr.4.39">Zij trokken naar de streek van Gedor, tot aan de oostkant van het dal. Zij zochten weidegrond voor hun schapen.</verse>
 <verse osisID="1Chr.4.40">Zij vonden vette en goede weidegrond, in een ruim land waar het rustig en stil was. Daar hadden vroeger nakomelingen van Cham gewoond.</verse>
-<verse osisID="1Chr.4.41">Deze mannen, van wie de namen genoemd zijn, kwamen daar in de tijd van Hizkia, de koning van Juda. Zij verwoestten de tenten en de woningen van de bewoners die zij aantroffen en wijdden hen aan de ondergang. Tot vandaag toe wonen zij daar, want er was weidegrond voor hun schapen.</verse>
+<verse osisID="1Chr.4.41">Deze mannen, van wie de namen genoemd zijn, kwamen daar in de tijd van Hizkia, de koning van Juda. Zij verwoestten de tenten en de woningen van de bewoners die zij aantroffen en wijdden hen aan de ondergang, tot op deze dag. Zij gingen in hun plaats wonen, want er was weidegrond voor hun schapen.</verse>
 <verse osisID="1Chr.4.42">Ook trokken er vijfhonderd mannen uit de stam Simeon naar het bergland van Seïr. Hun aanvoerders waren Pelatja, Nearja, Refaja en Uzziël, de zonen van Iseï.</verse>
 <verse osisID="1Chr.4.43">Zij versloegen de laatste Amalekieten die ontkomen waren, en zij wonen daar tot vandaag toe.</verse>
 </chapter>
@@ -237,7 +237,7 @@
 <verse osisID="1Chr.5.6">en diens zoon Beëra. Hij was de leider van de Rubenieten. Tiglath-Pilneser, de koning van Assyrië, voerde hem gevangen weg.</verse>
 <verse osisID="1Chr.5.7">Zijn verwanten staan per familie in het geslachtsregister. De leiders waren Jehiël, Zecharja,</verse>
 <verse osisID="1Chr.5.8">en Bela, de zoon van Azaz, de zoon van Sema, de zoon van Joël. Die woonde in Aroër, en zijn gebied liep tot Nebo en Baäl-Meon.</verse>
-<verse osisID="1Chr.5.9">Naar het oosten toe woonde hij tot aan de rand van de woestijn bij de rivier de Frath. Want hun vee was talrijk geworden in Gilead.</verse>
+<verse osisID="1Chr.5.9">Naar het oosten toe woonde hij tot aan de rand van de woestijn, vanaf de rivier de Eufraat. Want hun vee was talrijk geworden in Gilead.</verse>
 <verse osisID="1Chr.5.10">In de tijd van Saul voerden zij oorlog tegen de Hagarenen en versloegen hen. Daarna woonden zij in hun tenten in het hele gebied ten oosten van Gilead.</verse>
 <title canonical="false">De stam Gad</title>
 <verse osisID="1Chr.5.11">De zonen van Gad woonden tegenover hen, in Bazan, tot aan Salcha toe.</verse>
@@ -256,7 +256,7 @@
 <title canonical="false">De halve stam Manasse</title>
 <verse osisID="1Chr.5.23">De halve stam Manasse woonde in dat gebied. Zij werden talrijk, van Bazan tot aan Baäl-Hermon, Senir en de berg Hermon.</verse>
 <verse osisID="1Chr.5.24">Dit waren de hoofden van hun families: Hefer, Jisei, Eliël, Azriël, Jeremia, Hodavja en Jahdiël. Zij waren dappere mannen met een goede naam, hoofden van hun families.</verse>
-<verse osisID="1Chr.5.25">Maar zij werden ontrouw aan de God van hun voorouders. Zij liepen de goden achterna van de volken van dat land, die God voor hen uit verdreven had.</verse>
+<verse osisID="1Chr.5.25">Maar zij werden ontrouw aan de God van hun voorouders. Zij liepen de goden achterna van de volken van dat land, die God voor hun ogen vernietigd had.</verse>
 <verse osisID="1Chr.5.26">Daarom zette de God van Israël Pul, de koning van Assyrië, ertoe aan om op te trekken, en ook Tiglath-Pilneser, de koning van Assyrië. Die voerde de Rubenieten, de Gadieten en de halve stam Manasse gevangen weg. Hij bracht hen naar Halah, Habor, Hara en de rivier de Gozan, waar zij tot vandaag toe wonen.</verse>
 </chapter>
 <chapter osisID="1Chr.6">
@@ -319,10 +319,10 @@
 <verse osisID="1Chr.6.52">diens zoon Merajoth, diens zoon Amarja, diens zoon Ahitub,</verse>
 <verse osisID="1Chr.6.53">diens zoon Zadok en diens zoon Ahimaäz.</verse>
 <title canonical="false">De steden van de Levieten</title>
-<verse osisID="1Chr.6.54">Dit waren hun woonplaatsen, met de weidegronden binnen hun gebied. De zonen van Aäron, uit de familie Kahath, kregen het eerste lot.</verse>
+<verse osisID="1Chr.6.54">Dit waren hun woonplaatsen, naar hun versterkte plaatsen binnen hun gebied. Zij waren voor de zonen van Aäron, uit de familie Kahath, want dat lot was voor hen.</verse>
 <verse osisID="1Chr.6.55">Zij kregen Hebron in Juda, met de weidegronden eromheen.</verse>
 <verse osisID="1Chr.6.56">Maar de akkers van de stad en de dorpen eromheen gaven zij aan Kaleb, de zoon van Jefunne.</verse>
-<verse osisID="1Chr.6.57">De zonen van Aäron kregen dus de vrijstad Hebron, en verder Libna, Jatthir en Esthemoa, elk met hun weidegronden,</verse>
+<verse osisID="1Chr.6.57">De zonen van Aäron kregen dus steden van Juda: de vrijstad Hebron, en verder Libna, Jatthir en Esthemoa, elk met hun weidegronden,</verse>
 <verse osisID="1Chr.6.58">en ook Hilen en Debir, elk met hun weidegronden,</verse>
 <verse osisID="1Chr.6.59">en Asan en Beth-Semes, elk met hun weidegronden.</verse>
 <verse osisID="1Chr.6.60">Van de stam Benjamin kregen zij Geba, Allemeth en Anathoth, elk met hun weidegronden. In totaal hadden hun families dertien steden.</verse>
@@ -332,7 +332,7 @@
 <verse osisID="1Chr.6.64">Zo gaven de Israëlieten deze steden met hun weidegronden aan de Levieten.</verse>
 <verse osisID="1Chr.6.65">Door het lot gaven zij hun de steden die met name genoemd zijn, uit de stammen Juda, Simeon en Benjamin.</verse>
 <title canonical="false">De steden van Kahath, Gerson en Merari</title>
-<verse osisID="1Chr.6.66">Enkele families van Kahath kregen hun steden van de stam Efraïm.</verse>
+<verse osisID="1Chr.6.66">De overige families van de nakomelingen van Kahath kregen de steden van hun gebied van de stam Efraïm.</verse>
 <verse osisID="1Chr.6.67">Zij kregen de vrijstad Sichem in het bergland van Efraïm, met de weidegronden, en Gezer met de weidegronden,</verse>
 <verse osisID="1Chr.6.68">en Jokmeam en Beth-Horon, elk met hun weidegronden,</verse>
 <verse osisID="1Chr.6.69">en Ajalon en Gath-Rimmon, elk met hun weidegronden.</verse>
@@ -344,7 +344,7 @@
 <verse osisID="1Chr.6.75">en Hukok en Rehob, elk met hun weidegronden.</verse>
 <verse osisID="1Chr.6.76">Van de stam Nafthali kregen zij Kedes in Galilea, Hammon en Kirjathaim, elk met hun weidegronden.</verse>
 <verse osisID="1Chr.6.77">De overige nakomelingen van Merari kregen van de stam Zebulon: Rimmono en Thabor, elk met hun weidegronden.</verse>
-<verse osisID="1Chr.6.78">Aan de overkant van de Jordaan bij Jericho, ten oosten van de rivier, kregen zij van de stam Ruben nog twee steden. Dat waren Bezer in de woestijn en Jahza, elk met hun weidegronden,</verse>
+<verse osisID="1Chr.6.78">Aan de overkant van de Jordaan bij Jericho, ten oosten van de Jordaan, kregen zij van de stam Ruben: Bezer in de woestijn en Jahza, elk met hun weidegronden,</verse>
 <verse osisID="1Chr.6.79">en Kedemoth en Mefaath, elk met hun weidegronden.</verse>
 <verse osisID="1Chr.6.80">Van de stam Gad kregen zij Ramoth in Gilead en Mahanaïm, elk met hun weidegronden,</verse>
 <verse osisID="1Chr.6.81">en Hesbon en Jaëzer, elk met hun weidegronden.</verse>
@@ -369,7 +369,7 @@
 <verse osisID="1Chr.7.13">De zonen van Nafthali waren Jahziël, Guni, Jezer en Sallum. Zij waren nakomelingen van Bilha.</verse>
 <title canonical="false">De stam Manasse</title>
 <verse osisID="1Chr.7.14">De zoon van Manasse was Asriël; de vrouw van Gilead bracht hem ter wereld. Maar zijn Syrische bijvrouw kreeg Machir, de vader van Gilead.</verse>
-<verse osisID="1Chr.7.15">Machir trouwde met Maächa, de zus van Huppim en Suppim. De tweede zoon heette Zelafead, en die kreeg alleen dochters.</verse>
+<verse osisID="1Chr.7.15">Machir trouwde met Maächa, de zus van Huppim en Suppim. De tweede heette Zelafead, en Zelafead had dochters.</verse>
 <verse osisID="1Chr.7.16">Maächa, de vrouw van Machir, kreeg een zoon en noemde hem Peres. Zijn broer heette Seres, en diens zonen waren Ulam en Rekem.</verse>
 <verse osisID="1Chr.7.17">De zoon van Ulam was Bedan. Zij waren nakomelingen van Gilead, de zoon van Machir en kleinzoon van Manasse.</verse>
 <verse osisID="1Chr.7.18">Zijn zus Molecheth kreeg Ishod, Abiëzer en Mahela.</verse>
@@ -407,9 +407,9 @@
 <verse osisID="1Chr.8.4">Abisua, Naäman, Ahoah,</verse>
 <verse osisID="1Chr.8.5">Gera, Sefufan en Huram.</verse>
 <verse osisID="1Chr.8.6">Dit zijn de zonen van Ehud. Zij waren de familiehoofden van de inwoners van Geba, en zij werden naar Manahath overgebracht.</verse>
-<verse osisID="1Chr.8.7">Dat waren Naäman, Ahia en Gera. Gera bracht hen over, en hij kreeg Uzza en Ahihud.</verse>
+<verse osisID="1Chr.8.7">Dat waren Naäman, Ahia en Gera. Hij voerde hen weg, en hij kreeg Uzza en Ahihud.</verse>
 <title canonical="false">De families in Moab en in Ajalon</title>
-<verse osisID="1Chr.8.8">Saharaim kreeg kinderen in Moab, nadat hij zijn vrouwen Husim en Baära had weggestuurd.</verse>
+<verse osisID="1Chr.8.8">Saharaim kreeg kinderen in het land Moab, nadat hij hen had weggestuurd, bij zijn vrouwen Husim en Baära.</verse>
 <verse osisID="1Chr.8.9">Bij zijn vrouw Hodes kreeg hij Jobab, Zibja, Mesa, Malcham,</verse>
 <verse osisID="1Chr.8.10">Jeüz, Sochja en Mirma. Dat waren zijn zonen, familiehoofden.</verse>
 <verse osisID="1Chr.8.11">Bij Husim had hij Abitub en Elpaäl gekregen.</verse>
@@ -476,7 +476,7 @@
 <verse osisID="1Chr.9.23">Zij en hun zonen hielden de wacht bij de poorten van het huis van de <divineName>HEERE</divineName>, het huis van de tent.</verse>
 <verse osisID="1Chr.9.24">De poortwachters stonden aan vier kanten: in het oosten, het westen, het noorden en het zuiden.</verse>
 <verse osisID="1Chr.9.25">Hun verwanten in de dorpen moesten telkens voor zeven dagen komen om met hen dienst te doen.</verse>
-<verse osisID="1Chr.9.26">De vier hoofdpoortwachters hadden een vaste taak. Zij waren Levieten en hadden de zorg voor de kamers en de voorraden in het huis van God.</verse>
+<verse osisID="1Chr.9.26">De vier hoofdpoortwachters hadden een vaste taak. Zij waren Levieten en hadden de zorg voor de kamers en de schatten in het huis van God.</verse>
 <verse osisID="1Chr.9.27">Zij brachten de nacht door rondom het huis van God, want zij hadden de wacht. Ook moesten zij het elke morgen openen.</verse>
 <title canonical="false">Andere taken in de tempel</title>
 <verse osisID="1Chr.9.28">Sommigen van hen zorgden voor het gerei van de dienst. Zij telden het als het naar binnen ging en als het naar buiten ging.</verse>
@@ -487,7 +487,7 @@
 <verse osisID="1Chr.9.33">Tot hen behoorden ook de zangers, de hoofden van de Levitische families. Zij woonden in de kamers en hadden geen andere taak, want zij waren er dag en nacht mee bezig.</verse>
 <verse osisID="1Chr.9.34">Dit waren de hoofden van de Levitische families, hoofden naar hun afstamming. Zij woonden in Jeruzalem.</verse>
 <title canonical="false">De familie van Saul</title>
-<verse osisID="1Chr.9.35">In Gibeon woonde Jeiël, de stichter van Gibeon. Zijn vrouw heette Maächa.</verse>
+<verse osisID="1Chr.9.35">In Gibeon woonde Jeiël, de stichter van Gibeon. Zijn zuster heette Maächa.</verse>
 <verse osisID="1Chr.9.36">Zijn oudste zoon was Abdon, daarna kwamen Zur, Kis, Baäl, Ner en Nadab,</verse>
 <verse osisID="1Chr.9.37">en verder Gedor, Ahio, Zacharja en Mikloth.</verse>
 <verse osisID="1Chr.9.38">Mikloth kreeg Simeam. Ook zij woonden in Jeruzalem, tegenover hun verwanten en samen met hen.</verse>
@@ -504,7 +504,7 @@
 <verse osisID="1Chr.10.1">De Filistijnen voerden oorlog tegen Israël. De mannen van Israël sloegen op de vlucht voor hen en vielen dodelijk gewond op het Gilboagebergte.</verse>
 <verse osisID="1Chr.10.2">De Filistijnen zaten Saul en zijn zonen op de hielen. Zij doodden Jonathan, Abinadab en Malchi-Sua, de zonen van Saul.</verse>
 <verse osisID="1Chr.10.3">De strijd werd zwaar voor Saul. De boogschutters kregen hem in het vizier, en hij werd doodsbang voor hen.</verse>
-<verse osisID="1Chr.10.4">Toen zei Saul tegen zijn wapendrager: Trek je zwaard en doorsteek mij ermee. Anders komen die onbesnedenen mij nog te grazen nemen. Maar zijn wapendrager wilde niet, want hij was doodsbang. Toen nam Saul zelf het zwaard en liet zich erin vallen.</verse>
+<verse osisID="1Chr.10.4">Toen zei Saul tegen zijn wapendrager: Trek je zwaard en doorsteek mij ermee. Anders komen die onbesnedenen nog de spot met mij drijven. Maar zijn wapendrager wilde niet, want hij was doodsbang. Toen nam Saul zelf het zwaard en liet zich erin vallen.</verse>
 <verse osisID="1Chr.10.5">Toen zijn wapendrager zag dat Saul dood was, liet ook hij zich in zijn zwaard vallen en stierf.</verse>
 <verse osisID="1Chr.10.6">Zo stierven Saul en zijn drie zonen. Zijn hele huis kwam tegelijk om.</verse>
 <verse osisID="1Chr.10.7">De mannen van Israël in het dal zagen dat het leger gevlucht was en dat Saul en zijn zonen dood waren. Toen lieten zij hun steden in de steek en sloegen op de vlucht. De Filistijnen kwamen en gingen er wonen.</verse>
@@ -517,7 +517,7 @@
 <verse osisID="1Chr.10.12">stonden al hun weerbare mannen op. Zij haalden het lichaam van Saul en de lichamen van zijn zonen weg en brachten die naar Jabes. Daar begroeven zij hun beenderen onder de eik, en zij vastten zeven dagen.</verse>
 <title canonical="false">Waarom Saul stierf</title>
 <verse osisID="1Chr.10.13">Zo stierf Saul in zijn ontrouw. Hij was de <divineName>HEERE</divineName> ontrouw geweest en had zich niet aan Zijn woord gehouden. Ook had hij de waarzegster geraadpleegd en haar opgezocht,</verse>
-<verse osisID="1Chr.10.14">in plaats van de <divineName>HEERE</divineName> te zoeken. Daarom liet Hij hem sterven en gaf Hij het koningschap aan David, de zoon van Isaï.</verse>
+<verse osisID="1Chr.10.14">in plaats van de <divineName>HEERE</divineName> te zoeken. Daarom doodde Hij hem en gaf Hij het koningschap aan David, de zoon van Isaï.</verse>
 </chapter>
 <chapter osisID="1Chr.11">
 <title type="main" canonical="false">David wordt koning over heel Israël</title>
@@ -559,7 +559,7 @@
 <verse osisID="1Chr.11.31">Ithai, de zoon van Ribai, uit Gibea in Benjamin; Benaja uit Pirhathon;</verse>
 <verse osisID="1Chr.11.32">Hurai van de beken van Gaas; Abiël uit Arba;</verse>
 <verse osisID="1Chr.11.33">Azmaveth uit Bahurim; Eljahba uit Saälbon;</verse>
-<verse osisID="1Chr.11.34">de zonen van Hasem uit Gizo; Jonathan, de zoon van Sage, uit Harar;</verse>
+<verse osisID="1Chr.11.34">van de zonen van Hasem uit Gizo: Jonathan, de zoon van Sage, uit Harar;</verse>
 <verse osisID="1Chr.11.35">Ahiam, de zoon van Sachar, uit Harar; Elifal, de zoon van Ur;</verse>
 <verse osisID="1Chr.11.36">Hefer uit Mechera; Ahia uit Pelon;</verse>
 <verse osisID="1Chr.11.37">Hezro uit Karmel; Naäri, de zoon van Ezbai;</verse>
@@ -591,7 +591,7 @@
 <verse osisID="1Chr.12.11">Attai de zesde, Eliël de zevende,</verse>
 <verse osisID="1Chr.12.12">Johanan de achtste, Elzabad de negende,</verse>
 <verse osisID="1Chr.12.13">Jormeja de tiende en Machbannai de elfde.</verse>
-<verse osisID="1Chr.12.14">Zij kwamen uit de stam Gad en waren legeraanvoerders. De kleinste onder hen was opgewassen tegen honderd man, de grootste tegen duizend.</verse>
+<verse osisID="1Chr.12.14">Zij kwamen uit de stam Gad en waren legeraanvoerders. De kleinste van hen had het bevel over honderd man, de grootste over duizend.</verse>
 <verse osisID="1Chr.12.15">Zij waren het die in de eerste maand de Jordaan overstaken, toen die buiten zijn oevers trad. Zij joegen alle bewoners van de dalen op de vlucht, naar het oosten en naar het westen.</verse>
 <title canonical="false">Benjamin en Juda komen naar David</title>
 <verse osisID="1Chr.12.16">Ook uit de stammen Benjamin en Juda kwamen mannen naar de bergvesting van David.</verse>
@@ -603,13 +603,13 @@
 <verse osisID="1Chr.12.21">Zij hielpen David tegen de rovende benden, want zij waren allemaal dappere mannen. Zij werden aanvoerders in het leger.</verse>
 <verse osisID="1Chr.12.22">In die tijd kwamen er dag na dag mannen naar David toe om hem te helpen. Zo werd zijn leger heel groot, als een leger van God.</verse>
 <title canonical="false">Het leger dat naar Hebron kwam</title>
-<verse osisID="1Chr.12.23">Dit zijn de aantallen van de gewapende afdelingen die naar David in Hebron kwamen. Zij droegen het koningschap van Saul aan hem over, zoals de <divineName>HEERE</divineName> gezegd had.</verse>
+<verse osisID="1Chr.12.23">Dit zijn de aantallen van de hoofden van de gewapende mannen die naar David in Hebron kwamen. Zij droegen het koningschap van Saul aan hem over, zoals de <divineName>HEERE</divineName> gezegd had.</verse>
 <verse osisID="1Chr.12.24">Uit de stam Juda kwamen 6.800 gewapende mannen met schild en speer.</verse>
 <verse osisID="1Chr.12.25">Uit de stam Simeon kwamen 7.100 dappere mannen voor de strijd.</verse>
 <verse osisID="1Chr.12.26">Uit de stam Levi kwamen er 4.600.</verse>
 <verse osisID="1Chr.12.27">Jehojada was de leider van de nakomelingen van Aäron, en met hem waren er 3.700.</verse>
 <verse osisID="1Chr.12.28">Zadok was nog jong en al een dappere man. Uit zijn familie kwamen 22 aanvoerders.</verse>
-<verse osisID="1Chr.12.29">Uit de stam Benjamin, de verwanten van Saul, kwamen er 3.000. Tot dan toe hadden de meesten van hen namelijk de kant van het huis van Saul gehouden.</verse>
+<verse osisID="1Chr.12.29">Uit de stam Benjamin, de verwanten van Saul, kwamen er 3.000. Tot dan toe hadden velen van hen namelijk de kant van het huis van Saul gehouden.</verse>
 <verse osisID="1Chr.12.30">Uit de stam Efraïm kwamen 20.800 dappere mannen, bekende mannen in hun familie.</verse>
 <verse osisID="1Chr.12.31">Uit de halve stam Manasse kwamen er 18.000. Zij waren met name aangewezen om David koning te maken.</verse>
 <verse osisID="1Chr.12.32">Uit de stam Issaschar kwamen 200 hoofden. Zij hadden inzicht in de tijden en wisten wat Israël moest doen. Al hun verwanten stonden onder hun bevel.</verse>
@@ -630,15 +630,15 @@
 <verse osisID="1Chr.13.2">Hij zei tegen de hele volksvergadering van Israël: Als jullie het goedvinden, en als de <divineName>HEERE</divineName> onze God het wil, laten wij dan boden sturen. Laten wij de rest van onze verwanten in alle delen van Israël bijeenroepen, en ook de priesters en Levieten in hun steden met hun weidegronden. Laten zij zich bij ons voegen.</verse>
 <verse osisID="1Chr.13.3">Laten wij de ark van onze God terughalen. In de tijd van Saul hebben wij ons daar namelijk niet om bekommerd.</verse>
 <verse osisID="1Chr.13.4">De hele volksvergadering zei dat zij dat zouden doen, want het hele volk vond het een goed plan.</verse>
-<verse osisID="1Chr.13.5">Toen riep David heel Israël bijeen, van de beek van Egypte tot bij Hamath, om de ark van God uit Kirjath-Jearim te halen.</verse>
+<verse osisID="1Chr.13.5">Toen riep David heel Israël bijeen, van de Sichor in Egypte tot bij Hamath, om de ark van God uit Kirjath-Jearim te halen.</verse>
 <title canonical="false">De tocht met de ark</title>
-<verse osisID="1Chr.13.6">David trok met heel Israël op naar Baäla, dat is Kirjath-Jearim in Juda. Daar wilde hij de ark van God vandaan halen. Dat is de ark van de <divineName>HEERE</divineName>, die tussen de cherubs woont en naar wie zij genoemd is.</verse>
+<verse osisID="1Chr.13.6">David trok met heel Israël op naar Baäla, dat is Kirjath-Jearim in Juda. Daar wilde hij de ark van God vandaan halen. Dat is de ark van de <divineName>HEERE</divineName>, die tussen de cherubs woont, waar de Naam wordt aangeroepen.</verse>
 <verse osisID="1Chr.13.7">Zij vervoerden de ark van God op een nieuwe wagen uit het huis van Abinadab. Uza en Ahio menden de wagen.</verse>
-<verse osisID="1Chr.13.8">David en heel Israël dansten uitbundig voor God, met liederen, harpen, luiten, tamboerijnen, cimbalen en trompetten.</verse>
+<verse osisID="1Chr.13.8">David en heel Israël speelden uit alle macht voor God, met liederen, harpen, luiten, tamboerijnen, cimbalen en trompetten.</verse>
 <title canonical="false">De dood van Uza</title>
 <verse osisID="1Chr.13.9">Bij de dorsvloer van Chidon strekte Uza zijn hand uit om de ark vast te houden, want de runderen struikelden.</verse>
 <verse osisID="1Chr.13.10">Toen ontbrandde de toorn van de <divineName>HEERE</divineName> tegen Uza. Hij sloeg hem, omdat hij zijn hand naar de ark had uitgestrekt, en Uza stierf daar voor het aangezicht van God.</verse>
-<verse osisID="1Chr.13.11">David was ontdaan omdat de <divineName>HEERE</divineName> zo hard tegen Uza was uitgevallen. Daarom heet die plaats tot vandaag toe Perez-Uza.</verse>
+<verse osisID="1Chr.13.11">David werd boos omdat de <divineName>HEERE</divineName> zo hard tegen Uza was uitgevallen. Daarom noemde hij die plaats Perez-Uza, tot vandaag toe.</verse>
 <verse osisID="1Chr.13.12">Die dag werd David bang voor God. Hij zei: Hoe kan ik de ark van God ooit bij mij brengen?</verse>
 <verse osisID="1Chr.13.13">Daarom liet David de ark niet bij zich in de Stad van David brengen. Hij liet die uitwijken naar het huis van Obed-Edom uit Gath.</verse>
 <verse osisID="1Chr.13.14">Zo bleef de ark van God drie maanden bij het gezin van Obed-Edom, in zijn huis. En de <divineName>HEERE</divineName> zegende het huis van Obed-Edom en alles wat hij had.</verse>
@@ -662,7 +662,7 @@
 <verse osisID="1Chr.14.12">De Filistijnen lieten daar hun goden achter. David gaf bevel om die te verbranden.</verse>
 <title canonical="false">De tweede slag tegen de Filistijnen</title>
 <verse osisID="1Chr.14.13">Maar de Filistijnen kwamen opnieuw en verspreidden zich weer in het dal.</verse>
-<verse osisID="1Chr.14.14">David vroeg God nog eens om raad, en God zei tegen hem: Trek niet achter hen aan. Ga om hen heen en val hen aan van de kant van de balsemstruiken.</verse>
+<verse osisID="1Chr.14.14">David vroeg God nog eens om raad, en God zei tegen hem: Trek niet achter hen aan. Omsingel hen van boven en kom op hen af tegenover de moerbeibomen.</verse>
 <verse osisID="1Chr.14.15">Zodra je in de toppen van de moerbeibomen het geluid van voetstappen hoort, moet je aanvallen. Dan is God namelijk voor je uit gegaan om het leger van de Filistijnen te verslaan.</verse>
 <verse osisID="1Chr.14.16">David deed wat God hem geboden had. Zij versloegen het leger van de Filistijnen, van Gibeon tot aan Gezer.</verse>
 <verse osisID="1Chr.14.17">Zo werd David beroemd in alle landen, en de <divineName>HEERE</divineName> joeg alle volken vrees voor hem aan.</verse>
@@ -701,15 +701,15 @@
 <verse osisID="1Chr.15.26">God hielp de Levieten die de ark van het verbond van de <divineName>HEERE</divineName> droegen. Daarom offerden zij zeven stieren en zeven rammen.</verse>
 <verse osisID="1Chr.15.27">David droeg een mantel van fijn linnen. Dat deden ook alle Levieten die de ark droegen, en de zangers, en Chenanja, die de zang leidde. Verder droeg David een linnen priesterhemd.</verse>
 <verse osisID="1Chr.15.28">Zo bracht heel Israël de ark van het verbond van de <divineName>HEERE</divineName> naar boven. Er klonk gejuich, bazuingeschal, trompetten en cimbalen, en het spel van luiten en harpen.</verse>
-<verse osisID="1Chr.15.29">Toen de ark bij de Stad van David kwam, keek Michal, de dochter van Saul, door een venster naar buiten. Zij zag koning David springen en dansen, en zij minachtte hem in haar hart.</verse>
+<verse osisID="1Chr.15.29">Toen de ark van het verbond van de <divineName>HEERE</divineName> bij de Stad van David kwam, keek Michal, de dochter van Saul, door een venster naar buiten. Zij zag koning David springen en spelen, en zij minachtte hem in haar hart.</verse>
 </chapter>
 <chapter osisID="1Chr.16">
 <title type="main" canonical="false">Het loflied bij de ark</title>
 <title canonical="false">David offert en zegent het volk</title>
 <verse osisID="1Chr.16.1">Zij brachten de ark van God binnen en zetten die midden in de tent die David ervoor had opgezet. Daarna brachten zij brandoffers en dankoffers voor God.</verse>
 <verse osisID="1Chr.16.2">Toen David klaar was met offeren, zegende hij het volk in de naam van de <divineName>HEERE</divineName>.</verse>
-<verse osisID="1Chr.16.3">Hij gaf iedereen in Israël, man en vrouw, een rond brood, een stuk vlees en een rozijnenkoek.</verse>
-<verse osisID="1Chr.16.4">Hij stelde een aantal Levieten aan om voor de ark van de <divineName>HEERE</divineName> dienst te doen. Zij moesten de <divineName>HEERE</divineName>, de God van Israël, aanroepen, danken en prijzen.</verse>
+<verse osisID="1Chr.16.3">Hij gaf iedereen in Israël, man en vrouw, een rond brood, een mooi stuk vlees en een fles wijn.</verse>
+<verse osisID="1Chr.16.4">Hij stelde een aantal Levieten aan om voor de ark van de <divineName>HEERE</divineName> dienst te doen. Zij moesten de <divineName>HEERE</divineName>, de God van Israël, vermelden, danken en prijzen.</verse>
 <verse osisID="1Chr.16.5">Asaf was het hoofd en Zecharja zijn tweede man. Verder waren er Jeiël, Semiramoth, Jehiël, Mattithja, Eliab, Benaja, Obed-Edom en Jeiël, met luiten en harpen. Asaf liet de cimbalen klinken.</verse>
 <verse osisID="1Chr.16.6">De priesters Benaja en Jahaziël bliezen doorlopend op de trompetten voor de ark van het verbond van God.</verse>
 <title canonical="false">Looft de HEERE en roep zijn naam aan</title>
@@ -734,7 +734,7 @@
 <verse osisID="1Chr.16.23">Zing voor de <divineName>HEERE</divineName>, heel de aarde, verkondig elke dag opnieuw dat Hij redt.</verse>
 <verse osisID="1Chr.16.24">Vertel van zijn majesteit onder de volken, van zijn wonderen onder alle naties.</verse>
 <verse osisID="1Chr.16.25">Want de <divineName>HEERE</divineName> is groot en alle lof waard. Hij is ontzagwekkender dan alle goden.</verse>
-<verse osisID="1Chr.16.26">De goden van de volken zijn niets, maar de <divineName>HEERE</divineName> heeft de hemel gemaakt.</verse>
+<verse osisID="1Chr.16.26">Want alle goden van de volken zijn afgoden, maar de <divineName>HEERE</divineName> heeft de hemel gemaakt.</verse>
 <verse osisID="1Chr.16.27">Majesteit en glans gaan voor Hem uit, kracht en vreugde zijn in zijn heiligdom.</verse>
 <verse osisID="1Chr.16.28">Geef de <divineName>HEERE</divineName>, geslachten van de volken, geef de <divineName>HEERE</divineName> eer en kracht.</verse>
 <verse osisID="1Chr.16.29">Geef de <divineName>HEERE</divineName> de eer van zijn naam. Breng een gave en kom bij Hem. Buig je voor de <divineName>HEERE</divineName> in de heerlijkheid van het heiligdom.</verse>
@@ -763,10 +763,10 @@
 <title canonical="false">Het antwoord van God</title>
 <verse osisID="1Chr.17.3">Maar diezelfde nacht kwam het woord van God tot Nathan:</verse>
 <verse osisID="1Chr.17.4">Ga naar mijn dienaar David en zeg tegen hem: Zo zegt de <divineName>HEERE</divineName>: Jij zult voor mij geen huis bouwen om in te wonen.</verse>
-<verse osisID="1Chr.17.5">Ik heb nooit in een huis gewoond, vanaf de dag dat ik Israël uit Egypte leidde tot vandaag toe. Ik ben van tent naar tent getrokken, van woonplaats naar woonplaats.</verse>
+<verse osisID="1Chr.17.5">Ik heb nooit in een huis gewoond, vanaf de dag dat ik Israël liet optrekken tot vandaag toe. Ik ben van tent naar tent getrokken, van woonplaats naar woonplaats.</verse>
 <verse osisID="1Chr.17.6">Overal waar ik met Israël meetrok, heb ik de richters opgedragen mijn volk te weiden. Nooit heb ik tegen een van hen gezegd: Waarom bouwen jullie mij geen huis van cederhout?</verse>
-<verse osisID="1Chr.17.7">Zeg daarom tegen mijn dienaar David: Zo zegt de <divineName>HEERE</divineName> van de hemelse legers: Ik heb u weggehaald bij de schapen vandaan. U moest vorst zijn over mijn volk Israël.</verse>
-<verse osisID="1Chr.17.8">Ik ben met u geweest overal waar u ging, en ik heb al uw vijanden voor u uit verdreven. Ik heb uw naam zo groot gemaakt als die van de groten op aarde.</verse>
+<verse osisID="1Chr.17.7">Zeg daarom tegen mijn dienaar David: Zo zegt de <divineName>HEERE</divineName> van de hemelse legers: Ik heb u uit de schaapskooi gehaald, achter de schapen vandaan. U moest vorst zijn over mijn volk Israël.</verse>
+<verse osisID="1Chr.17.8">Ik ben met u geweest overal waar u ging, en ik heb al uw vijanden voor u uitgeroeid. Ik heb uw naam zo groot gemaakt als die van de groten op aarde.</verse>
 <verse osisID="1Chr.17.9">Ik heb mijn volk Israël een plaats gegeven en het daar geplant, zodat het er rustig kan wonen en niet meer opgejaagd wordt. Onrechtvaardige mensen zullen het niet meer onderdrukken zoals vroeger,</verse>
 <verse osisID="1Chr.17.10">vanaf de dagen dat ik richters over mijn volk Israël aanstelde. Ik heb al uw vijanden vernederd. En ik laat u weten dat de <divineName>HEERE</divineName> voor u een huis zal bouwen.</verse>
 <title canonical="false">De belofte van een blijvend koningshuis</title>
@@ -776,7 +776,7 @@
 <verse osisID="1Chr.17.14">Ik zal hem een vaste plaats geven in mijn huis en in mijn koninkrijk, voor altijd. Zijn troon zal voor altijd vaststaan.</verse>
 <verse osisID="1Chr.17.15">Nathan bracht al deze woorden en dit hele visioen over aan David.</verse>
 <title canonical="false">Het gebed van David</title>
-<verse osisID="1Chr.17.16">Toen ging koning David naar binnen en bleef voor de <divineName>HEERE</divineName> zitten. Hij zei: Wie ben ik, <divineName>HEERE</divineName> God, en wat is mijn familie, dat U mij tot hier gebracht hebt?</verse>
+<verse osisID="1Chr.17.16">Toen ging koning David naar binnen en bleef voor de <divineName>HEERE</divineName>. Hij zei: Wie ben ik, <divineName>HEERE</divineName> God, en wat is mijn familie, dat U mij tot hier gebracht hebt?</verse>
 <verse osisID="1Chr.17.17">En dat was U nog niet genoeg, o God. U hebt ook over de verre toekomst van het huis van Uw dienaar gesproken. U hebt mij op menselijke wijze deze hoge plaats gegeven, <divineName>HEERE</divineName> God.</verse>
 <verse osisID="1Chr.17.18">Wat kan David hier nog aan toevoegen, nu U Uw dienaar zo geëerd hebt? U kent Uw dienaar toch.</verse>
 <verse osisID="1Chr.17.19"><divineName>HEERE</divineName>, ter wille van Uw dienaar en naar Uw eigen hart hebt U al deze grote dingen gedaan en bekendgemaakt.</verse>
@@ -793,11 +793,11 @@
 <title type="main" canonical="false">De overwinningen van David</title>
 <title canonical="false">De Filistijnen, Moab en Zoba</title>
 <verse osisID="1Chr.18.1">Daarna versloeg David de Filistijnen en onderwierp hen. Hij nam Gath en de plaatsen eromheen van hen af.</verse>
-<verse osisID="1Chr.18.2">Ook versloeg hij Moab. De Moabieten werden onderdanen van David en moesten belasting betalen.</verse>
+<verse osisID="1Chr.18.2">Ook versloeg hij Moab. De Moabieten werden onderdanen van David en brachten hem geschenken.</verse>
 <verse osisID="1Chr.18.3">David versloeg ook Hadar-Ezer, de koning van Zoba, bij Hamath, toen die zijn macht wilde vestigen aan de rivier de Frath.</verse>
 <verse osisID="1Chr.18.4">David nam hem duizend wagens af, zevenduizend ruiters en twintigduizend man voetvolk. Hij sneed de pezen van alle wagenpaarden door, maar honderd wagenspannen hield hij over.</verse>
 <verse osisID="1Chr.18.5">De Syriërs van Damaskus kwamen Hadar-Ezer, de koning van Zoba, helpen. Maar David versloeg 22.000 van hen.</verse>
-<verse osisID="1Chr.18.6">David legde een bezetting in het Syrische Damaskus. De Syriërs werden onderdanen van David en moesten belasting betalen. De <divineName>HEERE</divineName> gaf David de overwinning overal waar hij ging.</verse>
+<verse osisID="1Chr.18.6">David legde een bezetting in het Syrische Damaskus. De Syriërs werden onderdanen van David en brachten hem geschenken. De <divineName>HEERE</divineName> behoedde David overal waar hij ging.</verse>
 <verse osisID="1Chr.18.7">David nam de gouden schilden die de dienaren van Hadar-Ezer droegen, en bracht die naar Jeruzalem.</verse>
 <verse osisID="1Chr.18.8">Ook nam David heel veel koper mee uit Tibchath en Chun, steden van Hadar-Ezer. Daarvan maakte Salomo later de koperen zee, de zuilen en het koperen gerei.</verse>
 <title canonical="false">Geschenken uit Hamath</title>
@@ -806,7 +806,7 @@
 <verse osisID="1Chr.18.11">Koning David wijdde die aan de <divineName>HEERE</divineName>. Dat deed hij ook met het zilver en het goud van alle volken die hij verslagen had: Edom, Moab, de Ammonieten, de Filistijnen en Amalek.</verse>
 <title canonical="false">Edom onderworpen</title>
 <verse osisID="1Chr.18.12">Abisai, de zoon van Zeruja, versloeg 18.000 Edomieten in het Zoutdal.</verse>
-<verse osisID="1Chr.18.13">Hij legde een bezetting in Edom, en alle Edomieten werden onderdanen van David. De <divineName>HEERE</divineName> gaf David de overwinning overal waar hij ging.</verse>
+<verse osisID="1Chr.18.13">Hij legde een bezetting in Edom, en alle Edomieten werden onderdanen van David. De <divineName>HEERE</divineName> behoedde David overal waar hij ging.</verse>
 <title canonical="false">De hofhouding van David</title>
 <verse osisID="1Chr.18.14">Zo regeerde David over heel Israël. Hij deed zijn hele volk recht en gerechtigheid.</verse>
 <verse osisID="1Chr.18.15">Joab, de zoon van Zeruja, had de leiding over het leger. Josafat, de zoon van Ahilud, was kanselier.</verse>
@@ -830,7 +830,7 @@
 <verse osisID="1Chr.19.10">Joab zag dat de aanval van voren en van achteren op hem gericht was. Daarom koos hij een aantal van de beste mannen van Israël uit en stelde die op tegenover de Syriërs.</verse>
 <verse osisID="1Chr.19.11">De rest van het leger gaf hij onder bevel van zijn broer Abisai. Zij stelden zich op tegenover de Ammonieten.</verse>
 <verse osisID="1Chr.19.12">Joab zei: Als de Syriërs te sterk voor mij worden, moet jij mij komen helpen. En als de Ammonieten te sterk voor jou worden, dan help ik jou.</verse>
-<verse osisID="1Chr.19.13">Wees sterk. Laten wij ons dapper tonen voor ons volk en voor de steden van onze God. De <divineName>HEERE</divineName> zal doen wat goed is in zijn ogen.</verse>
+<verse osisID="1Chr.19.13">Wees sterk. Laten wij ons dapper tonen voor ons volk en voor de steden van onze God. Laat de <divineName>HEERE</divineName> doen wat goed is in zijn ogen.</verse>
 <verse osisID="1Chr.19.14">Toen ging Joab met zijn mannen de strijd aan met de Syriërs, en die sloegen voor hem op de vlucht.</verse>
 <verse osisID="1Chr.19.15">De Ammonieten zagen dat de Syriërs vluchtten. Toen sloegen ook zij voor Abisai, de broer van Joab, op de vlucht en trokken de stad in. Daarna ging Joab terug naar Jeruzalem.</verse>
 <title canonical="false">De Syriërs opnieuw verslagen</title>
@@ -856,7 +856,7 @@
 <title type="main" canonical="false">De volkstelling van David</title>
 <title canonical="false">David laat het volk tellen</title>
 <verse osisID="1Chr.21.1">Toen keerde de satan zich tegen Israël. Hij zette David ertoe aan om Israël te tellen.</verse>
-<verse osisID="1Chr.21.2">David zei tegen Joab en de legeraanvoerders: Ga Israël tellen, van Ber-Seba tot Dan. Breng mij de uitslag, zodat ik weet hoe groot het volk is.</verse>
+<verse osisID="1Chr.21.2">David zei tegen Joab en de leiders van het volk: Ga Israël tellen, van Ber-Seba tot Dan. Breng mij de uitslag, zodat ik weet hoe groot het volk is.</verse>
 <verse osisID="1Chr.21.3">Joab zei: Laat de <divineName>HEERE</divineName> zijn volk honderd keer zo talrijk maken als het nu is. Mijn heer de koning, zij zijn toch allemaal dienaren van mijn heer? Waarom wil mijn heer dit dan? Waarom zou Israël hierdoor schuldig worden?</verse>
 <verse osisID="1Chr.21.4">Maar het woord van de koning was sterker dan Joab. Daarom vertrok Joab. Hij trok heel Israël door en kwam daarna terug in Jeruzalem.</verse>
 <verse osisID="1Chr.21.5">Joab gaf David de uitslag van de telling. In heel Israël waren 1.100.000 mannen die het zwaard konden hanteren, en in Juda 470.000.</verse>
@@ -912,7 +912,7 @@
 <title canonical="false">De opdracht aan de leiders</title>
 <verse osisID="1Chr.22.17">David droeg ook alle leiders van Israël op om zijn zoon Salomo te helpen. Hij zei:</verse>
 <verse osisID="1Chr.22.18">Is de <divineName>HEERE</divineName>, jullie God, niet met jullie? Heeft Hij jullie niet rust gegeven aan alle kanten? Hij heeft de bewoners van het land aan mij overgegeven, en het land is onderworpen aan de <divineName>HEERE</divineName> en aan zijn volk.</verse>
-<verse osisID="1Chr.22.19">Zoek daarom de <divineName>HEERE</divineName>, jullie God, met hart en ziel. Sta op en bouw het heiligdom van de <divineName>HEERE</divineName> God. Dan kunnen de ark van het verbond en het heilige gerei van God daarheen worden gebracht, naar het huis dat voor zijn naam gebouwd wordt.</verse>
+<verse osisID="1Chr.22.19">Zoek daarom de <divineName>HEERE</divineName>, jullie God, met hart en ziel. Sta op en bouw het heiligdom van de <divineName>HEERE</divineName> God. Dan kunnen de ark van het verbond van de <divineName>HEERE</divineName> en het heilige gerei van God in dit huis worden gebracht, dat voor de naam van de <divineName>HEERE</divineName> gebouwd wordt.</verse>
 </chapter>
 <chapter osisID="1Chr.23">
 <title type="main" canonical="false">De indeling van de Levieten</title>
@@ -930,7 +930,7 @@
 <verse osisID="1Chr.23.10">De zonen van Simeï waren Jahath, Zina, Jeus en Beria: vier in totaal.</verse>
 <verse osisID="1Chr.23.11">Jahath was het hoofd en Zizza de tweede. Jeus en Beria hadden niet veel kinderen. Daarom golden zij samen als één familie.</verse>
 <verse osisID="1Chr.23.12">De zonen van Kehath waren Amram, Jizhar, Hebron en Uzziël: vier in totaal.</verse>
-<verse osisID="1Chr.23.13">De zonen van Amram waren Aäron en Mozes. Aäron werd apart gezet om voor altijd de allerheiligste dingen te wijden, hij en zijn zonen. Zij moesten offers brengen voor de <divineName>HEERE</divineName>, Hem dienen en voor altijd in zijn naam zegenen.</verse>
+<verse osisID="1Chr.23.13">De zonen van Amram waren Aäron en Mozes. Aäron werd apart gezet om voor altijd de allerheiligste dingen te wijden, hij en zijn zonen. Zij moesten reukwerk branden voor de <divineName>HEERE</divineName>, Hem dienen en voor altijd in zijn naam zegenen.</verse>
 <verse osisID="1Chr.23.14">De kinderen van Mozes, de man van God, werden onder de stam Levi gerekend.</verse>
 <verse osisID="1Chr.23.15">De zonen van Mozes waren Gersom en Eliëzer.</verse>
 <verse osisID="1Chr.23.16">Van de zonen van Gersom was Sebuël het hoofd.</verse>
@@ -992,11 +992,11 @@
 <chapter osisID="1Chr.25">
 <title type="main" canonical="false">De zangers en de muzikanten</title>
 <title canonical="false">De families van Asaf, Jeduthun en Heman</title>
-<verse osisID="1Chr.25.1">David en de legeraanvoerders zonderden mannen uit de families van Asaf, Heman en Jeduthun af voor de dienst. Zij moesten profeteren met harpen, luiten en cimbalen. Dit is de lijst van de mannen die dat werk deden.</verse>
+<verse osisID="1Chr.25.1">David en de legeraanvoerders zonderden mannen uit de families van Asaf, Heman en Jeduthun af voor de dienst. Zij moesten profeteren met harpen, luiten en cimbalen. De mannen die onder hen geteld werden, waren bekwaam voor het werk van hun dienst.</verse>
 <verse osisID="1Chr.25.2">Uit de familie van Asaf waren dat Zakkur, Jozef, Nethanja en Asarela. Zij stonden onder leiding van Asaf, die profeteerde onder leiding van de koning.</verse>
 <verse osisID="1Chr.25.3">Uit de familie van Jeduthun waren dat Gedalja, Zeri, Jesaja, Hasabja en Mattithja: zes in totaal. Zij stonden onder leiding van hun vader Jeduthun, die op de harp profeteerde en de <divineName>HEERE</divineName> dankte en prees.</verse>
 <verse osisID="1Chr.25.4">Uit de familie van Heman waren dat Bukkia, Mattanja, Uzziël, Sebuël, Jerimoth, Hananja, Hanani, Eliatha, Giddalti, Romamthi-Ezer, Josbekasa, Mallothi, Hothir en Mahazioth.</verse>
-<verse osisID="1Chr.25.5">Zij waren allemaal zonen van Heman, de ziener van de koning. Hij sprak de woorden van God om de hoorn van de koning op te heffen. God had Heman veertien zonen en drie dochters gegeven.</verse>
+<verse osisID="1Chr.25.5">Zij waren allemaal zonen van Heman, de ziener van de koning in de woorden van God, om de hoorn te verheffen. God had Heman veertien zonen en drie dochters gegeven.</verse>
 <verse osisID="1Chr.25.6">Zij stonden allemaal onder leiding van hun vader bij de zang in het huis van de <divineName>HEERE</divineName>, met cimbalen, luiten en harpen. Zij deden dienst in het huis van God onder leiding van de koning, van Asaf, Jeduthun en Heman.</verse>
 <verse osisID="1Chr.25.7">Met hun verwanten die geoefend waren in de zang voor de <divineName>HEERE</divineName> waren zij met 288, allemaal vakkundige zangers.</verse>
 <verse osisID="1Chr.25.8">Zij wierpen het lot voor hun dienstbeurten, jong en oud, meester en leerling, allemaal gelijk.</verse>
@@ -1046,7 +1046,7 @@
 <verse osisID="1Chr.26.15">Voor Obed-Edom viel het op de zuidkant, en voor zijn zonen op de voorraadkamers.</verse>
 <verse osisID="1Chr.26.16">Voor Suppim en Hosa viel het op de westkant, bij de Schallechetpoort aan de hoger gelegen weg. De wachtposten stonden tegenover elkaar.</verse>
 <verse osisID="1Chr.26.17">Aan de oostkant stonden zes Levieten. Aan de noordkant en aan de zuidkant stonden er elke dag vier, en bij de voorraadkamers steeds twee aan twee.</verse>
-<verse osisID="1Chr.26.18">Bij het bijgebouw aan de westkant stonden er vier aan de weg en twee bij het bijgebouw zelf.</verse>
+<verse osisID="1Chr.26.18">Bij Parbar aan de westkant stonden er vier aan de hoge weg en twee bij Parbar zelf.</verse>
 <verse osisID="1Chr.26.19">Dit waren de groepen poortwachters uit de families Korah en Merari.</verse>
 <title canonical="false">De zorg voor de schatten</title>
 <verse osisID="1Chr.26.20">Van de Levieten had Ahia de zorg voor de schatten van het huis van God en voor de schatten van de gewijde gaven.</verse>
@@ -1057,9 +1057,9 @@
 <verse osisID="1Chr.26.25">Zijn verwanten uit de lijn van Eliëzer waren: zijn zoon Rehabja, diens zoon Jesaja, diens zoon Joram, diens zoon Zichri en diens zoon Selomith.</verse>
 <verse osisID="1Chr.26.26">Deze Selomith en zijn verwanten hadden de zorg voor alle gaven die gewijd waren. Die kwamen van koning David, van de familiehoofden, van de aanvoerders van duizend en honderd man en van de legeraanvoerders.</verse>
 <verse osisID="1Chr.26.27">Zij hadden die uit de oorlogen en uit de buit gewijd om het huis van de <divineName>HEERE</divineName> te onderhouden.</verse>
-<verse osisID="1Chr.26.28">Ook wat de ziener Samuël gewijd had, en Saul, Abner en Joab. Alles wat iemand gewijd had, viel onder Selomith en zijn verwanten.</verse>
+<verse osisID="1Chr.26.28">Ook wat de ziener Samuël gewijd had, en Saul, de zoon van Kis, Abner, de zoon van Ner, en Joab, de zoon van Zeruja. Alles wat iemand gewijd had, viel onder Selomith en zijn verwanten.</verse>
 <title canonical="false">Opzichters en rechters</title>
-<verse osisID="1Chr.26.29">Uit de familie Jizhar hadden Chenanja en zijn zonen taken buiten de tempel. Zij waren opzichter en rechter in Israël.</verse>
+<verse osisID="1Chr.26.29">Uit de familie Jizhar waren Chenanja en zijn zonen aangesteld voor het buitenwerk in Israël, als opzichters en rechters.</verse>
 <verse osisID="1Chr.26.30">Uit de familie Hebron waren Hasabja en zijn verwanten met 1.700 sterke mannen. Zij hadden het toezicht in Israël ten westen van de Jordaan, voor al het werk van de <divineName>HEERE</divineName> en de dienst van de koning.</verse>
 <verse osisID="1Chr.26.31">Uit de familie Hebron was Jeria het hoofd. In het veertigste jaar van Davids koningschap werd hun geslachtsregister onderzocht, en in Jaëzer in Gilead werden dappere mannen onder hen gevonden.</verse>
 <verse osisID="1Chr.26.32">Zijn verwanten waren 2.700 dappere familiehoofden. Koning David stelde hen aan over de stammen Ruben en Gad en de halve stam Manasse, voor alle zaken van God en van de koning.</verse>
@@ -1070,7 +1070,7 @@
 <verse osisID="1Chr.27.1">Dit zijn de Israëlieten naar hun aantal: de familiehoofden, de aanvoerders van duizend en honderd man en hun opzichters. Zij dienden de koning in alles wat de afdelingen betrof. Elke maand van het jaar kwam er één afdeling op en ging er één af, en elke afdeling telde 24.000 man.</verse>
 <verse osisID="1Chr.27.2">Over de eerste afdeling, voor de eerste maand, ging Jasobam, de zoon van Zabdiël. Zijn afdeling telde 24.000 man.</verse>
 <verse osisID="1Chr.27.3">Hij stamde af van Perez en was het hoofd van alle legeraanvoerders in de eerste maand.</verse>
-<verse osisID="1Chr.27.4">Over de afdeling voor de tweede maand ging Dodai uit de familie Ahoah, met Mikloth als tweede man. Zijn afdeling telde 24.000 man.</verse>
+<verse osisID="1Chr.27.4">Over de afdeling voor de tweede maand ging Dodai uit de familie Ahoah, en over zijn afdeling was ook Mikloth leider. Zijn afdeling telde 24.000 man.</verse>
 <verse osisID="1Chr.27.5">De derde legeraanvoerder, voor de derde maand, was Benaja, de zoon van de hoofdpriester Jojada. Hij was het hoofd, en zijn afdeling telde 24.000 man.</verse>
 <verse osisID="1Chr.27.6">Deze Benaja was een held onder de dertig en hun aanvoerder. Over zijn afdeling ging zijn zoon Ammizabad.</verse>
 <verse osisID="1Chr.27.7">De vierde, voor de vierde maand, was Asahel, de broer van Joab, en na hem zijn zoon Zebadja. Zijn afdeling telde 24.000 man.</verse>
@@ -1124,9 +1124,9 @@
 <verse osisID="1Chr.28.12">Ook gaf hij het ontwerp van alles wat de Geest hem ingegeven had. Dat waren de voorhoven van het huis van de <divineName>HEERE</divineName> en alle kamers eromheen. Ook de voorraden van het huis van God en van de gewijde gaven.</verse>
 <verse osisID="1Chr.28.13">Verder gaf hij de indeling van de priesters en de Levieten. Ook gaf hij de regeling voor al het werk in de dienst van het huis van de <divineName>HEERE</divineName> en voor al het gerei.</verse>
 <verse osisID="1Chr.28.14">Hij gaf het gewicht aan goud voor al het gouden gerei van elke dienst, en het gewicht aan zilver voor al het zilveren gerei.</verse>
-<verse osisID="1Chr.28.15">Ook gaf hij het gewicht voor de gouden kandelaars en hun lampen, elk apart. Zo deed hij ook voor de zilveren kandelaars met hun lampen.</verse>
+<verse osisID="1Chr.28.15">Ook gaf hij het gewicht voor de gouden kandelaars en hun gouden lampen, naar het gewicht van elke kandelaar en zijn lampen. Zo deed hij ook voor de zilveren kandelaars, naar het gewicht van een kandelaar en zijn lampen, naar het gebruik van elke kandelaar.</verse>
 <verse osisID="1Chr.28.16">Verder gaf hij het gewicht aan goud voor de tafels van de toonbroden, voor elke tafel apart, en het zilver voor de zilveren tafels.</verse>
-<verse osisID="1Chr.28.17">Voor de vorken, de sprengschalen en de kannen gaf hij zuiver goud. Voor de gouden bekers gaf hij het gewicht per beker, en zo ook voor de zilveren bekers.</verse>
+<verse osisID="1Chr.28.17">Voor de vorken, de sprengschalen en de schotels gaf hij zuiver goud. Voor de gouden bekers gaf hij het gewicht per beker, en zo ook voor de zilveren bekers.</verse>
 <verse osisID="1Chr.28.18">Voor het reukofferaltaar gaf hij gezuiverd goud naar gewicht. Ook gaf hij goud voor het ontwerp van de wagen: de cherubs die hun vleugels uitspreiden over de ark van het verbond van de <divineName>HEERE</divineName>.</verse>
 <verse osisID="1Chr.28.19">David zei: Dit alles staat in een geschrift uit de hand van de <divineName>HEERE</divineName>, die mij inzicht gaf in heel dit ontwerp.</verse>
 <title canonical="false">Wees sterk en houd moed</title>

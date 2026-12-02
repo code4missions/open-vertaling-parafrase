@@ -50,8 +50,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl.",
-                    "html": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl."
+                    "text": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten van de wereld. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl.",
+                    "html": "Daar moesten alle stammen offeren; daar was de tempel, de woning van de Allerhoogste, geheiligd en gebouwd voor alle geslachten van de wereld. Maar alle stammen die afvallig waren geworden, ook het huis van mijn vader Nafthali, offerden aan het kalf van Baäl."
                 },
                 {
                     "verse": 6,
@@ -130,8 +130,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Als koning Sanherib iemand had gedood die uit Judea gevlucht was, haalde ik hem stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden.",
-                    "html": "Als koning Sanherib iemand had gedood die uit Judea gevlucht was, haalde ik hem stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden."
+                    "text": "Als koning Sanherib iemand had gedood, toen hij uit Judea gevlucht kwam, haalde ik die stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden.",
+                    "html": "Als koning Sanherib iemand had gedood, toen hij uit Judea gevlucht kwam, haalde ik die stiekem weg en begroef hem. Hij doodde er velen in zijn woede, en de lichamen werden door de koning gezocht maar niet gevonden."
                 },
                 {
                     "verse": 22,
@@ -185,8 +185,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Hij kwam terug en zei: Vader, er ligt iemand van ons volk gewurgd op de markt.",
-                    "html": "Hij kwam terug en zei: <span class=\"direct-speech\"><i>Vader, er ligt iemand van ons volk gewurgd op de markt.</i></span>"
+                    "text": "Hij kwam terug en zei: Vader, er ligt iemand van ons volk gewurgd en neergegooid op de markt.",
+                    "html": "Hij kwam terug en zei: <span class=\"direct-speech\"><i>Vader, er ligt iemand van ons volk gewurgd en neergegooid op de markt.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -738,8 +738,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "En de engel zei tegen hem: Snijd de vis open en neem het hart, de lever en de gal, en leg die apart om te bewaren.",
-                    "html": "En de engel zei tegen hem: <span class=\"angel-speaks\"><i>Snijd de vis open en neem het hart, de lever en de gal, en leg die apart om te bewaren.</i></span>"
+                    "text": "En de engel zei tegen hem: Snijd de vis in stukken en neem het hart, de lever en de gal, en leg die apart om te bewaren.",
+                    "html": "En de engel zei tegen hem: <span class=\"angel-speaks\"><i>Snijd de vis in stukken en neem het hart, de lever en de gal, en leg die apart om te bewaren.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -898,8 +898,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar wat er ook gebeurt, wees vrolijk.",
-                    "html": "<span class=\"direct-speech\"><i>Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar wat er ook gebeurt, wees vrolijk.</i></span>"
+                    "text": "Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar voor nu: wees vrolijk.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik wil je de waarheid vertellen. Ik heb mijn dochter aan zeven mannen gegeven, en telkens wanneer zij bij haar zouden komen, stierven zij die nacht. Maar voor nu: wees vrolijk.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -978,8 +978,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Toen de boze geest die geur rook, vluchtte hij naar het uiterste van Egypte, en de engel bond hem daar.",
-                    "html": "Toen de boze geest die geur rook, vluchtte hij naar het uiterste van Egypte, en de engel bond hem daar."
+                    "text": "Toen de boze geest die geur rook, vluchtte hij naar het bovenste deel van Egypte, en de engel bond hem daar.",
+                    "html": "Toen de boze geest die geur rook, vluchtte hij naar het bovenste deel van Egypte, en de engel bond hem daar."
                 },
                 {
                     "verse": 4,
@@ -998,8 +998,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "En nu, Heere, ik neem deze vrouw niet uit begeerte, maar in oprechtheid.",
-                    "html": "<span class=\"direct-speech\"><i>En nu, Heere, ik neem deze vrouw niet uit begeerte, maar in oprechtheid.</i></span>"
+                    "text": "En nu, Heere, ik neem deze zuster van mij niet uit ontucht, maar in oprechtheid.",
+                    "html": "<span class=\"direct-speech\"><i>En nu, Heere, ik neem deze zuster van mij niet uit ontucht, maar in oprechtheid.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -1465,8 +1465,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in het dodenrijk en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.",
-                    "html": "<span class=\"direct-speech\"><i>Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in het dodenrijk en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.</i></span>"
+                    "text": "Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in de hel en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.",
+                    "html": "<span class=\"direct-speech\"><i>Geprezen is God, die voor altijd leeft, en geprezen is Zijn koninkrijk. Want Hij straft en Hij ontfermt Zich. Hij laat neerdalen in de hel en brengt er weer uit, en niemand kan aan Zijn hand ontkomen.</i></span>"
                 },
                 {
                     "verse": 3,

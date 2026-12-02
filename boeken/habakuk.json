@@ -61,8 +61,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters komen aangestormd en van ver. Zij vliegen als een arend die zich op zijn prooi stort.",
-                    "html": "<span class=\"god-speaks\"><i>Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters komen aangestormd en van ver. Zij vliegen als een arend die zich op zijn prooi stort.</i></span>"
+                    "text": "Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters verspreiden zich; ja, hun ruiters komen van ver. Zij vliegen als een arend die zich haast om te eten.",
+                    "html": "<span class=\"god-speaks\"><i>Hun paarden zijn sneller dan luipaarden en feller dan wolven in de avond. Hun ruiters verspreiden zich; ja, hun ruiters komen van ver. Zij vliegen als een arend die zich haast om te eten.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -71,13 +71,13 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij werpen een wal op en nemen haar in.",
-                    "html": "<span class=\"god-speaks\"><i>Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij werpen een wal op en nemen haar in.</i></span>"
+                    "text": "Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij hopen aarde op en nemen haar in.",
+                    "html": "<span class=\"god-speaks\"><i>Zij spotten met koningen en lachen om vorsten. Zij lachen om elke vesting: zij hopen aarde op en nemen haar in.</i></span>"
                 },
                 {
                     "verse": 11,
-                    "text": "Dan trekken zij verder als de wind en zij gaan voorbij. Zo maken zij zich schuldig, want zij maken hun eigen kracht tot hun god.",
-                    "html": "<span class=\"god-speaks\"><i>Dan trekken zij verder als de wind en zij gaan voorbij. Zo maken zij zich schuldig, want zij maken hun eigen kracht tot hun god.</i></span>"
+                    "text": "Dan veranderen zij van geest. Zij trekken verder en maken zich schuldig, want zij houden hun eigen kracht voor hun god.",
+                    "html": "<span class=\"god-speaks\"><i>Dan veranderen zij van geest. Zij trekken verder en maken zich schuldig, want zij houden hun eigen kracht voor hun god.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -147,8 +147,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het dodenrijk. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.",
-                    "html": "<span class=\"god-speaks\"><i>De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het dodenrijk. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.</i></span>"
+                    "text": "De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het graf. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.",
+                    "html": "<span class=\"god-speaks\"><i>De wijn is verraderlijk. De trotse man blijft niet rustig. Hij spert zijn keel open als het graf. Hij is als de dood, die nooit genoeg krijgt. Hij verzamelt alle volken bij zich en brengt alle naties bijeen.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -313,8 +313,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "U betrad de zee met Uw paarden, de grote watermassa's.",
-                    "html": "<span class=\"direct-speech\"><i>U betrad de zee met Uw paarden, de grote watermassa's.</i></span>"
+                    "text": "U betrad de zee met Uw paarden; de geweldige wateren werden een hoop.",
+                    "html": "<span class=\"direct-speech\"><i>U betrad de zee met Uw paarden; de geweldige wateren werden een hoop.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -333,8 +333,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij snaarspel.",
-                    "html": "<span class=\"direct-speech\"><i>De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij snaarspel.</i></span>"
+                    "text": "De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij mijn snaarspel.",
+                    "html": "<span class=\"direct-speech\"><i>De Heere HEERE is mijn kracht. Hij maakt mijn voeten als die van een hinde. Hij laat mij lopen op mijn hoogten. Voor de koorleider, bij mijn snaarspel.</i></span>"
                 }
             ]
         }

@@ -3907,13 +3907,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Wij lopen namelijk gevaar dat wij aangeklaagd worden voor oproer om wat er vandaag gebeurd is. Er is geen enkele reden die wij voor deze oploop kunnen geven.",
-                    "html": "<span class=\"direct-speech\"><i>Wij lopen namelijk gevaar dat wij aangeklaagd worden voor oproer om wat er vandaag gebeurd is. Er is geen enkele reden die wij voor deze oploop kunnen geven.</i></span>"
-                },
-                {
-                    "verse": 41,
-                    "text": "Toen hij dit gezegd had, stuurde hij de vergadering weg.",
-                    "html": "Toen hij dit gezegd had, stuurde hij de vergadering weg."
+                    "text": "Wij lopen namelijk gevaar dat wij aangeklaagd worden voor oproer om wat er vandaag gebeurd is. Er is geen enkele reden die wij voor deze oploop kunnen geven. Toen hij dit gezegd had, stuurde hij de vergadering weg.",
+                    "html": "<span class=\"direct-speech\"><i>Wij lopen namelijk gevaar dat wij aangeklaagd worden voor oproer om wat er vandaag gebeurd is. Er is geen enkele reden die wij voor deze oploop kunnen geven.</i></span> Toen hij dit gezegd had, stuurde hij de vergadering weg."
                 }
             ]
         },

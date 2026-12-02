@@ -902,13 +902,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Maar ik vertrouw op Uw trouw. Mijn hart zal juichen om Uw redding.",
-                    "html": "<span class=\"direct-speech\"><i>Maar ik vertrouw op Uw trouw. Mijn hart zal juichen om Uw redding.</i></span>"
-                },
-                {
-                    "verse": 7,
-                    "text": "Ik zal zingen voor de HEERE, want Hij is goed voor mij geweest.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal zingen voor de HEERE, want Hij is goed voor mij geweest.</i></span>"
+                    "text": "Maar ik vertrouw op Uw trouw. Mijn hart zal juichen om Uw redding. Ik zal zingen voor de HEERE, want Hij is goed voor mij geweest.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik vertrouw op Uw trouw. Mijn hart zal juichen om Uw redding.</i></span> <span class=\"direct-speech\"><i>Ik zal zingen voor de HEERE, want Hij is goed voor mij geweest.</i></span>"
                 }
             ]
         },

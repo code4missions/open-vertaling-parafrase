@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.33",
-    "publishedAt": "2026-12-02T18:08:48Z",
-    "message": "Versindeling van de Statenvertaling: Psalm 13:6 en Handelingen 19:40 zijn één vers (waren 6–7 en 40–41); in 1 Koningen 22 hoort de vraag van de HEERE bij vers 21.",
+    "version": "1.0.35",
+    "publishedAt": "2026-12-02T20:42:21Z",
+    "message": "Vergelijking met de druk van 1637: dezelfde plaatsen als in de OpenVertaling, naar de lezing van de Statenvertaling van 1637 en de grondtekst.",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

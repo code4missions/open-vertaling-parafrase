@@ -573,8 +573,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Ook de vlakte met de Jordaan als grens hoorde erbij. Die liep van Kinneret tot aan de zee van de vlakte, de Zoutzee, aan de voet van de Pisga aan de oostkant.",
-                    "html": "<span class=\"direct-speech\"><i>Ook de vlakte met de Jordaan als grens hoorde erbij. Die liep van Kinneret tot aan de zee van de vlakte, de Zoutzee, aan de voet van de Pisga aan de oostkant.</i></span>"
+                    "text": "Ook de vlakte met de Jordaan als grens hoorde erbij. Die liep van Kinneret tot aan de zee van de vlakte, de Zoutzee, onder Asdoth-Pisga aan de oostkant.",
+                    "html": "<span class=\"direct-speech\"><i>Ook de vlakte met de Jordaan als grens hoorde erbij. Die liep van Kinneret tot aan de zee van de vlakte, de Zoutzee, onder Asdoth-Pisga aan de oostkant.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -3440,8 +3440,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zaai in je wijngaard geen twee soorten zaad. Anders wordt de hele opbrengst heilig, zowel van wat je gezaaid hebt als van de wijngaard.",
-                    "html": "<span class=\"direct-speech\"><i>Zaai in je wijngaard geen twee soorten zaad. Anders wordt de hele opbrengst heilig, zowel van wat je gezaaid hebt als van de wijngaard.</i></span>"
+                    "text": "Zaai in je wijngaard geen twee soorten zaad. Anders wordt de hele opbrengst ontheiligd, zowel van wat je gezaaid hebt als van de wijngaard.",
+                    "html": "<span class=\"direct-speech\"><i>Zaai in je wijngaard geen twee soorten zaad. Anders wordt de hele opbrengst ontheiligd, zowel van wat je gezaaid hebt als van de wijngaard.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -4637,8 +4637,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Houd je daarom aan de woorden van dit verbond en doe ze. Dan zal alles wat jullie doen, slagen.",
-                    "html": "<span class=\"direct-speech\"><i>Houd je daarom aan de woorden van dit verbond en doe ze. Dan zal alles wat jullie doen, slagen.</i></span>"
+                    "text": "Houd je daarom aan de woorden van dit verbond en doe ze. Dan handelen jullie verstandig in alles wat jullie doen.",
+                    "html": "<span class=\"direct-speech\"><i>Houd je daarom aan de woorden van dit verbond en doe ze. Dan handelen jullie verstandig in alles wat jullie doen.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -4772,8 +4772,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Dan zal de HEERE, je God, je lot keren en zich over je ontfermen. Hij zal je weer bijeenbrengen uit alle volken waar de HEERE, je God, je verstrooid had.",
-                    "html": "<span class=\"direct-speech\"><i>Dan zal de HEERE, je God, je lot keren en zich over je ontfermen. Hij zal je weer bijeenbrengen uit alle volken waar de HEERE, je God, je verstrooid had.</i></span>"
+                    "text": "Dan zal de HEERE, je God, je gevangenschap keren en zich over je ontfermen. Hij zal je weer bijeenbrengen uit alle volken waar de HEERE, je God, je verstrooid had.",
+                    "html": "<span class=\"direct-speech\"><i>Dan zal de HEERE, je God, je gevangenschap keren en zich over je ontfermen. Hij zal je weer bijeenbrengen uit alle volken waar de HEERE, je God, je verstrooid had.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -4812,8 +4812,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Want dit gebod dat ik je vandaag geef, is niet te moeilijk voor je en niet ver weg.",
-                    "html": "<span class=\"direct-speech\"><i>Want dit gebod dat ik je vandaag geef, is niet te moeilijk voor je en niet ver weg.</i></span>"
+                    "text": "Want dit gebod dat ik je vandaag geef, is niet voor je verborgen en niet ver weg.",
+                    "html": "<span class=\"direct-speech\"><i>Want dit gebod dat ik je vandaag geef, is niet voor je verborgen en niet ver weg.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -5269,8 +5269,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Ik zal mijn pijlen dronken maken van bloed, en mijn zwaard zal vlees eten. Het bloed van gedode en gevangen vijanden, van de hoofden van de vijand, zal vloeien.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ik zal mijn pijlen dronken maken van bloed, en mijn zwaard zal vlees eten. Het bloed van gedode en gevangen vijanden, van de hoofden van de vijand, zal vloeien.</i></span></i></span>"
+                    "text": "Ik zal mijn pijlen dronken maken van bloed, en mijn zwaard zal vlees eten: het bloed van gedode en gevangen vijanden. Van het hoofd af zal er wraak zijn over de vijand.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ik zal mijn pijlen dronken maken van bloed, en mijn zwaard zal vlees eten: het bloed van gedode en gevangen vijanden. Van het hoofd af zal er wraak zijn over de vijand.</i></span></i></span>"
                 },
                 {
                     "verse": 43,
@@ -5357,8 +5357,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij zei: De HEERE is van Sinaï gekomen. Hij is als de zon voor hen opgegaan vanuit Seïr. Hij verscheen stralend vanaf het gebergte Paran. Hij kwam met tienduizenden heiligen. Aan Zijn rechterhand was een vurige wet voor hen.",
-                    "html": "Hij zei: <span class=\"direct-speech\"><i>De HEERE is van Sinaï gekomen. Hij is als de zon voor hen opgegaan vanuit Seïr. Hij verscheen stralend vanaf het gebergte Paran. Hij kwam met tienduizenden heiligen. Aan Zijn rechterhand was een vurige wet voor hen.</i></span>"
+                    "text": "Hij zei: De HEERE is van Sinaï gekomen. Hij is voor hen opgegaan vanuit Seïr. Hij verscheen stralend vanaf het gebergte Paran. Hij kwam met tienduizenden heiligen. Aan Zijn rechterhand was een vurige wet voor hen.",
+                    "html": "Hij zei: <span class=\"direct-speech\"><i>De HEERE is van Sinaï gekomen. Hij is voor hen opgegaan vanuit Seïr. Hij verscheen stralend vanaf het gebergte Paran. Hij kwam met tienduizenden heiligen. Aan Zijn rechterhand was een vurige wet voor hen.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -5467,13 +5467,13 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Over Aser zei hij: Aser is de meest gezegende van de zonen. Laat hij geliefd zijn bij zijn broers en zijn voet in olie dopen.",
-                    "html": "Over Aser zei hij: <span class=\"direct-speech\"><i>Aser is de meest gezegende van de zonen. Laat hij geliefd zijn bij zijn broers en zijn voet in olie dopen.</i></span>"
+                    "text": "Over Aser zei hij: Laat Aser gezegend zijn met zonen. Laat hij geliefd zijn bij zijn broers en zijn voet in olie dopen.",
+                    "html": "Over Aser zei hij: <span class=\"direct-speech\"><i>Laat Aser gezegend zijn met zonen. Laat hij geliefd zijn bij zijn broers en zijn voet in olie dopen.</i></span>"
                 },
                 {
                     "verse": 25,
-                    "text": "Je grendels zullen van ijzer en koper zijn, en je kracht zal duren zolang je leeft.",
-                    "html": "<span class=\"direct-speech\"><i>Je grendels zullen van ijzer en koper zijn, en je kracht zal duren zolang je leeft.</i></span>"
+                    "text": "IJzer en koper zullen onder je schoen zijn, en je kracht zal duren zolang je leeft.",
+                    "html": "<span class=\"direct-speech\"><i>IJzer en koper zullen onder je schoen zijn, en je kracht zal duren zolang je leeft.</i></span>"
                 },
                 {
                     "verse": 26,
@@ -5487,8 +5487,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Zo woont Israël veilig en alleen. De bron van Jakob ligt in een land vol koren en nieuwe wijn, waar de hemel dauw laat druppelen.",
-                    "html": "<span class=\"direct-speech\"><i>Zo woont Israël veilig en alleen. De bron van Jakob ligt in een land vol koren en nieuwe wijn, waar de hemel dauw laat druppelen.</i></span>"
+                    "text": "Zo woont Israël veilig en alleen. Het oog van Jakob is gericht op een land vol koren en nieuwe wijn, waar de hemel dauw laat druppelen.",
+                    "html": "<span class=\"direct-speech\"><i>Zo woont Israël veilig en alleen. Het oog van Jakob is gericht op een land vol koren en nieuwe wijn, waar de hemel dauw laat druppelen.</i></span>"
                 },
                 {
                     "verse": 29,

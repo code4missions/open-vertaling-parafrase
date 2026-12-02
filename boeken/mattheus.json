@@ -233,8 +233,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ze gingen het huis binnen en zagen het kind met Zijn moeder Maria. Ze knielden neer en aanbaden Hem. Daarna openden zij hun schatten en gaven Hem geschenken: goud, wierook en mirre.",
-                    "html": "Ze gingen het huis binnen en zagen het kind met Zijn moeder Maria. Ze knielden neer en aanbaden Hem. Daarna openden zij hun schatten en gaven Hem geschenken: goud, wierook en mirre."
+                    "text": "Ze gingen het huis binnen en vonden het kind met Zijn moeder Maria. Ze knielden neer en aanbaden Hem. Daarna openden zij hun schatten en gaven Hem geschenken: goud, wierook en mirre.",
+                    "html": "Ze gingen het huis binnen en vonden het kind met Zijn moeder Maria. Ze knielden neer en aanbaden Hem. Daarna openden zij hun schatten en gaven Hem geschenken: goud, wierook en mirre."
                 },
                 {
                     "verse": 12,
@@ -373,8 +373,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Hij heeft Zijn wan al in de hand om graan en kaf te scheiden. Hij maakt Zijn dorsvloer helemaal schoon. Zijn tarwe verzamelt Hij in de schuur. Het kaf verbrandt Hij in vuur dat nooit uitgaat.",
-                    "html": "<span class=\"direct-speech\"><i>Hij heeft Zijn wan al in de hand om graan en kaf te scheiden. Hij maakt Zijn dorsvloer helemaal schoon. Zijn tarwe verzamelt Hij in de schuur. Het kaf verbrandt Hij in vuur dat nooit uitgaat.</i></span>"
+                    "text": "Hij heeft Zijn wan in de hand. Hij maakt Zijn dorsvloer helemaal schoon. Zijn tarwe verzamelt Hij in de schuur. Het kaf verbrandt Hij in vuur dat nooit uitgaat.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft Zijn wan in de hand. Hij maakt Zijn dorsvloer helemaal schoon. Zijn tarwe verzamelt Hij in de schuur. Het kaf verbrandt Hij in vuur dat nooit uitgaat.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -5053,8 +5053,8 @@
                 },
                 {
                     "verse": 51,
-                    "text": "De heer zal hem in tweeën hakken en hem het lot van de huichelaars geven. Daar zullen mensen huilen en knarsetanden.",
-                    "html": "<span class=\"god-speaks\"><i>De heer zal hem in tweeën hakken en hem het lot van de huichelaars geven. Daar zullen mensen huilen en knarsetanden.</i></span>"
+                    "text": "De heer zal hem afzonderen en hem het lot van de huichelaars geven. Daar zullen mensen huilen en knarsetanden.",
+                    "html": "<span class=\"god-speaks\"><i>De heer zal hem afzonderen en hem het lot van de huichelaars geven. Daar zullen mensen huilen en knarsetanden.</i></span>"
                 }
             ]
         },

@@ -1,8 +1,8 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.41",
-    "publishedAt": "2026-12-03T14:20:56Z",
+    "version": "1.0.42",
+    "publishedAt": "2026-12-03T14:30:59Z",
     "message": "OpenWoord volgt het enkelvoud van de Statenvertaling (1637).",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",

@@ -613,8 +613,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dat kleed en dat paard moeten aan een van de hoogste leiders van de koning gegeven worden. Die trekt de man het kleed aan aan wie de koning graag eer bewijst. Hij laat hem op dat paard door de straten van de stad rijden. Voor hem uit roept hij: Zo doet men met de man aan wie de koning graag eer bewijst!",
-                    "html": "<span class=\"direct-speech\"><i>Dat kleed en dat paard moeten aan een van de hoogste leiders van de koning gegeven worden. Die trekt de man het kleed aan aan wie de koning graag eer bewijst. Hij laat hem op dat paard door de straten van de stad rijden. Voor hem uit roept hij: <span class=\"direct-speech\"><i>Zo doet men met de man aan wie de koning graag eer bewijst!</i></span></i></span>"
+                    "text": "Dat kleed en dat paard moeten aan een van de hoogste leiders van de koning gegeven worden. Die trekt het kleed aan bij de man aan wie de koning graag eer bewijst. Hij laat hem op dat paard door de straten van de stad rijden. Voor hem uit roept hij: Zo doet men met de man aan wie de koning graag eer bewijst!",
+                    "html": "<span class=\"direct-speech\"><i>Dat kleed en dat paard moeten aan een van de hoogste leiders van de koning gegeven worden. Die trekt het kleed aan bij de man aan wie de koning graag eer bewijst. Hij laat hem op dat paard door de straten van de stad rijden. Voor hem uit roept hij: <span class=\"direct-speech\"><i>Zo doet men met de man aan wie de koning graag eer bewijst!</i></span></i></span>"
                 },
                 {
                     "verse": 10,

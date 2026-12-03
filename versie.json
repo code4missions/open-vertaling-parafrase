@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.37",
-    "publishedAt": "2026-12-02T21:01:35Z",
-    "message": "Apocriefe boeken, vergelijking met de druk van 1637: namen zoals de Statenvertaling van 1637 en de grondtekst ze hebben.",
+    "version": "1.0.38",
+    "publishedAt": "2026-12-03T08:03:47Z",
+    "message": "Voorstel van een lezer: dubbele woorden die de zin laten haperen (aan aan, het het, ons ons) zijn weggewerkt.",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

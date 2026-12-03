@@ -1,5 +1,10 @@
 [
     {
+        "version": "1.0.39",
+        "publishedAt": "2026-12-03T13:55:26Z",
+        "message": "Farao overal met hoofdletter en zonder lidwoord, zoals in de rest van de tekst."
+    },
+    {
         "version": "1.0.38",
         "publishedAt": "2026-12-03T08:03:47Z",
         "message": "Voorstel van een lezer: dubbele woorden die de zin laten haperen (aan aan, het het, ons ons) zijn weggewerkt."

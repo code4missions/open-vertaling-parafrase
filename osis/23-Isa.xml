@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
-<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<osisText osisIDWork="OW" osisRefWork="Bible" xml:lang="nl" canonical="true">
 <header>
-<work osisWork="NldOW">
+<work osisWork="OW">
 <title>OpenWoord</title>
 <description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
 <publisher>Didache, Dordrecht</publisher>
 <type type="OSIS">Bible</type>
-<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<identifier type="OSIS">Bible.nl.OW</identifier>
 <source>https://openvertaling.nl</source>
 <language type="IETF">nl</language>
 <rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
@@ -1073,7 +1073,7 @@
 <verse osisID="Isa.42.4">Hij zal niet doven en niet breken tot Hij het recht op aarde gevestigd heeft. De eilanden wachten op Zijn onderwijs.</verse>
 <verse osisID="Isa.42.5">Dit zegt God, de <divineName>HEERE</divineName>, die de hemel geschapen en uitgespannen heeft. Hij spreidde de aarde uit met alles wat eruit voortkomt. Hij geeft adem aan het volk daarop en geest aan wie erover gaan.</verse>
 <verse osisID="Isa.42.6">Ik, de <divineName>HEERE</divineName>, heb je geroepen in gerechtigheid. Ik grijp je bij de hand, ik bescherm je en maak je tot een verbond voor het volk en tot een licht voor de volken.</verse>
-<verse osisID="Isa.42.7">Zo open je blinde ogen, haal je gevangenen uit de kerker en wie in het donker zitten uit de gevangenis.</verse>
+<verse osisID="Isa.42.7">Zo open je blinde ogen, haal je de gevangene uit de kerker en wie in het donker zitten uit de gevangenis.</verse>
 <verse osisID="Isa.42.8">Ik ben de <divineName>HEERE</divineName>, dat is mijn naam. Mijn eer geef ik aan niemand anders en mijn lof niet aan beelden.</verse>
 <verse osisID="Isa.42.9">Kijk, wat eerder kwam, is gebeurd. Nu vertel ik nieuwe dingen. Voordat zij opkomen, laat ik ze jullie horen.</verse>
 <title canonical="false">Zing een nieuw lied</title>

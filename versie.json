@@ -1,9 +1,9 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.0.40",
-    "publishedAt": "2026-12-03T14:09:01Z",
-    "message": "Vergelijking met de druk van 1637: dezelfde plaatsen als in de OpenVertaling, naar de lezing van de Statenvertaling van 1637 en de grondtekst.",
+    "version": "1.0.41",
+    "publishedAt": "2026-12-03T14:20:56Z",
+    "message": "OpenWoord volgt het enkelvoud van de Statenvertaling (1637).",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

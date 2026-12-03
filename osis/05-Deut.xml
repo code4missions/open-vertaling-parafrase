@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
-<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<osisText osisIDWork="OW" osisRefWork="Bible" xml:lang="nl" canonical="true">
 <header>
-<work osisWork="NldOW">
+<work osisWork="OW">
 <title>OpenWoord</title>
 <description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
 <publisher>Didache, Dordrecht</publisher>
 <type type="OSIS">Bible</type>
-<identifier type="OSIS">Bible.nl.NldOW</identifier>
+<identifier type="OSIS">Bible.nl.OW</identifier>
 <source>https://openvertaling.nl</source>
 <language type="IETF">nl</language>
 <rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>
@@ -552,7 +552,7 @@
 <verse osisID="Deut.15.8">Open je hand gul voor hem. Leen hem ruim genoeg voor wat hij nodig heeft.</verse>
 <verse osisID="Deut.15.9">Pas op dat je niet bij jezelf de slechte gedachte hebt: Het zevende jaar, het jaar van kwijtschelding, komt eraan. Kijk dan niet onvriendelijk naar je arme broer, zodat je hem niets geeft. Want dan roept hij tegen je tot de <divineName>HEERE</divineName>, en rust er zonde op je.</verse>
 <verse osisID="Deut.15.10">Geef hem gul, en geef niet met tegenzin. Want daarom zal de <divineName>HEERE</divineName>, je God, je zegenen in al je werk en in alles wat je onderneemt.</verse>
-<verse osisID="Deut.15.11">Er zullen altijd armen in het land zijn. Daarom draag ik je op: open je hand gul voor je broer, voor de noodlijdenden en de armen in je land.</verse>
+<verse osisID="Deut.15.11">Er zullen altijd armen in het land zijn. Daarom draag ik je op: open je hand gul voor je broer, voor de noodlijdende en de arme in je land.</verse>
 <title canonical="false">Hebreeuwse slaven vrijlaten</title>
 <verse osisID="Deut.15.12">Stel dat een van je broers, een Hebreeuwse man of vrouw, aan je verkocht wordt. Die mag zes jaar voor je werken, maar in het zevende jaar moet je hem vrijlaten.</verse>
 <verse osisID="Deut.15.13">Als je hem vrijlaat, stuur hem dan niet met lege handen weg.</verse>

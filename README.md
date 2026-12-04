@@ -86,7 +86,8 @@ de Godsnaam `\nd HEERE\nd*` en `<divineName>`. Wie er spreekt, gaat niet mee.
 
 De boeken volgen de indeling en de versnummers van de Statenvertaling, gelijk aan de
 OpenVertaling. Bij de apocriefe boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`,
-Esther (apocrief) is `ESG`/`AddEsth` met de hoofdstukken 10 tot en met 16. Het Gebed van
+Esther (apocrief) is `ESG`/`EsthGr` met de hoofdstukken 10 tot en met 16 (`EsthGr` en niet
+`AddEsth`: zo past het boek in de versificatie NRSVA van SWORD). Het Gebed van
 Azaria (vers 24–50) en het Gezang in de vuuroven (vers 51–90) staan samen in één bestand
 (`S3Y`, `PrAzar`), met hun eigen versnummers.
 

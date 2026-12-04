@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace http://www.bibletechnologies.net/osisCore.2.1.1.xsd">
-<osisText osisIDWork="OW" osisRefWork="Bible" xml:lang="nl" canonical="true">
+<osisText osisIDWork="NldOW" osisRefWork="Bible" xml:lang="nl" canonical="true">
 <header>
-<work osisWork="OW">
+<work osisWork="NldOW">
 <title>OpenWoord</title>
 <description>Een parafrase van de Statenvertaling in eenvoudig Nederlands.</description>
 <publisher>Didache, Dordrecht</publisher>
 <type type="OSIS">Bible</type>
-<identifier type="OSIS">Bible.nl.OW</identifier>
+<identifier type="OSIS">Bible.nl.NldOW</identifier>
 <source>https://openvertaling.nl</source>
 <language type="IETF">nl</language>
 <rights type="x-copyright">Publiek domein: vrij van auteursrecht.</rights>

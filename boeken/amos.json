@@ -809,8 +809,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Ik zag de Heere bij het altaar staan. Hij zei: Sla tegen de kapitelen, zodat de drempels beven. Sla ze allemaal op het hoofd. Wie overblijft, dood ik met het zwaard. Niemand van hen zal wegkomen en niemand zal ontsnappen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zag de Heere bij het altaar staan. Hij zei: <span class=\"god-speaks\"><i>Sla tegen de kapitelen, zodat de drempels beven. Sla ze allemaal op het hoofd. Wie overblijft, dood ik met het zwaard. Niemand van hen zal wegkomen en niemand zal ontsnappen.</i></span></i></span>"
+                    "text": "Ik zag de Heere bij het altaar staan. Hij zei: Sla tegen het kapiteel, zodat de drempels beven. Sla ze allemaal op het hoofd. Wie overblijft, dood ik met het zwaard. Niemand van hen zal wegkomen en niemand zal ontsnappen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zag de Heere bij het altaar staan. Hij zei: <span class=\"god-speaks\"><i>Sla tegen het kapiteel, zodat de drempels beven. Sla ze allemaal op het hoofd. Wie overblijft, dood ik met het zwaard. Niemand van hen zal wegkomen en niemand zal ontsnappen.</i></span></i></span>"
                 },
                 {
                     "verse": 2,

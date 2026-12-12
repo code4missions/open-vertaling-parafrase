@@ -291,8 +291,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij zei tegen mij: Wat zie je? Ik zei: Ik zie een kandelaar, helemaal van goud, met een oliehouder erbovenop en zeven lampen erop. Er zijn zeven pijpjes naar de lampen boven op de kandelaar.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zei tegen mij: <span class=\"angel-speaks\"><i>Wat zie je? Ik zei:</i></span> <span class=\"direct-speech\"><i>Ik zie een kandelaar, helemaal van goud, met een oliehouder erbovenop en zeven lampen erop. Er zijn zeven pijpjes naar de lampen boven op de kandelaar.</i></span></i></span>"
+                    "text": "Hij zei tegen mij: Wat zie je? Ik zei: Ik zie een kandelaar, helemaal van goud, met een oliehouder erbovenop en zeven lampen erop. Er zijn zeven pijpjes naar de zeven lampen boven op de kandelaar.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zei tegen mij: <span class=\"angel-speaks\"><i>Wat zie je? Ik zei:</i></span> <span class=\"direct-speech\"><i>Ik zie een kandelaar, helemaal van goud, met een oliehouder erbovenop en zeven lampen erop. Er zijn zeven pijpjes naar de zeven lampen boven op de kandelaar.</i></span></i></span>"
                 },
                 {
                     "verse": 3,
@@ -574,8 +574,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dit zei de HEERE van de legermachten: spreek eerlijk recht. Toon trouw en barmhartigheid aan elkaar.",
-                    "html": "<span class=\"god-speaks\"><i>Dit zei de HEERE van de legermachten: spreek eerlijk recht. Toon trouw en barmhartigheid aan elkaar.</i></span>"
+                    "text": "Dit zei de HEERE van de legermachten: spreek eerlijk recht. Toon trouwe liefde en barmhartigheid aan elkaar.",
+                    "html": "<span class=\"god-speaks\"><i>Dit zei de HEERE van de legermachten: spreek eerlijk recht. Toon trouwe liefde en barmhartigheid aan elkaar.</i></span>"
                 },
                 {
                     "verse": 10,

@@ -22,7 +22,6 @@ drukken en verspreiden, ook commercieel, zonder toestemming te vragen. Een bronv
 
 ```
 versie.json             het versienummer van deze export, met aantallen
-versies.json            alle versies, nieuwste eerst, met wat er wijzigde
 boeken.json             de 82 boeken in volgorde, met aantal hoofdstukken en verzen
 boeken/<slug>.json      één bestand per boek
 usfm/<nr>-<CODE>.usfm   de tekst als USFM, één bestand per boek
@@ -35,8 +34,7 @@ De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `
 (de apocriefe boeken). Slugs, hoofdstukken en versnummers zijn gelijk aan die van de
 OpenVertaling.
 
-In `versie.json` staan `version` (het versienummer), `publishedAt` (wanneer die versie
-verscheen, UTC), `message` (wat er in die versie wijzigde) en de aantallen boeken,
+In `versie.json` staan `version` (het versienummer) en de aantallen boeken,
 hoofdstukken en verzen. Wie de tekst overneemt, kan aan `version` zien of er iets nieuws is.
 
 ### Een boek: `boeken/<slug>.json`
@@ -110,7 +108,7 @@ pdf en epub).
 ## Versies
 
 OpenWoord wordt doorlopend verbeterd. Elke gepubliceerde wijziging hoogt het versienummer
-op. `versie.json` zegt welke versie hier staat, `versies.json` wat er per versie wijzigde.
+op. `versie.json` zegt welke versie hier staat.
 Deze repository wordt regelmatig bijgewerkt vanaf openvertaling.nl; de geschiedenis van deze
 repository laat per vers zien wat er veranderd is.
 

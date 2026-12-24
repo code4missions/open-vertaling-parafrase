@@ -3,7 +3,7 @@
         "slug": "mattheus",
         "name": "Mattheüs",
         "testament": "NT",
-        "order": 56
+        "order": 40
     },
     "chapters": [
         {
@@ -398,8 +398,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Toen klonk er een stem uit de hemel: Dit is mijn geliefde Zoon. In Hem vind ik vreugde!",
-                    "html": "Toen klonk er een stem uit de hemel: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon. In Hem vind ik vreugde!</i></span>"
+                    "text": "Toen klonk er een stem uit de hemel: Dit is mijn geliefde Zoon. In Hem heb ik mijn welbehagen!",
+                    "html": "Toen klonk er een stem uit de hemel: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon. In Hem heb ik mijn welbehagen!</i></span>"
                 }
             ]
         },
@@ -645,8 +645,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Gelukkig zijn mensen die vervolgd worden omdat ze rechtvaardig leven, want voor hen is het koninkrijk van de hemel.",
-                    "html": "<span class=\"god-speaks\"><i>Gelukkig zijn mensen die vervolgd worden omdat ze rechtvaardig leven, want voor hen is het koninkrijk van de hemel.</i></span>"
+                    "text": "Gelukkig zijn mensen die vervolgd worden omwille van de gerechtigheid, want voor hen is het koninkrijk van de hemel.",
+                    "html": "<span class=\"god-speaks\"><i>Gelukkig zijn mensen die vervolgd worden omwille van de gerechtigheid, want voor hen is het koninkrijk van de hemel.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -705,8 +705,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Maar ik zeg jullie: iedereen die zonder reden boos is op zijn broer, moet voor de rechtbank komen. Wie zijn broer ‘nietsnut’ noemt, moet voor de hoge raad komen. Wie hem ‘dwaas’ noemt, verdient het vuur van de hel.",
-                    "html": "<span class=\"god-speaks\"><i>Maar ik zeg jullie: iedereen die zonder reden boos is op zijn broer, moet voor de rechtbank komen. Wie zijn broer <span class=\"direct-speech\"><i>‘nietsnut’</i></span> noemt, moet voor de hoge raad komen. Wie hem <span class=\"direct-speech\"><i>‘dwaas’</i></span> noemt, verdient het vuur van de hel.</i></span>"
+                    "text": "Maar ik zeg jullie: iedereen die zonder reden boos is op zijn broer, moet voor de rechtbank komen. Wie zijn broer ‘leeghoofd’ noemt, moet voor de hoge raad komen. Wie hem ‘dwaas’ noemt, verdient het vuur van de hel.",
+                    "html": "<span class=\"god-speaks\"><i>Maar ik zeg jullie: iedereen die zonder reden boos is op zijn broer, moet voor de rechtbank komen. Wie zijn broer <span class=\"direct-speech\"><i>‘leeghoofd’</i></span> noemt, moet voor de hoge raad komen. Wie hem <span class=\"direct-speech\"><i>‘dwaas’</i></span> noemt, verdient het vuur van de hel.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -815,8 +815,8 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Maar ik zeg jullie: heb je vijanden lief. Zegen wie jullie vervloeken, doe goed aan wie jullie haten en bid voor wie jullie mishandelen en vervolgen.",
-                    "html": "<span class=\"god-speaks\"><i>Maar ik zeg jullie: heb je vijanden lief. Zegen wie jullie vervloeken, doe goed aan wie jullie haten en bid voor wie jullie mishandelen en vervolgen.</i></span>"
+                    "text": "Maar ik zeg jullie: heb je vijanden lief. Zegen wie jullie vervloeken, doe goed aan wie jullie haten en bid voor wie jullie belasteren en vervolgen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar ik zeg jullie: heb je vijanden lief. Zegen wie jullie vervloeken, doe goed aan wie jullie haten en bid voor wie jullie belasteren en vervolgen.</i></span>"
                 },
                 {
                     "verse": 45,
@@ -1033,8 +1033,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Maak je dus geen zorgen over morgen, want morgen brengt zijn eigen zorgen mee. Elke dag heeft genoeg aan zijn eigen problemen.",
-                    "html": "<span class=\"god-speaks\"><i>Maak je dus geen zorgen over morgen, want morgen brengt zijn eigen zorgen mee. Elke dag heeft genoeg aan zijn eigen problemen.</i></span>"
+                    "text": "Maak je dus geen zorgen over morgen, want de dag van morgen zorgt voor zichzelf. Elke dag heeft genoeg aan zijn eigen problemen.",
+                    "html": "<span class=\"god-speaks\"><i>Maak je dus geen zorgen over morgen, want de dag van morgen zorgt voor zichzelf. Elke dag heeft genoeg aan zijn eigen problemen.</i></span>"
                 }
             ]
         },
@@ -2196,8 +2196,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Kijk, dit is mijn Dienaar, die ik heb uitgekozen. Hij is mijn geliefde, in wie ik vreugde vind. Ik zal mijn Geest op Hem leggen. Hij zal de volken bekendmaken wat recht is.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Kijk, dit is mijn Dienaar, die ik heb uitgekozen. Hij is mijn geliefde, in wie ik vreugde vind. Ik zal mijn Geest op Hem leggen. Hij zal de volken bekendmaken wat recht is.</i></span></i></span>"
+                    "text": "Kijk, dit is mijn Dienaar, die ik heb uitgekozen. Hij is mijn geliefde, in wie ik mijn welbehagen heb. Ik zal mijn Geest op Hem leggen. Hij zal de volken bekendmaken wat recht is.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Kijk, dit is mijn Dienaar, die ik heb uitgekozen. Hij is mijn geliefde, in wie ik mijn welbehagen heb. Ik zal mijn Geest op Hem leggen. Hij zal de volken bekendmaken wat recht is.</i></span></i></span>"
                 },
                 {
                     "verse": 19,
@@ -3264,8 +3264,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Maar Jezus draaide zich om en zei tegen Petrus: Ga weg, satan! Je staat mij in de weg. Jij denkt niet aan wat God wil, maar aan wat mensen willen.",
-                    "html": "Maar Jezus draaide zich om en zei tegen Petrus: <span class=\"god-speaks\"><i>Ga weg, satan! Je staat mij in de weg. Jij denkt niet aan wat God wil, maar aan wat mensen willen.</i></span>"
+                    "text": "Maar Jezus draaide zich om en zei tegen Petrus: Ga weg, satan! Je staat mij in de weg. Jij bent niet gericht op de dingen van God, maar op die van mensen.",
+                    "html": "Maar Jezus draaide zich om en zei tegen Petrus: <span class=\"god-speaks\"><i>Ga weg, satan! Je staat mij in de weg. Jij bent niet gericht op de dingen van God, maar op die van mensen.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -3342,8 +3342,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Terwijl hij nog sprak, overschaduwde een stralende wolk hen. Uit de wolk klonk een stem: Dit is mijn geliefde Zoon, in wie ik vreugde vind. Luister naar Hem!",
-                    "html": "Terwijl hij nog sprak, overschaduwde een stralende wolk hen. Uit de wolk klonk een stem: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon, in wie ik vreugde vind. Luister naar Hem!</i></span>"
+                    "text": "Terwijl hij nog sprak, overschaduwde een stralende wolk hen. Uit de wolk klonk een stem: Dit is mijn geliefde Zoon, in wie ik mijn welbehagen heb. Luister naar Hem!",
+                    "html": "Terwijl hij nog sprak, overschaduwde een stralende wolk hen. Uit de wolk klonk een stem: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon, in wie ik mijn welbehagen heb. Luister naar Hem!</i></span>"
                 },
                 {
                     "verse": 6,
@@ -4135,8 +4135,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Ze vroegen Jezus: Hoort U wat deze kinderen zeggen? Jezus antwoordde: Ja. Hebben jullie nooit gelezen: Uit de mond van kinderen en baby's hebt U lof laten klinken?",
-                    "html": "Ze vroegen Jezus: <span class=\"direct-speech\"><i>Hoort U wat deze kinderen zeggen?</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Ja. Hebben jullie nooit gelezen: <span class=\"direct-speech\"><i>Uit de mond van kinderen en baby's hebt U lof laten klinken?</i></span></i></span>"
+                    "text": "Ze vroegen Jezus: Hoort U wat deze kinderen zeggen? Jezus antwoordde: Ja. Hebben jullie nooit gelezen: Uit de mond van kinderen en baby's hebt U voor Uzelf lof bereid?",
+                    "html": "Ze vroegen Jezus: <span class=\"direct-speech\"><i>Hoort U wat deze kinderen zeggen?</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Ja. Hebben jullie nooit gelezen: <span class=\"direct-speech\"><i>Uit de mond van kinderen en baby's hebt U voor Uzelf lof bereid?</i></span></i></span>"
                 },
                 {
                     "verse": 17,
@@ -5682,8 +5682,8 @@
                 },
                 {
                     "verse": 67,
-                    "text": "Daarna spuugden ze Hem in het gezicht en sloegen Hem met hun vuisten. Anderen sloegen Hem in het gezicht.",
-                    "html": "Daarna spuugden ze Hem in het gezicht en sloegen Hem met hun vuisten. Anderen sloegen Hem in het gezicht."
+                    "text": "Daarna spuugden ze Hem in het gezicht en sloegen Hem met hun vuisten.",
+                    "html": "Daarna spuugden ze Hem in het gezicht en sloegen Hem met hun vuisten."
                 },
                 {
                     "verse": 68,
@@ -6012,8 +6012,8 @@
                 },
                 {
                     "verse": 50,
-                    "text": "Jezus riep opnieuw met luide stem en blies Zijn laatste adem uit.",
-                    "html": "Jezus riep opnieuw met luide stem en blies Zijn laatste adem uit."
+                    "text": "Jezus riep opnieuw met luide stem en gaf de geest.",
+                    "html": "Jezus riep opnieuw met luide stem en gaf de geest."
                 },
                 {
                     "verse": 51,
@@ -6152,8 +6152,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "De vrouwen verlieten het graf snel, vol ontzag en grote blijdschap. Ze renden naar de leerlingen om het hun te vertellen.",
-                    "html": "De vrouwen verlieten het graf snel, vol ontzag en grote blijdschap. Ze renden naar de leerlingen om het hun te vertellen."
+                    "text": "De vrouwen verlieten het graf snel, vol vrees en grote blijdschap. Ze renden naar de leerlingen om het hun te vertellen.",
+                    "html": "De vrouwen verlieten het graf snel, vol vrees en grote blijdschap. Ze renden naar de leerlingen om het hun te vertellen."
                 },
                 {
                     "verse": 9,

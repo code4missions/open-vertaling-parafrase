@@ -3,7 +3,7 @@
         "slug": "efeziers",
         "name": "Efeziërs",
         "testament": "NT",
-        "order": 65
+        "order": 49
     },
     "chapters": [
         {
@@ -22,8 +22,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Van Paulus, apostel van Jezus Christus door de wil van God. Aan de heiligen in Efeze en aan de gelovigen in Christus Jezus.",
-                    "html": "Van Paulus, apostel van Jezus Christus door de wil van God. Aan de heiligen in Efeze en aan de gelovigen in Christus Jezus."
+                    "text": "Van Paulus, apostel van Jezus Christus door de wil van God. Aan de heiligen in Efeze, de gelovigen in Christus Jezus.",
+                    "html": "Van Paulus, apostel van Jezus Christus door de wil van God. Aan de heiligen in Efeze, de gelovigen in Christus Jezus."
                 },
                 {
                     "verse": 2,
@@ -132,8 +132,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Die gemeenschap is Zijn lichaam, de volheid van Hem die alles in allen vervult.",
-                    "html": "Die gemeenschap is Zijn lichaam, de volheid van Hem die alles in allen vervult."
+                    "text": "Die gemeente is Zijn lichaam, de volheid van Hem die alles in allen vervult.",
+                    "html": "Die gemeente is Zijn lichaam, de volheid van Hem die alles in allen vervult."
                 }
             ]
         },
@@ -299,8 +299,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "In andere tijden is dat geheim niet aan de mensen bekendgemaakt. Nu is het door de Geest geopenbaard aan Zijn heilige apostelen en profeten.",
-                    "html": "In andere tijden is dat geheim niet aan de mensen bekendgemaakt. Nu is het door de Geest geopenbaard aan Zijn heilige apostelen en profeten."
+                    "text": "In andere tijden is dat geheim niet aan de mensen bekendgemaakt zoals het nu door de Geest geopenbaard is aan Zijn heilige apostelen en profeten.",
+                    "html": "In andere tijden is dat geheim niet aan de mensen bekendgemaakt zoals het nu door de Geest geopenbaard is aan Zijn heilige apostelen en profeten."
                 },
                 {
                     "verse": 6,
@@ -797,8 +797,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Heren, doe hetzelfde bij hen en dreig niet. Jullie weten dat ook jullie eigen Heere in de hemel is, en dat Hij niet naar de persoon kijkt.",
-                    "html": "Heren, doe hetzelfde bij hen en dreig niet. Jullie weten dat ook jullie eigen Heere in de hemel is, en dat Hij niet naar de persoon kijkt."
+                    "text": "Heren, doe hetzelfde bij hen en dreig niet. Jullie weten dat ook jullie eigen Heere in de hemel is, en dat Hij niet let op iemands aanzien.",
+                    "html": "Heren, doe hetzelfde bij hen en dreig niet. Jullie weten dat ook jullie eigen Heere in de hemel is, en dat Hij niet let op iemands aanzien."
                 },
                 {
                     "verse": 10,

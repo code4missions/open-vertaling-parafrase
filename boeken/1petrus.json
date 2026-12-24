@@ -3,7 +3,7 @@
         "slug": "1petrus",
         "name": "1 Petrus",
         "testament": "NT",
-        "order": 76
+        "order": 60
     },
     "chapters": [
         {
@@ -102,8 +102,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder aanzien van de persoon, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn.",
-                    "html": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder aanzien van de persoon, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn."
+                    "text": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder op iemands aanzien te letten, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn.",
+                    "html": "Jullie roepen Hem aan als Vader, en Hij oordeelt zonder op iemands aanzien te letten, naar ieders werk. Leef daarom in ontzag in de tijd dat jullie hier vreemdeling zijn."
                 },
                 {
                     "verse": 18,
@@ -377,8 +377,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar lijden jullie om de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen.",
-                    "html": "Maar lijden jullie om de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen."
+                    "text": "Maar lijden jullie omwille van de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen.",
+                    "html": "Maar lijden jullie omwille van de gerechtigheid, dan zijn jullie gelukkig. Wees niet bang voor hen en laat je niet in verwarring brengen."
                 },
                 {
                     "verse": 15,
@@ -604,8 +604,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie bemoedigen en verzekeren dat dit de echte genade van God is, waarin jullie staan.",
-                    "html": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie bemoedigen en verzekeren dat dit de echte genade van God is, waarin jullie staan."
+                    "text": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie aansporen en betuigen dat dit de echte genade van God is, waarin jullie staan.",
+                    "html": "Door Silvanus, die ik een trouwe broeder vind, heb ik jullie kort geschreven. Ik wil jullie aansporen en betuigen dat dit de echte genade van God is, waarin jullie staan."
                 },
                 {
                     "verse": 13,

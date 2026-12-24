@@ -3,7 +3,7 @@
         "slug": "3ezra",
         "name": "3 Ezra",
         "testament": "AP",
-        "order": 40
+        "order": 67
     },
     "chapters": [
         {
@@ -194,8 +194,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Dit alles staat beschreven in het boek van de geschiedenissen van de koningen van Juda. Ook elk van de daden die Josia gedaan heeft, zijn eer en zijn kennis van de wet van de Heere, en wat hij eerder gedaan heeft en wat nu gebeurd is, wordt verteld in het boek van de koningen van Israël en Juda.",
-                    "html": "Dit alles staat beschreven in het boek van de geschiedenissen van de koningen van Juda. Ook elk van de daden die Josia gedaan heeft, zijn eer en zijn kennis van de wet van de Heere, en wat hij eerder gedaan heeft en wat nu gebeurd is, wordt verteld in het boek van de koningen van Israël en Juda."
+                    "text": "Dit alles staat beschreven in het boek van de geschiedenissen van de koningen van Juda, en ook elk van de daden die Josia gedaan heeft, zijn eer en zijn kennis van de wet van de Heere. En wat hij eerder gedaan heeft en wat nu gebeurd is, wordt verteld in het boek van de koningen van Israël en Juda.",
+                    "html": "Dit alles staat beschreven in het boek van de geschiedenissen van de koningen van Juda, en ook elk van de daden die Josia gedaan heeft, zijn eer en zijn kennis van de wet van de Heere. En wat hij eerder gedaan heeft en wat nu gebeurd is, wordt verteld in het boek van de koningen van Israël en Juda."
                 },
                 {
                     "verse": 34,

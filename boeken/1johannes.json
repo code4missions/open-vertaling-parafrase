@@ -3,7 +3,7 @@
         "slug": "1johannes",
         "name": "1 Johannes",
         "testament": "NT",
-        "order": 78
+        "order": 62
     },
     "chapters": [
         {
@@ -137,8 +137,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Wie zijn broeder liefheeft, blijft in het licht en laat niemand struikelen.",
-                    "html": "Wie zijn broeder liefheeft, blijft in het licht en laat niemand struikelen."
+                    "text": "Wie zijn broeder liefheeft, blijft in het licht en er is bij hem niets waarover hij struikelt.",
+                    "html": "Wie zijn broeder liefheeft, blijft in het licht en er is bij hem niets waarover hij struikelt."
                 },
                 {
                     "verse": 11,
@@ -333,8 +333,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Heeft iemand genoeg van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?",
-                    "html": "Heeft iemand genoeg van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?"
+                    "text": "Heeft iemand de goederen van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?",
+                    "html": "Heeft iemand de goederen van de wereld en ziet hij zijn broeder gebrek lijden, maar sluit hij zijn hart voor hem? Hoe blijft de liefde van God dan in hem?"
                 },
                 {
                     "verse": 18,

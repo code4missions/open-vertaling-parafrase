@@ -3,7 +3,7 @@
         "slug": "2korinthiers",
         "name": "2 Korintiërs",
         "testament": "NT",
-        "order": 63
+        "order": 47
     },
     "chapters": [
         {
@@ -132,8 +132,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Ik roep God op als getuige van mijn ziel: ik ben nog niet naar Korinthe gekomen om jullie te sparen.",
-                    "html": "Ik roep God op als getuige van mijn ziel: ik ben nog niet naar Korinthe gekomen om jullie te sparen."
+                    "text": "Ik roep God op als getuige van mijn ziel: om jullie te sparen ben ik nog niet naar Korinthe gekomen.",
+                    "html": "Ik roep God op als getuige van mijn ziel: om jullie te sparen ben ik nog niet naar Korinthe gekomen."
                 },
                 {
                     "verse": 24,
@@ -597,8 +597,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij zegt namelijk: Op de juiste tijd heb ik je gehoord en op de dag van de redding heb ik je geholpen. Kijk, nu is die juiste tijd, nu is de dag van de redding.",
-                    "html": "Hij zegt namelijk: <span class=\"god-speaks\"><i>Op de juiste tijd heb ik je gehoord en op de dag van de redding heb ik je geholpen.</i></span> Kijk, nu is die juiste tijd, nu is de dag van de redding."
+                    "text": "Hij zegt namelijk: In de aangename tijd heb ik je verhoord en op de dag van de redding heb ik je geholpen. Kijk, nu is die aangename tijd, nu is de dag van de redding.",
+                    "html": "Hij zegt namelijk: <span class=\"god-speaks\"><i>In de aangename tijd heb ik je verhoord en op de dag van de redding heb ik je geholpen.</i></span> Kijk, nu is die aangename tijd, nu is de dag van de redding."
                 },
                 {
                     "verse": 3,
@@ -713,8 +713,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Ik spreek heel open tegen jullie en ik roem veel over jullie. Ik ben vol troost en overloop van blijdschap bij alles wat wij meemaken.",
-                    "html": "Ik spreek heel open tegen jullie en ik roem veel over jullie. Ik ben vol troost en overloop van blijdschap bij alles wat wij meemaken."
+                    "text": "Ik spreek heel open tegen jullie en ik roem veel over jullie. Ik ben vol troost en overloop van blijdschap in al onze verdrukking.",
+                    "html": "Ik spreek heel open tegen jullie en ik roem veel over jullie. Ik ben vol troost en overloop van blijdschap in al onze verdrukking."
                 },
                 {
                     "verse": 5,
@@ -819,8 +819,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Daarom hebben wij Titus gevraagd om deze inzameling bij jullie af te maken, zoals hij haar begonnen was.",
-                    "html": "Daarom hebben wij Titus gevraagd om deze inzameling bij jullie af te maken, zoals hij haar begonnen was."
+                    "text": "Daarom hebben wij Titus gevraagd om, zoals hij eerder bij jullie begonnen was, nu ook deze gave bij jullie tot een goed einde te brengen.",
+                    "html": "Daarom hebben wij Titus gevraagd om, zoals hij eerder bij jullie begonnen was, nu ook deze gave bij jullie tot een goed einde te brengen."
                 },
                 {
                     "verse": 7,
@@ -1373,8 +1373,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Kijk, ik sta klaar om voor de derde keer naar jullie toe te komen, en ik zal jullie niet tot last zijn. Ik zoek niet jullie bezit, maar jullie zelf. Kinderen horen namelijk niet te sparen voor hun ouders, maar ouders voor hun kinderen.",
-                    "html": "Kijk, ik sta klaar om voor de derde keer naar jullie toe te komen, en ik zal jullie niet tot last zijn. Ik zoek niet jullie bezit, maar jullie zelf. Kinderen horen namelijk niet te sparen voor hun ouders, maar ouders voor hun kinderen."
+                    "text": "Kijk, ik sta voor de derde keer klaar om naar jullie toe te komen, en ik zal jullie niet tot last zijn. Ik zoek niet jullie bezit, maar jullie zelf. Kinderen horen namelijk niet te sparen voor hun ouders, maar ouders voor hun kinderen.",
+                    "html": "Kijk, ik sta voor de derde keer klaar om naar jullie toe te komen, en ik zal jullie niet tot last zijn. Ik zoek niet jullie bezit, maar jullie zelf. Kinderen horen namelijk niet te sparen voor hun ouders, maar ouders voor hun kinderen."
                 },
                 {
                     "verse": 15,

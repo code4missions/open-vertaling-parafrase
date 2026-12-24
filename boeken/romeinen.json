@@ -3,7 +3,7 @@
         "slug": "romeinen",
         "name": "Romeinen",
         "testament": "NT",
-        "order": 61
+        "order": 45
     },
     "chapters": [
         {
@@ -86,8 +86,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Broeders, ik wil dat jullie dit weten: ik heb vaak van plan geweest naar jullie toe te komen. Tot nu toe werd ik verhinderd. Ik wilde ook onder jullie vrucht zien, net als onder de andere volken.",
-                    "html": "Broeders, ik wil dat jullie dit weten: ik heb vaak van plan geweest naar jullie toe te komen. Tot nu toe werd ik verhinderd. Ik wilde ook onder jullie vrucht zien, net als onder de andere volken."
+                    "text": "Broeders, ik wil dat jullie dit weten: ik ben vaak van plan geweest naar jullie toe te komen. Tot nu toe werd ik verhinderd. Ik wilde ook onder jullie vrucht zien, net als onder de andere volken.",
+                    "html": "Broeders, ik wil dat jullie dit weten: ik ben vaak van plan geweest naar jullie toe te komen. Tot nu toe werd ik verhinderd. Ik wilde ook onder jullie vrucht zien, net als onder de andere volken."
                 },
                 {
                     "verse": 14,
@@ -181,8 +181,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Zij kennen het rechtvaardige oordeel van God: wie zulke dingen doet, verdient de dood. Toch doen zij het niet alleen zelf, maar vinden zij het ook goed als anderen het doen.",
-                    "html": "Zij kennen het rechtvaardige oordeel van God: wie zulke dingen doet, verdient de dood. Toch doen zij het niet alleen zelf, maar vinden zij het ook goed als anderen het doen."
+                    "text": "Zij kennen het rechtvaardige oordeel van God: wie zulke dingen doet, verdient de dood. Toch doen zij het niet alleen zelf, maar genieten er ook van als anderen het doen.",
+                    "html": "Zij kennen het rechtvaardige oordeel van God: wie zulke dingen doet, verdient de dood. Toch doen zij het niet alleen zelf, maar genieten er ook van als anderen het doen."
                 }
             ]
         },
@@ -256,8 +256,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Want God maakt geen onderscheid tussen mensen.",
-                    "html": "Want God maakt geen onderscheid tussen mensen."
+                    "text": "Want God let niet op iemands aanzien.",
+                    "html": "Want God let niet op iemands aanzien."
                 },
                 {
                     "verse": 12,
@@ -301,8 +301,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Je bent een leraar van onverstandigen en een onderwijzer van onwetenden. In de wet heb je immers de vorm van de kennis en de waarheid.",
-                    "html": "Je bent een leraar van onverstandigen en een onderwijzer van onwetenden. In de wet heb je immers de vorm van de kennis en de waarheid."
+                    "text": "Je vertrouwt erop dat je een leraar van onverstandigen bent en een onderwijzer van onwetenden, omdat je in de wet de vorm van de kennis en de waarheid hebt.",
+                    "html": "Je vertrouwt erop dat je een leraar van onverstandigen bent en een onderwijzer van onwetenden, omdat je in de wet de vorm van de kennis en de waarheid hebt."
                 },
                 {
                     "verse": 21,
@@ -336,8 +336,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Hij is van nature onbesneden en houdt toch de wet. Zo zal hij jou oordelen, die met de letter en de besnijdenis de wet overtreedt.",
-                    "html": "Hij is van nature onbesneden en houdt toch de wet. Zo zal hij jou oordelen, die met de letter en de besnijdenis de wet overtreedt."
+                    "text": "Als hij die van nature onbesneden is de wet volbrengt, zal hij jou dan niet oordelen, jou die met de letter en de besnijdenis de wet overtreedt?",
+                    "html": "Als hij die van nature onbesneden is de wet volbrengt, zal hij jou dan niet oordelen, jou die met de letter en de besnijdenis de wet overtreedt?"
                 },
                 {
                     "verse": 28,
@@ -626,8 +626,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zo staat er geschreven: Ik heb je gemaakt tot vader van veel volken. Dat geldt voor God, in wie hij geloofde, die de doden levend maakt en roept wat niet bestaat, alsof het bestond.",
-                    "html": "Zo staat er geschreven: <span class=\"god-speaks\"><i>Ik heb je gemaakt tot vader van veel volken.</i></span> Dat geldt voor God, in wie hij geloofde, die de doden levend maakt en roept wat niet bestaat, alsof het bestond."
+                    "text": "Zo staat er geschreven: Ik heb je gemaakt tot vader van veel volken. Dat is hij voor het aangezicht van God, in wie hij geloofde, die de doden levend maakt en roept wat niet bestaat, alsof het bestond.",
+                    "html": "Zo staat er geschreven: <span class=\"god-speaks\"><i>Ik heb je gemaakt tot vader van veel volken.</i></span> Dat is hij voor het aangezicht van God, in wie hij geloofde, die de doden levend maakt en roept wat niet bestaat, alsof het bestond."
                 },
                 {
                     "verse": 18,
@@ -1008,8 +1008,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Wij weten dat de wet geestelijk is. Maar ik ben een mens van vlees en bloed, verkocht aan de zonde.",
-                    "html": "Wij weten dat de wet geestelijk is. Maar ik ben een mens van vlees en bloed, verkocht aan de zonde."
+                    "text": "Wij weten dat de wet geestelijk is. Maar ik ben vleselijk, verkocht aan de zonde.",
+                    "html": "Wij weten dat de wet geestelijk is. Maar ik ben vleselijk, verkocht aan de zonde."
                 },
                 {
                     "verse": 15,
@@ -1192,8 +1192,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "De schepping is onderworpen aan de vergankelijkheid. Zij wilde dat niet zelf, maar het gebeurde om Hem die haar daaraan onderwierp.",
-                    "html": "De schepping is onderworpen aan de vergankelijkheid. Zij wilde dat niet zelf, maar het gebeurde om Hem die haar daaraan onderwierp."
+                    "text": "De schepping is onderworpen aan de vergankelijkheid. Zij wilde dat niet zelf, maar het gebeurde vanwege degene die haar daaraan onderwierp.",
+                    "html": "De schepping is onderworpen aan de vergankelijkheid. Zij wilde dat niet zelf, maar het gebeurde vanwege degene die haar daaraan onderwierp."
                 },
                 {
                     "verse": 21,
@@ -1282,13 +1282,13 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Ik weet het zeker: dood en leven, engelen en machthebbers, krachten, het heden en de toekomst,",
-                    "html": "Ik weet het zeker: dood en leven, engelen en machthebbers, krachten, het heden en de toekomst,"
+                    "text": "Ik weet het zeker: geen dood of leven, geen engelen, machthebbers of krachten, geen heden of toekomst,",
+                    "html": "Ik weet het zeker: geen dood of leven, geen engelen, machthebbers of krachten, geen heden of toekomst,"
                 },
                 {
                     "verse": 39,
-                    "text": "hoogte en diepte, en niets anders in de schepping kan ons scheiden van de liefde van God in Christus Jezus, onze Heere.",
-                    "html": "hoogte en diepte, en niets anders in de schepping kan ons scheiden van de liefde van God in Christus Jezus, onze Heere."
+                    "text": "geen hoogte of diepte, en ook niets anders in de schepping kan ons scheiden van de liefde van God in Christus Jezus, onze Heere.",
+                    "html": "geen hoogte of diepte, en ook niets anders in de schepping kan ons scheiden van de liefde van God in Christus Jezus, onze Heere."
                 }
             ]
         },
@@ -1983,8 +1983,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Deze geboden zijn er: Je mag geen overspel plegen en je mag niet doden. Je mag niet stelen, geen vals getuigenis geven en niet begeren. Elk ander gebod komt samen in dit ene woord: Heb je naaste lief als jezelf.",
-                    "html": "Deze geboden zijn er: <span class=\"direct-speech\"><i>Je mag geen overspel plegen en je mag niet doden. Je mag niet stelen, geen vals getuigenis geven en niet begeren.</i></span> Elk ander gebod komt samen in dit ene woord: <span class=\"direct-speech\"><i>Heb je naaste lief als jezelf.</i></span>"
+                    "text": "Deze geboden zijn er: Je mag geen overspel plegen en je mag niet doden. Je mag niet stelen, geen vals getuigenis geven en niet begeren. Die geboden, en elk ander gebod, komen samen in dit ene woord: Heb je naaste lief als jezelf.",
+                    "html": "Deze geboden zijn er: <span class=\"direct-speech\"><i>Je mag geen overspel plegen en je mag niet doden. Je mag niet stelen, geen vals getuigenis geven en niet begeren.</i></span> Die geboden, en elk ander gebod, komen samen in dit ene woord: <span class=\"direct-speech\"><i>Heb je naaste lief als jezelf.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -2003,8 +2003,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Laten wij netjes leven, zoals bij daglicht past. Niet met vreten en zuipen, niet met seks en losbandigheid, niet met ruzie en jaloezie.",
-                    "html": "Laten wij netjes leven, zoals bij daglicht past. Niet met vreten en zuipen, niet met seks en losbandigheid, niet met ruzie en jaloezie."
+                    "text": "Laten wij netjes leven, zoals bij daglicht past. Niet met vreten en zuipen, niet met ontucht en losbandigheid, niet met ruzie en jaloezie.",
+                    "html": "Laten wij netjes leven, zoals bij daglicht past. Niet met vreten en zuipen, niet met ontucht en losbandigheid, niet met ruzie en jaloezie."
                 },
                 {
                     "verse": 14,
@@ -2445,8 +2445,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Timotheüs, mijn medewerker, groet jullie. Ook Lucius, Jason en Sosipater groeten jullie, mijn familieleden.",
-                    "html": "Timotheüs, mijn medewerker, groet jullie. Ook Lucius, Jason en Sosipater groeten jullie, mijn familieleden."
+                    "text": "Timotheüs, mijn medewerker, groet jullie. Ook mijn familieleden Lucius, Jason en Sosipater groeten jullie.",
+                    "html": "Timotheüs, mijn medewerker, groet jullie. Ook mijn familieleden Lucius, Jason en Sosipater groeten jullie."
                 },
                 {
                     "verse": 22,

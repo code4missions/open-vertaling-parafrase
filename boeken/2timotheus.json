@@ -3,7 +3,7 @@
         "slug": "2timotheus",
         "name": "2 Timotheüs",
         "testament": "NT",
-        "order": 71
+        "order": 55
     },
     "chapters": [
         {
@@ -153,8 +153,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De boer die hard werkt, moet als eerste van de vruchten krijgen.",
-                    "html": "De boer die hard werkt, moet als eerste van de vruchten krijgen."
+                    "text": "De boer moet eerst hard werken, voordat hij van de vruchten kan genieten.",
+                    "html": "De boer moet eerst hard werken, voordat hij van de vruchten kan genieten."
                 },
                 {
                     "verse": 7,
@@ -203,8 +203,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Blijf weg van goddeloos leeg gepraat. Dat leidt alleen maar tot meer goddeloosheid.",
-                    "html": "Blijf weg van goddeloos leeg gepraat. Dat leidt alleen maar tot meer goddeloosheid."
+                    "text": "Keer je tegen goddeloos leeg gepraat. Dat leidt alleen maar tot meer goddeloosheid.",
+                    "html": "Keer je tegen goddeloos leeg gepraat. Dat leidt alleen maar tot meer goddeloosheid."
                 },
                 {
                     "verse": 17,

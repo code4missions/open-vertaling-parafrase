@@ -3,7 +3,7 @@
         "slug": "markus",
         "name": "Markus",
         "testament": "NT",
-        "order": 57
+        "order": 41
     },
     "chapters": [
         {
@@ -87,13 +87,13 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Meteen toen Jezus uit het water kwam, zag Hij de hemel opengaan. De Geest daalde als een duif op Hem neer.",
-                    "html": "Meteen toen Jezus uit het water kwam, zag Hij de hemel opengaan. De Geest daalde als een duif op Hem neer."
+                    "text": "Meteen toen Jezus uit het water kwam, zag Hij de hemel opengaan en de Geest als een duif op Hem neerdalen.",
+                    "html": "Meteen toen Jezus uit het water kwam, zag Hij de hemel opengaan en de Geest als een duif op Hem neerdalen."
                 },
                 {
                     "verse": 11,
-                    "text": "Uit de hemel klonk een stem: U bent mijn geliefde Zoon, in wie ik vreugde vind.",
-                    "html": "Uit de hemel klonk een stem: <span class=\"god-speaks\"><i>U bent mijn geliefde Zoon, in wie ik vreugde vind.</i></span>"
+                    "text": "Uit de hemel klonk een stem: U bent mijn geliefde Zoon, in wie ik mijn welbehagen heb.",
+                    "html": "Uit de hemel klonk een stem: <span class=\"god-speaks\"><i>U bent mijn geliefde Zoon, in wie ik mijn welbehagen heb.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -771,8 +771,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Want alles wat verborgen is, zal zichtbaar worden. Alles wat geheim is, zal openbaar worden.",
-                    "html": "<span class=\"god-speaks\"><i>Want alles wat verborgen is, zal zichtbaar worden. Alles wat geheim is, zal openbaar worden.</i></span>"
+                    "text": "Want alles wat verborgen is, zal zichtbaar worden. Niets is geheim gehouden om geheim te blijven, maar om openbaar te worden.",
+                    "html": "<span class=\"god-speaks\"><i>Want alles wat verborgen is, zal zichtbaar worden. Niets is geheim gehouden om geheim te blijven, maar om openbaar te worden.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -1815,8 +1815,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Jezus draaide zich om, keek naar Zijn leerlingen en wees Petrus streng terecht: Ga weg, achter mij, satan! Jij denkt niet aan wat God wil, maar aan wat mensen willen.",
-                    "html": "Jezus draaide zich om, keek naar Zijn leerlingen en wees Petrus streng terecht: <span class=\"god-speaks\"><i>Ga weg, achter mij, satan! Jij denkt niet aan wat God wil, maar aan wat mensen willen.</i></span>"
+                    "text": "Jezus draaide zich om, keek naar Zijn leerlingen en wees Petrus streng terecht: Ga weg, achter mij, satan! Jij bent niet gericht op de dingen van God, maar op die van mensen.",
+                    "html": "Jezus draaide zich om, keek naar Zijn leerlingen en wees Petrus streng terecht: <span class=\"god-speaks\"><i>Ga weg, achter mij, satan! Jij bent niet gericht op de dingen van God, maar op die van mensen.</i></span>"
                 },
                 {
                     "verse": 34,
@@ -3239,8 +3239,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Daarna nam Hij de beker, sprak het dankgebed uit en gaf hem aan hen. Ze dronken er allemaal uit.",
-                    "html": "Daarna nam Hij de beker, sprak het dankgebed uit en gaf hem aan hen. Ze dronken er allemaal uit."
+                    "text": "Daarna nam Hij de beker, dankte en gaf hem aan hen. Ze dronken er allemaal uit.",
+                    "html": "Daarna nam Hij de beker, dankte en gaf hem aan hen. Ze dronken er allemaal uit."
                 },
                 {
                     "verse": 24,
@@ -3547,8 +3547,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Barabbas zat gevangen met andere opstandelingen. Zij hadden tijdens een opstand iemand gedood.",
-                    "html": "Barabbas zat gevangen met andere opstandelingen. Zij hadden tijdens een opstand iemand gedood."
+                    "text": "Barabbas zat gevangen met andere opstandelingen. Hij had tijdens een opstand iemand gedood.",
+                    "html": "Barabbas zat gevangen met andere opstandelingen. Hij had tijdens een opstand iemand gedood."
                 },
                 {
                     "verse": 8,
@@ -3672,8 +3672,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Laat de Christus, de Koning van Israël, nu van het kruis afkomen. Dan kunnen wij het zien en geloven. Ook de twee mannen die met Hem gekruisigd waren, beledigden Hem.",
-                    "html": "<span class=\"direct-speech\"><i>Laat de Christus, de Koning van Israël, nu van het kruis afkomen. Dan kunnen wij het zien en geloven.</i></span> Ook de twee mannen die met Hem gekruisigd waren, beledigden Hem."
+                    "text": "Laat de Christus, de Koning van Israël, nu van het kruis afkomen. Dan kunnen wij het zien en geloven. Ook zij die met Hem gekruisigd waren, beledigden Hem.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de Christus, de Koning van Israël, nu van het kruis afkomen. Dan kunnen wij het zien en geloven.</i></span> Ook zij die met Hem gekruisigd waren, beledigden Hem."
                 },
                 {
                     "verse": 33,
@@ -3856,8 +3856,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "De mensen die geloven, zullen herkenbaar zijn aan deze tekenen: in mijn naam zullen ze demonen uitdrijven en in nieuwe talen spreken.",
-                    "html": "<span class=\"god-speaks\"><i>De mensen die geloven, zullen herkenbaar zijn aan deze tekenen: in mijn naam zullen ze demonen uitdrijven en in nieuwe talen spreken.</i></span>"
+                    "text": "Deze tekenen zullen de mensen die geloven vergezellen: in mijn naam zullen ze demonen uitdrijven en in nieuwe talen spreken.",
+                    "html": "<span class=\"god-speaks\"><i>Deze tekenen zullen de mensen die geloven vergezellen: in mijn naam zullen ze demonen uitdrijven en in nieuwe talen spreken.</i></span>"
                 },
                 {
                     "verse": 18,

@@ -3,7 +3,7 @@
         "slug": "galaten",
         "name": "Galaten",
         "testament": "NT",
-        "order": 64
+        "order": 48
     },
     "chapters": [
         {
@@ -187,8 +187,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De leiders legden mij niets extra's op. Wat zij vroeger waren, maakt mij niet uit, want God kijkt niet naar de persoon.",
-                    "html": "De leiders legden mij niets extra&apos;s op. Wat zij vroeger waren, maakt mij niet uit, want God kijkt niet naar de persoon."
+                    "text": "De leiders hebben aan mijn boodschap niets toegevoegd. Wat zij vroeger waren, maakt mij niet uit, want God let niet op iemands aanzien.",
+                    "html": "De leiders hebben aan mijn boodschap niets toegevoegd. Wat zij vroeger waren, maakt mij niet uit, want God let niet op iemands aanzien."
                 },
                 {
                     "verse": 7,
@@ -348,8 +348,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zo zou de zegen van Abraham in Christus Jezus naar de volken komen. En zo zouden wij de beloofde Geest krijgen door het geloof.",
-                    "html": "Zo zou de zegen van Abraham in Christus Jezus naar de volken komen. En zo zouden wij de beloofde Geest krijgen door het geloof."
+                    "text": "Zo zou de zegen van Abraham in Christus Jezus naar de volken komen. En zo zouden wij de belofte van de Geest krijgen door het geloof.",
+                    "html": "Zo zou de zegen van Abraham in Christus Jezus naar de volken komen. En zo zouden wij de belofte van de Geest krijgen door het geloof."
                 },
                 {
                     "verse": 15,
@@ -493,8 +493,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Jullie houden bepaalde dagen, maanden, seizoenen en jaren.",
-                    "html": "Jullie houden bepaalde dagen, maanden, seizoenen en jaren."
+                    "text": "Jullie houden bepaalde dagen, maanden, feesttijden en jaren.",
+                    "html": "Jullie houden bepaalde dagen, maanden, feesttijden en jaren."
                 },
                 {
                     "verse": 11,
@@ -503,8 +503,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Broeders, ik vraag jullie dringend: word zoals ik, want ik ben ook geworden zoals jullie. Jullie hebben mij geen onrecht gedaan.",
-                    "html": "Broeders, ik vraag jullie dringend: word zoals ik, want ik ben ook geworden zoals jullie. Jullie hebben mij geen onrecht gedaan."
+                    "text": "Broeders, ik vraag jullie dringend: wees zoals ik, want ook ik ben zoals jullie. Jullie hebben mij geen onrecht gedaan.",
+                    "html": "Broeders, ik vraag jullie dringend: wees zoals ik, want ook ik ben zoals jullie. Jullie hebben mij geen onrecht gedaan."
                 },
                 {
                     "verse": 13,

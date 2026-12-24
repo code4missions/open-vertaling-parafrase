@@ -3,7 +3,7 @@
         "slug": "johannes",
         "name": "Johannes",
         "testament": "NT",
-        "order": 59
+        "order": 43
     },
     "chapters": [
         {
@@ -504,8 +504,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Wat als mens geboren wordt, is menselijk. Wat uit de Geest geboren wordt, is geestelijk.",
-                    "html": "<span class=\"god-speaks\"><i>Wat als mens geboren wordt, is menselijk. Wat uit de Geest geboren wordt, is geestelijk.</i></span>"
+                    "text": "Wat uit het vlees geboren is, is vlees. Wat uit de Geest geboren is, is geest.",
+                    "html": "<span class=\"god-speaks\"><i>Wat uit het vlees geboren is, is vlees. Wat uit de Geest geboren is, is geest.</i></span>"
                 },
                 {
                     "verse": 7,

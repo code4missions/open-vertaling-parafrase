@@ -3,7 +3,7 @@
         "slug": "1timotheus",
         "name": "1 Timotheüs",
         "testament": "NT",
-        "order": 70
+        "order": 54
     },
     "chapters": [
         {
@@ -354,8 +354,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus. Dan word je gevoed door de woorden van het geloof en door de goede leer die je gevolgd hebt.",
-                    "html": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus. Dan word je gevoed door de woorden van het geloof en door de goede leer die je gevolgd hebt."
+                    "text": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus, opgevoed in de woorden van het geloof en van de goede leer die je gevolgd hebt.",
+                    "html": "Als je dit aan de gelovigen voorhoudt, ben je een goed dienaar van Jezus Christus, opgevoed in de woorden van het geloof en van de goede leer die je gevolgd hebt."
                 },
                 {
                     "verse": 7,
@@ -374,8 +374,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Redder van alle mensen, vooral van de gelovigen.",
-                    "html": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Redder van alle mensen, vooral van de gelovigen."
+                    "text": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Beschermer van alle mensen, vooral van de gelovigen.",
+                    "html": "Daarvoor zwoegen wij namelijk en worden wij beschimpt. Wij hebben immers gehoopt op de levende God, de Beschermer van alle mensen, vooral van de gelovigen."
                 },
                 {
                     "verse": 11,
@@ -640,8 +640,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en enige Heerser, de Koning van de koningen en de Heere van de heren.",
-                    "html": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en enige Heerser, de Koning van de koningen en de Heere van de heren."
+                    "text": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en alleen machtige Heere, de Koning van de koningen en de Heere van de heren.",
+                    "html": "God zal die verschijning op Zijn tijd laten zien. Hij is de gelukkige en alleen machtige Heere, de Koning van de koningen en de Heere van de heren."
                 },
                 {
                     "verse": 16,

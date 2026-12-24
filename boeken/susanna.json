@@ -3,7 +3,7 @@
         "slug": "susanna",
         "name": "Susanna",
         "testament": "AP",
-        "order": 50
+        "order": 77
     },
     "chapters": [
         {
@@ -123,8 +123,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat haar opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden.",
-                    "html": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat haar opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden."
+                    "text": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat hun opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden.",
+                    "html": "Zij deden wat zij zei. Zij sloten de deuren van de tuin en gingen door een zijdeur naar buiten om te halen wat hun opgedragen was. Zij zagen de oudsten niet, omdat die zich verstopt hadden."
                 },
                 {
                     "verse": 19,
@@ -318,8 +318,8 @@
                 },
                 {
                     "verse": 57,
-                    "text": "Zo hebben jullie het met de dochters van Israël gedaan, en die gingen uit angst met jullie mee. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.",
-                    "html": "<span class=\"direct-speech\"><i>Zo hebben jullie het met de dochters van Israël gedaan, en die gingen uit angst met jullie mee. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.</i></span>"
+                    "text": "Zo hebben jullie het met de dochters van Israël gedaan, en die sliepen uit angst met jullie. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.",
+                    "html": "<span class=\"direct-speech\"><i>Zo hebben jullie het met de dochters van Israël gedaan, en die sliepen uit angst met jullie. Maar deze dochter van Juda heeft jullie slechtheid niet verdragen.</i></span>"
                 },
                 {
                     "verse": 58,

@@ -3,7 +3,7 @@
         "slug": "titus",
         "name": "Titus",
         "testament": "NT",
-        "order": 72
+        "order": 56
     },
     "chapters": [
         {
@@ -132,8 +132,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zeg dat oude vrouwen zich net zo moeten gedragen als het heiligen past. Zij mogen geen kwaadspreeksters zijn en niet aan de wijn verslaafd. Zij moeten het goede leren.",
-                    "html": "Zeg dat oude vrouwen zich net zo moeten gedragen als het heiligen past. Zij mogen geen kwaadspreeksters zijn en niet aan de wijn verslaafd. Zij moeten het goede leren."
+                    "text": "Zeg dat oude vrouwen zich net zo moeten gedragen als het heiligen past. Zij mogen geen kwaadspreeksters zijn en niet aan de wijn verslaafd. Zij moeten onderwijzen wat goed is.",
+                    "html": "Zeg dat oude vrouwen zich net zo moeten gedragen als het heiligen past. Zij mogen geen kwaadspreeksters zijn en niet aan de wijn verslaafd. Zij moeten onderwijzen wat goed is."
                 },
                 {
                     "verse": 4,
@@ -253,8 +253,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Blijf weg bij dwaze vragen, geslachtslijsten, ruzies en gevechten over de wet. Die zijn nutteloos en leeg.",
-                    "html": "Blijf weg bij dwaze vragen, geslachtslijsten, ruzies en gevechten over de wet. Die zijn nutteloos en leeg."
+                    "text": "Keer je tegen dwaze vragen, geslachtslijsten, ruzies en gevechten over de wet. Die zijn nutteloos en leeg.",
+                    "html": "Keer je tegen dwaze vragen, geslachtslijsten, ruzies en gevechten over de wet. Die zijn nutteloos en leeg."
                 },
                 {
                     "verse": 10,
@@ -273,8 +273,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Help Zenas, de rechtsgeleerde, en Apollos goed op weg, zodat zij niets tekortkomen.",
-                    "html": "Help Zenas, de rechtsgeleerde, en Apollos goed op weg, zodat zij niets tekortkomen."
+                    "text": "Help Zenas, de wetgeleerde, en Apollos goed op weg, zodat zij niets tekortkomen.",
+                    "html": "Help Zenas, de wetgeleerde, en Apollos goed op weg, zodat zij niets tekortkomen."
                 },
                 {
                     "verse": 14,

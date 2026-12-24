@@ -3,7 +3,7 @@
         "slug": "judas",
         "name": "Judas",
         "testament": "NT",
-        "order": 81
+        "order": 65
     },
     "chapters": [
         {
@@ -41,8 +41,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Er zijn namelijk mensen binnengeslopen. Hun oordeel staat al lang opgeschreven. Het zijn goddelozen, die de genade van onze God veranderen in losbandigheid en de enige Heerser, God, en onze Heere Jezus Christus verloochenen.",
-                    "html": "Er zijn namelijk mensen binnengeslopen. Hun oordeel staat al lang opgeschreven. Het zijn goddelozen, die de genade van onze God veranderen in losbandigheid en de enige Heerser, God, en onze Heere Jezus Christus verloochenen."
+                    "text": "Er zijn namelijk mensen binnengeslopen die al lang geleden voor dit oordeel opgeschreven zijn. Het zijn goddelozen, die de genade van onze God veranderen in losbandigheid en de enige Heerser, God, en onze Heere Jezus Christus verloochenen.",
+                    "html": "Er zijn namelijk mensen binnengeslopen die al lang geleden voor dit oordeel opgeschreven zijn. Het zijn goddelozen, die de genade van onze God veranderen in losbandigheid en de enige Heerser, God, en onze Heere Jezus Christus verloochenen."
                 },
                 {
                     "verse": 5,

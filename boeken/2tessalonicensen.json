@@ -3,7 +3,7 @@
         "slug": "2tessalonicensen",
         "name": "2 Thessalonicenzen",
         "testament": "NT",
-        "order": 69
+        "order": 53
     },
     "chapters": [
         {
@@ -128,8 +128,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Het geheim van de wetteloosheid is namelijk al aan het werk. Alleen: Hij die hem nu tegenhoudt, zal dat blijven doen totdat Hij wordt weggenomen.",
-                    "html": "Het geheim van de wetteloosheid is namelijk al aan het werk. Alleen: Hij die hem nu tegenhoudt, zal dat blijven doen totdat Hij wordt weggenomen."
+                    "text": "Het geheim van de wetteloosheid is namelijk al aan het werk. Alleen: hij die hem nu tegenhoudt, zal dat blijven doen totdat hij wordt weggenomen.",
+                    "html": "Het geheim van de wetteloosheid is namelijk al aan het werk. Alleen: hij die hem nu tegenhoudt, zal dat blijven doen totdat hij wordt weggenomen."
                 },
                 {
                     "verse": 8,
@@ -264,8 +264,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Gehoorzaamt iemand ons woord in deze brief niet, wijs hem dan aan. Ga niet met hem om, zodat hij beschaamd wordt.",
-                    "html": "Gehoorzaamt iemand ons woord in deze brief niet, wijs hem dan aan. Ga niet met hem om, zodat hij beschaamd wordt."
+                    "text": "Gehoorzaamt iemand ons woord in deze brief niet, teken zijn naam dan aan. Ga niet met hem om, zodat hij beschaamd wordt.",
+                    "html": "Gehoorzaamt iemand ons woord in deze brief niet, teken zijn naam dan aan. Ga niet met hem om, zodat hij beschaamd wordt."
                 },
                 {
                     "verse": 15,

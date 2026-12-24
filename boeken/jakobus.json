@@ -3,7 +3,7 @@
         "slug": "jakobus",
         "name": "Jakobus",
         "testament": "NT",
-        "order": 75
+        "order": 59
     },
     "chapters": [
         {
@@ -177,8 +177,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Broeders, verbind het geloof in onze Heere Jezus Christus, de Heere van de heerlijkheid, niet met het aanzien van personen.",
-                    "html": "Broeders, verbind het geloof in onze Heere Jezus Christus, de Heere van de heerlijkheid, niet met het aanzien van personen."
+                    "text": "Broeders, jullie geloven in onze Heere Jezus Christus, de Heere van de heerlijkheid. Let dan niet op iemands aanzien.",
+                    "html": "Broeders, jullie geloven in onze Heere Jezus Christus, de Heere van de heerlijkheid. Let dan niet op iemands aanzien."
                 },
                 {
                     "verse": 2,
@@ -217,8 +217,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Maar kijken jullie naar de persoon, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders.",
-                    "html": "Maar kijken jullie naar de persoon, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders."
+                    "text": "Maar letten jullie op iemands aanzien, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders.",
+                    "html": "Maar letten jullie op iemands aanzien, dan doen jullie zonde. De wet klaagt jullie dan aan als overtreders."
                 },
                 {
                     "verse": 10,
@@ -252,8 +252,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En iemand van jullie zegt tegen hen: Ga in vrede, kleed je warm en eet genoeg, maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?",
-                    "html": "En iemand van jullie zegt tegen hen: <span class=\"direct-speech\"><i>Ga in vrede, kleed je warm en eet genoeg,</i></span> maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?"
+                    "text": "En iemand van jullie zegt tegen hen: Ga in vrede, word warm en word verzadigd, maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?",
+                    "html": "En iemand van jullie zegt tegen hen: <span class=\"direct-speech\"><i>Ga in vrede, word warm en word verzadigd,</i></span> maar geeft hun niet wat hun lichaam nodig heeft. Wat heb je daaraan?"
                 },
                 {
                     "verse": 17,
@@ -277,8 +277,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Is Abraham, onze voorvader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?",
-                    "html": "Is Abraham, onze voorvader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?"
+                    "text": "Is Abraham, onze vader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?",
+                    "html": "Is Abraham, onze vader, niet uit werken rechtvaardig verklaard, toen hij zijn zoon Izak op het altaar offerde?"
                 },
                 {
                     "verse": 22,
@@ -323,8 +323,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Broeders, laat niet velen van jullie leraar worden. Jullie weten dat wij een strenger oordeel zullen krijgen.",
-                    "html": "Broeders, laat niet velen van jullie leraar worden. Jullie weten dat wij een strenger oordeel zullen krijgen."
+                    "text": "Mijn broeders, werp je niet met velen op als meester over anderen. Jullie weten dat wij dan een des te zwaarder oordeel zullen krijgen.",
+                    "html": "Mijn broeders, werp je niet met velen op als meester over anderen. Jullie weten dat wij dan een des te zwaarder oordeel zullen krijgen."
                 },
                 {
                     "verse": 2,
@@ -393,8 +393,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Dat is namelijk niet de wijsheid die van boven komt. Die is aards, ongeestelijk en duivels.",
-                    "html": "Dat is namelijk niet de wijsheid die van boven komt. Die is aards, ongeestelijk en duivels."
+                    "text": "Dat is namelijk niet de wijsheid die van boven komt, maar zij is aards, ongeestelijk en duivels.",
+                    "html": "Dat is namelijk niet de wijsheid die van boven komt, maar zij is aards, ongeestelijk en duivels."
                 },
                 {
                     "verse": 16,

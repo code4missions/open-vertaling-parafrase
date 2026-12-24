@@ -164,8 +164,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Een man uit de stam Levi trouwde met een vrouw uit dezelfde stam.",
-                    "html": "Een man uit de stam Levi trouwde met een vrouw uit dezelfde stam."
+                    "text": "Een man uit de stam Levi trouwde met een dochter van Levi.",
+                    "html": "Een man uit de stam Levi trouwde met een dochter van Levi."
                 },
                 {
                     "verse": 2,
@@ -330,8 +330,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Daar verscheen de engel van de HEERE aan Mozes in een vuurvlam midden in een braambos. Mozes zag dat de struik brandde zonder te verbranden.",
-                    "html": "Daar verscheen de engel van de HEERE aan Mozes in een vuurvlam midden in een braambos. Mozes zag dat de struik brandde zonder te verbranden."
+                    "text": "Daar verscheen de Engel van de HEERE aan Mozes in een vuurvlam midden in een braambos. Mozes zag dat de struik brandde zonder te verbranden.",
+                    "html": "Daar verscheen de Engel van de HEERE aan Mozes in een vuurvlam midden in een braambos. Mozes zag dat de struik brandde zonder te verbranden."
                 },
                 {
                     "verse": 3,
@@ -664,8 +664,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Mozes en Aäron antwoordden: De God van de Hebreeën is ons tegemoetgekomen. Laat ons daarom drie dagreizen de woestijn ingaan om de HEERE, onze God, offers te brengen. Anders treft Hij ons met de pest of met het zwaard.",
-                    "html": "Mozes en Aäron antwoordden: <span class=\"direct-speech\"><i>De God van de Hebreeën is ons tegemoetgekomen. Laat ons daarom drie dagreizen de woestijn ingaan om de HEERE, onze God, offers te brengen. Anders treft Hij ons met de pest of met het zwaard.</i></span>"
+                    "text": "Mozes en Aäron antwoordden: De God van de Hebreeën heeft ons ontmoet. Laat ons daarom drie dagreizen de woestijn ingaan om de HEERE, onze God, offers te brengen. Anders treft Hij ons met de pest of met het zwaard.",
+                    "html": "Mozes en Aäron antwoordden: <span class=\"direct-speech\"><i>De God van de Hebreeën heeft ons ontmoet. Laat ons daarom drie dagreizen de woestijn ingaan om de HEERE, onze God, offers te brengen. Anders treft Hij ons met de pest of met het zwaard.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -1572,8 +1572,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Farao zei: Dan moet de HEERE maar met jullie zijn, als ik jullie en jullie kleine kinderen laat gaan! Pas maar op, want er staat jullie kwaad te wachten!",
-                    "html": "Farao zei: <span class=\"direct-speech\"><i>Dan moet de HEERE maar met jullie zijn, als ik jullie en jullie kleine kinderen laat gaan! Pas maar op, want er staat jullie kwaad te wachten!</i></span>"
+                    "text": "Farao zei: Moge de HEERE net zo zeker met jullie zijn als ik jullie en jullie kleine kinderen laat gaan! Pas maar op, want er staat jullie kwaad te wachten!",
+                    "html": "Farao zei: <span class=\"direct-speech\"><i>Moge de HEERE net zo zeker met jullie zijn als ik jullie en jullie kleine kinderen laat gaan! Pas maar op, want er staat jullie kwaad te wachten!</i></span>"
                 },
                 {
                     "verse": 11,
@@ -3249,8 +3249,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Pleeg geen moord.",
-                    "html": "<span class=\"god-speaks\"><i>Pleeg geen moord.</i></span>"
+                    "text": "Dood niet.",
+                    "html": "<span class=\"god-speaks\"><i>Dood niet.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -3451,8 +3451,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Maar blijft de dienaar nog een of twee dagen in leven, dan wordt zijn meester niet voor die dood gewroken. De dienaar was immers zijn eigendom, waarvoor hij had betaald.",
-                    "html": "<span class=\"god-speaks\"><i>Maar blijft de dienaar nog een of twee dagen in leven, dan wordt zijn meester niet voor die dood gewroken. De dienaar was immers zijn eigendom, waarvoor hij had betaald.</i></span>"
+                    "text": "Maar blijft de dienaar nog een of twee dagen in leven, dan wordt zijn dood niet gewroken. De dienaar was immers zijn eigendom, waarvoor hij had betaald.",
+                    "html": "<span class=\"god-speaks\"><i>Maar blijft de dienaar nog een of twee dagen in leven, dan wordt zijn dood niet gewroken. De dienaar was immers zijn eigendom, waarvoor hij had betaald.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -3849,8 +3849,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Let op: Ik stuur een engel voor jullie uit. Hij zal jullie onderweg beschermen en brengen naar de plaats die ik heb klaargemaakt.",
-                    "html": "<span class=\"god-speaks\"><i>Let op: Ik stuur een engel voor jullie uit. Hij zal jullie onderweg beschermen en brengen naar de plaats die ik heb klaargemaakt.</i></span>"
+                    "text": "Let op: Ik stuur een Engel voor jullie uit. Hij zal jullie onderweg beschermen en brengen naar de plaats die Ik heb klaargemaakt.",
+                    "html": "<span class=\"god-speaks\"><i>Let op: Ik stuur een Engel voor jullie uit. Hij zal jullie onderweg beschermen en brengen naar de plaats die Ik heb klaargemaakt.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -3864,8 +3864,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Mijn engel zal voor jullie uit gaan. Hij zal jullie brengen naar de Amorieten, Hethieten, Ferezieten, Kanaänieten, Hevieten en Jebusieten. Ik zal die volken uitroeien.",
-                    "html": "<span class=\"god-speaks\"><i>Mijn engel zal voor jullie uit gaan. Hij zal jullie brengen naar de Amorieten, Hethieten, Ferezieten, Kanaänieten, Hevieten en Jebusieten. Ik zal die volken uitroeien.</i></span>"
+                    "text": "Mijn Engel zal voor jullie uit gaan. Hij zal jullie brengen naar de Amorieten, Hethieten, Ferezieten, Kanaänieten, Hevieten en Jebusieten. Ik zal die volken uitroeien.",
+                    "html": "<span class=\"god-speaks\"><i>Mijn Engel zal voor jullie uit gaan. Hij zal jullie brengen naar de Amorieten, Hethieten, Ferezieten, Kanaänieten, Hevieten en Jebusieten. Ik zal die volken uitroeien.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -5491,8 +5491,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: Dit zijn je goden, Israël, die je uit Egypte hebben geleid.",
-                    "html": "Aäron nam de sieraden van hen aan, bewerkte het goud met een graveerstift en maakte er een gegoten kalf van. Toen zeiden zij: <span class=\"direct-speech\"><i>Dit zijn je goden, Israël, die je uit Egypte hebben geleid.</i></span>"
+                    "text": "Aäron nam de sieraden van hen aan, tekende met een griffel een ontwerp van het kalf en maakte van het goud een gegoten kalf. Toen zeiden zij: Dit zijn je goden, Israël, die je uit Egypte hebben geleid.",
+                    "html": "Aäron nam de sieraden van hen aan, tekende met een griffel een ontwerp van het kalf en maakte van het goud een gegoten kalf. Toen zeiden zij: <span class=\"direct-speech\"><i>Dit zijn je goden, Israël, die je uit Egypte hebben geleid.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5641,8 +5641,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Ga nu en leid het volk naar de plaats die ik je heb genoemd. Mijn Engel zal voor je uitgaan. Maar wanneer de tijd komt om te straffen, zal ik hen voor hun zonde straffen.",
-                    "html": "<span class=\"god-speaks\"><i>Ga nu en leid het volk naar de plaats die ik je heb genoemd. Mijn Engel zal voor je uitgaan. Maar wanneer de tijd komt om te straffen, zal ik hen voor hun zonde straffen.</i></span>"
+                    "text": "Ga nu en leid het volk naar de plaats die Ik je heb genoemd. Mijn Engel zal voor je uitgaan. Maar wanneer de tijd komt om te straffen, zal Ik hen voor hun zonde straffen.",
+                    "html": "<span class=\"god-speaks\"><i>Ga nu en leid het volk naar de plaats die Ik je heb genoemd. Mijn Engel zal voor je uitgaan. Maar wanneer de tijd komt om te straffen, zal Ik hen voor hun zonde straffen.</i></span>"
                 },
                 {
                     "verse": 35,
@@ -5680,8 +5680,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zal een engel voor jullie uit sturen. Ik zal de Kanaänieten, Amorieten, Hethieten, Ferezieten, Hevieten en Jebusieten verdrijven.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal een engel voor jullie uit sturen. Ik zal de Kanaänieten, Amorieten, Hethieten, Ferezieten, Hevieten en Jebusieten verdrijven.</i></span>"
+                    "text": "Ik zal een Engel voor jullie uit sturen. Ik zal de Kanaänieten, Amorieten, Hethieten, Ferezieten, Hevieten en Jebusieten verdrijven.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal een Engel voor jullie uit sturen. Ik zal de Kanaänieten, Amorieten, Hethieten, Ferezieten, Hevieten en Jebusieten verdrijven.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -5882,13 +5882,13 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Breek hun altaren af, verbrijzel de beelden die zij hebben opgericht en hak hun gewijde bossen om.",
-                    "html": "<span class=\"god-speaks\"><i>Breek hun altaren af, verbrijzel de beelden die zij hebben opgericht en hak hun gewijde bossen om.</i></span>"
+                    "text": "Breek hun altaren af, verbrijzel de beelden die zij hebben opgericht en hak hun gewijde bomen om.",
+                    "html": "<span class=\"god-speaks\"><i>Breek hun altaren af, verbrijzel de beelden die zij hebben opgericht en hak hun gewijde bomen om.</i></span>"
                 },
                 {
                     "verse": 14,
-                    "text": "Buig niet neer voor een andere god. De HEERE heet immers IJveraar, want Hij is een God die geen andere god naast Hem duldt!",
-                    "html": "<span class=\"god-speaks\"><i>Buig niet neer voor een andere god. De HEERE heet immers IJveraar, want Hij is een God die geen andere god naast Hem duldt!</i></span>"
+                    "text": "Buig niet neer voor een andere god. De HEERE heet immers IJveraar; een jaloers God is Hij!",
+                    "html": "<span class=\"god-speaks\"><i>Buig niet neer voor een andere god. De HEERE heet immers IJveraar; een jaloers God is Hij!</i></span>"
                 },
                 {
                     "verse": 15,

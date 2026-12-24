@@ -3,7 +3,7 @@
         "slug": "filippenzen",
         "name": "Filippenzen",
         "testament": "NT",
-        "order": 66
+        "order": 50
     },
     "chapters": [
         {
@@ -86,8 +86,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Zo is in heel het hoofdkwartier en bij alle anderen bekend geworden dat ik gevangen zit om Christus.",
-                    "html": "Zo is in heel het hoofdkwartier en bij alle anderen bekend geworden dat ik gevangen zit om Christus."
+                    "text": "Zo is in heel het gerechtsgebouw en bij alle anderen bekend geworden dat ik gevangen zit om Christus.",
+                    "html": "Zo is in heel het gerechtsgebouw en bij alle anderen bekend geworden dat ik gevangen zit om Christus."
                 },
                 {
                     "verse": 14,
@@ -221,8 +221,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Hij was in de gestalte van God, maar Hij vond het gelijk zijn aan God geen roof.",
-                    "html": "Hij was in de gestalte van God, maar Hij vond het gelijk zijn aan God geen roof."
+                    "text": "Hij was in de gestalte van God en vond het gelijk zijn aan God geen roof.",
+                    "html": "Hij was in de gestalte van God en vond het gelijk zijn aan God geen roof."
                 },
                 {
                     "verse": 7,
@@ -306,8 +306,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Ik hoop hem meteen te sturen, zodra ik weet hoe het met mij afloopt.",
-                    "html": "Ik hoop hem meteen te sturen, zodra ik weet hoe het met mij afloopt."
+                    "text": "Ik hoop hem meteen te sturen, zodra ik mijn zaken hier geregeld heb.",
+                    "html": "Ik hoop hem meteen te sturen, zodra ik mijn zaken hier geregeld heb."
                 },
                 {
                     "verse": 24,

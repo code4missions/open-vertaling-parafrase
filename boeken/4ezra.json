@@ -3,7 +3,7 @@
         "slug": "4ezra",
         "name": "4 Ezra",
         "testament": "AP",
-        "order": 41
+        "order": 68
     },
     "chapters": [
         {
@@ -199,8 +199,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Jullie kinderen zullen geen nakomelingen krijgen, want zij hebben mijn gebod niet geteld en gedaan wat kwaad is in mijn ogen.",
-                    "html": "<span class=\"god-speaks\"><i>Jullie kinderen zullen geen nakomelingen krijgen, want zij hebben mijn gebod niet geteld en gedaan wat kwaad is in mijn ogen.</i></span>"
+                    "text": "Jullie kinderen zullen geen nakomelingen krijgen, want zij hebben geen acht geslagen op mijn gebod en gedaan wat kwaad is in mijn ogen.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie kinderen zullen geen nakomelingen krijgen, want zij hebben geen acht geslagen op mijn gebod en gedaan wat kwaad is in mijn ogen.</i></span>"
                 },
                 {
                     "verse": 35,
@@ -2705,8 +2705,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "dan zeg ik: de aarde doet wat de aarde doet, en de menigte van nu keert naar haar terug zoals zij uit haar gekomen is.",
-                    "html": "<span class=\"direct-speech\"><i>dan zeg ik: de aarde doet wat de aarde doet, en de menigte van nu keert naar haar terug zoals zij uit haar gekomen is.</i></span>"
+                    "text": "Maar de aarde doet wat de aarde doet, en de menigte van nu keert naar haar terug zoals zij uit haar gekomen is.",
+                    "html": "<span class=\"direct-speech\"><i>Maar de aarde doet wat de aarde doet, en de menigte van nu keert naar haar terug zoals zij uit haar gekomen is.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -3159,8 +3159,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Ben jij niet het dier dat overgebleven is van de vier dieren aan wie ik de macht in mijn wereld gegeven had, zodat door hen het einde van de tijden zou komen?",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ben jij niet het dier dat overgebleven is van de vier dieren aan wie ik de macht in mijn wereld gegeven had, zodat door hen het einde van de tijden zou komen?</i></span></i></span>"
+                    "text": "Ben jij niet het dier dat overgebleven is van de vier dieren aan wie ik de macht in mijn wereld gegeven had, zodat na hen het einde van de tijden zou komen?",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Ben jij niet het dier dat overgebleven is van de vier dieren aan wie ik de macht in mijn wereld gegeven had, zodat na hen het einde van de tijden zou komen?</i></span></i></span>"
                 },
                 {
                     "verse": 40,
@@ -4350,8 +4350,8 @@
                 },
                 {
                     "verse": 52,
-                    "text": "Zou ik zo jaloers op je zijn? zegt de Heere.",
-                    "html": "<span class=\"god-speaks\"><i>Zou ik zo jaloers op je zijn? zegt de Heere.</i></span>"
+                    "text": "Zou ik zo tegen je ijveren? zegt de Heere.",
+                    "html": "<span class=\"god-speaks\"><i>Zou ik zo tegen je ijveren? zegt de Heere.</i></span>"
                 },
                 {
                     "verse": 53,
@@ -4588,13 +4588,13 @@
                 },
                 {
                     "verse": 31,
-                    "text": "of zoals er in een wijngaard die geplukt is een paar druiven overblijven voor wie de wijngaard zorgvuldig doorzoeken,",
-                    "html": "<span class=\"god-speaks\"><i>of zoals er in een wijngaard die geplukt is een paar druiven overblijven voor wie de wijngaard zorgvuldig doorzoeken,</i></span>"
+                    "text": "of zoals er in een wijngaard die geplukt is een paar druiven worden overgelaten door wie de wijngaard zorgvuldig doorzoeken,",
+                    "html": "<span class=\"god-speaks\"><i>of zoals er in een wijngaard die geplukt is een paar druiven worden overgelaten door wie de wijngaard zorgvuldig doorzoeken,</i></span>"
                 },
                 {
                     "verse": 32,
-                    "text": "zo zullen er in die dagen drie of vier overblijven voor wie hun huizen met het zwaard doorzoeken.",
-                    "html": "<span class=\"god-speaks\"><i>zo zullen er in die dagen drie of vier overblijven voor wie hun huizen met het zwaard doorzoeken.</i></span>"
+                    "text": "zo zullen er in die dagen drie of vier worden overgelaten door wie hun huizen met het zwaard doorzoeken.",
+                    "html": "<span class=\"god-speaks\"><i>zo zullen er in die dagen drie of vier worden overgelaten door wie hun huizen met het zwaard doorzoeken.</i></span>"
                 },
                 {
                     "verse": 33,

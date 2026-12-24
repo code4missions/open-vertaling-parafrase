@@ -3,7 +3,7 @@
         "slug": "2petrus",
         "name": "2 Petrus",
         "testament": "NT",
-        "order": 77
+        "order": 61
     },
     "chapters": [
         {
@@ -37,8 +37,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur en ontkomen aan het verderf dat door begeerte in de wereld is.",
-                    "html": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur en ontkomen aan het verderf dat door begeerte in de wereld is."
+                    "text": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur, nadat jullie ontkomen zijn aan het verderf dat door begeerte in de wereld is.",
+                    "html": "Daardoor heeft Hij ons de grootste en kostbaarste beloften gegeven. Zo kunnen jullie deel krijgen aan de goddelijke natuur, nadat jullie ontkomen zijn aan het verderf dat door begeerte in de wereld is."
                 },
                 {
                     "verse": 5,
@@ -102,8 +102,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: Dit is mijn geliefde Zoon, in Hem heb ik vreugde.",
-                    "html": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon, in Hem heb ik vreugde.</i></span>"
+                    "text": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: Dit is mijn geliefde Zoon, in Hem heb ik mijn welbehagen.",
+                    "html": "Hij heeft namelijk van God de Vader eer en heerlijkheid gekregen. Vanuit de verheven heerlijkheid klonk deze stem tot Hem: <span class=\"god-speaks\"><i>Dit is mijn geliefde Zoon, in Hem heb ik mijn welbehagen.</i></span>"
                 },
                 {
                     "verse": 18,

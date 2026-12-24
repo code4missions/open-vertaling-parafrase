@@ -3,7 +3,7 @@
         "slug": "1korinthiers",
         "name": "1 Korintiërs",
         "testament": "NT",
-        "order": 62
+        "order": 46
     },
     "chapters": [
         {
@@ -31,8 +31,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Aan de gemeente in Korinthe: aan wie geheiligd zijn in Christus Jezus en geroepen om heilig te zijn. Ik schrijf ook aan iedereen die overal de Naam van onze Heere Jezus Christus aanroept, hun Heere en de onze.",
-                    "html": "Aan de gemeente in Korinthe: aan wie geheiligd zijn in Christus Jezus en geroepen om heilig te zijn. Ik schrijf ook aan iedereen die overal de Naam van onze Heere Jezus Christus aanroept, hun Heere en de onze."
+                    "text": "Aan de gemeente van God in Korinthe: aan wie geheiligd zijn in Christus Jezus en geroepen om heilig te zijn. Ik schrijf ook aan iedereen die overal de Naam van onze Heere Jezus Christus aanroept, hun Heere en de onze.",
+                    "html": "Aan de gemeente van God in Korinthe: aan wie geheiligd zijn in Christus Jezus en geroepen om heilig te zijn. Ik schrijf ook aan iedereen die overal de Naam van onze Heere Jezus Christus aanroept, hun Heere en de onze."
                 },
                 {
                     "verse": 3,
@@ -297,8 +297,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Broeders, ik kon tegen jullie niet spreken als tegen geestelijke mensen, maar als tegen mensen van vlees en bloed, als tegen jonge kinderen in Christus.",
-                    "html": "Broeders, ik kon tegen jullie niet spreken als tegen geestelijke mensen, maar als tegen mensen van vlees en bloed, als tegen jonge kinderen in Christus."
+                    "text": "Broeders, ik kon tegen jullie niet spreken als tegen geestelijke mensen, maar als tegen vleselijke mensen, als tegen jonge kinderen in Christus.",
+                    "html": "Broeders, ik kon tegen jullie niet spreken als tegen geestelijke mensen, maar als tegen vleselijke mensen, als tegen jonge kinderen in Christus."
                 },
                 {
                     "verse": 2,
@@ -573,8 +573,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "dan geven wij zo iemand over aan de satan. Zijn vlees gaat te gronde, maar zijn geest wordt gered op de dag van de Heere Jezus.",
-                    "html": "dan geven wij zo iemand over aan de satan. Zijn vlees gaat te gronde, maar zijn geest wordt gered op de dag van de Heere Jezus."
+                    "text": "dan geven wij zo iemand over aan de satan, tot verderf van het vlees, zodat zijn geest gered mag worden op de dag van de Heere Jezus.",
+                    "html": "dan geven wij zo iemand over aan de satan, tot verderf van het vlees, zodat zijn geest gered mag worden op de dag van de Heere Jezus."
                 },
                 {
                     "verse": 6,
@@ -934,8 +934,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Maar wie in zijn hart vaststaat, geen dwang voelt en zelf kan beslissen, en besloten heeft haar niet te trouwen, die doet goed.",
-                    "html": "Maar wie in zijn hart vaststaat, geen dwang voelt en zelf kan beslissen, en besloten heeft haar niet te trouwen, die doet goed."
+                    "text": "Maar wie in zijn hart vaststaat, geen dwang voelt en zelf kan beslissen, en besloten heeft zijn maagd ongetrouwd te houden, die doet goed.",
+                    "html": "Maar wie in zijn hart vaststaat, geen dwang voelt en zelf kan beslissen, en besloten heeft zijn maagd ongetrouwd te houden, die doet goed."
                 },
                 {
                     "verse": 38,
@@ -1691,8 +1691,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "De delen die wij het minst eervol vinden, geven wij juist extra eer. Wat wij liever bedekken, behandelen wij extra netjes.",
-                    "html": "De delen die wij het minst eervol vinden, geven wij juist extra eer. Wat wij liever bedekken, behandelen wij extra netjes."
+                    "text": "De delen die wij het minst eervol vinden, geven wij juist extra eer. En onze onsierlijke delen krijgen juist extra versiering.",
+                    "html": "De delen die wij het minst eervol vinden, geven wij juist extra eer. En onze onsierlijke delen krijgen juist extra versiering."
                 },
                 {
                     "verse": 24,
@@ -1752,8 +1752,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Stel dat ik de talen van mensen en engelen sprak, maar geen liefde had. Dan was ik een dreunende gong of een schelle cimbaal.",
-                    "html": "Stel dat ik de talen van mensen en engelen sprak, maar geen liefde had. Dan was ik een dreunende gong of een schelle cimbaal."
+                    "text": "Stel dat ik de talen van mensen en engelen sprak, maar geen liefde had. Dan was ik een klinkend stuk metaal of een luidende cimbaal geworden.",
+                    "html": "Stel dat ik de talen van mensen en engelen sprak, maar geen liefde had. Dan was ik een klinkend stuk metaal of een luidende cimbaal geworden."
                 },
                 {
                     "verse": 2,
@@ -1902,8 +1902,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Want als ik in een vreemde taal bid, bidt mijn geest wel, maar mijn verstand doet niets.",
-                    "html": "Want als ik in een vreemde taal bid, bidt mijn geest wel, maar mijn verstand doet niets."
+                    "text": "Want als ik in een vreemde taal bid, bidt mijn geest wel, maar mijn verstand blijft zonder vrucht.",
+                    "html": "Want als ik in een vreemde taal bid, bidt mijn geest wel, maar mijn verstand blijft zonder vrucht."
                 },
                 {
                     "verse": 15,
@@ -1937,8 +1937,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "In de wet staat geschreven: Ik zal tot dit volk spreken door mensen met vreemde talen en andere lippen. Toch zullen zij niet naar mij luisteren, zegt de Heere.",
-                    "html": "In de wet staat geschreven: <span class=\"god-speaks\"><i>Ik zal tot dit volk spreken door mensen met vreemde talen en andere lippen. Toch zullen zij niet naar mij luisteren, zegt de Heere.</i></span>"
+                    "text": "In de wet staat geschreven: Ik zal tot dit volk spreken door mensen met vreemde talen en andere lippen. Maar ook zo zullen zij niet naar mij luisteren, zegt de Heere.",
+                    "html": "In de wet staat geschreven: <span class=\"god-speaks\"><i>Ik zal tot dit volk spreken door mensen met vreemde talen en andere lippen. Maar ook zo zullen zij niet naar mij luisteren, zegt de Heere.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -1962,8 +1962,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Broeders, wat betekent dit? Als jullie samenkomen, heeft de een een lied, de ander onderwijs, een vreemde taal, een openbaring of een uitleg. Laat alles gebeuren tot opbouw.",
-                    "html": "Broeders, wat betekent dit? Als jullie samenkomen, heeft de een een lied, de ander onderwijs, een vreemde taal, een openbaring of een uitleg. Laat alles gebeuren tot opbouw."
+                    "text": "Wat dan, broeders? Als jullie samenkomen, heeft de een een lied, de ander onderwijs, een vreemde taal, een openbaring of een uitleg. Laat alles gebeuren tot opbouw.",
+                    "html": "Wat dan, broeders? Als jullie samenkomen, heeft de een een lied, de ander onderwijs, een vreemde taal, een openbaring of een uitleg. Laat alles gebeuren tot opbouw."
                 },
                 {
                     "verse": 27,
@@ -2176,8 +2176,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Daarna komt het einde. Dan geeft Hij het Koninkrijk over aan God de Vader, en dan doet Hij alle heerschappij, macht en kracht teniet.",
-                    "html": "Daarna komt het einde. Dan geeft Hij het Koninkrijk over aan God de Vader, en dan doet Hij alle heerschappij, macht en kracht teniet."
+                    "text": "Daarna komt het einde. Dan geeft Hij het Koninkrijk over aan God de Vader, nadat Hij alle heerschappij, macht en kracht heeft tenietgedaan.",
+                    "html": "Daarna komt het einde. Dan geeft Hij het Koninkrijk over aan God de Vader, nadat Hij alle heerschappij, macht en kracht heeft tenietgedaan."
                 },
                 {
                     "verse": 25,
@@ -2281,8 +2281,8 @@
                 },
                 {
                     "verse": 45,
-                    "text": "Zo staat er ook geschreven: De eerste mens, Adam, werd een levend wezen. De laatste Adam werd een levendmakende geest.",
-                    "html": "Zo staat er ook geschreven: <span class=\"direct-speech\"><i>De eerste mens, Adam, werd een levend wezen.</i></span> De laatste Adam werd een levendmakende geest."
+                    "text": "Zo staat er ook geschreven: De eerste mens, Adam, is een levende ziel geworden. De laatste Adam is een levendmakende Geest geworden.",
+                    "html": "Zo staat er ook geschreven: <span class=\"direct-speech\"><i>De eerste mens, Adam, is een levende ziel geworden.</i></span> De laatste Adam is een levendmakende Geest geworden."
                 },
                 {
                     "verse": 46,
@@ -2451,8 +2451,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Ik ben blij dat Stefanas, Fortunatus en Achaïkus gekomen zijn. Zij hebben goedgemaakt wat ik bij jullie miste.",
-                    "html": "Ik ben blij dat Stefanas, Fortunatus en Achaïkus gekomen zijn. Zij hebben goedgemaakt wat ik bij jullie miste."
+                    "text": "Ik ben blij dat Stefanas, Fortunatus en Achaïkus gekomen zijn. Zij hebben goedgemaakt dat ik jullie moest missen.",
+                    "html": "Ik ben blij dat Stefanas, Fortunatus en Achaïkus gekomen zijn. Zij hebben goedgemaakt dat ik jullie moest missen."
                 },
                 {
                     "verse": 18,

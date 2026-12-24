@@ -3,7 +3,7 @@
         "slug": "kolossenzen",
         "name": "Kolossenzen",
         "testament": "NT",
-        "order": 67
+        "order": 51
     },
     "chapters": [
         {
@@ -346,8 +346,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Dood dus wat aards in jullie is: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst.",
-                    "html": "Dood dus wat aards in jullie is: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst."
+                    "text": "Dood dus jullie leden die op de aarde zijn: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst.",
+                    "html": "Dood dus jullie leden die op de aarde zijn: ontucht, onreinheid, schaamteloze hartstocht, slechte begeerte en hebzucht, want dat is afgodendienst."
                 },
                 {
                     "verse": 6,
@@ -446,8 +446,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Wie onrecht doet, zal dat onrecht terugkrijgen. God kijkt namelijk niet naar de persoon.",
-                    "html": "Wie onrecht doet, zal dat onrecht terugkrijgen. God kijkt namelijk niet naar de persoon."
+                    "text": "Wie onrecht doet, zal dat onrecht terugkrijgen. God let namelijk niet op iemands aanzien.",
+                    "html": "Wie onrecht doet, zal dat onrecht terugkrijgen. God let namelijk niet op iemands aanzien."
                 }
             ]
         },

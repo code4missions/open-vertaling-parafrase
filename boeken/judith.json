@@ -3,7 +3,7 @@
         "slug": "judith",
         "name": "Judith",
         "testament": "AP",
-        "order": 43
+        "order": 70
     },
     "chapters": [
         {
@@ -1288,8 +1288,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Omdat ik, uw dienares, dit allemaal wist, ben ik bij hen weggevlucht, en God heeft mij gestuurd om samen met u dingen te doen waarover de hele wereld zich zal ontzetten, iedereen die ervan hoort.",
-                    "html": "<span class=\"direct-speech\"><i>Omdat ik, uw dienares, dit allemaal wist, ben ik bij hen weggevlucht, en God heeft mij gestuurd om samen met u dingen te doen waarover de hele wereld zich zal ontzetten, iedereen die ervan hoort.</i></span>"
+                    "text": "Omdat ik, uw dienares, dit allemaal wist, ben ik bij hen weggevlucht, en God heeft mij gestuurd om samen met u dingen te doen waarover de hele wereld verbijsterd zal zijn, iedereen die ervan hoort.",
+                    "html": "<span class=\"direct-speech\"><i>Omdat ik, uw dienares, dit allemaal wist, ben ik bij hen weggevlucht, en God heeft mij gestuurd om samen met u dingen te doen waarover de hele wereld verbijsterd zal zijn, iedereen die ervan hoort.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -1428,8 +1428,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Het hart van Holofernes raakte buiten zichzelf om haar, zijn ziel raakte in beroering en hij verlangde er hevig naar met haar samen te zijn. Vanaf de dag dat hij haar gezien had, zocht hij een goed moment om haar te verleiden.",
-                    "html": "Het hart van Holofernes raakte buiten zichzelf om haar, zijn ziel raakte in beroering en hij verlangde er hevig naar met haar samen te zijn. Vanaf de dag dat hij haar gezien had, zocht hij een goed moment om haar te verleiden."
+                    "text": "Het hart van Holofernes raakte in vervoering door haar, zijn ziel raakte in beroering en hij verlangde er hevig naar met haar samen te zijn. Vanaf de dag dat hij haar gezien had, zocht hij een goed moment om haar te verleiden.",
+                    "html": "Het hart van Holofernes raakte in vervoering door haar, zijn ziel raakte in beroering en hij verlangde er hevig naar met haar samen te zijn. Vanaf de dag dat hij haar gezien had, zocht hij een goed moment om haar te verleiden."
                 },
                 {
                     "verse": 17,
@@ -1577,8 +1577,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Heel het volk raakte diep ontzet. Zij bogen zich neer en aanbaden God.",
-                    "html": "Heel het volk raakte diep ontzet. Zij bogen zich neer en aanbaden God."
+                    "text": "Heel het volk raakte diep verbijsterd. Zij bogen zich neer en aanbaden God.",
+                    "html": "Heel het volk raakte diep verbijsterd. Zij bogen zich neer en aanbaden God."
                 },
                 {
                     "verse": 22,

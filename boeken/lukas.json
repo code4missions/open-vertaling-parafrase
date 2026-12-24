@@ -3,7 +3,7 @@
         "slug": "lukas",
         "name": "Lukas",
         "testament": "NT",
-        "order": 58
+        "order": 42
     },
     "chapters": [
         {
@@ -387,8 +387,8 @@
                 },
                 {
                     "verse": 70,
-                    "text": "Dat heeft Hij lang geleden al beloofd door de mond van Zijn heilige profeten.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Dat heeft Hij lang geleden al beloofd door de mond van Zijn heilige profeten.</i></span></i></span>"
+                    "text": "Zo heeft Hij gesproken door de mond van Zijn heilige profeten, die er vanaf het begin van de wereld zijn geweest.",
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Zo heeft Hij gesproken door de mond van Zijn heilige profeten, die er vanaf het begin van de wereld zijn geweest.</i></span></i></span>"
                 },
                 {
                     "verse": 71,
@@ -515,8 +515,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "De engel zei tegen hen: Wees niet bang. Ik breng jullie goed nieuws dat het hele volk grote blijdschap zal geven.",
-                    "html": "De engel zei tegen hen: <span class=\"angel-speaks\"><i>Wees niet bang. Ik breng jullie goed nieuws dat het hele volk grote blijdschap zal geven.</i></span>"
+                    "text": "De engel zei tegen hen: Wees niet bang. Ik breng jullie goed nieuws van grote blijdschap, die er voor het hele volk zal zijn.",
+                    "html": "De engel zei tegen hen: <span class=\"angel-speaks\"><i>Wees niet bang. Ik breng jullie goed nieuws van grote blijdschap, die er voor het hele volk zal zijn.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -859,8 +859,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "De Heilige Geest daalde in een zichtbare vorm als een duif op Hem neer. Uit de hemel klonk een stem: U bent mijn geliefde Zoon. In U vind ik vreugde.",
-                    "html": "De Heilige Geest daalde in een zichtbare vorm als een duif op Hem neer. Uit de hemel klonk een stem: <span class=\"god-speaks\"><i>U bent mijn geliefde Zoon. In U vind ik vreugde.</i></span>"
+                    "text": "De Heilige Geest daalde in een zichtbare vorm als een duif op Hem neer. Uit de hemel klonk een stem: U bent mijn geliefde Zoon. In U heb ik mijn welbehagen.",
+                    "html": "De Heilige Geest daalde in een zichtbare vorm als een duif op Hem neer. Uit de hemel klonk een stem: <span class=\"god-speaks\"><i>U bent mijn geliefde Zoon. In U heb ik mijn welbehagen.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -1078,8 +1078,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Jezus zei tegen hen: Jullie zullen vast dit spreekwoord tegen mij gebruiken: Dokter, genees Uzelf! Doe ook hier in Uw eigen stad wat wij in Kapernaüm hoorden.",
-                    "html": "Jezus zei tegen hen: <span class=\"god-speaks\"><i>Jullie zullen vast dit spreekwoord tegen mij gebruiken: <span class=\"direct-speech\"><i>Dokter, genees Uzelf! Doe ook hier in Uw eigen stad wat wij in Kapernaüm hoorden.</i></span></i></span>"
+                    "text": "Jezus zei tegen hen: Jullie zullen vast dit spreekwoord tegen mij gebruiken: Dokter, genees Uzelf! Wij hebben gehoord wat er allemaal in Kapernaüm gebeurd is. Doe dat ook hier, in Uw eigen stad.",
+                    "html": "Jezus zei tegen hen: <span class=\"god-speaks\"><i>Jullie zullen vast dit spreekwoord tegen mij gebruiken: <span class=\"direct-speech\"><i>Dokter, genees Uzelf! Wij hebben gehoord wat er allemaal in Kapernaüm gebeurd is. Doe dat ook hier, in Uw eigen stad.</i></span></i></span>"
                 },
                 {
                     "verse": 24,
@@ -1582,8 +1582,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Zegen de mensen die jullie vervloeken en bid voor de mensen die jullie slecht behandelen.",
-                    "html": "<span class=\"god-speaks\"><i>Zegen de mensen die jullie vervloeken en bid voor de mensen die jullie slecht behandelen.</i></span>"
+                    "text": "Zegen de mensen die jullie vervloeken en bid voor de mensen die jullie belasteren.",
+                    "html": "<span class=\"god-speaks\"><i>Zegen de mensen die jullie vervloeken en bid voor de mensen die jullie belasteren.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -1916,8 +1916,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "Een geldschieter had twee schuldenaars. De een was hem 500 penningen schuldig en de ander 50.",
-                    "html": "<span class=\"god-speaks\"><i>Een geldschieter had twee schuldenaars. De een was hem 500 penningen schuldig en de ander 50.</i></span>"
+                    "text": "Jezus zei: Een geldschieter had twee schuldenaars. De een was hem 500 penningen schuldig en de ander 50.",
+                    "html": "Jezus zei: <span class=\"god-speaks\"><i>Een geldschieter had twee schuldenaars. De een was hem 500 penningen schuldig en de ander 50.</i></span>"
                 },
                 {
                     "verse": 42,
@@ -2487,8 +2487,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Terwijl Petrus nog sprak, kwam er een wolk die hen overschaduwde. Toen ze in de wolk kwamen, werden ze bang.",
-                    "html": "Terwijl Petrus nog sprak, kwam er een wolk die hen overschaduwde. Toen ze in de wolk kwamen, werden ze bang."
+                    "text": "Terwijl Petrus nog sprak, kwam er een wolk die hen overschaduwde. De leerlingen werden bang toen Mozes en Elia in de wolk gingen.",
+                    "html": "Terwijl Petrus nog sprak, kwam er een wolk die hen overschaduwde. De leerlingen werden bang toen Mozes en Elia in de wolk gingen."
                 },
                 {
                     "verse": 35,
@@ -2806,13 +2806,13 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Toevallig kwam er een priester langs die weg. Hij zag de man liggen en liep in een boog om hem heen.",
-                    "html": "<span class=\"god-speaks\"><i>Toevallig kwam er een priester langs die weg. Hij zag de man liggen en liep in een boog om hem heen.</i></span>"
+                    "text": "Toevallig kwam er een priester langs die weg. Hij zag de man liggen en ging aan de overkant voorbij.",
+                    "html": "<span class=\"god-speaks\"><i>Toevallig kwam er een priester langs die weg. Hij zag de man liggen en ging aan de overkant voorbij.</i></span>"
                 },
                 {
                     "verse": 32,
-                    "text": "Even later kwam er een Leviet voorbij. Ook hij zag de man liggen en liep in een boog om hem heen.",
-                    "html": "<span class=\"god-speaks\"><i>Even later kwam er een Leviet voorbij. Ook hij zag de man liggen en liep in een boog om hem heen.</i></span>"
+                    "text": "Even later kwam er een Leviet voorbij. Ook hij zag de man liggen en ging aan de overkant voorbij.",
+                    "html": "<span class=\"god-speaks\"><i>Even later kwam er een Leviet voorbij. Ook hij zag de man liggen en ging aan de overkant voorbij.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -2836,8 +2836,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "De wetgeleerde zei: De man die medelijden met hem had. Toen zei Jezus tegen hem: Ga dan en doe hetzelfde.",
-                    "html": "De wetgeleerde zei: <span class=\"direct-speech\"><i>De man die medelijden met hem had.</i></span> Toen zei Jezus tegen hem: <span class=\"god-speaks\"><i>Ga dan en doe hetzelfde.</i></span>"
+                    "text": "De wetgeleerde zei: De man die hem barmhartigheid heeft bewezen. Toen zei Jezus tegen hem: Ga dan en doe hetzelfde.",
+                    "html": "De wetgeleerde zei: <span class=\"direct-speech\"><i>De man die hem barmhartigheid heeft bewezen.</i></span> Toen zei Jezus tegen hem: <span class=\"god-speaks\"><i>Ga dan en doe hetzelfde.</i></span>"
                 },
                 {
                     "verse": 38,
@@ -5557,8 +5557,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij nam een beker, sprak het dankgebed uit en zei: Neem deze en deel hem onder elkaar.",
-                    "html": "Hij nam een beker, sprak het dankgebed uit en zei: <span class=\"god-speaks\"><i>Neem deze en deel hem onder elkaar.</i></span>"
+                    "text": "Hij nam een beker, dankte en zei: Neem deze en deel hem onder elkaar.",
+                    "html": "Hij nam een beker, dankte en zei: <span class=\"god-speaks\"><i>Neem deze en deel hem onder elkaar.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -5567,8 +5567,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Hij nam brood, sprak het dankgebed uit, brak het en gaf het hun. Hij zei: Dit is mijn lichaam, dat voor jullie gegeven wordt. Doe dit om mij te gedenken.",
-                    "html": "Hij nam brood, sprak het dankgebed uit, brak het en gaf het hun. Hij zei: <span class=\"god-speaks\"><i>Dit is mijn lichaam, dat voor jullie gegeven wordt. Doe dit om mij te gedenken.</i></span>"
+                    "text": "Hij nam brood, dankte, brak het en gaf het hun. Hij zei: Dit is mijn lichaam, dat voor jullie gegeven wordt. Doe dit om mij te gedenken.",
+                    "html": "Hij nam brood, dankte, brak het en gaf het hun. Hij zei: <span class=\"god-speaks\"><i>Dit is mijn lichaam, dat voor jullie gegeven wordt. Doe dit om mij te gedenken.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -5597,8 +5597,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Hij zei tegen hen: De koningen van de volken heersen over hen. En wie macht heeft, laat zich weldoener noemen.",
-                    "html": "Hij zei tegen hen: <span class=\"god-speaks\"><i>De koningen van de volken heersen over hen. En wie macht heeft, laat zich weldoener noemen.</i></span>"
+                    "text": "Hij zei tegen hen: De koningen van de volken heersen over hen. En wie macht over hen heeft, wordt weldoener genoemd.",
+                    "html": "Hij zei tegen hen: <span class=\"god-speaks\"><i>De koningen van de volken heersen over hen. En wie macht over hen heeft, wordt weldoener genoemd.</i></span>"
                 },
                 {
                     "verse": 26,

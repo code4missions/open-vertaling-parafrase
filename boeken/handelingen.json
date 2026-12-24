@@ -3,7 +3,7 @@
         "slug": "handelingen",
         "name": "Handelingen",
         "testament": "NT",
-        "order": 60
+        "order": 44
     },
     "chapters": [
         {
@@ -111,8 +111,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Van het loon voor zijn onrecht heeft hij een stuk grond gekocht. Daar is hij voorover gevallen. Zijn lichaam is opengebarsten en al zijn ingewanden kwamen naar buiten.",
-                    "html": "<span class=\"direct-speech\"><i>Van het loon voor zijn onrecht heeft hij een stuk grond gekocht. Daar is hij voorover gevallen. Zijn lichaam is opengebarsten en al zijn ingewanden kwamen naar buiten.</i></span>"
+                    "text": "Door het loon voor zijn onrecht heeft hij een stuk grond verworven. Hij is voorover gevallen, zijn lichaam is opengebarsten en al zijn ingewanden kwamen naar buiten.",
+                    "html": "<span class=\"direct-speech\"><i>Door het loon voor zijn onrecht heeft hij een stuk grond verworven. Hij is voorover gevallen, zijn lichaam is opengebarsten en al zijn ingewanden kwamen naar buiten.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -361,8 +361,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Petrus zei tegen hen: Bekeer je, en laat je allemaal dopen in de Naam van Jezus Christus, zodat je zonden vergeven worden. Dan zullen jullie de gave van de Heilige Geest ontvangen.",
-                    "html": "Petrus zei tegen hen: <span class=\"direct-speech\"><i>Bekeer je, en laat je allemaal dopen in de Naam van Jezus Christus, zodat je zonden vergeven worden. Dan zullen jullie de gave van de Heilige Geest ontvangen.</i></span>"
+                    "text": "Petrus zei tegen hen: Bekeer je, en laat je allemaal dopen in de Naam van Jezus Christus, tot vergeving van je zonden. Dan zullen jullie de gave van de Heilige Geest ontvangen.",
+                    "html": "Petrus zei tegen hen: <span class=\"direct-speech\"><i>Bekeer je, en laat je allemaal dopen in de Naam van Jezus Christus, tot vergeving van je zonden. Dan zullen jullie de gave van de Heilige Geest ontvangen.</i></span>"
                 },
                 {
                     "verse": 39,
@@ -517,13 +517,13 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Kom daarom tot inkeer en bekeer je, zodat jullie zonden worden uitgewist. Dan zullen er tijden van verkwikking komen van de Heere.",
-                    "html": "<span class=\"direct-speech\"><i>Kom daarom tot inkeer en bekeer je, zodat jullie zonden worden uitgewist. Dan zullen er tijden van verkwikking komen van de Heere.</i></span>"
+                    "text": "Kom daarom tot inkeer en bekeer je, zodat jullie zonden worden uitgewist wanneer de tijden van verkwikking komen van de Heere,",
+                    "html": "<span class=\"direct-speech\"><i>Kom daarom tot inkeer en bekeer je, zodat jullie zonden worden uitgewist wanneer de tijden van verkwikking komen van de Heere,</i></span>"
                 },
                 {
                     "verse": 20,
-                    "text": "Dan zal Hij Jezus Christus sturen, die van tevoren aan jullie is aangekondigd.",
-                    "html": "<span class=\"direct-speech\"><i>Dan zal Hij Jezus Christus sturen, die van tevoren aan jullie is aangekondigd.</i></span>"
+                    "text": "en Hij Jezus Christus stuurt, die van tevoren aan jullie is aangekondigd.",
+                    "html": "<span class=\"direct-speech\"><i>en Hij Jezus Christus stuurt, die van tevoren aan jullie is aangekondigd.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -1365,8 +1365,8 @@
                 },
                 {
                     "verse": 51,
-                    "text": "Jullie zijn koppig en jullie hart en oren staan niet open voor God. Jullie verzetten je altijd tegen de Heilige Geest, net als jullie voorouders.",
-                    "html": "<span class=\"direct-speech\"><i>Jullie zijn koppig en jullie hart en oren staan niet open voor God. Jullie verzetten je altijd tegen de Heilige Geest, net als jullie voorouders.</i></span>"
+                    "text": "Jullie zijn koppig en onbesneden van hart en oren. Jullie verzetten je altijd tegen de Heilige Geest, net als jullie voorouders.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie zijn koppig en onbesneden van hart en oren. Jullie verzetten je altijd tegen de Heilige Geest, net als jullie voorouders.</i></span>"
                 },
                 {
                     "verse": 52,
@@ -1764,8 +1764,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Maar Saulus werd steeds sterker. Hij overtuigde de Joden in Damaskus en bewees dat Jezus de Christus is.",
-                    "html": "Maar Saulus werd steeds sterker. Hij overtuigde de Joden in Damaskus en bewees dat Jezus de Christus is."
+                    "text": "Maar Saulus werd steeds sterker. Hij bracht de Joden in Damaskus in verwarring door te bewijzen dat Jezus de Christus is.",
+                    "html": "Maar Saulus werd steeds sterker. Hij bracht de Joden in Damaskus in verwarring door te bewijzen dat Jezus de Christus is."
                 },
                 {
                     "verse": 23,
@@ -2063,8 +2063,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Toen begon Petrus te spreken. Hij zei: Ik begrijp nu echt dat God geen onderscheid maakt tussen mensen.",
-                    "html": "Toen begon Petrus te spreken. Hij zei: <span class=\"direct-speech\"><i>Ik begrijp nu echt dat God geen onderscheid maakt tussen mensen.</i></span>"
+                    "text": "Toen begon Petrus te spreken. Hij zei: Ik begrijp nu echt dat God niet let op iemands aanzien.",
+                    "html": "Toen begon Petrus te spreken. Hij zei: <span class=\"direct-speech\"><i>Ik begrijp nu echt dat God niet let op iemands aanzien.</i></span>"
                 },
                 {
                     "verse": 35,
@@ -2804,8 +2804,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Zij noemden Barnabas Jupiter en Paulus Mercurius, omdat hij het woord voerde.",
-                    "html": "Zij noemden Barnabas Jupiter en Paulus Mercurius, omdat hij het woord voerde."
+                    "text": "Zij noemden Barnabas Zeus en Paulus Hermes, omdat hij het woord voerde.",
+                    "html": "Zij noemden Barnabas Zeus en Paulus Hermes, omdat hij het woord voerde."
                 },
                 {
                     "verse": 13,
@@ -3412,8 +3412,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Deze mensen waren welwillender dan die in Thessalonica. Zij namen het woord met grote bereidheid aan en onderzochten elke dag de Schriften om te zien of het klopte.",
-                    "html": "Deze mensen waren welwillender dan die in Thessalonica. Zij namen het woord met grote bereidheid aan en onderzochten elke dag de Schriften om te zien of het klopte."
+                    "text": "Deze mensen waren edeler van hart dan die in Thessalonica. Zij namen het woord met grote bereidheid aan en onderzochten elke dag de Schriften om te zien of het klopte.",
+                    "html": "Deze mensen waren edeler van hart dan die in Thessalonica. Zij namen het woord met grote bereidheid aan en onderzochten elke dag de Schriften om te zien of het klopte."
                 },
                 {
                     "verse": 12,
@@ -3862,8 +3862,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Ook een paar bestuurders van Asia die zijn vrienden waren, stuurden hem een bericht. Zij vroegen hem niet naar het theater te gaan.",
-                    "html": "Ook een paar bestuurders van Asia die zijn vrienden waren, stuurden hem een bericht. Zij vroegen hem niet naar het theater te gaan."
+                    "text": "Ook een paar leiders van Asia die zijn vrienden waren, stuurden hem een bericht. Zij vroegen hem niet naar het theater te gaan.",
+                    "html": "Ook een paar leiders van Asia die zijn vrienden waren, stuurden hem een bericht. Zij vroegen hem niet naar het theater te gaan."
                 },
                 {
                     "verse": 32,
@@ -3972,8 +3972,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Een jonge man die Eutychus heette, zat in het raam. Paulus sprak lang, en hij viel in een diepe slaap. Door die slaap viel hij van de derde verdieping naar beneden. Hij werd dood opgepakt.",
-                    "html": "Een jonge man die Eutychus heette, zat in het raam. Paulus sprak lang, en hij viel in een diepe slaap. Door die slaap viel hij van de derde verdieping naar beneden. Hij werd dood opgepakt."
+                    "text": "Een jonge man die Eutychus heette, zat in het raam. Omdat Paulus lang sprak, viel de jonge man in een diepe slaap. Door die slaap viel hij van de derde verdieping naar beneden. Hij werd dood opgepakt.",
+                    "html": "Een jonge man die Eutychus heette, zat in het raam. Omdat Paulus lang sprak, viel de jonge man in een diepe slaap. Door die slaap viel hij van de derde verdieping naar beneden. Hij werd dood opgepakt."
                 },
                 {
                     "verse": 10,
@@ -5503,8 +5503,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had Castor en Pollux als teken.",
-                    "html": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had Castor en Pollux als teken."
+                    "text": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had de zonen van Zeus, Castor en Pollux, als teken.",
+                    "html": "Na drie maanden voeren wij weg met een schip uit Alexandrië dat op het eiland overwinterd had. Het had de zonen van Zeus, Castor en Pollux, als teken."
                 },
                 {
                     "verse": 12,

@@ -1734,13 +1734,13 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Valt zo'n dood dier in een aardewerken pot, dan wordt alles wat erin zit onrein. Jullie moeten de pot breken.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Valt zo'n dood dier in een aardewerken pot, dan wordt alles wat erin zit onrein. Jullie moeten de pot breken.</i></span></i></span>"
+                    "text": "Valt een van deze dieren in een aardewerken pot, dan wordt alles wat erin zit onrein. Jullie moeten de pot breken.",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Valt een van deze dieren in een aardewerken pot, dan wordt alles wat erin zit onrein. Jullie moeten de pot breken.</i></span></i></span>"
                 },
                 {
                     "verse": 34,
-                    "text": "Al het voedsel waarop water komt, wordt onrein. Ook iedere drank in een daardoor onrein geworden vat wordt onrein.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Al het voedsel waarop water komt, wordt onrein. Ook iedere drank in een daardoor onrein geworden vat wordt onrein.</i></span></i></span>"
+                    "text": "Al het voedsel waarop water komt, wordt onrein. Ook iedere drank in een vat dat door zo'n dier onrein is geworden, wordt onrein.",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Al het voedsel waarop water komt, wordt onrein. Ook iedere drank in een vat dat door zo'n dier onrein is geworden, wordt onrein.</i></span></i></span>"
                 },
                 {
                     "verse": 35,
@@ -1942,8 +1942,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "De priester kan een witte zwelling zien waardoor het haar wit is geworden en waarin rauw, levend vlees zichtbaar is.",
-                    "html": "<span class=\"god-speaks\"><i>De priester kan een witte zwelling zien waardoor het haar wit is geworden en waarin rauw, levend vlees zichtbaar is.</i></span>"
+                    "text": "De priester kan een witte zwelling zien waardoor het haar wit is geworden en waarin gezond, levend vlees zichtbaar is.",
+                    "html": "<span class=\"god-speaks\"><i>De priester kan een witte zwelling zien waardoor het haar wit is geworden en waarin gezond, levend vlees zichtbaar is.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -3112,8 +3112,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Heb geen seksuele omgang met een vrouw en ook niet met haar dochter. Heb ook geen seksuele omgang met een kleindochter van haar, via haar zoon of dochter. Zij zijn bloedverwanten. Dat zou een schandelijke daad zijn.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Heb geen seksuele omgang met een vrouw en ook niet met haar dochter. Heb ook geen seksuele omgang met een kleindochter van haar, via haar zoon of dochter. Zij zijn bloedverwanten. Dat zou een schandelijke daad zijn.</i></span></i></span>"
+                    "text": "Heb geen seksuele omgang met zowel een vrouw als haar dochter. Heb ook geen seksuele omgang met een kleindochter van haar, via haar zoon of dochter. Zij zijn bloedverwanten. Dat zou een schandelijke daad zijn.",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Heb geen seksuele omgang met zowel een vrouw als haar dochter. Heb ook geen seksuele omgang met een kleindochter van haar, via haar zoon of dochter. Zij zijn bloedverwanten. Dat zou een schandelijke daad zijn.</i></span></i></span>"
                 },
                 {
                     "verse": 18,

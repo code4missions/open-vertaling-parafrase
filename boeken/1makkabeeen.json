@@ -3,7 +3,7 @@
         "slug": "1makkabeeen",
         "name": "1 Makkabeeën",
         "testament": "AP",
-        "order": 53
+        "order": 80
     },
     "chapters": [
         {
@@ -273,8 +273,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "dat zij de brandoffers, het graanoffer en het drankoffer uit het heiligdom moesten weren,",
-                    "html": "dat zij de brandoffers, het graanoffer en het drankoffer uit het heiligdom moesten weren,"
+                    "text": "dat zij de brandoffers, de offers en het drankoffer uit het heiligdom moesten weren,",
+                    "html": "dat zij de brandoffers, de offers en het drankoffer uit het heiligdom moesten weren,"
                 },
                 {
                     "verse": 49,
@@ -869,8 +869,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Judas zei: Het kan makkelijk gebeuren dat velen in de handen van weinigen worden gesloten. Voor de hemel maakt het geen verschil of Hij redt door velen of door weinigen.",
-                    "html": "Judas zei: <span class=\"direct-speech\"><i>Het kan makkelijk gebeuren dat velen in de handen van weinigen worden gesloten. Voor de hemel maakt het geen verschil of Hij redt door velen of door weinigen.</i></span>"
+                    "text": "Judas zei: Het kan makkelijk gebeuren dat velen in de handen van weinigen worden ingesloten. Voor de hemel maakt het geen verschil of Hij redt door velen of door weinigen.",
+                    "html": "Judas zei: <span class=\"direct-speech\"><i>Het kan makkelijk gebeuren dat velen in de handen van weinigen worden ingesloten. Voor de hemel maakt het geen verschil of Hij redt door velen of door weinigen.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -1659,13 +1659,13 @@
                 },
                 {
                     "verse": 43,
-                    "text": "Hij was de eerste die de beek overstak naar hen toe, en heel zijn volk kwam achter hem aan. Alle volken werden voor hem vermorzeld. Zij gooiden hun wapens weg en vluchtten het heilige bos in dat in Karnaïm stond.",
-                    "html": "Hij was de eerste die de beek overstak naar hen toe, en heel zijn volk kwam achter hem aan. Alle volken werden voor hem vermorzeld. Zij gooiden hun wapens weg en vluchtten het heilige bos in dat in Karnaïm stond."
+                    "text": "Hij was de eerste die de beek overstak naar hen toe, en heel zijn volk kwam achter hem aan. Alle volken werden voor hem vermorzeld. Zij gooiden hun wapens weg en vluchtten het bos in dat in Karnaïm stond.",
+                    "html": "Hij was de eerste die de beek overstak naar hen toe, en heel zijn volk kwam achter hem aan. Alle volken werden voor hem vermorzeld. Zij gooiden hun wapens weg en vluchtten het bos in dat in Karnaïm stond."
                 },
                 {
                     "verse": 44,
-                    "text": "Zij namen de stad in en staken dat heilige bos in brand en verbrandden het met vuur, met iedereen die erin was. Karnaïm werd omvergeworpen, en zij konden niet meer standhouden tegenover Judas.",
-                    "html": "Zij namen de stad in en staken dat heilige bos in brand en verbrandden het met vuur, met iedereen die erin was. Karnaïm werd omvergeworpen, en zij konden niet meer standhouden tegenover Judas."
+                    "text": "Zij namen de stad in en staken het bos in brand en verbrandden het met vuur, met iedereen die erin was. Karnaïm werd omvergeworpen, en zij konden niet meer standhouden tegenover Judas.",
+                    "html": "Zij namen de stad in en staken het bos in brand en verbrandden het met vuur, met iedereen die erin was. Karnaïm werd omvergeworpen, en zij konden niet meer standhouden tegenover Judas."
                 },
                 {
                     "verse": 45,
@@ -2450,8 +2450,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "En dat zij Filippus en Perseus, koningen van Macedonië, en wie tegen hen in opstand gekomen waren, vermorzeld en overwonnen hadden.",
-                    "html": "En dat zij Filippus en Perseus, koningen van Macedonië, en wie tegen hen in opstand gekomen waren, vermorzeld en overwonnen hadden."
+                    "text": "En dat zij Filippus en Perseus, koningen van Macedonië, en wie tegen hen opgestaan waren, vermorzeld en overwonnen hadden.",
+                    "html": "En dat zij Filippus en Perseus, koningen van Macedonië, en wie tegen hen opgestaan waren, vermorzeld en overwonnen hadden."
                 },
                 {
                     "verse": 6,
@@ -4997,8 +4997,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Maar nu ben ik oud geworden, en jullie zijn nu op de leeftijd om dit werk van ontferming te doen. Neem dan de plaats in van mij en van mijn broers. Trek op en vecht voor ons volk. En laat de hulp uit de hemel met jullie zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Maar nu ben ik oud geworden, en jullie zijn nu op de leeftijd om dit werk van ontferming te doen. Neem dan de plaats in van mij en van mijn broers. Trek op en vecht voor ons volk. En laat de hulp uit de hemel met jullie zijn.</i></span>"
+                    "text": "Maar nu ben ik oud geworden, en jullie zijn nu op de leeftijd om dit werk van ontferming te doen. Neem dan de plaats in van mij en van mijn broer. Trek op en vecht voor ons volk. En laat de hulp uit de hemel met jullie zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Maar nu ben ik oud geworden, en jullie zijn nu op de leeftijd om dit werk van ontferming te doen. Neem dan de plaats in van mij en van mijn broer. Trek op en vecht voor ons volk. En laat de hulp uit de hemel met jullie zijn.</i></span>"
                 },
                 {
                     "verse": 4,

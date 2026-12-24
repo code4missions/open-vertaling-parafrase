@@ -3,7 +3,7 @@
         "slug": "hebreeen",
         "name": "Hebreeën",
         "testament": "NT",
-        "order": 74
+        "order": 58
     },
     "chapters": [
         {
@@ -153,13 +153,13 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Het paste bij God, om wie en door wie alles bestaat, dat Hij veel kinderen tot heerlijkheid zou brengen. Hij heiligde de Leidsman van hun redding door lijden.",
-                    "html": "Het paste bij God, om wie en door wie alles bestaat, dat Hij veel kinderen tot heerlijkheid zou brengen. Hij heiligde de Leidsman van hun redding door lijden."
+                    "text": "God, om wie en door wie alles bestaat, brengt veel kinderen tot heerlijkheid. Het paste bij Hem dat Hij de Leidsman van hun redding door lijden zou heiligen.",
+                    "html": "God, om wie en door wie alles bestaat, brengt veel kinderen tot heerlijkheid. Het paste bij Hem dat Hij de Leidsman van hun redding door lijden zou heiligen."
                 },
                 {
                     "verse": 11,
-                    "text": "Hij die heiligt en zij die geheiligd worden, zijn namelijk allemaal uit Eén. Daarom noemt Hij hen zonder schaamte Zijn broers.",
-                    "html": "Hij die heiligt en zij die geheiligd worden, zijn namelijk allemaal uit Eén. Daarom noemt Hij hen zonder schaamte Zijn broers."
+                    "text": "Hij die heiligt en zij die geheiligd worden, zijn namelijk allemaal uit één. Daarom noemt Hij hen zonder schaamte Zijn broers.",
+                    "html": "Hij die heiligt en zij die geheiligd worden, zijn namelijk allemaal uit één. Daarom noemt Hij hen zonder schaamte Zijn broers."
                 },
                 {
                     "verse": 12,
@@ -908,13 +908,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Die tent is een beeld voor deze tijd. Er worden gaven en offers gebracht, maar die kunnen de dienaar naar het geweten niet heiligen.",
-                    "html": "Die tent is een beeld voor deze tijd. Er worden gaven en offers gebracht, maar die kunnen de dienaar naar het geweten niet heiligen."
+                    "text": "Die tent was een beeld voor de tijd van toen. Er werden gaven en offers gebracht, maar die konden de dienaar naar het geweten niet heiligen.",
+                    "html": "Die tent was een beeld voor de tijd van toen. Er werden gaven en offers gebracht, maar die konden de dienaar naar het geweten niet heiligen."
                 },
                 {
                     "verse": 10,
-                    "text": "Het gaat alleen om eten en drinken en allerlei wassingen en regels voor het lichaam, opgelegd tot de tijd van de verbetering.",
-                    "html": "Het gaat alleen om eten en drinken en allerlei wassingen en regels voor het lichaam, opgelegd tot de tijd van de verbetering."
+                    "text": "Het ging alleen om eten en drinken en allerlei wassingen en regels voor het lichaam, opgelegd tot de tijd van de verbetering.",
+                    "html": "Het ging alleen om eten en drinken en allerlei wassingen en regels voor het lichaam, opgelegd tot de tijd van de verbetering."
                 },
                 {
                     "verse": 11,
@@ -1332,8 +1332,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Tegen hem was gezegd: Alleen het nageslacht van Izak telt als jouw nageslacht. Hij dacht namelijk dat God hem zelfs uit de doden kon opwekken.",
-                    "html": "Tegen hem was gezegd: <span class=\"god-speaks\"><i>Alleen het nageslacht van Izak telt als jouw nageslacht. Hij dacht namelijk dat God hem zelfs uit de doden kon opwekken.</i></span>"
+                    "text": "Tegen hem was gezegd: In Izak zal jouw nageslacht genoemd worden. Hij dacht namelijk dat God hem zelfs uit de doden kon opwekken.",
+                    "html": "Tegen hem was gezegd: <span class=\"god-speaks\"><i>In Izak zal jouw nageslacht genoemd worden. Hij dacht namelijk dat God hem zelfs uit de doden kon opwekken.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -1652,8 +1652,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Wees niet geldzuchtig en tevreden met wat je hebt. Hij heeft namelijk gezegd: Ik zal je niet begeven en ik zal je niet verlaten.",
-                    "html": "Wees niet geldzuchtig en tevreden met wat je hebt. Hij heeft namelijk gezegd: <span class=\"god-speaks\"><i>Ik zal je niet begeven en ik zal je niet verlaten.</i></span>"
+                    "text": "Wees niet geldzuchtig, maar wees tevreden met wat je hebt. Hij heeft namelijk gezegd: Ik zal je niet begeven en ik zal je niet verlaten.",
+                    "html": "Wees niet geldzuchtig, maar wees tevreden met wat je hebt. Hij heeft namelijk gezegd: <span class=\"god-speaks\"><i>Ik zal je niet begeven en ik zal je niet verlaten.</i></span>"
                 },
                 {
                     "verse": 6,

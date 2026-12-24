@@ -3,7 +3,7 @@
         "slug": "openbaring",
         "name": "Openbaring",
         "testament": "NT",
-        "order": 82
+        "order": 66
     },
     "chapters": [
         {
@@ -211,8 +211,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar ik heb een paar dingen tegen je. Bij jou zijn mensen die vasthouden aan de leer van Bileam. Hij leerde Balak hoe hij de Israëlieten kon laten struikelen, zodat zij offervlees zouden eten en ontucht plegen.",
-                    "html": "<span class=\"god-speaks\"><i>Maar ik heb een paar dingen tegen je. Bij jou zijn mensen die vasthouden aan de leer van Bileam. Hij leerde Balak hoe hij de Israëlieten kon laten struikelen, zodat zij offervlees zouden eten en ontucht plegen.</i></span>"
+                    "text": "Maar ik heb een paar dingen tegen je. Bij jou zijn mensen die vasthouden aan de leer van Bileam. Hij leerde Balak hoe hij de Israëlieten kon laten struikelen, zodat zij afgodenoffers zouden eten en ontucht plegen.",
+                    "html": "<span class=\"god-speaks\"><i>Maar ik heb een paar dingen tegen je. Bij jou zijn mensen die vasthouden aan de leer van Bileam. Hij leerde Balak hoe hij de Israëlieten kon laten struikelen, zodat zij afgodenoffers zouden eten en ontucht plegen.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -261,8 +261,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Maar tegen jullie en tegen de anderen in Thyatira zeg ik dit. Jullie hebben deze leer niet en kennen de diepten van de satan niet, zoals zij dat noemen. Ik leg jullie geen andere last op.",
-                    "html": "<span class=\"god-speaks\"><i>Maar tegen jullie en tegen de anderen in Thyatira zeg ik dit. Jullie hebben deze leer niet en kennen de diepten van de satan niet, zoals zij dat noemen. Ik leg jullie geen andere last op.</i></span>"
+                    "text": "Maar tegen jullie en tegen de anderen in Thyatira, tegen allen die deze leer niet hebben en de diepten van de satan niet kennen, zoals zij dat noemen, zeg ik: Ik leg jullie geen andere last op.",
+                    "html": "<span class=\"god-speaks\"><i>Maar tegen jullie en tegen de anderen in Thyatira, tegen allen die deze leer niet hebben en de diepten van de satan niet kennen, zoals zij dat noemen, zeg ik: Ik leg jullie geen andere last op.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -791,8 +791,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Het Lam midden voor de troon zal hen weiden en hen leiden naar bronnen van levend water. En God zal alle tranen van hun ogen afwissen.",
-                    "html": "<span class=\"direct-speech\"><i>Het Lam midden voor de troon zal hen weiden en hen leiden naar bronnen van levend water. En God zal alle tranen van hun ogen afwissen.</i></span>"
+                    "text": "Het Lam, dat in het midden van de troon is, zal hen weiden en hen leiden naar bronnen van levend water. En God zal alle tranen van hun ogen afwissen.",
+                    "html": "<span class=\"direct-speech\"><i>Het Lam, dat in het midden van de troon is, zal hen weiden en hen leiden naar bronnen van levend water. En God zal alle tranen van hun ogen afwissen.</i></span>"
                 }
             ]
         },
@@ -1506,8 +1506,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Een andere engel kwam uit de tempel en riep met luide stem tegen Hem die op de wolk zat: Sla Uw zeis erin en maai. Het uur om te maaien is gekomen, want de oogst van de aarde is rijp.",
-                    "html": "Een andere engel kwam uit de tempel en riep met luide stem tegen Hem die op de wolk zat: <span class=\"angel-speaks\"><i>Sla Uw zeis erin en maai. Het uur om te maaien is gekomen, want de oogst van de aarde is rijp.</i></span>"
+                    "text": "Een andere engel kwam uit de tempel en riep met luide stem tegen Hem die op de wolk zat: Sla Uw sikkel erin en maai. Het uur om te maaien is gekomen, want de oogst van de aarde is rijp.",
+                    "html": "Een andere engel kwam uit de tempel en riep met luide stem tegen Hem die op de wolk zat: <span class=\"angel-speaks\"><i>Sla Uw sikkel erin en maai. Het uur om te maaien is gekomen, want de oogst van de aarde is rijp.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -1521,13 +1521,13 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En er kwam een engel bij het altaar vandaan, die macht had over het vuur. Hij riep luid tegen de engel met de scherpe zeis: Sla je zeis erin en snijd de trossen van de wijngaard van de aarde af. De druiven zijn namelijk rijp.",
-                    "html": "En er kwam een engel bij het altaar vandaan, die macht had over het vuur. Hij riep luid tegen de engel met de scherpe zeis: <span class=\"angel-speaks\"><i>Sla je zeis erin en snijd de trossen van de wijngaard van de aarde af. De druiven zijn namelijk rijp.</i></span>"
+                    "text": "En er kwam een engel bij het altaar vandaan, die macht had over het vuur. Hij riep luid tegen de engel met de scherpe sikkel: Sla je sikkel erin en snijd de trossen van de wijngaard van de aarde af. De druiven zijn namelijk rijp.",
+                    "html": "En er kwam een engel bij het altaar vandaan, die macht had over het vuur. Hij riep luid tegen de engel met de scherpe sikkel: <span class=\"angel-speaks\"><i>Sla je sikkel erin en snijd de trossen van de wijngaard van de aarde af. De druiven zijn namelijk rijp.</i></span>"
                 },
                 {
                     "verse": 19,
-                    "text": "De engel sloeg zijn zeis in de aarde en sneed de druiven van de wijngaard van de aarde af. Hij gooide ze in de grote perskuip van de toorn van God.",
-                    "html": "De engel sloeg zijn zeis in de aarde en sneed de druiven van de wijngaard van de aarde af. Hij gooide ze in de grote perskuip van de toorn van God."
+                    "text": "De engel sloeg zijn sikkel in de aarde en sneed de druiven van de wijngaard van de aarde af. Hij gooide ze in de grote perskuip van de toorn van God.",
+                    "html": "De engel sloeg zijn sikkel in de aarde en sneed de druiven van de wijngaard van de aarde af. Hij gooide ze in de grote perskuip van de toorn van God."
                 },
                 {
                     "verse": 20,
@@ -1663,13 +1663,13 @@
                 },
                 {
                     "verse": 8,
-                    "text": "De vierde engel goot zijn schaal uit op de zon. Die kreeg de macht om de mensen te verbranden met vuur.",
-                    "html": "De vierde engel goot zijn schaal uit op de zon. Die kreeg de macht om de mensen te verbranden met vuur."
+                    "text": "De vierde engel goot zijn schaal uit op de zon. Die kreeg de macht om de mensen te verschroeien met vuur.",
+                    "html": "De vierde engel goot zijn schaal uit op de zon. Die kreeg de macht om de mensen te verschroeien met vuur."
                 },
                 {
                     "verse": 9,
-                    "text": "De mensen verbrandden in de grote hitte. Zij lasterden de Naam van God, die macht heeft over deze plagen. En zij bekeerden zich niet om Hem eer te geven.",
-                    "html": "De mensen verbrandden in de grote hitte. Zij lasterden de Naam van God, die macht heeft over deze plagen. En zij bekeerden zich niet om Hem eer te geven."
+                    "text": "De mensen werden verschroeid door de grote hitte. Zij lasterden de Naam van God, die macht heeft over deze plagen. En zij bekeerden zich niet om Hem eer te geven.",
+                    "html": "De mensen werden verschroeid door de grote hitte. Zij lasterden de Naam van God, die macht heeft over deze plagen. En zij bekeerden zich niet om Hem eer te geven."
                 },
                 {
                     "verse": 10,
@@ -1703,8 +1703,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "En zij verzamelden hen op de plaats die in het Hebreeuws Harmagedon heet.",
-                    "html": "En zij verzamelden hen op de plaats die in het Hebreeuws Harmagedon heet."
+                    "text": "En zij verzamelden hen op de plaats die in het Hebreeuws Armageddon heet.",
+                    "html": "En zij verzamelden hen op de plaats die in het Hebreeuws Armageddon heet."
                 },
                 {
                     "verse": 17,
@@ -1749,8 +1749,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Een van de zeven engelen met de zeven schalen kwam bij mij. Hij zei: Kom, dan laat ik je het oordeel zien over de grote hoer, die aan veel water zit.",
-                    "html": "Een van de zeven engelen met de zeven schalen kwam bij mij. Hij zei: <span class=\"angel-speaks\"><i>Kom, dan laat ik je het oordeel zien over de grote hoer, die aan veel water zit.</i></span>"
+                    "text": "Een van de zeven engelen met de zeven schalen kwam bij mij. Hij zei: Kom, dan laat ik je het oordeel zien over de grote hoer, die op vele wateren zit.",
+                    "html": "Een van de zeven engelen met de zeven schalen kwam bij mij. Hij zei: <span class=\"angel-speaks\"><i>Kom, dan laat ik je het oordeel zien over de grote hoer, die op vele wateren zit.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -1784,8 +1784,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Het beest dat je zag, was en is niet. Het zal opkomen uit de afgrond en naar het verderf gaan. Wie op de aarde wonen, zullen verbaasd zijn als zij het beest zien, dat was en niet is, hoewel het is. Hun naam staat niet in het boek van het leven, vanaf de grondlegging van de wereld.",
-                    "html": "<span class=\"angel-speaks\"><i>Het beest dat je zag, was en is niet. Het zal opkomen uit de afgrond en naar het verderf gaan. Wie op de aarde wonen, zullen verbaasd zijn als zij het beest zien, dat was en niet is, hoewel het is. Hun naam staat niet in het boek van het leven, vanaf de grondlegging van de wereld.</i></span>"
+                    "text": "Het beest dat je zag, was en is niet. Het zal opkomen uit de afgrond en naar het verderf gaan. Wie op de aarde wonen en van wie de naam niet vanaf de grondlegging van de wereld in het boek van het leven staat, zullen verbaasd zijn als zij het beest zien, dat was en niet is, hoewel het is.",
+                    "html": "<span class=\"angel-speaks\"><i>Het beest dat je zag, was en is niet. Het zal opkomen uit de afgrond en naar het verderf gaan. Wie op de aarde wonen en van wie de naam niet vanaf de grondlegging van de wereld in het boek van het leven staat, zullen verbaasd zijn als zij het beest zien, dat was en niet is, hoewel het is.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -1814,8 +1814,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Zij zullen strijden tegen het Lam, en het Lam zal hen overwinnen, want Hij is de Heere van de heren en de Koning van de koningen. En zij die bij Hem zijn, zijn de geroepenen, uitverkorenen en gelovigen.",
-                    "html": "<span class=\"angel-speaks\"><i>Zij zullen strijden tegen het Lam, en het Lam zal hen overwinnen, want Hij is de Heere van de heren en de Koning van de koningen. En zij die bij Hem zijn, zijn de geroepenen, uitverkorenen en gelovigen.</i></span>"
+                    "text": "Zij zullen strijden tegen het Lam, en het Lam zal hen overwinnen, want Hij is de Heere van de heren en de Koning van de koningen. En met Hem overwinnen zij die bij Hem zijn: de geroepenen, uitverkorenen en gelovigen.",
+                    "html": "<span class=\"angel-speaks\"><i>Zij zullen strijden tegen het Lam, en het Lam zal hen overwinnen, want Hij is de Heere van de heren en de Koning van de koningen. En met Hem overwinnen zij die bij Hem zijn: de geroepenen, uitverkorenen en gelovigen.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -1919,8 +1919,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Ook kaneel, reukwerk, mirre en wierook, wijn, olie, meel en tarwe. Ook lastdieren en schapen, paarden en wagens, en lichamen en zielen van mensen.",
-                    "html": "Ook kaneel, reukwerk, mirre en wierook, wijn, olie, meel en tarwe. Ook lastdieren en schapen, paarden en wagens, en lichamen en zielen van mensen."
+                    "text": "Ook kaneel, reukwerk, geurige zalf en wierook, wijn, olie, meel en tarwe. Ook lastdieren en schapen, paarden en wagens, en lichamen en zielen van mensen.",
+                    "html": "Ook kaneel, reukwerk, geurige zalf en wierook, wijn, olie, meel en tarwe. Ook lastdieren en schapen, paarden en wagens, en lichamen en zielen van mensen."
                 },
                 {
                     "verse": 14,
@@ -2375,8 +2375,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Midden op de straat van de stad, aan weerskanten van de rivier, stond de boom van het leven. Die geeft twaalf keer vrucht, elke maand opnieuw. De bladeren van de boom zijn tot genezing van de volken.",
-                    "html": "Midden op de straat van de stad, aan weerskanten van de rivier, stond de boom van het leven. Die geeft twaalf keer vrucht, elke maand opnieuw. De bladeren van de boom zijn tot genezing van de volken."
+                    "text": "Midden op de straat van de stad, aan weerskanten van de rivier, stond de boom van het leven. Die brengt twaalf vruchten voort en geeft van maand tot maand zijn vrucht. De bladeren van de boom zijn tot genezing van de volken.",
+                    "html": "Midden op de straat van de stad, aan weerskanten van de rivier, stond de boom van het leven. Die brengt twaalf vruchten voort en geeft van maand tot maand zijn vrucht. De bladeren van de boom zijn tot genezing van de volken."
                 },
                 {
                     "verse": 3,
@@ -2390,8 +2390,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Nacht zal er niet zijn. Zij hebben geen lamp of zonlicht nodig, want de Heere God geeft hun licht. En zij zullen heersen tot in alle eeuwigheid.",
-                    "html": "Nacht zal er niet zijn. Zij hebben geen lamp of zonlicht nodig, want de Heere God geeft hun licht. En zij zullen heersen tot in alle eeuwigheid."
+                    "text": "Nacht zal er niet zijn. Zij hebben geen lamp of zonlicht nodig, want de Heere God geeft hun licht. En zij zullen als koningen heersen tot in alle eeuwigheid.",
+                    "html": "Nacht zal er niet zijn. Zij hebben geen lamp of zonlicht nodig, want de Heere God geeft hun licht. En zij zullen als koningen heersen tot in alle eeuwigheid."
                 },
                 {
                     "verse": 6,

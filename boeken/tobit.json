@@ -3,7 +3,7 @@
         "slug": "tobit",
         "name": "Tobit",
         "testament": "AP",
-        "order": 42
+        "order": 69
     },
     "chapters": [
         {
@@ -1048,8 +1048,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël liet Tobias met een eed beloven dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren.",
-                    "html": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël liet Tobias met een eed beloven dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren."
+                    "text": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël zei met een eed tegen Tobias dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren.",
+                    "html": "Hij maakte voor hen een bruiloft van veertien dagen klaar, en Raguël zei met een eed tegen Tobias dat hij niet zou vertrekken voordat de veertien bruiloftsdagen voorbij waren."
                 },
                 {
                     "verse": 18,
@@ -1170,8 +1170,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "totdat de veertien bruiloftsdagen voorbij waren, die Raguël hem met een eed had laten beloven daar door te brengen.",
-                    "html": "totdat de veertien bruiloftsdagen voorbij waren, die Raguël hem met een eed had laten beloven daar door te brengen."
+                    "text": "totdat de veertien bruiloftsdagen voorbij waren, waarvan Raguël gezworen had dat hij ze daar moest doorbrengen.",
+                    "html": "totdat de veertien bruiloftsdagen voorbij waren, waarvan Raguël gezworen had dat hij ze daar moest doorbrengen."
                 },
                 {
                     "verse": 10,

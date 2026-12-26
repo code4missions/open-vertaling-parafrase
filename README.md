@@ -25,6 +25,7 @@ versie.json             het versienummer van deze export, met aantallen
 boeken.json             de 82 boeken in volgorde, met aantal hoofdstukken en verzen
 boeken/<slug>.json      één bestand per boek
 usfm/<nr>-<CODE>.usfm   de tekst als USFM, één bestand per boek
+usx/<CODE>.usx          de tekst als USX, één bestand per boek
 osis/<nr>-<Code>.xml    de tekst als OSIS, één bestand per boek
 osis/nldow.conf         voorstel voor het .conf-bestand van een SWORD-module
 ```
@@ -71,16 +72,19 @@ hoofdstukken en verzen. Wie de tekst overneemt, kan aan `version` zien of er iet
 
 Wie alleen de tekst nodig heeft, gebruikt `text`.
 
-### USFM en OSIS: `usfm/` en `osis/`
+### USFM, USX en OSIS: `usfm/`, `usx/` en `osis/`
 
-Voor bijbelprogramma's staat de tekst ook in de twee formaten waarin die een vertaling
-inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org) en
-[OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén bestand per
-boek, met de gangbare boekcodes (`01-GEN.usfm`, `44-John.xml`). Elk OSIS-bestand is een
-volledig document en geldig volgens het schema.
+Voor bijbelprogramma's staat de tekst ook in de formaten waarin die een vertaling
+inlezen: [USFM](https://ubsicap.github.io/usfm/) 3.0 (Paratext, eBible.org),
+[USX](https://ubsicap.github.io/usx/) 3.0 (de XML-vorm van USFM: Paratext, Digital Bible
+Library) en [OSIS](https://wiki.crosswire.org/OSIS_Bibles) 2.1.1 (CrossWire, SWORD). Eén
+bestand per boek, met de gangbare boekcodes (`01-GEN.usfm`, `GEN.usx`, `44-John.xml`). Elk
+USX- en OSIS-bestand is een volledig document en geldig volgens het schema.
 
 De titel van het hoofdstuk is `\ms1` en `<title type="main">`, een kopje `\s1` en `<title>`,
-de Godsnaam `\nd HEERE\nd*` en `<divineName>`. Wie er spreekt, gaat niet mee.
+de Godsnaam `\nd HEERE\nd*` en `<divineName>`. Wie er spreekt, gaat niet mee. De
+USX-bestanden hebben dezelfde opbouw als de USFM-bestanden: de `style` van een element is de
+USFM-markering (`<para style="s1">`, `<char style="nd">`).
 
 De boeken volgen de indeling en de versnummers van de Statenvertaling, gelijk aan de
 OpenVertaling. Bij de apocriefe boeken: 3 Ezra is `1ES`/`1Esd`, 4 Ezra is `2ES`/`2Esd`,

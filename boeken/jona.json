@@ -27,8 +27,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Sta op en ga naar de grote stad Ninevé. Waarschuw haar, want hun kwaad is tot mij opgestegen.",
-                    "html": "<span class=\"god-speaks\"><i>Sta op en ga naar de grote stad Ninevé. Waarschuw haar, want hun kwaad is tot mij opgestegen.</i></span>"
+                    "text": "Sta op en ga naar de grote stad Ninevé. Predik tegen haar, want hun kwaad is tot mij opgestegen.",
+                    "html": "<span class=\"god-speaks\"><i>Sta op en ga naar de grote stad Ninevé. Predik tegen haar, want hun kwaad is tot mij opgestegen.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -53,7 +53,7 @@
                 {
                     "verse": 7,
                     "text": "Toen zeiden zij tegen elkaar: Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt. Zij wierpen het lot en het lot viel op Jona.",
-                    "html": "Toen zeiden zij tegen elkaar: <span class=\"direct-speech\"><i>Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt. Zij wierpen het lot en het lot viel op Jona.</i></span>"
+                    "html": "Toen zeiden zij tegen elkaar: <span class=\"direct-speech\"><i>Kom, laten wij loten werpen, zodat wij weten door wiens schuld dit onheil ons overkomt.</i></span> Zij wierpen het lot en het lot viel op Jona."
                 },
                 {
                     "verse": 8,
@@ -68,12 +68,12 @@
                 {
                     "verse": 10,
                     "text": "Toen werden die mannen heel bang. Zij zeiden tegen hem: Waarom heb je dit gedaan? Want de mannen wisten dat hij op de vlucht was voor de HEERE; hij had het hun verteld.",
-                    "html": "Toen werden die mannen heel bang. Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Waarom heb je dit gedaan? Want de mannen wisten dat hij op de vlucht was voor de HEERE; hij had het hun verteld.</i></span>"
+                    "html": "Toen werden die mannen heel bang. Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Waarom heb je dit gedaan?</i></span> Want de mannen wisten dat hij op de vlucht was voor de HEERE; hij had het hun verteld."
                 },
                 {
                     "verse": 11,
                     "text": "Zij zeiden tegen hem: Wat moeten wij met je doen, zodat de zee ons met rust laat? Want de zee werd steeds wilder.",
-                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wat moeten wij met je doen, zodat de zee ons met rust laat? Want de zee werd steeds wilder.</i></span>"
+                    "html": "Zij zeiden tegen hem: <span class=\"direct-speech\"><i>Wat moeten wij met je doen, zodat de zee ons met rust laat?</i></span> Want de zee werd steeds wilder."
                 },
                 {
                     "verse": 12,
@@ -155,7 +155,7 @@
                 {
                     "verse": 8,
                     "text": "Wie zich vastklampen aan nietige afgoden, laten hun trouwe liefde los.",
-                    "html": "Wie zich vastklampen aan nietige afgoden, laten hun trouwe liefde los."
+                    "html": "<span class=\"direct-speech\"><i>Wie zich vastklampen aan nietige afgoden, laten hun trouwe liefde los.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -206,8 +206,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten.",
-                    "html": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten."
+                    "text": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn prachtige mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten.",
+                    "html": "Het bericht bereikte de koning van Ninevé. Hij stond op van zijn troon en deed zijn prachtige mantel uit. Hij hulde zich in een rouwkleed en ging in de as zitten."
                 },
                 {
                     "verse": 7,
@@ -248,8 +248,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij bad tot de HEERE en zei: Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouwe liefde, en dat U spijt krijgt over het onheil.",
-                    "html": "Hij bad tot de HEERE en zei: <span class=\"direct-speech\"><i>Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouwe liefde, en dat U spijt krijgt over het onheil.</i></span>"
+                    "text": "Hij bad tot de HEERE en zei: Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik dit voor zijn en naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouwe liefde, en dat U spijt krijgt over het onheil.",
+                    "html": "Hij bad tot de HEERE en zei: <span class=\"direct-speech\"><i>Ach HEERE, is dit niet wat ik zei toen ik nog in mijn eigen land was? Daarom wilde ik dit voor zijn en naar Tarsis vluchten. Want ik wist dat U een genadige en barmhartige God bent, geduldig en vol trouwe liefde, en dat U spijt krijgt over het onheil.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -278,13 +278,13 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Toen de zon opkwam, liet God een drukkende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij flauwviel. Hij wilde graag sterven en zei: Het is beter voor mij om te sterven dan te leven.",
-                    "html": "Toen de zon opkwam, liet God een drukkende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij flauwviel. Hij wilde graag sterven en zei: <span class=\"direct-speech\"><i>Het is beter voor mij om te sterven dan te leven.</i></span>"
+                    "text": "Toen de zon opkwam, liet God een drukkende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij uitgeput raakte. Hij wilde graag sterven en zei: Het is beter voor mij om te sterven dan te leven.",
+                    "html": "Toen de zon opkwam, liet God een drukkende oostenwind komen. De zon stak op het hoofd van Jona, zodat hij uitgeput raakte. Hij wilde graag sterven en zei: <span class=\"direct-speech\"><i>Het is beter voor mij om te sterven dan te leven.</i></span>"
                 },
                 {
                     "verse": 9,
                     "text": "Toen zei God tegen Jona: Is het terecht dat je boos bent om die plant? Hij zei: Terecht ben ik boos, tot de dood toe.",
-                    "html": "Toen zei God tegen Jona: <span class=\"god-speaks\"><i>Is het terecht dat je boos bent om die plant? Hij zei: <span class=\"direct-speech\"><i>Terecht ben ik boos, tot de dood toe.</i></span></i></span>"
+                    "html": "Toen zei God tegen Jona: <span class=\"god-speaks\"><i>Is het terecht dat je boos bent om die plant?</i></span> Hij zei: <span class=\"direct-speech\"><i>Terecht ben ik boos, tot de dood toe.</i></span>"
                 },
                 {
                     "verse": 10,

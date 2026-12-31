@@ -67,8 +67,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit de Nieuwe Stad en groot gekraak van de heuvels.",
-                    "html": "<span class=\"god-speaks\"><i>Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit de Nieuwe Stad en groot gekraak van de heuvels.</i></span>"
+                    "text": "Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit het tweede stadsdeel en groot gekraak van de heuvels.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag, zegt de HEERE, zal er geschreeuw klinken bij de Vispoort, gejammer uit het tweede stadsdeel en groot gekraak van de heuvels.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -193,13 +193,13 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Midden in haar zullen kudden rusten, allerlei dieren. De roerdomp en de uil zullen overnachten op haar zuilen. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.",
-                    "html": "<span class=\"god-speaks\"><i>Midden in haar zullen kudden rusten, allerlei dieren. De roerdomp en de uil zullen overnachten op haar zuilen. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.</i></span>"
+                    "text": "Midden in haar zullen kudden rusten, allerlei dieren. De roerdomp en de uil zullen overnachten op haar granaatappels. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.",
+                    "html": "<span class=\"god-speaks\"><i>Midden in haar zullen kudden rusten, allerlei dieren. De roerdomp en de uil zullen overnachten op haar granaatappels. Een stem zal zingen in het venster; puin zal op de drempel liggen. Het cederhout is weggehaald.</i></span>"
                 },
                 {
                     "verse": 15,
                     "text": "Dit is de uitgelaten stad die zich veilig waande. Zij zei in haar hart: ik ben het, en niemand anders. Hoe is zij een woestenij geworden, een leger voor de dieren! Iedereen die langsloopt, zal sissen en zijn hand schudden.",
-                    "html": "<span class=\"god-speaks\"><i>Dit is de uitgelaten stad die zich veilig waande. Zij zei in haar hart: <span class=\"direct-speech\"><i>ik ben het, en niemand anders. Hoe is zij een woestenij geworden, een leger voor de dieren! Iedereen die langsloopt, zal sissen en zijn hand schudden.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Dit is de uitgelaten stad die zich veilig waande. Zij zei in haar hart: <span class=\"direct-speech\"><i>ik ben het, en niemand anders.</i></span> Hoe is zij een woestenij geworden, een leger voor de dieren! Iedereen die langsloopt, zal sissen en zijn hand schudden.</i></span>"
                 }
             ]
         },
@@ -254,7 +254,7 @@
                 {
                     "verse": 7,
                     "text": "Ik zei: je zult toch ontzag voor mij hebben en terechtwijzing aannemen. Dan zou haar woning niet vernietigd worden, ondanks alles waarmee ik haar bezocht. Maar zij stonden vroeg op om alles wat zij deden te bederven.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zei: <span class=\"god-speaks\"><i>je zult toch ontzag voor mij hebben en terechtwijzing aannemen. Dan zou haar woning niet vernietigd worden, ondanks alles waarmee ik haar bezocht. Maar zij stonden vroeg op om alles wat zij deden te bederven.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Ik zei: <span class=\"god-speaks\"><i>je zult toch ontzag voor mij hebben en terechtwijzing aannemen.</i></span> Dan zou haar woning niet vernietigd worden, ondanks alles waarmee ik haar bezocht. Maar zij stonden vroeg op om alles wat zij deden te bederven.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -263,18 +263,18 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Dan zal ik de volken andere, reine lippen geven. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.",
-                    "html": "<span class=\"god-speaks\"><i>Dan zal ik de volken andere, reine lippen geven. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.</i></span>"
+                    "text": "Dan zal ik de volken een reine taal laten spreken. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.",
+                    "html": "<span class=\"god-speaks\"><i>Dan zal ik de volken een reine taal laten spreken. Zij zullen allemaal de naam van de HEERE aanroepen en Hem schouder aan schouder dienen.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Van over de rivieren van Ethiopië zullen zij die mij ernstig aanbidden, samen met mijn verstrooide volk, mijn offers brengen.",
-                    "html": "<span class=\"god-speaks\"><i>Van over de rivieren van Ethiopië zullen zij die mij ernstig aanbidden, samen met mijn verstrooide volk, mijn offers brengen.</i></span>"
+                    "text": "Vanaf de rivieren van Ethiopië zullen zij die mij ernstig aanbidden, samen met mijn verstrooide volk, mijn offers brengen.",
+                    "html": "<span class=\"god-speaks\"><i>Vanaf de rivieren van Ethiopië zullen zij die mij ernstig aanbidden, samen met mijn verstrooide volk, mijn offers brengen.</i></span>"
                 },
                 {
                     "verse": 11,
-                    "text": "Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen op mijn heilige berg.",
-                    "html": "<span class=\"god-speaks\"><i>Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen op mijn heilige berg.</i></span>"
+                    "text": "Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen omwille van mijn heilige berg.",
+                    "html": "<span class=\"god-speaks\"><i>Op die dag hoef je je niet te schamen om alles waarmee je tegen mij overtreden hebt. Want dan haal ik uit je midden weg wie juichen over je trots. Je zult je niet meer verheffen omwille van mijn heilige berg.</i></span>"
                 },
                 {
                     "verse": 12,

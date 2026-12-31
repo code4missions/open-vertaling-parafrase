@@ -60,8 +60,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Waarom komen de volken in opstand? Waarom bedenken zij zinloze plannen?",
-                    "html": "Waarom komen de volken in opstand? Waarom bedenken zij zinloze plannen?"
+                    "text": "Waarom woeden de volken? Waarom bedenken zij zinloze plannen?",
+                    "html": "Waarom woeden de volken? Waarom bedenken zij zinloze plannen?"
                 },
                 {
                     "verse": 2,
@@ -90,18 +90,18 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Ik zal het besluit bekendmaken. De HEERE heeft tegen mij gezegd: Jij bent mijn Zoon. Vandaag heb ik je verwekt.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal het besluit bekendmaken. De HEERE heeft tegen mij gezegd: <span class=\"god-speaks\"><i>Jij bent mijn Zoon. Vandaag heb ik je verwekt.</i></span></i></span>"
+                    "text": "Ik zal het besluit bekendmaken. De HEERE heeft tegen mij gezegd: U bent mijn Zoon. Vandaag heb ik U verwekt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal het besluit bekendmaken. De HEERE heeft tegen mij gezegd: <span class=\"god-speaks\"><i>U bent mijn Zoon. Vandaag heb ik U verwekt.</i></span></i></span>"
                 },
                 {
                     "verse": 8,
-                    "text": "Vraag het van mij, dan geef ik je de volken als erfdeel en de einden van de aarde als bezit.",
-                    "html": "<span class=\"god-speaks\"><i>Vraag het van mij, dan geef ik je de volken als erfdeel en de einden van de aarde als bezit.</i></span>"
+                    "text": "Vraag het van mij, dan geef ik U de volken als erfdeel en de einden van de aarde als bezit.",
+                    "html": "<span class=\"god-speaks\"><i>Vraag het van mij, dan geef ik U de volken als erfdeel en de einden van de aarde als bezit.</i></span>"
                 },
                 {
                     "verse": 9,
-                    "text": "Je zult hen verpletteren met een ijzeren scepter. Je zult hen stukslaan als aardewerk.",
-                    "html": "<span class=\"god-speaks\"><i>Je zult hen verpletteren met een ijzeren scepter. Je zult hen stukslaan als aardewerk.</i></span>"
+                    "text": "U zult hen verpletteren met een ijzeren scepter. U zult hen stukslaan als aardewerk.",
+                    "html": "<span class=\"god-speaks\"><i>U zult hen verpletteren met een ijzeren scepter. U zult hen stukslaan als aardewerk.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -143,12 +143,12 @@
                 {
                     "verse": 3,
                     "text": "Velen zeggen over mij: God zal hem niet redden. Sela.",
-                    "html": "<span class=\"direct-speech\"><i>Velen zeggen over mij: <span class=\"direct-speech\"><i>God zal hem niet redden. Sela.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Velen zeggen over mij: <span class=\"direct-speech\"><i>God zal hem niet redden.</i></span> Sela.</i></span>"
                 },
                 {
                     "verse": 4,
-                    "text": "Maar U, HEERE, bent een schild om mij heen. U bent mijn eer en U heft mijn hoofd omhoog.",
-                    "html": "<span class=\"direct-speech\"><i>Maar U, HEERE, bent een schild om mij heen. U bent mijn eer en U heft mijn hoofd omhoog.</i></span>"
+                    "text": "Maar U, HEERE, bent een schild voor mij. U bent mijn eer en U heft mijn hoofd omhoog.",
+                    "html": "<span class=\"direct-speech\"><i>Maar U, HEERE, bent een schild voor mij. U bent mijn eer en U heft mijn hoofd omhoog.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -204,8 +204,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Weet toch dat de HEERE Zijn trouwe dienaar heeft uitgekozen. De HEERE hoort mij als ik tot Hem roep.",
-                    "html": "<span class=\"direct-speech\"><i>Weet toch dat de HEERE Zijn trouwe dienaar heeft uitgekozen. De HEERE hoort mij als ik tot Hem roep.</i></span>"
+                    "text": "Weet toch dat de HEERE de mens die Zijn gunst ontvangt, voor Zich heeft afgezonderd. De HEERE hoort mij als ik tot Hem roep.",
+                    "html": "<span class=\"direct-speech\"><i>Weet toch dat de HEERE de mens die Zijn gunst ontvangt, voor Zich heeft afgezonderd. De HEERE hoort mij als ik tot Hem roep.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -220,7 +220,7 @@
                 {
                     "verse": 7,
                     "text": "Velen zeggen: wie laat ons het goede zien? Laat het licht van Uw gezicht over ons schijnen, HEERE.",
-                    "html": "<span class=\"direct-speech\"><i>Velen zeggen: <span class=\"direct-speech\"><i>wie laat ons het goede zien? Laat het licht van Uw gezicht over ons schijnen, HEERE.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Velen zeggen: <span class=\"direct-speech\"><i>wie laat ons het goede zien?</i></span> Laat het licht van Uw gezicht over ons schijnen, HEERE.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -261,8 +261,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "'s Morgens, HEERE, hoort U mijn stem. 's Morgens leg ik alles voor U neer en wacht ik af.",
-                    "html": "<span class=\"direct-speech\"><i>'s Morgens, HEERE, hoort U mijn stem. 's Morgens leg ik alles voor U neer en wacht ik af.</i></span>"
+                    "text": "'s Morgens, HEERE, hoort U mijn stem. 's Morgens richt ik mij op U en blijf ik uitkijken.",
+                    "html": "<span class=\"direct-speech\"><i>'s Morgens, HEERE, hoort U mijn stem. 's Morgens richt ik mij op U en blijf ik uitkijken.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -639,8 +639,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De goddelozen keren terug naar de hel, alle volken die God vergeten.",
-                    "html": "<span class=\"direct-speech\"><i>De goddelozen keren terug naar de hel, alle volken die God vergeten.</i></span>"
+                    "text": "De goddelozen keren terug naar het dodenrijk, alle volken die God vergeten.",
+                    "html": "<span class=\"direct-speech\"><i>De goddelozen keren terug naar het dodenrijk, alle volken die God vergeten.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -736,8 +736,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "U ziet het wel. U kijkt naar het onrecht en het verdriet, zodat men het in Uw hand legt. De arme vertrouwt op U; U bent altijd de helper van de wees geweest.",
-                    "html": "<span class=\"direct-speech\"><i>U ziet het wel. U kijkt naar het onrecht en het verdriet, zodat men het in Uw hand legt. De arme vertrouwt op U; U bent altijd de helper van de wees geweest.</i></span>"
+                    "text": "U ziet het wel. U kijkt naar de moeite en het verdriet, zodat men het in Uw hand legt. De arme vertrouwt op U; U bent altijd de helper van de wees geweest.",
+                    "html": "<span class=\"direct-speech\"><i>U ziet het wel. U kijkt naar de moeite en het verdriet, zodat men het in Uw hand legt. De arme vertrouwt op U; U bent altijd de helper van de wees geweest.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -882,13 +882,13 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hoelang nog, HEERE? Zult U mij voor altijd vergeten? Hoelang verbergt U Uw gezicht voor mij?",
-                    "html": "<span class=\"direct-speech\"><i>Hoelang nog, HEERE? Zult U mij voor altijd vergeten? Hoelang verbergt U Uw gezicht voor mij?</i></span>"
+                    "text": "Hoelang nog, HEERE, blijft U mij vergeten? Hoelang verbergt U Uw gezicht voor mij?",
+                    "html": "<span class=\"direct-speech\"><i>Hoelang nog, HEERE, blijft U mij vergeten? Hoelang verbergt U Uw gezicht voor mij?</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "Hoelang moet ik nog plannen maken in mijn ziel en elke dag verdriet in mijn hart hebben? Hoelang staat mijn vijand boven mij?",
-                    "html": "<span class=\"direct-speech\"><i>Hoelang moet ik nog plannen maken in mijn ziel en elke dag verdriet in mijn hart hebben? Hoelang staat mijn vijand boven mij?</i></span>"
+                    "text": "Hoelang moet ik nog plannen maken in mijn ziel en overdag verdriet in mijn hart hebben? Hoelang staat mijn vijand boven mij?",
+                    "html": "<span class=\"direct-speech\"><i>Hoelang moet ik nog plannen maken in mijn ziel en overdag verdriet in mijn hart hebben? Hoelang staat mijn vijand boven mij?</i></span>"
                 },
                 {
                     "verse": 4,
@@ -898,7 +898,7 @@
                 {
                     "verse": 5,
                     "text": "Anders zegt mijn vijand: ik heb hem overwonnen. Dan juichen mijn tegenstanders als ik wankel.",
-                    "html": "<span class=\"direct-speech\"><i>Anders zegt mijn vijand: <span class=\"direct-speech\"><i>ik heb hem overwonnen. Dan juichen mijn tegenstanders als ik wankel.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Anders zegt mijn vijand: <span class=\"direct-speech\"><i>ik heb hem overwonnen.</i></span> Dan juichen mijn tegenstanders als ik wankel.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -920,7 +920,7 @@
                 {
                     "verse": 1,
                     "text": "Een psalm van David, voor de koorleider. De dwaas zegt in zijn hart: er is geen God. Zij richten alles te gronde en doen afschuwelijke dingen. Er is niemand die goed doet.",
-                    "html": "<span class=\"direct-speech\"><i>Een psalm van David, voor de koorleider. De dwaas zegt in zijn hart: <span class=\"direct-speech\"><i>er is geen God. Zij richten alles te gronde en doen afschuwelijke dingen. Er is niemand die goed doet.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Een psalm van David, voor de koorleider. De dwaas zegt in zijn hart: <span class=\"direct-speech\"><i>er is geen God.</i></span> Zij richten alles te gronde en doen afschuwelijke dingen. Er is niemand die goed doet.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -1003,8 +1003,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Een gedicht van David. Bewaar mij, God, want op U vertrouw ik.",
-                    "html": "<span class=\"direct-speech\"><i>Een gedicht van David. Bewaar mij, God, want op U vertrouw ik.</i></span>"
+                    "text": "Een gouden lied van David. Bewaar mij, God, want op U vertrouw ik.",
+                    "html": "<span class=\"direct-speech\"><i>Een gouden lied van David. Bewaar mij, God, want op U vertrouw ik.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -1048,8 +1048,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Want U zult mij niet in de hel verlaten. U zult niet toelaten dat Uw Heilige het bederf ziet.",
-                    "html": "<span class=\"direct-speech\"><i>Want U zult mij niet in de hel verlaten. U zult niet toelaten dat Uw Heilige het bederf ziet.</i></span>"
+                    "text": "Want U zult mij niet in het dodenrijk verlaten. U zult niet toelaten dat Uw Heilige het bederf ziet.",
+                    "html": "<span class=\"direct-speech\"><i>Want U zult mij niet in het dodenrijk verlaten. U zult niet toelaten dat Uw Heilige het bederf ziet.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -1135,13 +1135,13 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Bevrijd mij met Uw hand van mensen, HEERE, van mensen van deze wereld. Hun deel is in dit leven. U vult hun buik met Uw voorraad. Hun kinderen worden verzadigd en zij laten de rest na aan hun kleinkinderen.",
-                    "html": "<span class=\"direct-speech\"><i>Bevrijd mij met Uw hand van mensen, HEERE, van mensen van deze wereld. Hun deel is in dit leven. U vult hun buik met Uw voorraad. Hun kinderen worden verzadigd en zij laten de rest na aan hun kleinkinderen.</i></span>"
+                    "text": "Bevrijd mij met Uw hand van mensen, HEERE, van mensen van deze wereld. Hun deel is in dit leven. U vult hun buik met Uw verborgen schat. Hun kinderen worden verzadigd en zij laten de rest na aan hun kleinkinderen.",
+                    "html": "<span class=\"direct-speech\"><i>Bevrijd mij met Uw hand van mensen, HEERE, van mensen van deze wereld. Hun deel is in dit leven. U vult hun buik met Uw verborgen schat. Hun kinderen worden verzadigd en zij laten de rest na aan hun kleinkinderen.</i></span>"
                 },
                 {
                     "verse": 15,
-                    "text": "Maar ik zal Uw gezicht zien in gerechtigheid. Als ik wakker word, zal ik verzadigd zijn met Uw aanblik.",
-                    "html": "<span class=\"direct-speech\"><i>Maar ik zal Uw gezicht zien in gerechtigheid. Als ik wakker word, zal ik verzadigd zijn met Uw aanblik.</i></span>"
+                    "text": "Maar ik zal Uw gezicht zien in gerechtigheid. Als ik wakker word, zal ik verzadigd zijn met Uw beeld.",
+                    "html": "<span class=\"direct-speech\"><i>Maar ik zal Uw gezicht zien in gerechtigheid. Als ik wakker word, zal ik verzadigd zijn met Uw beeld.</i></span>"
                 }
             ]
         },
@@ -1185,13 +1185,13 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Banden van de dood hadden mij omringd. Stromen van verderf joegen mij angst aan.",
-                    "html": "<span class=\"direct-speech\"><i>Banden van de dood hadden mij omringd. Stromen van verderf joegen mij angst aan.</i></span>"
+                    "text": "Banden van de dood hadden mij omringd. Stromen van Belial joegen mij angst aan.",
+                    "html": "<span class=\"direct-speech\"><i>Banden van de dood hadden mij omringd. Stromen van Belial joegen mij angst aan.</i></span>"
                 },
                 {
                     "verse": 6,
-                    "text": "Banden van de hel omringden mij. Strikken van de dood kwamen op mij af.",
-                    "html": "<span class=\"direct-speech\"><i>Banden van de hel omringden mij. Strikken van de dood kwamen op mij af.</i></span>"
+                    "text": "Banden van het dodenrijk omringden mij. Strikken van de dood kwamen op mij af.",
+                    "html": "<span class=\"direct-speech\"><i>Banden van het dodenrijk omringden mij. Strikken van de dood kwamen op mij af.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -1210,8 +1210,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Hij boog de hemel en daalde neer. Donkere wolken waren onder Zijn voeten.",
-                    "html": "<span class=\"direct-speech\"><i>Hij boog de hemel en daalde neer. Donkere wolken waren onder Zijn voeten.</i></span>"
+                    "text": "Hij boog de hemel en daalde neer. Er was donkerheid onder Zijn voeten.",
+                    "html": "<span class=\"direct-speech\"><i>Hij boog de hemel en daalde neer. Er was donkerheid onder Zijn voeten.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -1245,8 +1245,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij stak Zijn hand uit vanuit de hoogte en greep mij. Hij trok mij op uit het diepe water.",
-                    "html": "<span class=\"direct-speech\"><i>Hij stak Zijn hand uit vanuit de hoogte en greep mij. Hij trok mij op uit het diepe water.</i></span>"
+                    "text": "Hij zond hulp vanuit de hoogte en greep mij. Hij trok mij op uit het diepe water.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zond hulp vanuit de hoogte en greep mij. Hij trok mij op uit het diepe water.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -1295,8 +1295,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Tegenover wie zuiver is, bent U zuiver. Maar tegenover wie krom is, bent U onverzettelijk.",
-                    "html": "<span class=\"direct-speech\"><i>Tegenover wie zuiver is, bent U zuiver. Maar tegenover wie krom is, bent U onverzettelijk.</i></span>"
+                    "text": "Tegenover wie zuiver is, bent U zuiver. Maar tegenover wie krom is, bent U een worstelaar.",
+                    "html": "<span class=\"direct-speech\"><i>Tegenover wie zuiver is, bent U zuiver. Maar tegenover wie krom is, bent U een worstelaar.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -1872,8 +1872,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Ja, geluk en trouwe liefde zullen mij volgen, al de dagen van mijn leven. Ik zal blijven in het huis van de HEERE, mijn leven lang.",
-                    "html": "<span class=\"direct-speech\"><i>Ja, geluk en trouwe liefde zullen mij volgen, al de dagen van mijn leven. Ik zal blijven in het huis van de HEERE, mijn leven lang.</i></span>"
+                    "text": "Ja, het goede en trouwe liefde zullen mij volgen, al de dagen van mijn leven. Ik zal blijven in het huis van de HEERE, tot in lengte van dagen.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, het goede en trouwe liefde zullen mij volgen, al de dagen van mijn leven. Ik zal blijven in het huis van de HEERE, tot in lengte van dagen.</i></span>"
                 }
             ]
         },
@@ -2000,8 +2000,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Alle paden van de HEERE zijn liefde en trouw, voor wie Zijn verbond en Zijn getuigenissen bewaren.",
-                    "html": "<span class=\"direct-speech\"><i>Alle paden van de HEERE zijn liefde en trouw, voor wie Zijn verbond en Zijn getuigenissen bewaren.</i></span>"
+                    "text": "Alle paden van de HEERE zijn trouwe liefde en waarheid, voor wie Zijn verbond en Zijn getuigenissen bewaren.",
+                    "html": "<span class=\"direct-speech\"><i>Alle paden van de HEERE zijn trouwe liefde en waarheid, voor wie Zijn verbond en Zijn getuigenissen bewaren.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -2015,8 +2015,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Hij zal het goede genieten en zijn nageslacht zal het land bezitten.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal het goede genieten en zijn nageslacht zal het land bezitten.</i></span>"
+                    "text": "Hij zal het goede genieten en zijn nageslacht zal de aarde bezitten.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal het goede genieten en zijn nageslacht zal de aarde bezitten.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -2132,8 +2132,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Mijn voet staat op vlakke grond. In de grote kring zal ik de HEERE prijzen.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn voet staat op vlakke grond. In de grote kring zal ik de HEERE prijzen.</i></span>"
+                    "text": "Mijn voet staat op vlakke grond. In de samenkomsten zal ik de HEERE prijzen.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn voet staat op vlakke grond. In de samenkomsten zal ik de HEERE prijzen.</i></span>"
                 }
             ]
         },
@@ -2178,8 +2178,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Nu al wordt mijn hoofd verhoogd boven mijn vijanden om mij heen. In Zijn tent zal ik offers brengen met gejuich. Ik zal zingen, ja, ik zal spelen voor de HEERE.",
-                    "html": "<span class=\"direct-speech\"><i>Nu al wordt mijn hoofd verhoogd boven mijn vijanden om mij heen. In Zijn tent zal ik offers brengen met gejuich. Ik zal zingen, ja, ik zal spelen voor de HEERE.</i></span>"
+                    "text": "Nu al wordt mijn hoofd verhoogd boven mijn vijanden om mij heen. In Zijn tent zal ik offers brengen bij trompetgeschal. Ik zal zingen, ja, ik zal spelen voor de HEERE.",
+                    "html": "<span class=\"direct-speech\"><i>Nu al wordt mijn hoofd verhoogd boven mijn vijanden om mij heen. In Zijn tent zal ik offers brengen bij trompetgeschal. Ik zal zingen, ja, ik zal spelen voor de HEERE.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -2198,8 +2198,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Al hebben mijn vader en mijn moeder mij verlaten, de HEERE neemt mij aan.",
-                    "html": "<span class=\"direct-speech\"><i>Al hebben mijn vader en mijn moeder mij verlaten, de HEERE neemt mij aan.</i></span>"
+                    "text": "Want mijn vader en mijn moeder hebben mij verlaten, maar de HEERE neemt mij aan.",
+                    "html": "<span class=\"direct-speech\"><i>Want mijn vader en mijn moeder hebben mij verlaten, maar de HEERE neemt mij aan.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -2379,8 +2379,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Zing voor de HEERE, jullie die Hem trouw zijn. Prijs Hem bij de gedachte aan Zijn heiligheid.",
-                    "html": "<span class=\"direct-speech\"><i>Zing voor de HEERE, jullie die Hem trouw zijn. Prijs Hem bij de gedachte aan Zijn heiligheid.</i></span>"
+                    "text": "Zing voor de HEERE, jullie die Zijn gunst ontvangen. Prijs Hem bij de gedachte aan Zijn heiligheid.",
+                    "html": "<span class=\"direct-speech\"><i>Zing voor de HEERE, jullie die Zijn gunst ontvangen. Prijs Hem bij de gedachte aan Zijn heiligheid.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -2404,8 +2404,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Wat heeft U eraan als ik sterf en in het graf afdaal? Zal het stof U prijzen? Zal het Uw trouw verkondigen?",
-                    "html": "<span class=\"direct-speech\"><i>Wat heeft U eraan als ik sterf en in het graf afdaal? Zal het stof U prijzen? Zal het Uw trouw verkondigen?</i></span>"
+                    "text": "Wat heeft U eraan als ik sterf en in het graf afdaal? Zal het stof U prijzen? Zal het Uw waarheid verkondigen?",
+                    "html": "<span class=\"direct-speech\"><i>Wat heeft U eraan als ik sterf en in het graf afdaal? Zal het stof U prijzen? Zal het Uw waarheid verkondigen?</i></span>"
                 },
                 {
                     "verse": 11,
@@ -2469,8 +2469,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "In Uw hand leg ik mijn geest. U hebt mij vrijgekocht, HEERE, God die trouw bent.",
-                    "html": "<span class=\"direct-speech\"><i>In Uw hand leg ik mijn geest. U hebt mij vrijgekocht, HEERE, God die trouw bent.</i></span>"
+                    "text": "In Uw hand leg ik mijn geest. U hebt mij vrijgekocht, HEERE, God van de waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>In Uw hand leg ik mijn geest. U hebt mij vrijgekocht, HEERE, God van de waarheid.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -2479,8 +2479,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Ik zal juichen en blij zijn om Uw trouwe liefde. Want U hebt mijn ellende gezien. U wist hoe bang ik was.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal juichen en blij zijn om Uw trouwe liefde. Want U hebt mijn ellende gezien. U wist hoe bang ik was.</i></span>"
+                    "text": "Ik zal juichen en blij zijn om Uw trouwe liefde. Want U hebt mijn ellende gezien. U hebt mijn ziel gekend in de benauwdheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal juichen en blij zijn om Uw trouwe liefde. Want U hebt mijn ellende gezien. U hebt mijn ziel gekend in de benauwdheid.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -2489,8 +2489,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Wees mij genadig, HEERE, want ik zit in het nauw. Mijn ogen zijn dof van verdriet, mijn hele lichaam is op.",
-                    "html": "<span class=\"direct-speech\"><i>Wees mij genadig, HEERE, want ik zit in het nauw. Mijn ogen zijn dof van verdriet, mijn hele lichaam is op.</i></span>"
+                    "text": "Wees mij genadig, HEERE, want ik zit in het nauw. Mijn ogen zijn dof van verdriet, mijn ziel en mijn lichaam zijn op.",
+                    "html": "<span class=\"direct-speech\"><i>Wees mij genadig, HEERE, want ik zit in het nauw. Mijn ogen zijn dof van verdriet, mijn ziel en mijn lichaam zijn op.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -2509,8 +2509,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Ik hoor hoe velen over mij fluisteren. Overal is angst. Ze steken de koppen bij elkaar en willen mij doden.",
-                    "html": "<span class=\"direct-speech\"><i>Ik hoor hoe velen over mij fluisteren. Overal is angst. Ze steken de koppen bij elkaar en willen mij doden.</i></span>"
+                    "text": "Ik hoor hoe velen kwaad van mij spreken. Overal is angst. Ze steken de koppen bij elkaar en willen mij doden.",
+                    "html": "<span class=\"direct-speech\"><i>Ik hoor hoe velen kwaad van mij spreken. Overal is angst. Ze steken de koppen bij elkaar en willen mij doden.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -2529,13 +2529,13 @@
                 },
                 {
                     "verse": 18,
-                    "text": "HEERE, laat mij niet beschaamd staan, want ik roep U aan. Laat de slechte mensen beschaamd staan en zwijgen in het graf.",
-                    "html": "<span class=\"direct-speech\"><i>HEERE, laat mij niet beschaamd staan, want ik roep U aan. Laat de slechte mensen beschaamd staan en zwijgen in het graf.</i></span>"
+                    "text": "HEERE, laat mij niet beschaamd staan, want ik roep U aan. Laat de goddelozen beschaamd staan en zwijgen in het graf.",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, laat mij niet beschaamd staan, want ik roep U aan. Laat de goddelozen beschaamd staan en zwijgen in het graf.</i></span>"
                 },
                 {
                     "verse": 19,
-                    "text": "Laat de leugenmond verstommen, die brutaal spreekt over wie goed doet, uit trots en verachting.",
-                    "html": "<span class=\"direct-speech\"><i>Laat de leugenmond verstommen, die brutaal spreekt over wie goed doet, uit trots en verachting.</i></span>"
+                    "text": "Laat de leugenmond verstommen, die brutaal spreekt tegen de rechtvaardige, uit trots en verachting.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de leugenmond verstommen, die brutaal spreekt tegen de rechtvaardige, uit trots en verachting.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -2559,8 +2559,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Heb de HEERE lief, al Zijn vrienden. De HEERE beschermt wie trouw zijn, maar de trotse krijgt dubbel terug.",
-                    "html": "<span class=\"direct-speech\"><i>Heb de HEERE lief, al Zijn vrienden. De HEERE beschermt wie trouw zijn, maar de trotse krijgt dubbel terug.</i></span>"
+                    "text": "Heb de HEERE lief, allen die Zijn gunst ontvangen. De HEERE beschermt de gelovigen, maar de trotse krijgt overvloedig terug.",
+                    "html": "<span class=\"direct-speech\"><i>Heb de HEERE lief, allen die Zijn gunst ontvangen. De HEERE beschermt de gelovigen, maar de trotse krijgt overvloedig terug.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -2585,13 +2585,13 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Een lied van David om van te leren. Gelukkig is wie vergeving kreeg, wiens zonde is toegedekt.",
-                    "html": "<span class=\"direct-speech\"><i>Een lied van David om van te leren. Gelukkig is wie vergeving kreeg, wiens zonde is toegedekt.</i></span>"
+                    "text": "Een lied van David om van te leren. Gelukkig is wiens overtreding is vergeven, wiens zonde is toegedekt.",
+                    "html": "<span class=\"direct-speech\"><i>Een lied van David om van te leren. Gelukkig is wiens overtreding is vergeven, wiens zonde is toegedekt.</i></span>"
                 },
                 {
                     "verse": 2,
-                    "text": "Gelukkig is de mens die van de HEERE geen schuld aangerekend krijgt, in wie geen bedrog zit.",
-                    "html": "<span class=\"direct-speech\"><i>Gelukkig is de mens die van de HEERE geen schuld aangerekend krijgt, in wie geen bedrog zit.</i></span>"
+                    "text": "Gelukkig is de mens die van de HEERE geen schuld aangerekend krijgt, in wiens geest geen bedrog zit.",
+                    "html": "<span class=\"direct-speech\"><i>Gelukkig is de mens die van de HEERE geen schuld aangerekend krijgt, in wiens geest geen bedrog zit.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -2610,8 +2610,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Daarom moet ieder die U trouw is tot U bidden nu U te vinden bent. Als het water hoog stijgt, zal het hem niet raken.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom moet ieder die U trouw is tot U bidden nu U te vinden bent. Als het water hoog stijgt, zal het hem niet raken.</i></span>"
+                    "text": "Daarom moet iedere heilige tot U bidden nu U te vinden bent. Als het water hoog stijgt, zal het hem niet raken.",
+                    "html": "<span class=\"direct-speech\"><i>Daarom moet iedere heilige tot U bidden nu U te vinden bent. Als het water hoog stijgt, zal het hem niet raken.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -2621,17 +2621,17 @@
                 {
                     "verse": 8,
                     "text": "Ik zal je onderwijzen en je de weg wijzen die je moet gaan. Ik zal je raad geven en mijn oog op je houden.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal je onderwijzen en je de weg wijzen die je moet gaan. Ik zal je raad geven en mijn oog op je houden.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Ik zal je onderwijzen en je de weg wijzen die je moet gaan. Ik zal je raad geven en mijn oog op je houden.</i></span>"
                 },
                 {
                     "verse": 9,
                     "text": "Wees niet als een paard of een muildier zonder verstand. Die moet je met toom en bit in bedwang houden, zodat hij niet bij je komt.",
-                    "html": "<span class=\"god-speaks\"><i>Wees niet als een paard of een muildier zonder verstand. Die moet je met toom en bit in bedwang houden, zodat hij niet bij je komt.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Wees niet als een paard of een muildier zonder verstand. Die moet je met toom en bit in bedwang houden, zodat hij niet bij je komt.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Wie kwaad doet krijgt veel pijn. Maar wie op de HEERE vertrouwt, wordt omringd door Zijn trouwe liefde.",
-                    "html": "<span class=\"direct-speech\"><i>Wie kwaad doet krijgt veel pijn. Maar wie op de HEERE vertrouwt, wordt omringd door Zijn trouwe liefde.</i></span>"
+                    "text": "De goddeloze krijgt veel pijn. Maar wie op de HEERE vertrouwt, wordt omringd door Zijn trouwe liefde.",
+                    "html": "<span class=\"direct-speech\"><i>De goddeloze krijgt veel pijn. Maar wie op de HEERE vertrouwt, wordt omringd door Zijn trouwe liefde.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -2660,8 +2660,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Juich in de HEERE, rechtvaardigen. Wie eerlijk leeft, mag Hem loven.",
-                    "html": "<span class=\"direct-speech\"><i>Juich in de HEERE, rechtvaardigen. Wie eerlijk leeft, mag Hem loven.</i></span>"
+                    "text": "Juich in de HEERE, rechtvaardigen. Wie eerlijk leeft, past het om Hem te loven.",
+                    "html": "<span class=\"direct-speech\"><i>Juich in de HEERE, rechtvaardigen. Wie eerlijk leeft, past het om Hem te loven.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -2796,8 +2796,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Mijn ziel roemt in de HEERE. Wie klein is zal het horen en blij zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn ziel roemt in de HEERE. Wie klein is zal het horen en blij zijn.</i></span>"
+                    "text": "Mijn ziel roemt in de HEERE. De zachtmoedigen zullen het horen en blij zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn ziel roemt in de HEERE. De zachtmoedigen zullen het horen en blij zijn.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -2876,8 +2876,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "De HEERE is dicht bij wie gebroken zijn van hart. Hij helpt wie verslagen zijn van geest.",
-                    "html": "<span class=\"direct-speech\"><i>De HEERE is dicht bij wie gebroken zijn van hart. Hij helpt wie verslagen zijn van geest.</i></span>"
+                    "text": "De HEERE is dicht bij wie gebroken zijn van hart. Hij redt wie verslagen zijn van geest.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is dicht bij wie gebroken zijn van hart. Hij redt wie verslagen zijn van geest.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -2891,8 +2891,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Het kwaad doodt de slechte mens. Wie de rechtvaardige haat, wordt schuldig verklaard.",
-                    "html": "<span class=\"direct-speech\"><i>Het kwaad doodt de slechte mens. Wie de rechtvaardige haat, wordt schuldig verklaard.</i></span>"
+                    "text": "Het kwaad doodt de goddeloze. Wie de rechtvaardige haat, wordt schuldig verklaard.",
+                    "html": "<span class=\"direct-speech\"><i>Het kwaad doodt de goddeloze. Wie de rechtvaardige haat, wordt schuldig verklaard.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -2926,8 +2926,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Pak het schild en het kleine schild en sta op om mij te helpen.",
-                    "html": "<span class=\"direct-speech\"><i>Pak het schild en het kleine schild en sta op om mij te helpen.</i></span>"
+                    "text": "Pak het schild en het grote schild en sta op om mij te helpen.",
+                    "html": "<span class=\"direct-speech\"><i>Pak het schild en het grote schild en sta op om mij te helpen.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -2996,13 +2996,13 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Als goddeloze spotters aan tafel knarsten ze hun tanden tegen mij.",
-                    "html": "<span class=\"direct-speech\"><i>Als goddeloze spotters aan tafel knarsten ze hun tanden tegen mij.</i></span>"
+                    "text": "Tussen huichelende spotters aan tafel knarsten ze hun tanden tegen mij.",
+                    "html": "<span class=\"direct-speech\"><i>Tussen huichelende spotters aan tafel knarsten ze hun tanden tegen mij.</i></span>"
                 },
                 {
                     "verse": 17,
-                    "text": "Heere, hoe lang blijft U toekijken? Haal mij weg uit hun verwoesting, red mijn kostbare leven van de jonge leeuwen.",
-                    "html": "<span class=\"direct-speech\"><i>Heere, hoe lang blijft U toekijken? Haal mij weg uit hun verwoesting, red mijn kostbare leven van de jonge leeuwen.</i></span>"
+                    "text": "Heere, hoe lang blijft U toekijken? Haal mij weg uit hun verwoesting, red mijn eenzame ziel van de jonge leeuwen.",
+                    "html": "<span class=\"direct-speech\"><i>Heere, hoe lang blijft U toekijken? Haal mij weg uit hun verwoesting, red mijn eenzame ziel van de jonge leeuwen.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -3082,8 +3082,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Diep in mijn hart spreekt de overtreding van de slechte mens: Er is geen ontzag voor God in zijn ogen.",
-                    "html": "<span class=\"direct-speech\"><i>Diep in mijn hart spreekt de overtreding van de slechte mens: Er is geen ontzag voor God in zijn ogen.</i></span>"
+                    "text": "Diep in mijn hart spreekt de overtreding van de goddeloze: Er is geen ontzag voor God in zijn ogen.",
+                    "html": "<span class=\"direct-speech\"><i>Diep in mijn hart spreekt de overtreding van de goddeloze: Er is geen ontzag voor God in zijn ogen.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -3127,13 +3127,13 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Blijf trouw aan wie U kennen. Blijf rechtvaardig voor wie eerlijk van hart zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Blijf trouw aan wie U kennen. Blijf rechtvaardig voor wie eerlijk van hart zijn.</i></span>"
+                    "text": "Strek Uw trouwe liefde uit over wie U kennen. Blijf rechtvaardig voor wie eerlijk van hart zijn.",
+                    "html": "<span class=\"direct-speech\"><i>Strek Uw trouwe liefde uit over wie U kennen. Blijf rechtvaardig voor wie eerlijk van hart zijn.</i></span>"
                 },
                 {
                     "verse": 12,
-                    "text": "Laat de voet van de trotse mij niet vertrappen. Laat de hand van de slechte mens mij niet verjagen.",
-                    "html": "<span class=\"direct-speech\"><i>Laat de voet van de trotse mij niet vertrappen. Laat de hand van de slechte mens mij niet verjagen.</i></span>"
+                    "text": "Laat de voet van de trotse mij niet vertrappen. Laat de hand van de goddeloze mij niet laten rondzwerven.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de voet van de trotse mij niet vertrappen. Laat de hand van de goddeloze mij niet laten rondzwerven.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -3206,13 +3206,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Want wie kwaad doen, verdwijnen. Maar wie op de HEERE wachten, krijgen de aarde in bezit.",
-                    "html": "<span class=\"direct-speech\"><i>Want wie kwaad doen, verdwijnen. Maar wie op de HEERE wachten, krijgen de aarde in bezit.</i></span>"
+                    "text": "Want wie kwaad doen, worden uitgeroeid. Maar wie op de HEERE wachten, krijgen de aarde in bezit.",
+                    "html": "<span class=\"direct-speech\"><i>Want wie kwaad doen, worden uitgeroeid. Maar wie op de HEERE wachten, krijgen de aarde in bezit.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Nog even, en de slechte mens is er niet meer. Je kijkt naar zijn plaats, maar hij is weg.",
-                    "html": "<span class=\"direct-speech\"><i>Nog even, en de slechte mens is er niet meer. Je kijkt naar zijn plaats, maar hij is weg.</i></span>"
+                    "text": "Nog even, en de goddeloze is er niet meer. Je kijkt naar zijn plaats, maar hij is weg.",
+                    "html": "<span class=\"direct-speech\"><i>Nog even, en de goddeloze is er niet meer. Je kijkt naar zijn plaats, maar hij is weg.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -3221,8 +3221,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "De slechte mens beraamt plannen tegen wie rechtvaardig is. Hij knarst zijn tanden tegen hem.",
-                    "html": "<span class=\"direct-speech\"><i>De slechte mens beraamt plannen tegen wie rechtvaardig is. Hij knarst zijn tanden tegen hem.</i></span>"
+                    "text": "De goddeloze beraamt plannen tegen wie rechtvaardig is. Hij knarst zijn tanden tegen hem.",
+                    "html": "<span class=\"direct-speech\"><i>De goddeloze beraamt plannen tegen wie rechtvaardig is. Hij knarst zijn tanden tegen hem.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -3231,8 +3231,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "De slechte mensen trekken het zwaard en spannen hun boog. Zo willen ze de arme en behoeftige vellen, wie eerlijk leeft afslachten.",
-                    "html": "<span class=\"direct-speech\"><i>De slechte mensen trekken het zwaard en spannen hun boog. Zo willen ze de arme en behoeftige vellen, wie eerlijk leeft afslachten.</i></span>"
+                    "text": "De goddelozen trekken het zwaard en spannen hun boog. Zo willen ze de arme en behoeftige vellen, wie eerlijk leeft afslachten.",
+                    "html": "<span class=\"direct-speech\"><i>De goddelozen trekken het zwaard en spannen hun boog. Zo willen ze de arme en behoeftige vellen, wie eerlijk leeft afslachten.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -3241,13 +3241,13 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Het weinige van wie rechtvaardig is, is beter dan de rijkdom van veel slechte mensen.",
-                    "html": "<span class=\"direct-speech\"><i>Het weinige van wie rechtvaardig is, is beter dan de rijkdom van veel slechte mensen.</i></span>"
+                    "text": "Het weinige van wie rechtvaardig is, is beter dan de rijkdom van veel goddelozen.",
+                    "html": "<span class=\"direct-speech\"><i>Het weinige van wie rechtvaardig is, is beter dan de rijkdom van veel goddelozen.</i></span>"
                 },
                 {
                     "verse": 17,
-                    "text": "Want de armen van de slechte mensen worden gebroken. Maar de HEERE houdt de rechtvaardigen overeind.",
-                    "html": "<span class=\"direct-speech\"><i>Want de armen van de slechte mensen worden gebroken. Maar de HEERE houdt de rechtvaardigen overeind.</i></span>"
+                    "text": "Want de armen van de goddelozen worden gebroken. Maar de HEERE houdt de rechtvaardigen overeind.",
+                    "html": "<span class=\"direct-speech\"><i>Want de armen van de goddelozen worden gebroken. Maar de HEERE houdt de rechtvaardigen overeind.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -3261,18 +3261,18 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Maar de slechte mensen gaan verloren. De vijanden van de HEERE verdwijnen als het beste van de lammeren. In rook gaan ze op.",
-                    "html": "<span class=\"direct-speech\"><i>Maar de slechte mensen gaan verloren. De vijanden van de HEERE verdwijnen als het beste van de lammeren. In rook gaan ze op.</i></span>"
+                    "text": "Maar de goddelozen gaan verloren. De vijanden van de HEERE verdwijnen als het beste van de lammeren. In rook gaan ze op.",
+                    "html": "<span class=\"direct-speech\"><i>Maar de goddelozen gaan verloren. De vijanden van de HEERE verdwijnen als het beste van de lammeren. In rook gaan ze op.</i></span>"
                 },
                 {
                     "verse": 21,
-                    "text": "De slechte mens leent en betaalt niet terug. Maar de rechtvaardige heeft medelijden en geeft.",
-                    "html": "<span class=\"direct-speech\"><i>De slechte mens leent en betaalt niet terug. Maar de rechtvaardige heeft medelijden en geeft.</i></span>"
+                    "text": "De goddeloze leent en betaalt niet terug. Maar de rechtvaardige heeft medelijden en geeft.",
+                    "html": "<span class=\"direct-speech\"><i>De goddeloze leent en betaalt niet terug. Maar de rechtvaardige heeft medelijden en geeft.</i></span>"
                 },
                 {
                     "verse": 22,
-                    "text": "Wie door Hem gezegend zijn, krijgen het land in bezit. Wie door Hem vervloekt zijn, verdwijnen.",
-                    "html": "<span class=\"direct-speech\"><i>Wie door Hem gezegend zijn, krijgen het land in bezit. Wie door Hem vervloekt zijn, verdwijnen.</i></span>"
+                    "text": "Wie door Hem gezegend zijn, krijgen de aarde in bezit. Wie door Hem vervloekt zijn, worden uitgeroeid.",
+                    "html": "<span class=\"direct-speech\"><i>Wie door Hem gezegend zijn, krijgen de aarde in bezit. Wie door Hem vervloekt zijn, worden uitgeroeid.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -3301,8 +3301,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Want de HEERE houdt van recht. Hij laat Zijn vrienden niet los. Voor altijd worden zij bewaard. Maar de kinderen van de slechten verdwijnen.",
-                    "html": "<span class=\"direct-speech\"><i>Want de HEERE houdt van recht. Hij laat Zijn vrienden niet los. Voor altijd worden zij bewaard. Maar de kinderen van de slechten verdwijnen.</i></span>"
+                    "text": "Want de HEERE houdt van recht. Hij verlaat niet wie Zijn gunst ontvangen. Voor altijd worden zij bewaard. Maar de kinderen van de goddelozen worden uitgeroeid.",
+                    "html": "<span class=\"direct-speech\"><i>Want de HEERE houdt van recht. Hij verlaat niet wie Zijn gunst ontvangen. Voor altijd worden zij bewaard. Maar de kinderen van de goddelozen worden uitgeroeid.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -3321,8 +3321,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "De slechte mens loert op wie rechtvaardig is en zoekt hem te doden.",
-                    "html": "<span class=\"direct-speech\"><i>De slechte mens loert op wie rechtvaardig is en zoekt hem te doden.</i></span>"
+                    "text": "De goddeloze loert op wie rechtvaardig is en zoekt hem te doden.",
+                    "html": "<span class=\"direct-speech\"><i>De goddeloze loert op wie rechtvaardig is en zoekt hem te doden.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -3331,13 +3331,13 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Wacht op de HEERE en blijf op Zijn weg. Dan zal Hij je verhogen en krijg je de aarde in bezit. Je zult zien hoe de slechte mensen verdwijnen.",
-                    "html": "<span class=\"direct-speech\"><i>Wacht op de HEERE en blijf op Zijn weg. Dan zal Hij je verhogen en krijg je de aarde in bezit. Je zult zien hoe de slechte mensen verdwijnen.</i></span>"
+                    "text": "Wacht op de HEERE en blijf op Zijn weg. Dan zal Hij je verhogen en krijg je de aarde in bezit. Je zult zien hoe de goddelozen worden uitgeroeid.",
+                    "html": "<span class=\"direct-speech\"><i>Wacht op de HEERE en blijf op Zijn weg. Dan zal Hij je verhogen en krijg je de aarde in bezit. Je zult zien hoe de goddelozen worden uitgeroeid.</i></span>"
                 },
                 {
                     "verse": 35,
-                    "text": "Ik heb een wrede en slechte man gezien. Hij breidde zich uit als een groene boom in eigen grond.",
-                    "html": "<span class=\"direct-speech\"><i>Ik heb een wrede en slechte man gezien. Hij breidde zich uit als een groene boom in eigen grond.</i></span>"
+                    "text": "Ik heb een wrede goddeloze gezien. Hij breidde zich uit als een groene boom in eigen grond.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb een wrede goddeloze gezien. Hij breidde zich uit als een groene boom in eigen grond.</i></span>"
                 },
                 {
                     "verse": 36,
@@ -3351,8 +3351,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Maar wie overtreden, worden samen verdelgd. Het einde van de slechte mensen is de ondergang.",
-                    "html": "<span class=\"direct-speech\"><i>Maar wie overtreden, worden samen verdelgd. Het einde van de slechte mensen is de ondergang.</i></span>"
+                    "text": "Maar wie overtreden, worden samen verdelgd. Het einde van de goddelozen is de ondergang.",
+                    "html": "<span class=\"direct-speech\"><i>Maar wie overtreden, worden samen verdelgd. Het einde van de goddelozen is de ondergang.</i></span>"
                 },
                 {
                     "verse": 39,
@@ -3361,8 +3361,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "De HEERE helpt hen en bevrijdt hen. Hij bevrijdt hen van de slechte mensen en redt hen, want zij vertrouwen op Hem.",
-                    "html": "<span class=\"direct-speech\"><i>De HEERE helpt hen en bevrijdt hen. Hij bevrijdt hen van de slechte mensen en redt hen, want zij vertrouwen op Hem.</i></span>"
+                    "text": "De HEERE helpt hen en bevrijdt hen. Hij bevrijdt hen van de goddelozen en redt hen, want zij vertrouwen op Hem.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE helpt hen en bevrijdt hen. Hij bevrijdt hen van de goddelozen en redt hen, want zij vertrouwen op Hem.</i></span>"
                 }
             ]
         },
@@ -3436,8 +3436,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Mijn hart bonkt, mijn kracht is weg. Zelfs het licht in mijn ogen is verdwenen.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn hart bonkt, mijn kracht is weg. Zelfs het licht in mijn ogen is verdwenen.</i></span>"
+                    "text": "Mijn hart keert om en om, mijn kracht is weg. Zelfs het licht in mijn ogen is verdwenen.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn hart keert om en om, mijn kracht is weg. Zelfs het licht in mijn ogen is verdwenen.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -3522,8 +3522,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zei: Ik zal op mijn wegen letten en niet zondigen met mijn tong. Ik zal mijn mond in toom houden zolang de slechte mens tegenover mij staat.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zei: <span class=\"direct-speech\"><i>Ik zal op mijn wegen letten en niet zondigen met mijn tong. Ik zal mijn mond in toom houden zolang de slechte mens tegenover mij staat.</i></span></i></span>"
+                    "text": "Ik zei: Ik zal op mijn wegen letten en niet zondigen met mijn tong. Ik zal mijn mond in toom houden zolang de goddeloze tegenover mij staat.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zei: <span class=\"direct-speech\"><i>Ik zal op mijn wegen letten en niet zondigen met mijn tong. Ik zal mijn mond in toom houden zolang de goddeloze tegenover mij staat.</i></span></i></span>"
                 },
                 {
                     "verse": 3,
@@ -3718,8 +3718,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Gelukkig is wie oog heeft voor de arme. Op de dag van het kwaad zal de HEERE hem bevrijden.",
-                    "html": "<span class=\"direct-speech\"><i>Gelukkig is wie oog heeft voor de arme. Op de dag van het kwaad zal de HEERE hem bevrijden.</i></span>"
+                    "text": "Gelukkig is wie verstandig omgaat met een ellendige. Op de dag van het kwaad zal de HEERE hem bevrijden.",
+                    "html": "<span class=\"direct-speech\"><i>Gelukkig is wie verstandig omgaat met een ellendige. Op de dag van het kwaad zal de HEERE hem bevrijden.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -3728,13 +3728,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "De HEERE zal hem steunen op zijn ziekbed. Als hij ziek is, maakt U zijn bed weer op.",
-                    "html": "<span class=\"direct-speech\"><i>De HEERE zal hem steunen op zijn ziekbed. Als hij ziek is, maakt U zijn bed weer op.</i></span>"
+                    "text": "De HEERE zal hem steunen op zijn ziekbed. Als hij ziek is, verandert U zijn hele bed.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE zal hem steunen op zijn ziekbed. Als hij ziek is, verandert U zijn hele bed.</i></span>"
                 },
                 {
                     "verse": 5,
-                    "text": "Ik zei: HEERE, wees mij genadig. Genees mij, want ik heb tegen U gezondigd.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zei: <span class=\"direct-speech\"><i>HEERE, wees mij genadig. Genees mij, want ik heb tegen U gezondigd.</i></span></i></span>"
+                    "text": "Ik zei: HEERE, wees mij genadig. Genees mijn ziel, want ik heb tegen U gezondigd.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zei: <span class=\"direct-speech\"><i>HEERE, wees mij genadig. Genees mijn ziel, want ik heb tegen U gezondigd.</i></span></i></span>"
                 },
                 {
                     "verse": 6,
@@ -3753,13 +3753,13 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Hem heeft iets ergs te pakken. Wie zo ligt, staat niet meer op.",
-                    "html": "<span class=\"direct-speech\"><i>Hem heeft iets ergs te pakken. Wie zo ligt, staat niet meer op.</i></span>"
+                    "text": "Iets van Belial kleeft hem aan. Wie zo ligt, staat niet meer op.",
+                    "html": "<span class=\"direct-speech\"><i>Iets van Belial kleeft hem aan. Wie zo ligt, staat niet meer op.</i></span>"
                 },
                 {
                     "verse": 10,
-                    "text": "Zelfs mijn beste vriend, op wie ik vertrouwde, die mijn brood at, heeft zijn hiel hoog tegen mij opgeheven.",
-                    "html": "<span class=\"direct-speech\"><i>Zelfs mijn beste vriend, op wie ik vertrouwde, die mijn brood at, heeft zijn hiel hoog tegen mij opgeheven.</i></span>"
+                    "text": "Zelfs de man die in vrede met mij leefde, op wie ik vertrouwde, die mijn brood at, heeft zijn hiel hoog tegen mij opgeheven.",
+                    "html": "<span class=\"direct-speech\"><i>Zelfs de man die in vrede met mij leefde, op wie ik vertrouwde, die mijn brood at, heeft zijn hiel hoog tegen mij opgeheven.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -3819,8 +3819,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Hieraan denk ik, en ik stort mijn hart uit. Want vroeger liep ik in de stoet mee naar het huis van God, met gejuich en dankliederen, tussen de feestvierende menigte.",
-                    "html": "<span class=\"direct-speech\"><i>Hieraan denk ik, en ik stort mijn hart uit. Want vroeger liep ik in de stoet mee naar het huis van God, met gejuich en dankliederen, tussen de feestvierende menigte.</i></span>"
+                    "text": "Hieraan denk ik, en mijn ziel stort zich uit in mij. Want vroeger liep ik in de stoet mee naar het huis van God, met gejuich en dankliederen, tussen de feestvierende menigte.",
+                    "html": "<span class=\"direct-speech\"><i>Hieraan denk ik, en mijn ziel stort zich uit in mij. Want vroeger liep ik in de stoet mee naar het huis van God, met gejuich en dankliederen, tussen de feestvierende menigte.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -3854,8 +3854,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is mijn redding en mijn God.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is mijn redding en mijn God.</i></span>"
+                    "text": "Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is de overvloedige redding van mijn aangezicht en mijn God.",
+                    "html": "<span class=\"direct-speech\"><i>Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is de overvloedige redding van mijn aangezicht en mijn God.</i></span>"
                 }
             ]
         },
@@ -3891,8 +3891,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is mijn redding en mijn God.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is mijn redding en mijn God.</i></span>"
+                    "text": "Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is de overvloedige redding van mijn aangezicht en mijn God.",
+                    "html": "<span class=\"direct-speech\"><i>Waarom ben je zo bedroefd, mijn ziel? Waarom ben je onrustig in mij? Hoop op God. Ik zal Hem weer prijzen. Hij is de overvloedige redding van mijn aangezicht en mijn God.</i></span>"
                 }
             ]
         },
@@ -3931,8 +3931,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Niet met hun zwaard kregen zij het land, niet hun arm gaf hun de overwinning. Het was Uw rechterhand en Uw arm en het licht van Uw gezicht, want U hield van hen.",
-                    "html": "<span class=\"direct-speech\"><i>Niet met hun zwaard kregen zij het land, niet hun arm gaf hun de overwinning. Het was Uw rechterhand en Uw arm en het licht van Uw gezicht, want U hield van hen.</i></span>"
+                    "text": "Niet met hun zwaard kregen zij het land, niet hun arm gaf hun redding. Het was Uw rechterhand en Uw arm en het licht van Uw gezicht, want U hield van hen.",
+                    "html": "<span class=\"direct-speech\"><i>Niet met hun zwaard kregen zij het land, niet hun arm gaf hun redding. Het was Uw rechterhand en Uw arm en het licht van Uw gezicht, want U hield van hen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -4011,8 +4011,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Toch hebt U ons verpletterd op de plaats van de draken en ons bedekt met diepe duisternis.",
-                    "html": "<span class=\"direct-speech\"><i>Toch hebt U ons verpletterd op de plaats van de draken en ons bedekt met diepe duisternis.</i></span>"
+                    "text": "Toch hebt U ons verpletterd op de plaats van de draken en ons bedekt met de schaduw van de dood.",
+                    "html": "<span class=\"direct-speech\"><i>Toch hebt U ons verpletterd op de plaats van de draken en ons bedekt met de schaduw van de dood.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -4087,8 +4087,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Rijd voorspoedig uit in Uw heerlijkheid, op het woord van de waarheid en van het zachte recht. Uw rechterhand zal U ontzagwekkende daden leren.",
-                    "html": "<span class=\"direct-speech\"><i>Rijd voorspoedig uit in Uw heerlijkheid, op het woord van de waarheid en van het zachte recht. Uw rechterhand zal U ontzagwekkende daden leren.</i></span>"
+                    "text": "Rijd voorspoedig uit in Uw heerlijkheid, op het woord van de waarheid en van de rechtvaardige zachtmoedigheid. Uw rechterhand zal U ontzagwekkende daden leren.",
+                    "html": "<span class=\"direct-speech\"><i>Rijd voorspoedig uit in Uw heerlijkheid, op het woord van de waarheid en van de rechtvaardige zachtmoedigheid. Uw rechterhand zal U ontzagwekkende daden leren.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -4107,8 +4107,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Al Uw kleren geuren naar mirre, aloë en kaneel, uit de paleizen van ivoor, van waar zij U blij maken.",
-                    "html": "<span class=\"direct-speech\"><i>Al Uw kleren geuren naar mirre, aloë en kaneel, uit de paleizen van ivoor, van waar zij U blij maken.</i></span>"
+                    "text": "Al Uw kleren geuren naar mirre, aloë en kassie, uit de paleizen van ivoor, van waar zij U blij maken.",
+                    "html": "<span class=\"direct-speech\"><i>Al Uw kleren geuren naar mirre, aloë en kassie, uit de paleizen van ivoor, van waar zij U blij maken.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -4137,8 +4137,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "In geborduurde kleren wordt zij naar de koning gebracht. De meisjes achter haar, haar vriendinnen, worden bij U gebracht.",
-                    "html": "<span class=\"direct-speech\"><i>In geborduurde kleren wordt zij naar de koning gebracht. De meisjes achter haar, haar vriendinnen, worden bij U gebracht.</i></span>"
+                    "text": "In geborduurde kleren wordt zij naar de koning gebracht. De meisjes achter haar, haar vriendinnen, worden bij je gebracht.",
+                    "html": "<span class=\"direct-speech\"><i>In geborduurde kleren wordt zij naar de koning gebracht. De meisjes achter haar, haar vriendinnen, worden bij je gebracht.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -4178,8 +4178,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "God is voor ons een schuilplaats en een sterkte. Hij is een hulp gebleken die altijd klaarstaat in nood.",
-                    "html": "<span class=\"direct-speech\"><i>God is voor ons een schuilplaats en een sterkte. Hij is een hulp gebleken die altijd klaarstaat in nood.</i></span>"
+                    "text": "God is voor ons een schuilplaats en een sterkte. Hij is krachtig gebleken als hulp in nood.",
+                    "html": "<span class=\"direct-speech\"><i>God is voor ons een schuilplaats en een sterkte. Hij is krachtig gebleken als hulp in nood.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -4265,8 +4265,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Hij koos ons erfdeel voor ons uit, de trots van Jakob, van wie Hij houdt. Sela.",
-                    "html": "<span class=\"direct-speech\"><i>Hij koos ons erfdeel voor ons uit, de trots van Jakob, van wie Hij houdt. Sela.</i></span>"
+                    "text": "Hij koos ons erfdeel voor ons uit, de heerlijkheid van Jakob, van wie Hij houdt. Sela.",
+                    "html": "<span class=\"direct-speech\"><i>Hij koos ons erfdeel voor ons uit, de heerlijkheid van Jakob, van wie Hij houdt. Sela.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -4280,8 +4280,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Want God is Koning over de hele aarde. Zing een lied dat iets te zeggen heeft.",
-                    "html": "<span class=\"direct-speech\"><i>Want God is Koning over de hele aarde. Zing een lied dat iets te zeggen heeft.</i></span>"
+                    "text": "Want God is Koning over de hele aarde. Zing een lied om van te leren.",
+                    "html": "<span class=\"direct-speech\"><i>Want God is Koning over de hele aarde. Zing een lied om van te leren.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -4422,13 +4422,13 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Ik luister aandachtig naar een spreuk. Bij de harp zal ik mijn raadsel oplossen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik luister aandachtig naar een spreuk. Bij de harp zal ik mijn raadsel oplossen.</i></span>"
+                    "text": "Ik luister aandachtig naar een spreuk. Bij de harp zal ik mijn verborgen woorden uitleggen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik luister aandachtig naar een spreuk. Bij de harp zal ik mijn verborgen woorden uitleggen.</i></span>"
                 },
                 {
                     "verse": 6,
-                    "text": "Waarom zou ik bang zijn in kwade dagen, als het onrecht van mijn belagers mij omringt?",
-                    "html": "<span class=\"direct-speech\"><i>Waarom zou ik bang zijn in kwade dagen, als het onrecht van mijn belagers mij omringt?</i></span>"
+                    "text": "Waarom zou ik bang zijn in kwade dagen, als onrechtvaardige mensen mij op de hielen zitten en omringen?",
+                    "html": "<span class=\"direct-speech\"><i>Waarom zou ik bang zijn in kwade dagen, als onrechtvaardige mensen mij op de hielen zitten en omringen?</i></span>"
                 },
                 {
                     "verse": 7,
@@ -4437,8 +4437,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Toch kan niemand van hen een ander vrijkopen. Aan God kan hij de losprijs niet betalen.",
-                    "html": "<span class=\"direct-speech\"><i>Toch kan niemand van hen een ander vrijkopen. Aan God kan hij de losprijs niet betalen.</i></span>"
+                    "text": "Toch kan niemand van hen zijn broer vrijkopen. Aan God kan hij de losprijs niet betalen.",
+                    "html": "<span class=\"direct-speech\"><i>Toch kan niemand van hen zijn broer vrijkopen. Aan God kan hij de losprijs niet betalen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -4497,8 +4497,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "toch komt ook hij bij het geslacht van zijn vaderen, die het licht nooit meer zien.",
-                    "html": "<span class=\"direct-speech\"><i>toch komt ook hij bij het geslacht van zijn vaderen, die het licht nooit meer zien.</i></span>"
+                    "text": "toch komt ook hij bij het geslacht van zijn vaderen. Nooit meer zien zij het licht.",
+                    "html": "<span class=\"direct-speech\"><i>toch komt ook hij bij het geslacht van zijn vaderen. Nooit meer zien zij het licht.</i></span>"
                 },
                 {
                     "verse": 21,
@@ -4547,8 +4547,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Hij zegt: Breng mijn trouwe mensen bij mij, die door een offer een verbond met mij sloten.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zegt: <span class=\"god-speaks\"><i>Breng mijn trouwe mensen bij mij, die door een offer een verbond met mij sloten.</i></span></i></span>"
+                    "text": "Hij zegt: Breng de mensen die mijn gunst ontvangen bij mij, die door een offer een verbond met mij sloten.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zegt: <span class=\"god-speaks\"><i>Breng de mensen die mijn gunst ontvangen bij mij, die door een offer een verbond met mij sloten.</i></span></i></span>"
                 },
                 {
                     "verse": 6,
@@ -4562,8 +4562,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Over je offers val ik je niet aan. Je offers die verbrand worden staan altijd voor mij.",
-                    "html": "<span class=\"god-speaks\"><i>Over je offers val ik je niet aan. Je offers die verbrand worden staan altijd voor mij.</i></span>"
+                    "text": "Om je offers straf ik je niet. Je offers die verbrand worden staan altijd voor mij.",
+                    "html": "<span class=\"god-speaks\"><i>Om je offers straf ik je niet. Je offers die verbrand worden staan altijd voor mij.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -4602,8 +4602,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Maar tegen de slechte mens zegt God: Wat heb jij mijn regels op te noemen? Waarom neem je mijn verbond in de mond?",
-                    "html": "<span class=\"direct-speech\"><i>Maar tegen de slechte mens zegt God: <span class=\"god-speaks\"><i>Wat heb jij mijn regels op te noemen? Waarom neem je mijn verbond in de mond?</i></span></i></span>"
+                    "text": "Maar tegen de goddeloze zegt God: Wat heb jij mijn regels op te noemen? Waarom neem je mijn verbond in de mond?",
+                    "html": "<span class=\"direct-speech\"><i>Maar tegen de goddeloze zegt God: <span class=\"god-speaks\"><i>Wat heb jij mijn regels op te noemen? Waarom neem je mijn verbond in de mond?</i></span></i></span>"
                 },
                 {
                     "verse": 17,
@@ -4627,8 +4627,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Dat doe je, en ik zweeg. Toen dacht je dat ik net zo was als jij. Maar ik zal je aanklagen en het je recht voor ogen zetten.",
-                    "html": "<span class=\"god-speaks\"><i>Dat doe je, en ik zweeg. Toen dacht je dat ik net zo was als jij. Maar ik zal je aanklagen en het je recht voor ogen zetten.</i></span>"
+                    "text": "Dat doe je, en ik zweeg. Toen dacht je dat ik net zo was als jij. Maar ik zal je straffen en het je recht voor ogen zetten.",
+                    "html": "<span class=\"god-speaks\"><i>Dat doe je, en ik zweeg. Toen dacht je dat ik net zo was als jij. Maar ik zal je straffen en het je recht voor ogen zetten.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -4794,8 +4794,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Uw tong bedenkt alleen maar onheil. Als een geslepen scheermes is zij, vol bedrog.",
-                    "html": "<span class=\"direct-speech\"><i>Uw tong bedenkt alleen maar onheil. Als een geslepen scheermes is zij, vol bedrog.</i></span>"
+                    "text": "Je tong bedenkt alleen maar onheil. Als een geslepen scheermes is zij, vol bedrog.",
+                    "html": "<span class=\"direct-speech\"><i>Je tong bedenkt alleen maar onheil. Als een geslepen scheermes is zij, vol bedrog.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -4829,8 +4829,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ik zal U voor altijd prijzen om wat U hebt gedaan. Ik zal hopen op Uw naam, want die is goed voor wie U trouw zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal U voor altijd prijzen om wat U hebt gedaan. Ik zal hopen op Uw naam, want die is goed voor wie U trouw zijn.</i></span>"
+                    "text": "Ik zal U voor altijd prijzen om wat U hebt gedaan. Ik zal hopen op Uw naam, want die is goed voor wie Uw gunst ontvangen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal U voor altijd prijzen om wat U hebt gedaan. Ik zal hopen op Uw naam, want die is goed voor wie Uw gunst ontvangen.</i></span>"
                 }
             ]
         },
@@ -4852,7 +4852,7 @@
                 {
                     "verse": 2,
                     "text": "De dwaas zegt bij zichzelf: Er is geen God. Ze zijn verdorven en doen afschuwelijk onrecht. Er is niemand die goed doet.",
-                    "html": "<span class=\"direct-speech\"><i>De dwaas zegt bij zichzelf: <span class=\"direct-speech\"><i>Er is geen God. Ze zijn verdorven en doen afschuwelijk onrecht. Er is niemand die goed doet.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>De dwaas zegt bij zichzelf: <span class=\"direct-speech\"><i>Er is geen God.</i></span> Ze zijn verdorven en doen afschuwelijk onrecht. Er is niemand die goed doet.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -4918,8 +4918,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Kijk, God is mijn helper. De Heere is bij wie mij overeind houden.",
-                    "html": "<span class=\"direct-speech\"><i>Kijk, God is mijn helper. De Heere is bij wie mij overeind houden.</i></span>"
+                    "text": "Kijk, God is mijn helper. De Heere is onder wie mij overeind houden.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk, God is mijn helper. De Heere is onder wie mij overeind houden.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -4973,8 +4973,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "om het geschreeuw van de vijand, om de druk van de slechte mens. Want ze schuiven mij onrecht in de schoenen en haten mij in hun woede.",
-                    "html": "<span class=\"direct-speech\"><i>om het geschreeuw van de vijand, om de druk van de slechte mens. Want ze schuiven mij onrecht in de schoenen en haten mij in hun woede.</i></span>"
+                    "text": "om het geschreeuw van de vijand, om de druk van de goddeloze. Want ze schuiven mij onrecht in de schoenen en haten mij in hun woede.",
+                    "html": "<span class=\"direct-speech\"><i>om het geschreeuw van de vijand, om de druk van de goddeloze. Want ze schuiven mij onrecht in de schoenen en haten mij in hun woede.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5028,13 +5028,13 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Wij hadden samen fijne gesprekken. Wij liepen in de stoet naar het huis van God.",
-                    "html": "<span class=\"direct-speech\"><i>Wij hadden samen fijne gesprekken. Wij liepen in de stoet naar het huis van God.</i></span>"
+                    "text": "Wij hadden samen fijne, vertrouwelijke gesprekken. Wij liepen in de stoet naar het huis van God.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hadden samen fijne, vertrouwelijke gesprekken. Wij liepen in de stoet naar het huis van God.</i></span>"
                 },
                 {
                     "verse": 16,
-                    "text": "Laat de dood hen overvallen als een schuldeiser. Laat ze levend in de hel afdalen. Want het kwaad woont bij hen, diep vanbinnen.",
-                    "html": "<span class=\"direct-speech\"><i>Laat de dood hen overvallen als een schuldeiser. Laat ze levend in de hel afdalen. Want het kwaad woont bij hen, diep vanbinnen.</i></span>"
+                    "text": "Laat de dood hen overvallen als een schuldeiser. Laat ze levend in het dodenrijk afdalen. Want het kwaad woont bij hen, diep vanbinnen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat de dood hen overvallen als een schuldeiser. Laat ze levend in het dodenrijk afdalen. Want het kwaad woont bij hen, diep vanbinnen.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -5058,8 +5058,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Hij sloeg zijn hand aan wie in vrede met hem leefden. Hij brak zijn afspraak.",
-                    "html": "<span class=\"direct-speech\"><i>Hij sloeg zijn hand aan wie in vrede met hem leefden. Hij brak zijn afspraak.</i></span>"
+                    "text": "Hij sloeg zijn hand aan wie in vrede met hem leefden. Hij brak zijn verbond.",
+                    "html": "<span class=\"direct-speech\"><i>Hij sloeg zijn hand aan wie in vrede met hem leefden. Hij brak zijn verbond.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -5154,8 +5154,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "O God, wat ik U beloofde zal ik nakomen. Ik zal U dankoffers brengen.",
-                    "html": "<span class=\"direct-speech\"><i>O God, wat ik U beloofde zal ik nakomen. Ik zal U dankoffers brengen.</i></span>"
+                    "text": "O God, wat ik U beloofde zal ik nakomen. Ik zal U mijn dank betalen.",
+                    "html": "<span class=\"direct-speech\"><i>O God, wat ik U beloofde zal ik nakomen. Ik zal U mijn dank betalen.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -5195,8 +5195,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Hij zal uit de hemel hulp sturen en mij redden. Hij maakt te schande wie mij wil verslinden. Sela. God zal Zijn liefde en Zijn trouw sturen.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal uit de hemel hulp sturen en mij redden. Hij maakt te schande wie mij wil verslinden. Sela. God zal Zijn liefde en Zijn trouw sturen.</i></span>"
+                    "text": "Hij zal uit de hemel hulp sturen en mij redden. Hij maakt te schande wie mij wil verslinden. Sela. God zal Zijn trouwe liefde en Zijn waarheid sturen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal uit de hemel hulp sturen en mij redden. Hij maakt te schande wie mij wil verslinden. Sela. God zal Zijn trouwe liefde en Zijn waarheid sturen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5267,8 +5267,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wie kwaad doen, gaan al hun eigen weg vanaf de geboorte. Wie leugens spreken, dwalen af vanaf de moederschoot.",
-                    "html": "<span class=\"direct-speech\"><i>Wie kwaad doen, gaan al hun eigen weg vanaf de geboorte. Wie leugens spreken, dwalen af vanaf de moederschoot.</i></span>"
+                    "text": "De goddelozen zijn van God vervreemd vanaf de geboorte. Wie leugens spreken, dwalen af vanaf de moederschoot.",
+                    "html": "<span class=\"direct-speech\"><i>De goddelozen zijn van God vervreemd vanaf de geboorte. Wie leugens spreken, dwalen af vanaf de moederschoot.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5282,8 +5282,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "O God, breek de tanden in hun mond. Breek de kaken van die jonge leeuwen, HEERE.",
-                    "html": "<span class=\"direct-speech\"><i>O God, breek de tanden in hun mond. Breek de kaken van die jonge leeuwen, HEERE.</i></span>"
+                    "text": "O God, breek de tanden in hun mond. Breek de kiezen van die jonge leeuwen, HEERE.",
+                    "html": "<span class=\"direct-speech\"><i>O God, breek de tanden in hun mond. Breek de kiezen van die jonge leeuwen, HEERE.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -5302,8 +5302,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "De rechtvaardige zal blij zijn als hij de vergelding ziet. Hij zal zijn voeten wassen in het bloed van de slechte mens.",
-                    "html": "<span class=\"direct-speech\"><i>De rechtvaardige zal blij zijn als hij de vergelding ziet. Hij zal zijn voeten wassen in het bloed van de slechte mens.</i></span>"
+                    "text": "De rechtvaardige zal blij zijn als hij de vergelding ziet. Hij zal zijn voeten wassen in het bloed van de goddeloze.",
+                    "html": "<span class=\"direct-speech\"><i>De rechtvaardige zal blij zijn als hij de vergelding ziet. Hij zal zijn voeten wassen in het bloed van de goddeloze.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -5378,8 +5378,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Mijn trouwe God komt mij tegemoet. God laat mij neerkijken op mijn belagers.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn trouwe God komt mij tegemoet. God laat mij neerkijken op mijn belagers.</i></span>"
+                    "text": "De God van mijn trouwe liefde komt mij tegemoet. God laat mij neerkijken op mijn belagers.",
+                    "html": "<span class=\"direct-speech\"><i>De God van mijn trouwe liefde komt mij tegemoet. God laat mij neerkijken op mijn belagers.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -5434,8 +5434,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Een gouden lied van David om van te leren, voor de koorleider, op de wijs van De lelie van de vermaning.",
-                    "html": "Een gouden lied van David om van te leren, voor de koorleider, op de wijs van De lelie van de vermaning."
+                    "text": "Een gouden lied van David om van te leren, voor de koorleider, op de wijs van De lelie van het getuigenis.",
+                    "html": "Een gouden lied van David om van te leren, voor de koorleider, op de wijs van De lelie van het getuigenis."
                 },
                 {
                     "verse": 2,
@@ -5551,8 +5551,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Hij zal voor altijd voor Gods gezicht blijven zitten. Laat liefde en trouw over hem waken.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal voor altijd voor Gods gezicht blijven zitten. Laat liefde en trouw over hem waken.</i></span>"
+                    "text": "Hij zal voor altijd voor Gods gezicht blijven zitten. Laat trouwe liefde en waarheid over hem waken.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal voor altijd voor Gods gezicht blijven zitten. Laat trouwe liefde en waarheid over hem waken.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -5592,8 +5592,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Hoe lang zullen jullie tegen een mens tekeergaan? Jullie worden allemaal gedood. Jullie zullen zijn als een muur die overhelt, een wand die wegzakt.",
-                    "html": "<span class=\"direct-speech\"><i>Hoe lang zullen jullie tegen een mens tekeergaan? Jullie worden allemaal gedood. Jullie zullen zijn als een muur die overhelt, een wand die wegzakt.</i></span>"
+                    "text": "Hoe lang zullen jullie kwaad beramen tegen een mens? Jullie worden allemaal gedood. Jullie zullen zijn als een muur die overhelt, een wand die wegzakt.",
+                    "html": "<span class=\"direct-speech\"><i>Hoe lang zullen jullie kwaad beramen tegen een mens? Jullie worden allemaal gedood. Jullie zullen zijn als een muur die overhelt, een wand die wegzakt.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -5627,8 +5627,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Vertrouw niet op afpersing en verwacht niets van roof. Als je bezit groeit, zet je hart er dan niet op.",
-                    "html": "<span class=\"direct-speech\"><i>Vertrouw niet op afpersing en verwacht niets van roof. Als je bezit groeit, zet je hart er dan niet op.</i></span>"
+                    "text": "Vertrouw niet op onderdrukking en roof en word niet ijdel. Als je bezit groeit, zet je hart er dan niet op.",
+                    "html": "<span class=\"direct-speech\"><i>Vertrouw niet op onderdrukking en roof en word niet ijdel. Als je bezit groeit, zet je hart er dan niet op.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -6081,8 +6081,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "U verdrijft hen zoals rook verwaait. Zoals was smelt voor het vuur, zo vergaan de slechte mensen voor Gods gezicht.",
-                    "html": "<span class=\"direct-speech\"><i>U verdrijft hen zoals rook verwaait. Zoals was smelt voor het vuur, zo vergaan de slechte mensen voor Gods gezicht.</i></span>"
+                    "text": "U verdrijft hen zoals rook verwaait. Zoals was smelt voor het vuur, zo vergaan de goddelozen voor Gods gezicht.",
+                    "html": "<span class=\"direct-speech\"><i>U verdrijft hen zoals rook verwaait. Zoals was smelt voor het vuur, zo vergaan de goddelozen voor Gods gezicht.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -6101,8 +6101,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "God geeft de eenzamen een huis. Hij leidt wie in boeien gevangen zijn naar buiten. Maar wie opstandig zijn, wonen op dorre grond.",
-                    "html": "<span class=\"direct-speech\"><i>God geeft de eenzamen een huis. Hij leidt wie in boeien gevangen zijn naar buiten. Maar wie opstandig zijn, wonen op dorre grond.</i></span>"
+                    "text": "God geeft de eenzamen een huis. Hij leidt wie in boeien gevangen zijn naar buiten. Maar de afvalligen wonen op dorre grond.",
+                    "html": "<span class=\"direct-speech\"><i>God geeft de eenzamen een huis. Hij leidt wie in boeien gevangen zijn naar buiten. Maar de afvalligen wonen op dorre grond.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -6121,8 +6121,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Uw kudde ging er wonen. In Uw goedheid zorgde U voor de arme, o God.",
-                    "html": "<span class=\"direct-speech\"><i>Uw kudde ging er wonen. In Uw goedheid zorgde U voor de arme, o God.</i></span>"
+                    "text": "Uw menigte ging er wonen. In Uw goedheid zorgde U voor de arme, o God.",
+                    "html": "<span class=\"direct-speech\"><i>Uw menigte ging er wonen. In Uw goedheid zorgde U voor de arme, o God.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -6450,8 +6450,8 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Want God zal Sion redden en de steden van Juda bouwen. Daar zullen zij wonen en het land bezitten.",
-                    "html": "<span class=\"direct-speech\"><i>Want God zal Sion redden en de steden van Juda bouwen. Daar zullen zij wonen en het land bezitten.</i></span>"
+                    "text": "Want God zal Sion redden en de steden van Juda bouwen. Daar zullen zij wonen en Sion als erfdeel bezitten.",
+                    "html": "<span class=\"direct-speech\"><i>Want God zal Sion redden en de steden van Juda bouwen. Daar zullen zij wonen en Sion als erfdeel bezitten.</i></span>"
                 },
                 {
                     "verse": 37,
@@ -6527,8 +6527,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Red mij en bevrijd mij, want U doet recht. Luister naar mij en verlos mij.",
-                    "html": "<span class=\"direct-speech\"><i>Red mij en bevrijd mij, want U doet recht. Luister naar mij en verlos mij.</i></span>"
+                    "text": "Red mij en bevrijd mij door Uw gerechtigheid. Luister naar mij en verlos mij.",
+                    "html": "<span class=\"direct-speech\"><i>Red mij en bevrijd mij door Uw gerechtigheid. Luister naar mij en verlos mij.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -6537,8 +6537,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Mijn God, bevrijd mij uit de greep van de slechte mens, uit de hand van wie onrecht doet en geweld pleegt.",
-                    "html": "<span class=\"direct-speech\"><i>Mijn God, bevrijd mij uit de greep van de slechte mens, uit de hand van wie onrecht doet en geweld pleegt.</i></span>"
+                    "text": "Mijn God, bevrijd mij uit de greep van de goddeloze, uit de hand van wie onrecht doet en van de hoogmoedige.",
+                    "html": "<span class=\"direct-speech\"><i>Mijn God, bevrijd mij uit de greep van de goddeloze, uit de hand van wie onrecht doet en van de hoogmoedige.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -6582,8 +6582,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Laat beschaamd en verteerd worden wie mij aanklagen. Laat bedekt worden met smaad en schande wie mijn ongeluk zoeken.",
-                    "html": "<span class=\"direct-speech\"><i>Laat beschaamd en verteerd worden wie mij aanklagen. Laat bedekt worden met smaad en schande wie mijn ongeluk zoeken.</i></span>"
+                    "text": "Laat beschaamd en verteerd worden wie tegen mij zijn. Laat bedekt worden met smaad en schande wie mijn ongeluk zoeken.",
+                    "html": "<span class=\"direct-speech\"><i>Laat beschaamd en verteerd worden wie tegen mij zijn. Laat bedekt worden met smaad en schande wie mijn ongeluk zoeken.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -6597,8 +6597,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Ik zal komen met de machtige daden van de Heere HEERE. Ik zal Uw gerechtigheid noemen, die van U alleen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal komen met de machtige daden van de Heere HEERE. Ik zal Uw gerechtigheid noemen, die van U alleen.</i></span>"
+                    "text": "Ik zal gaan in de kracht van de Heere HEERE. Ik zal Uw gerechtigheid noemen, die van U alleen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal gaan in de kracht van de Heere HEERE. Ik zal Uw gerechtigheid noemen, die van U alleen.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -6663,8 +6663,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Dan zal hij Uw volk eerlijk besturen en Uw armen met recht.",
-                    "html": "<span class=\"direct-speech\"><i>Dan zal hij Uw volk eerlijk besturen en Uw armen met recht.</i></span>"
+                    "text": "Dan zal hij Uw volk rechtvaardig oordelen en Uw armen met recht.",
+                    "html": "<span class=\"direct-speech\"><i>Dan zal hij Uw volk rechtvaardig oordelen en Uw armen met recht.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -6738,8 +6738,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zijn naam zal blijven voor altijd. Zolang de zon er is, zal zijn naam voortleven. Alle volken zullen in hem gezegend worden en hem gelukkig prijzen.",
-                    "html": "<span class=\"direct-speech\"><i>Zijn naam zal blijven voor altijd. Zolang de zon er is, zal zijn naam voortleven. Alle volken zullen in hem gezegend worden en hem gelukkig prijzen.</i></span>"
+                    "text": "Zijn naam zal blijven voor altijd. Zolang de zon er is, zal zijn naam doorgaan van kind op kind. Alle volken zullen in hem gezegend worden en hem gelukkig prijzen.",
+                    "html": "<span class=\"direct-speech\"><i>Zijn naam zal blijven voor altijd. Zolang de zon er is, zal zijn naam doorgaan van kind op kind. Alle volken zullen in hem gezegend worden en hem gelukkig prijzen.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -6788,8 +6788,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Want ik was jaloers op de dwazen. Ik zag hoe goed het slechte mensen ging.",
-                    "html": "<span class=\"direct-speech\"><i>Want ik was jaloers op de dwazen. Ik zag hoe goed het slechte mensen ging.</i></span>"
+                    "text": "Want ik was jaloers op de dwazen. Ik zag hoe goed het de goddelozen ging.",
+                    "html": "<span class=\"direct-speech\"><i>Want ik was jaloers op de dwazen. Ik zag hoe goed het de goddelozen ging.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -6808,8 +6808,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Hun ogen puilen uit van het vet. Hun hart loopt over van waanbeelden.",
-                    "html": "<span class=\"direct-speech\"><i>Hun ogen puilen uit van het vet. Hun hart loopt over van waanbeelden.</i></span>"
+                    "text": "Hun ogen puilen uit van het vet. Zij gaan verder dan het hart zich kan inbeelden.",
+                    "html": "<span class=\"direct-speech\"><i>Hun ogen puilen uit van het vet. Zij gaan verder dan het hart zich kan inbeelden.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -6849,7 +6849,7 @@
                 {
                     "verse": 15,
                     "text": "Als ik zou zeggen: Ik zal net zo praten, dan zou ik Uw kinderen verraden.",
-                    "html": "<span class=\"direct-speech\"><i>Als ik zou zeggen: <span class=\"direct-speech\"><i>Ik zal net zo praten,</i></span></i></span> dan zou ik Uw kinderen verraden."
+                    "html": "<span class=\"direct-speech\"><i>Als ik zou zeggen: <span class=\"direct-speech\"><i>Ik zal net zo praten,</i></span> dan zou ik Uw kinderen verraden.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -6970,7 +6970,7 @@
                 {
                     "verse": 8,
                     "text": "Ze zeiden bij zichzelf: Laten wij ze allemaal uitplunderen. Ze verbrandden alle plaatsen in het land waar men bij God samenkwam.",
-                    "html": "<span class=\"direct-speech\"><i>Ze zeiden bij zichzelf: <span class=\"direct-speech\"><i>Laten wij ze allemaal uitplunderen. Ze verbrandden alle plaatsen in het land waar men bij God samenkwam.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Ze zeiden bij zichzelf: <span class=\"direct-speech\"><i>Laten wij ze allemaal uitplunderen.</i></span> Ze verbrandden alle plaatsen in het land waar men bij God samenkwam.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -7081,8 +7081,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Ik zeg tegen de dwazen: Wees niet dwaas. En tegen wie kwaad doen: Steek je hoorn niet omhoog.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zeg tegen de dwazen: <span class=\"direct-speech\"><i>Wees niet dwaas. En tegen wie kwaad doen: Steek je hoorn niet omhoog.</i></span></i></span>"
+                    "text": "Ik zeg tegen de dwazen: Wees niet dwaas. En tegen de goddelozen: Steek je hoorn niet omhoog.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zeg tegen de dwazen: <span class=\"direct-speech\"><i>Wees niet dwaas.</i></span> En tegen de goddelozen: <span class=\"direct-speech\"><i>Steek je hoorn niet omhoog.</i></span></i></span>"
                 },
                 {
                     "verse": 6,
@@ -7101,8 +7101,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Want in de hand van de HEERE is een beker met omgeroerde wijn, vol mengsel. Daaruit schenkt Hij. Alle slechte mensen op aarde zullen hem leegdrinken tot de laatste droesem.",
-                    "html": "<span class=\"direct-speech\"><i>Want in de hand van de HEERE is een beker met omgeroerde wijn, vol mengsel. Daaruit schenkt Hij. Alle slechte mensen op aarde zullen hem leegdrinken tot de laatste droesem.</i></span>"
+                    "text": "Want in de hand van de HEERE is een beker met omgeroerde wijn, vol mengsel. Daaruit schenkt Hij. Alle goddelozen op aarde zullen hem leegdrinken tot de laatste droesem.",
+                    "html": "<span class=\"direct-speech\"><i>Want in de hand van de HEERE is een beker met omgeroerde wijn, vol mengsel. Daaruit schenkt Hij. Alle goddelozen op aarde zullen hem leegdrinken tot de laatste droesem.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -7111,8 +7111,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ik zal alle hoorns van de slechte mensen afhakken. De hoorns van de rechtvaardige worden opgeheven.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal alle hoorns van de slechte mensen afhakken. De hoorns van de rechtvaardige worden opgeheven.</i></span>"
+                    "text": "Ik zal alle hoorns van de goddelozen afhakken. De hoorns van de rechtvaardige worden opgeheven.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal alle hoorns van de goddelozen afhakken. De hoorns van de rechtvaardige worden opgeheven.</i></span>"
                 }
             ]
         },
@@ -7148,8 +7148,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Stralend bent U, machtiger dan de bergen vol buit.",
-                    "html": "<span class=\"direct-speech\"><i>Stralend bent U, machtiger dan de bergen vol buit.</i></span>"
+                    "text": "Stralend bent U, heerlijker dan de bergen van de rovers.",
+                    "html": "<span class=\"direct-speech\"><i>Stralend bent U, heerlijker dan de bergen van de rovers.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -7260,7 +7260,7 @@
                 {
                     "verse": 11,
                     "text": "Toen zei ik: Dit doet mij pijn. Maar de rechterhand van de Allerhoogste kan het keren.",
-                    "html": "<span class=\"direct-speech\"><i>Toen zei ik: <span class=\"direct-speech\"><i>Dit doet mij pijn.</i></span></i></span> Maar de rechterhand van de Allerhoogste kan het keren."
+                    "html": "<span class=\"direct-speech\"><i>Toen zei ik: <span class=\"direct-speech\"><i>Dit doet mij pijn.</i></span> Maar de rechterhand van de Allerhoogste kan het keren.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -7438,7 +7438,7 @@
                 {
                     "verse": 20,
                     "text": "Kijk, Hij sloeg op de rots en er stroomde water uit, beken kwamen naar buiten. Maar kan Hij ook brood geven? Kan Hij Zijn volk vlees bezorgen?",
-                    "html": "<span class=\"direct-speech\"><i>Kijk, Hij sloeg op de rots en er stroomde water uit, beken kwamen naar buiten. Maar kan Hij ook brood geven? Kan Hij Zijn volk vlees bezorgen?</i></span>"
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Kijk, Hij sloeg op de rots en er stroomde water uit, beken kwamen naar buiten. Maar kan Hij ook brood geven? Kan Hij Zijn volk vlees bezorgen?</i></span></i></span>"
                 },
                 {
                     "verse": 21,
@@ -7587,8 +7587,8 @@
                 },
                 {
                     "verse": 50,
-                    "text": "Hij baande een pad voor Zijn woede. Hij spaarde hun leven niet. Hun vee gaf Hij prijs aan de pest.",
-                    "html": "<span class=\"direct-speech\"><i>Hij baande een pad voor Zijn woede. Hij spaarde hun leven niet. Hun vee gaf Hij prijs aan de pest.</i></span>"
+                    "text": "Hij woog een pad af voor Zijn woede. Hij spaarde hun leven niet. Hun vee gaf Hij prijs aan de pest.",
+                    "html": "<span class=\"direct-speech\"><i>Hij woog een pad af voor Zijn woede. Hij spaarde hun leven niet. Hun vee gaf Hij prijs aan de pest.</i></span>"
                 },
                 {
                     "verse": 51,
@@ -7723,8 +7723,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ze gaven de lijken van Uw dienaren aan de vogels van de hemel. Het vlees van wie U trouw waren gaven ze aan de dieren van het land.",
-                    "html": "<span class=\"direct-speech\"><i>Ze gaven de lijken van Uw dienaren aan de vogels van de hemel. Het vlees van wie U trouw waren gaven ze aan de dieren van het land.</i></span>"
+                    "text": "Ze gaven de lijken van Uw dienaren aan de vogels van de hemel. Het vlees van wie Uw gunst ontvingen gaven ze aan de dieren van het land.",
+                    "html": "<span class=\"direct-speech\"><i>Ze gaven de lijken van Uw dienaren aan de vogels van de hemel. Het vlees van wie Uw gunst ontvingen gaven ze aan de dieren van het land.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -7764,7 +7764,7 @@
                 {
                     "verse": 10,
                     "text": "Waarom zouden de volken zeggen: Waar is hun God? Laat voor onze ogen onder de volken bekend worden dat U het bloed van Uw dienaren wreekt.",
-                    "html": "<span class=\"direct-speech\"><i>Waarom zouden de volken zeggen: <span class=\"direct-speech\"><i>Waar is hun God?</i></span></i></span> Laat voor onze ogen onder de volken bekend worden dat U het bloed van Uw dienaren wreekt."
+                    "html": "<span class=\"direct-speech\"><i>Waarom zouden de volken zeggen: <span class=\"direct-speech\"><i>Waar is hun God?</i></span> Laat voor onze ogen onder de volken bekend worden dat U het bloed van Uw dienaren wreekt.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -7874,8 +7874,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "voor de stam die Uw rechterhand geplant heeft, voor de zoon die U sterk hebt gemaakt.",
-                    "html": "<span class=\"direct-speech\"><i>voor de stam die Uw rechterhand geplant heeft, voor de zoon die U sterk hebt gemaakt.</i></span>"
+                    "text": "voor de stam die Uw rechterhand geplant heeft, en dat om de zoon die U voor Uzelf sterk hebt gemaakt.",
+                    "html": "<span class=\"direct-speech\"><i>voor de stam die Uw rechterhand geplant heeft, en dat om de zoon die U voor Uzelf sterk hebt gemaakt.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -7955,8 +7955,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Luister, mijn volk, ik wil je waarschuwen. Israël, als je toch naar mij luisterde.",
-                    "html": "<span class=\"god-speaks\"><i>Luister, mijn volk, ik wil je waarschuwen. Israël, als je toch naar mij luisterde.</i></span>"
+                    "text": "Luister, mijn volk, ik zal onder je getuigen. Israël, als je toch naar mij luisterde.",
+                    "html": "<span class=\"god-speaks\"><i>Luister, mijn volk, ik zal onder je getuigen. Israël, als je toch naar mij luisterde.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -7990,8 +7990,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Wie de HEERE haten, zouden voor Hem kruipen. Maar hun tijd zou voor altijd duren.",
-                    "html": "<span class=\"god-speaks\"><i>Wie de HEERE haten, zouden voor Hem kruipen. Maar hun tijd zou voor altijd duren.</i></span>"
+                    "text": "Wie de HEERE haten, zouden zich huichelend aan Hem onderwerpen. Maar hun tijd zou voor altijd duren.",
+                    "html": "<span class=\"god-speaks\"><i>Wie de HEERE haten, zouden zich huichelend aan Hem onderwerpen. Maar hun tijd zou voor altijd duren.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -8017,8 +8017,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hoe lang oordelen jullie nog onrechtvaardig? Hoe lang kiezen jullie de kant van wie kwaad doen? Sela.",
-                    "html": "<span class=\"god-speaks\"><i>Hoe lang oordelen jullie nog onrechtvaardig? Hoe lang kiezen jullie de kant van wie kwaad doen? Sela.</i></span>"
+                    "text": "Hoe lang oordelen jullie nog onrechtvaardig? Hoe lang kiezen jullie de kant van de goddelozen? Sela.",
+                    "html": "<span class=\"god-speaks\"><i>Hoe lang oordelen jullie nog onrechtvaardig? Hoe lang kiezen jullie de kant van de goddelozen? Sela.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -8027,8 +8027,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Bevrijd de arme en de behoeftige. Ruk hen los uit de greep van wie kwaad doen.",
-                    "html": "<span class=\"god-speaks\"><i>Bevrijd de arme en de behoeftige. Ruk hen los uit de greep van wie kwaad doen.</i></span>"
+                    "text": "Bevrijd de arme en de behoeftige. Ruk hen los uit de greep van de goddelozen.",
+                    "html": "<span class=\"god-speaks\"><i>Bevrijd de arme en de behoeftige. Ruk hen los uit de greep van de goddelozen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -8229,8 +8229,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Want één dag in Uw voorhoven is beter dan duizend elders. Ik sta liever op de drempel van het huis van mijn God dan lang te wonen in de tenten van het kwaad.",
-                    "html": "<span class=\"direct-speech\"><i>Want één dag in Uw voorhoven is beter dan duizend elders. Ik sta liever op de drempel van het huis van mijn God dan lang te wonen in de tenten van het kwaad.</i></span>"
+                    "text": "Want één dag in Uw voorhoven is beter dan duizend elders. Ik sta liever op de drempel van het huis van mijn God dan lang te wonen in de tenten van de goddeloosheid.",
+                    "html": "<span class=\"direct-speech\"><i>Want één dag in Uw voorhoven is beter dan duizend elders. Ik sta liever op de drempel van het huis van mijn God dan lang te wonen in de tenten van de goddeloosheid.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -8300,8 +8300,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Ik zal horen wat God, de HEERE, spreekt. Hij spreekt van vrede tot Zijn volk en tot wie Hem trouw zijn. Laten zij niet terugvallen in dwaasheid.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal horen wat God, de HEERE, spreekt. Hij spreekt van vrede tot Zijn volk en tot wie Hem trouw zijn. Laten zij niet terugvallen in dwaasheid.</i></span>"
+                    "text": "Ik zal horen wat God, de HEERE, spreekt. Hij spreekt van vrede tot Zijn volk en tot wie Zijn gunst ontvangen. Laten zij niet terugvallen in dwaasheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal horen wat God, de HEERE, spreekt. Hij spreekt van vrede tot Zijn volk en tot wie Zijn gunst ontvangen. Laten zij niet terugvallen in dwaasheid.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -8310,8 +8310,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Liefde en trouw ontmoeten elkaar. Gerechtigheid en vrede kussen elkaar.",
-                    "html": "<span class=\"direct-speech\"><i>Liefde en trouw ontmoeten elkaar. Gerechtigheid en vrede kussen elkaar.</i></span>"
+                    "text": "Trouwe liefde en waarheid ontmoeten elkaar. Gerechtigheid en vrede kussen elkaar.",
+                    "html": "<span class=\"direct-speech\"><i>Trouwe liefde en waarheid ontmoeten elkaar. Gerechtigheid en vrede kussen elkaar.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -8351,8 +8351,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Bewaar mijn leven, want ik ben U trouw. Mijn God, red Uw dienaar die op U vertrouwt.",
-                    "html": "<span class=\"direct-speech\"><i>Bewaar mijn leven, want ik ben U trouw. Mijn God, red Uw dienaar die op U vertrouwt.</i></span>"
+                    "text": "Bewaar mijn leven, want ik ontvang Uw gunst. Mijn God, red Uw dienaar die op U vertrouwt.",
+                    "html": "<span class=\"direct-speech\"><i>Bewaar mijn leven, want ik ontvang Uw gunst. Mijn God, red Uw dienaar die op U vertrouwt.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -8416,8 +8416,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Maar U, Heere, bent een barmhartige en genadige God. U hebt geduld en bent vol liefde en trouw.",
-                    "html": "<span class=\"direct-speech\"><i>Maar U, Heere, bent een barmhartige en genadige God. U hebt geduld en bent vol liefde en trouw.</i></span>"
+                    "text": "Maar U, Heere, bent een barmhartige en genadige God. U hebt geduld en bent vol trouwe liefde en waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Maar U, Heere, bent een barmhartige en genadige God. U hebt geduld en bent vol trouwe liefde en waarheid.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -8464,7 +8464,7 @@
                 {
                     "verse": 5,
                     "text": "En over Sion zal men zeggen: Deze en die is daar geboren. De Allerhoogste Zelf zal hen vast doen staan.",
-                    "html": "<span class=\"direct-speech\"><i>En over Sion zal men zeggen: <span class=\"direct-speech\"><i>Deze en die is daar geboren.</i></span></i></span> De Allerhoogste Zelf zal hen vast doen staan."
+                    "html": "<span class=\"direct-speech\"><i>En over Sion zal men zeggen: <span class=\"direct-speech\"><i>Deze en die is daar geboren.</i></span> De Allerhoogste Zelf zal hen vast doen staan.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -8643,8 +8643,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Want wie in de hemel kan zich meten met de HEERE? Wie onder de hemelse machten lijkt op de HEERE?",
-                    "html": "<span class=\"direct-speech\"><i>Want wie in de hemel kan zich meten met de HEERE? Wie onder de hemelse machten lijkt op de HEERE?</i></span>"
+                    "text": "Want wie in de hemel kan zich meten met de HEERE? Wie onder de kinderen van de machtigen lijkt op de HEERE?",
+                    "html": "<span class=\"direct-speech\"><i>Want wie in de hemel kan zich meten met de HEERE? Wie onder de kinderen van de machtigen lijkt op de HEERE?</i></span>"
                 },
                 {
                     "verse": 8,
@@ -8683,8 +8683,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Gerechtigheid en recht dragen Uw troon. Liefde en trouw gaan voor U uit.",
-                    "html": "<span class=\"direct-speech\"><i>Gerechtigheid en recht dragen Uw troon. Liefde en trouw gaan voor U uit.</i></span>"
+                    "text": "Gerechtigheid en recht dragen Uw troon. Trouwe liefde en waarheid gaan voor U uit.",
+                    "html": "<span class=\"direct-speech\"><i>Gerechtigheid en recht dragen Uw troon. Trouwe liefde en waarheid gaan voor U uit.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -9030,8 +9030,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Je zult het alleen met eigen ogen zien. Je zult zien hoe wie kwaad doen hun loon krijgen.",
-                    "html": "<span class=\"direct-speech\"><i>Je zult het alleen met eigen ogen zien. Je zult zien hoe wie kwaad doen hun loon krijgen.</i></span>"
+                    "text": "Je zult het alleen met eigen ogen zien. Je zult zien hoe de goddelozen hun loon krijgen.",
+                    "html": "<span class=\"direct-speech\"><i>Je zult het alleen met eigen ogen zien. Je zult zien hoe de goddelozen hun loon krijgen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -9061,7 +9061,7 @@
                 {
                     "verse": 14,
                     "text": "Omdat hij mij zeer liefheeft, zal ik hem bevrijden, zegt God. Ik zal hem hoog plaatsen, want hij kent mijn naam.",
-                    "html": "<span class=\"direct-speech\"><i>Omdat hij mij zeer liefheeft, zal ik hem bevrijden, zegt God. <span class=\"god-speaks\"><i>Ik zal hem hoog plaatsen, want hij kent mijn naam.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Omdat hij mij zeer liefheeft, zal ik hem bevrijden, zegt God. Ik zal hem hoog plaatsen, want hij kent mijn naam.</i></span></i></span>"
                 },
                 {
                     "verse": 15,
@@ -9126,8 +9126,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "dat slechte mensen opschieten als gras en dat allen die onrecht doen tot bloei komen, om voor altijd verdelgd te worden.",
-                    "html": "<span class=\"direct-speech\"><i>dat slechte mensen opschieten als gras en dat allen die onrecht doen tot bloei komen, om voor altijd verdelgd te worden.</i></span>"
+                    "text": "dat de goddelozen opschieten als gras en dat allen die onrecht doen tot bloei komen, om voor altijd verdelgd te worden.",
+                    "html": "<span class=\"direct-speech\"><i>dat de goddelozen opschieten als gras en dat allen die onrecht doen tot bloei komen, om voor altijd verdelgd te worden.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -9234,8 +9234,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Hoe lang zullen de slechte mensen, HEERE, hoe lang zullen de slechte mensen nog juichen van vreugde?",
-                    "html": "<span class=\"direct-speech\"><i>Hoe lang zullen de slechte mensen, HEERE, hoe lang zullen de slechte mensen nog juichen van vreugde?</i></span>"
+                    "text": "Hoe lang zullen de goddelozen, HEERE, hoe lang zullen de goddelozen nog juichen van vreugde?",
+                    "html": "<span class=\"direct-speech\"><i>Hoe lang zullen de goddelozen, HEERE, hoe lang zullen de goddelozen nog juichen van vreugde?</i></span>"
                 },
                 {
                     "verse": 4,
@@ -9284,8 +9284,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Zo geeft U hem rust in kwade dagen, totdat er voor de slechte mens een kuil gegraven wordt.",
-                    "html": "<span class=\"direct-speech\"><i>Zo geeft U hem rust in kwade dagen, totdat er voor de slechte mens een kuil gegraven wordt.</i></span>"
+                    "text": "Zo geeft U hem rust in kwade dagen, totdat er voor de goddeloze een kuil gegraven wordt.",
+                    "html": "<span class=\"direct-speech\"><i>Zo geeft U hem rust in kwade dagen, totdat er voor de goddeloze een kuil gegraven wordt.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -9310,7 +9310,7 @@
                 {
                     "verse": 18,
                     "text": "Als ik zei: Mijn voet wankelt, dan hield Uw trouwe liefde mij overeind, HEERE.",
-                    "html": "<span class=\"direct-speech\"><i>Als ik zei: <span class=\"direct-speech\"><i>Mijn voet wankelt,</i></span></i></span> dan hield Uw trouwe liefde mij overeind, HEERE."
+                    "html": "<span class=\"direct-speech\"><i>Als ik zei: <span class=\"direct-speech\"><i>Mijn voet wankelt,</i></span> dan hield Uw trouwe liefde mij overeind, HEERE.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -9334,8 +9334,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Hij zal hun onrecht op hen laten terugkomen. Hij zal hen vernietigen om hun kwaad. De HEERE, onze God, zal hen vernietigen.",
-                    "html": "<span class=\"direct-speech\"><i>Hij zal hun onrecht op hen laten terugkomen. Hij zal hen vernietigen om hun kwaad. De HEERE, onze God, zal hen vernietigen.</i></span>"
+                    "text": "Hij zal hun onrecht op hen laten terugkomen. Hij zal hen vernietigen in hun kwaad. De HEERE, onze God, zal hen vernietigen.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zal hun onrecht op hen laten terugkomen. Hij zal hen vernietigen in hun kwaad. De HEERE, onze God, zal hen vernietigen.</i></span>"
                 }
             ]
         },
@@ -9548,8 +9548,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Jullie die de HEERE liefhebben, haat het kwaad. Hij bewaart het leven van wie Hem trouw zijn. Hij redt hen uit de greep van wie kwaad doen.",
-                    "html": "<span class=\"direct-speech\"><i>Jullie die de HEERE liefhebben, haat het kwaad. Hij bewaart het leven van wie Hem trouw zijn. Hij redt hen uit de greep van wie kwaad doen.</i></span>"
+                    "text": "Jullie die de HEERE liefhebben, haat het kwaad. Hij bewaart het leven van wie Zijn gunst ontvangen. Hij redt hen uit de greep van de goddelozen.",
+                    "html": "<span class=\"direct-speech\"><i>Jullie die de HEERE liefhebben, haat het kwaad. Hij bewaart het leven van wie Zijn gunst ontvangen. Hij redt hen uit de greep van de goddelozen.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -9585,8 +9585,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Hij dacht aan Zijn liefde en Zijn trouw voor het huis van Israël. Alle einden van de aarde hebben gezien hoe onze God redt.",
-                    "html": "<span class=\"direct-speech\"><i>Hij dacht aan Zijn liefde en Zijn trouw voor het huis van Israël. Alle einden van de aarde hebben gezien hoe onze God redt.</i></span>"
+                    "text": "Hij dacht aan Zijn trouwe liefde en Zijn waarheid voor het huis van Israël. Alle einden van de aarde hebben gezien hoe onze God redt.",
+                    "html": "<span class=\"direct-speech\"><i>Hij dacht aan Zijn trouwe liefde en Zijn waarheid voor het huis van Israël. Alle einden van de aarde hebben gezien hoe onze God redt.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -9885,8 +9885,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Want Hij heeft neergekeken vanuit Zijn heilige hoogte. Vanuit de hemel heeft de HEERE naar de aarde gekeken,",
-                    "html": "<span class=\"direct-speech\"><i>Want Hij heeft neergekeken vanuit Zijn heilige hoogte. Vanuit de hemel heeft de HEERE naar de aarde gekeken,</i></span>"
+                    "text": "Want Hij heeft neergekeken vanuit de hoogte van Zijn heiligdom. Vanuit de hemel heeft de HEERE naar de aarde gekeken,",
+                    "html": "<span class=\"direct-speech\"><i>Want Hij heeft neergekeken vanuit de hoogte van Zijn heiligdom. Vanuit de hemel heeft de HEERE naar de aarde gekeken,</i></span>"
                 },
                 {
                     "verse": 21,
@@ -10566,8 +10566,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Wij hebben gezondigd, net als onze voorouders. Wij hebben verkeerd gedaan, wij hebben slecht gehandeld.",
-                    "html": "<span class=\"direct-speech\"><i>Wij hebben gezondigd, net als onze voorouders. Wij hebben verkeerd gedaan, wij hebben slecht gehandeld.</i></span>"
+                    "text": "Wij hebben gezondigd, net als onze voorouders. Wij hebben verkeerd gedaan, wij hebben goddeloos gehandeld.",
+                    "html": "<span class=\"direct-speech\"><i>Wij hebben gezondigd, net als onze voorouders. Wij hebben verkeerd gedaan, wij hebben goddeloos gehandeld.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -10829,8 +10829,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Zij hadden honger en dorst. Hun leven raakte op.",
-                    "html": "<span class=\"direct-speech\"><i>Zij hadden honger en dorst. Hun leven raakte op.</i></span>"
+                    "text": "Zij hadden honger en dorst. Hun ziel was overstelpt van angst.",
+                    "html": "<span class=\"direct-speech\"><i>Zij hadden honger en dorst. Hun ziel was overstelpt van angst.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -10914,8 +10914,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "Laat hen dankoffers brengen en met gejuich vertellen wat Hij gedaan heeft.",
-                    "html": "<span class=\"direct-speech\"><i>Laat hen dankoffers brengen en met gejuich vertellen wat Hij gedaan heeft.</i></span>"
+                    "text": "Laat hen lofoffers brengen en met gejuich vertellen wat Hij gedaan heeft.",
+                    "html": "<span class=\"direct-speech\"><i>Laat hen lofoffers brengen en met gejuich vertellen wat Hij gedaan heeft.</i></span>"
                 },
                 {
                     "verse": 23,
@@ -11601,8 +11601,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Niet ons, HEERE, niet ons, maar geef eer aan Uw naam, om Uw liefde, om Uw trouw.",
-                    "html": "<span class=\"direct-speech\"><i>Niet ons, HEERE, niet ons, maar geef eer aan Uw naam, om Uw liefde, om Uw trouw.</i></span>"
+                    "text": "Niet ons, HEERE, niet ons, maar geef eer aan Uw naam, om Uw trouwe liefde, om Uw waarheid.",
+                    "html": "<span class=\"direct-speech\"><i>Niet ons, HEERE, niet ons, maar geef eer aan Uw naam, om Uw trouwe liefde, om Uw waarheid.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -11717,8 +11717,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De banden van de dood hadden mij omringd. De angsten van de hel hadden mij gegrepen. Ik kwam in nood en verdriet terecht.",
-                    "html": "<span class=\"direct-speech\"><i>De banden van de dood hadden mij omringd. De angsten van de hel hadden mij gegrepen. Ik kwam in nood en verdriet terecht.</i></span>"
+                    "text": "De banden van de dood hadden mij omringd. De angsten van het dodenrijk hadden mij gegrepen. Ik kwam in nood en verdriet terecht.",
+                    "html": "<span class=\"direct-speech\"><i>De banden van de dood hadden mij omringd. De angsten van het dodenrijk hadden mij gegrepen. Ik kwam in nood en verdriet terecht.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -11777,8 +11777,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Kostbaar is in de ogen van de HEERE de dood van wie Hem trouw zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Kostbaar is in de ogen van de HEERE de dood van wie Hem trouw zijn.</i></span>"
+                    "text": "Kostbaar is in de ogen van de HEERE de dood van wie Zijn gunst ontvangen.",
+                    "html": "<span class=\"direct-speech\"><i>Kostbaar is in de ogen van de HEERE de dood van wie Zijn gunst ontvangen.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -12330,8 +12330,8 @@
                 },
                 {
                     "verse": 50,
-                    "text": "Dat is mijn troost in mijn ellende: Uw belofte heeft mij in leven gehouden.",
-                    "html": "<span class=\"direct-speech\"><i>Dat is mijn troost in mijn ellende: Uw belofte heeft mij in leven gehouden.</i></span>"
+                    "text": "Dat is mijn troost in mijn ellende: Uw belofte heeft mij levend gemaakt.",
+                    "html": "<span class=\"direct-speech\"><i>Dat is mijn troost in mijn ellende: Uw belofte heeft mij levend gemaakt.</i></span>"
                 },
                 {
                     "verse": 51,
@@ -12415,8 +12415,8 @@
                 },
                 {
                     "verse": 67,
-                    "text": "Voordat ik vernederd werd, dwaalde ik. Nu houd ik mij aan Uw woord.",
-                    "html": "<span class=\"direct-speech\"><i>Voordat ik vernederd werd, dwaalde ik. Nu houd ik mij aan Uw woord.</i></span>"
+                    "text": "Voordat ik verdrukt werd, dwaalde ik. Nu houd ik mij aan Uw woord.",
+                    "html": "<span class=\"direct-speech\"><i>Voordat ik verdrukt werd, dwaalde ik. Nu houd ik mij aan Uw woord.</i></span>"
                 },
                 {
                     "verse": 68,
@@ -12435,8 +12435,8 @@
                 },
                 {
                     "verse": 71,
-                    "text": "Het was goed voor mij dat ik vernederd werd, zodat ik Uw voorschriften leerde.",
-                    "html": "<span class=\"direct-speech\"><i>Het was goed voor mij dat ik vernederd werd, zodat ik Uw voorschriften leerde.</i></span>"
+                    "text": "Het was goed voor mij dat ik verdrukt werd, zodat ik Uw voorschriften leerde.",
+                    "html": "<span class=\"direct-speech\"><i>Het was goed voor mij dat ik verdrukt werd, zodat ik Uw voorschriften leerde.</i></span>"
                 },
                 {
                     "verse": 72,
@@ -12455,8 +12455,8 @@
                 },
                 {
                     "verse": 75,
-                    "text": "Ik weet, HEERE, dat Uw oordelen rechtvaardig zijn en dat U mij uit trouw vernederd hebt.",
-                    "html": "<span class=\"direct-speech\"><i>Ik weet, HEERE, dat Uw oordelen rechtvaardig zijn en dat U mij uit trouw vernederd hebt.</i></span>"
+                    "text": "Ik weet, HEERE, dat Uw oordelen rechtvaardig zijn en dat U mij uit trouw verdrukt hebt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik weet, HEERE, dat Uw oordelen rechtvaardig zijn en dat U mij uit trouw verdrukt hebt.</i></span>"
                 },
                 {
                     "verse": 76,
@@ -12520,8 +12520,8 @@
                 },
                 {
                     "verse": 88,
-                    "text": "Houd mij in leven naar Uw trouwe liefde, dan zal ik de getuigenis uit Uw mond bewaren.",
-                    "html": "<span class=\"direct-speech\"><i>Houd mij in leven naar Uw trouwe liefde, dan zal ik de getuigenis uit Uw mond bewaren.</i></span>"
+                    "text": "Maak mij levend naar Uw trouwe liefde, dan zal ik de getuigenis uit Uw mond bewaren.",
+                    "html": "<span class=\"direct-speech\"><i>Maak mij levend naar Uw trouwe liefde, dan zal ik de getuigenis uit Uw mond bewaren.</i></span>"
                 },
                 {
                     "verse": 89,
@@ -12545,8 +12545,8 @@
                 },
                 {
                     "verse": 93,
-                    "text": "Uw bevelen zal ik nooit vergeten, want daardoor hebt U mij in leven gehouden.",
-                    "html": "<span class=\"direct-speech\"><i>Uw bevelen zal ik nooit vergeten, want daardoor hebt U mij in leven gehouden.</i></span>"
+                    "text": "Uw bevelen zal ik nooit vergeten, want daardoor hebt U mij levend gemaakt.",
+                    "html": "<span class=\"direct-speech\"><i>Uw bevelen zal ik nooit vergeten, want daardoor hebt U mij levend gemaakt.</i></span>"
                 },
                 {
                     "verse": 94,
@@ -12615,8 +12615,8 @@
                 },
                 {
                     "verse": 107,
-                    "text": "Ik ben zwaar vernederd, HEERE. Houd mij in leven naar Uw woord.",
-                    "html": "<span class=\"direct-speech\"><i>Ik ben zwaar vernederd, HEERE. Houd mij in leven naar Uw woord.</i></span>"
+                    "text": "Ik ben zwaar verdrukt, HEERE. Maak mij levend naar Uw woord.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben zwaar verdrukt, HEERE. Maak mij levend naar Uw woord.</i></span>"
                 },
                 {
                     "verse": 108,
@@ -12645,8 +12645,8 @@
                 },
                 {
                     "verse": 113,
-                    "text": "Ik haat dubbelhartige gedachten, maar Uw wet heb ik lief.",
-                    "html": "<span class=\"direct-speech\"><i>Ik haat dubbelhartige gedachten, maar Uw wet heb ik lief.</i></span>"
+                    "text": "Ik haat kwade streken, maar Uw wet heb ik lief.",
+                    "html": "<span class=\"direct-speech\"><i>Ik haat kwade streken, maar Uw wet heb ik lief.</i></span>"
                 },
                 {
                     "verse": 114,
@@ -12740,8 +12740,8 @@
                 },
                 {
                     "verse": 132,
-                    "text": "Kijk naar mij en wees mij genadig, zoals het hoort bij wie van Uw naam houden.",
-                    "html": "<span class=\"direct-speech\"><i>Kijk naar mij en wees mij genadig, zoals het hoort bij wie van Uw naam houden.</i></span>"
+                    "text": "Kijk naar mij en wees mij genadig, naar het recht van wie van Uw naam houden.",
+                    "html": "<span class=\"direct-speech\"><i>Kijk naar mij en wees mij genadig, naar het recht van wie van Uw naam houden.</i></span>"
                 },
                 {
                     "verse": 133,
@@ -12825,8 +12825,8 @@
                 },
                 {
                     "verse": 149,
-                    "text": "Hoor mijn stem naar Uw trouwe liefde, HEERE. Houd mij in leven naar Uw recht.",
-                    "html": "<span class=\"direct-speech\"><i>Hoor mijn stem naar Uw trouwe liefde, HEERE. Houd mij in leven naar Uw recht.</i></span>"
+                    "text": "Hoor mijn stem naar Uw trouwe liefde, HEERE. Maak mij levend naar Uw recht.",
+                    "html": "<span class=\"direct-speech\"><i>Hoor mijn stem naar Uw trouwe liefde, HEERE. Maak mij levend naar Uw recht.</i></span>"
                 },
                 {
                     "verse": 150,
@@ -12850,8 +12850,8 @@
                 },
                 {
                     "verse": 154,
-                    "text": "Voer mijn rechtszaak en verlos mij. Houd mij in leven naar Uw belofte.",
-                    "html": "<span class=\"direct-speech\"><i>Voer mijn rechtszaak en verlos mij. Houd mij in leven naar Uw belofte.</i></span>"
+                    "text": "Voer mijn rechtszaak en verlos mij. Maak mij levend naar Uw belofte.",
+                    "html": "<span class=\"direct-speech\"><i>Voer mijn rechtszaak en verlos mij. Maak mij levend naar Uw belofte.</i></span>"
                 },
                 {
                     "verse": 155,
@@ -12860,8 +12860,8 @@
                 },
                 {
                     "verse": 156,
-                    "text": "HEERE, Uw ontferming is groot. Houd mij in leven naar Uw regels.",
-                    "html": "<span class=\"direct-speech\"><i>HEERE, Uw ontferming is groot. Houd mij in leven naar Uw regels.</i></span>"
+                    "text": "HEERE, Uw ontferming is groot. Maak mij levend naar Uw regels.",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, Uw ontferming is groot. Maak mij levend naar Uw regels.</i></span>"
                 },
                 {
                     "verse": 157,
@@ -12875,13 +12875,13 @@
                 },
                 {
                     "verse": 159,
-                    "text": "Zie hoe lief ik Uw bevelen heb, HEERE. Houd mij in leven naar Uw trouwe liefde.",
-                    "html": "<span class=\"direct-speech\"><i>Zie hoe lief ik Uw bevelen heb, HEERE. Houd mij in leven naar Uw trouwe liefde.</i></span>"
+                    "text": "Zie hoe lief ik Uw bevelen heb, HEERE. Maak mij levend naar Uw trouwe liefde.",
+                    "html": "<span class=\"direct-speech\"><i>Zie hoe lief ik Uw bevelen heb, HEERE. Maak mij levend naar Uw trouwe liefde.</i></span>"
                 },
                 {
                     "verse": 160,
-                    "text": "Vanaf het begin is Uw woord waarheid, en al Uw rechtvaardige regels duren voor altijd.",
-                    "html": "<span class=\"direct-speech\"><i>Vanaf het begin is Uw woord waarheid, en al Uw rechtvaardige regels duren voor altijd.</i></span>"
+                    "text": "Het begin van Uw woord is waarheid, en al Uw rechtvaardige regels duren voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>Het begin van Uw woord is waarheid, en al Uw rechtvaardige regels duren voor altijd.</i></span>"
                 },
                 {
                     "verse": 161,
@@ -13118,8 +13118,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Vrede zij binnen je muren, welvaart in je paleizen.",
-                    "html": "<span class=\"direct-speech\"><i>Vrede zij binnen je muren, welvaart in je paleizen.</i></span>"
+                    "text": "Vrede zij in je vesting, welvaart in je paleizen.",
+                    "html": "<span class=\"direct-speech\"><i>Vrede zij in je vesting, welvaart in je paleizen.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -13340,8 +13340,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Gelukkig is de man die zijn pijlkoker ermee gevuld heeft. Zij zullen niet beschaamd staan als zij in de poort tegenover vijanden staan.",
-                    "html": "<span class=\"direct-speech\"><i>Gelukkig is de man die zijn pijlkoker ermee gevuld heeft. Zij zullen niet beschaamd staan als zij in de poort tegenover vijanden staan.</i></span>"
+                    "text": "Gelukkig is de man die zijn pijlkoker ermee gevuld heeft. Zij zullen niet beschaamd staan als zij in de poort met hun vijanden spreken.",
+                    "html": "<span class=\"direct-speech\"><i>Gelukkig is de man die zijn pijlkoker ermee gevuld heeft. Zij zullen niet beschaamd staan als zij in de poort met hun vijanden spreken.</i></span>"
                 }
             ]
         },
@@ -13469,8 +13469,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Als U op de zonden zou letten, HEERE, wie zou dan standhouden?",
-                    "html": "<span class=\"direct-speech\"><i>Als U op de zonden zou letten, HEERE, wie zou dan standhouden?</i></span>"
+                    "text": "Als U op de zonden zou letten, HEERE, Heere, wie zou dan standhouden?",
+                    "html": "<span class=\"direct-speech\"><i>Als U op de zonden zou letten, HEERE, Heere, wie zou dan standhouden?</i></span>"
                 },
                 {
                     "verse": 4,
@@ -13586,8 +13586,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Laat Uw priesters bekleed worden met gerechtigheid. Laat wie U trouw zijn juichen.",
-                    "html": "<span class=\"direct-speech\"><i>Laat Uw priesters bekleed worden met gerechtigheid. Laat wie U trouw zijn juichen.</i></span>"
+                    "text": "Laat Uw priesters bekleed worden met gerechtigheid. Laat wie Uw gunst ontvangen juichen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat Uw priesters bekleed worden met gerechtigheid. Laat wie Uw gunst ontvangen juichen.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -13621,8 +13621,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Haar priesters zal ik bekleden met redding, en wie mij daar trouw zijn zullen luid juichen.",
-                    "html": "<span class=\"god-speaks\"><i>Haar priesters zal ik bekleden met redding, en wie mij daar trouw zijn zullen luid juichen.</i></span>"
+                    "text": "Haar priesters zal ik bekleden met redding, en wie daar mijn gunst ontvangen, zullen luid juichen.",
+                    "html": "<span class=\"god-speaks\"><i>Haar priesters zal ik bekleden met redding, en wie daar mijn gunst ontvangen, zullen luid juichen.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -13740,8 +13740,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Hij laat wolken opstijgen van het einde van de aarde. Hij maakt bliksems bij de regen. Hij haalt de wind uit Zijn voorraadkamers.",
-                    "html": "<span class=\"direct-speech\"><i>Hij laat wolken opstijgen van het einde van de aarde. Hij maakt bliksems bij de regen. Hij haalt de wind uit Zijn voorraadkamers.</i></span>"
+                    "text": "Hij laat dampen opstijgen van het einde van de aarde. Hij maakt bliksems bij de regen. Hij haalt de wind uit Zijn voorraadkamers.",
+                    "html": "<span class=\"direct-speech\"><i>Hij laat dampen opstijgen van het einde van de aarde. Hij maakt bliksems bij de regen. Hij haalt de wind uit Zijn voorraadkamers.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -13775,8 +13775,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Want de HEERE zal recht doen aan Zijn volk. Hij zal medelijden hebben met Zijn dienaren.",
-                    "html": "<span class=\"direct-speech\"><i>Want de HEERE zal recht doen aan Zijn volk. Hij zal medelijden hebben met Zijn dienaren.</i></span>"
+                    "text": "Want de HEERE zal recht doen aan Zijn volk. Het zal Hem berouwen over Zijn dienaren.",
+                    "html": "<span class=\"direct-speech\"><i>Want de HEERE zal recht doen aan Zijn volk. Het zal Hem berouwen over Zijn dienaren.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -13920,8 +13920,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "En machtige koningen doodde, want Zijn trouwe liefde duurt voor altijd.",
-                    "html": "<span class=\"direct-speech\"><i>En machtige koningen doodde, want Zijn trouwe liefde duurt voor altijd.</i></span>"
+                    "text": "En heerlijke koningen doodde, want Zijn trouwe liefde duurt voor altijd.",
+                    "html": "<span class=\"direct-speech\"><i>En heerlijke koningen doodde, want Zijn trouwe liefde duurt voor altijd.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -14047,8 +14047,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zal mij buigen naar Uw heilige tempel en Uw naam prijzen, om Uw liefde en om Uw trouw. Want omwille van heel Uw naam hebt U Uw woord groot gemaakt.",
-                    "html": "<span class=\"direct-speech\"><i>Ik zal mij buigen naar Uw heilige tempel en Uw naam prijzen, om Uw liefde en om Uw trouw. Want omwille van heel Uw naam hebt U Uw woord groot gemaakt.</i></span>"
+                    "text": "Ik zal mij buigen naar Uw heilig paleis en Uw naam prijzen, om Uw trouwe liefde en om Uw waarheid. Want omwille van heel Uw naam hebt U Uw woord groot gemaakt.",
+                    "html": "<span class=\"direct-speech\"><i>Ik zal mij buigen naar Uw heilig paleis en Uw naam prijzen, om Uw trouwe liefde en om Uw waarheid. Want omwille van heel Uw naam hebt U Uw woord groot gemaakt.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -14072,8 +14072,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Als ik midden in de nood loop, houdt U mij in leven. U strekt Uw hand uit tegen de woede van mijn vijanden, en Uw rechterhand redt mij.",
-                    "html": "<span class=\"direct-speech\"><i>Als ik midden in de nood loop, houdt U mij in leven. U strekt Uw hand uit tegen de woede van mijn vijanden, en Uw rechterhand redt mij.</i></span>"
+                    "text": "Als ik midden in de nood loop, maakt U mij levend. U strekt Uw hand uit tegen de woede van mijn vijanden, en Uw rechterhand redt mij.",
+                    "html": "<span class=\"direct-speech\"><i>Als ik midden in de nood loop, maakt U mij levend. U strekt Uw hand uit tegen de woede van mijn vijanden, en Uw rechterhand redt mij.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -14141,8 +14141,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Als ik naar de hemel opsteeg, bent U daar. Als ik mij in de hel neerlegde, kijk, daar bent U.",
-                    "html": "<span class=\"direct-speech\"><i>Als ik naar de hemel opsteeg, bent U daar. Als ik mij in de hel neerlegde, kijk, daar bent U.</i></span>"
+                    "text": "Als ik naar de hemel opsteeg, bent U daar. Als ik mij in het dodenrijk neerlegde, kijk, daar bent U.",
+                    "html": "<span class=\"direct-speech\"><i>Als ik naar de hemel opsteeg, bent U daar. Als ik mij in het dodenrijk neerlegde, kijk, daar bent U.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -14181,8 +14181,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Uw ogen zagen mij toen ik nog ongevormd was. Al deze dingen stonden in Uw boek geschreven, in de dagen dat zij gevormd zouden worden, toen er nog niet één van bestond.",
-                    "html": "<span class=\"direct-speech\"><i>Uw ogen zagen mij toen ik nog ongevormd was. Al deze dingen stonden in Uw boek geschreven, in de dagen dat zij gevormd zouden worden, toen er nog niet één van bestond.</i></span>"
+                    "text": "Uw ogen zagen mij toen ik nog ongevormd was. Al deze dingen stonden in Uw boek geschreven, ook de dagen dat zij gevormd zouden worden, toen er nog niet één van bestond.",
+                    "html": "<span class=\"direct-speech\"><i>Uw ogen zagen mij toen ik nog ongevormd was. Al deze dingen stonden in Uw boek geschreven, ook de dagen dat zij gevormd zouden worden, toen er nog niet één van bestond.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -14206,8 +14206,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Zou ik niet haten wie U haten, HEERE? Zou ik geen afkeer hebben van wie tegen U opstaan?",
-                    "html": "<span class=\"direct-speech\"><i>Zou ik niet haten wie U haten, HEERE? Zou ik geen afkeer hebben van wie tegen U opstaan?</i></span>"
+                    "text": "Zou ik niet haten wie U haten, HEERE? Zou ik geen verdriet hebben om wie tegen U opstaan?",
+                    "html": "<span class=\"direct-speech\"><i>Zou ik niet haten wie U haten, HEERE? Zou ik geen verdriet hebben om wie tegen U opstaan?</i></span>"
                 },
                 {
                     "verse": 22,
@@ -14343,8 +14343,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Laat mijn hart niet neigen naar het kwaad, zodat ik geen slechte dingen doe samen met mannen die onrecht bedrijven. Laat mij niet eten van hun lekkernijen.",
-                    "html": "<span class=\"direct-speech\"><i>Laat mijn hart niet neigen naar het kwaad, zodat ik geen slechte dingen doe samen met mannen die onrecht bedrijven. Laat mij niet eten van hun lekkernijen.</i></span>"
+                    "text": "Laat mijn hart niet neigen naar het kwaad, zodat ik geen goddeloze dingen doe samen met mannen die onrecht bedrijven. Laat mij niet eten van hun lekkernijen.",
+                    "html": "<span class=\"direct-speech\"><i>Laat mijn hart niet neigen naar het kwaad, zodat ik geen goddeloze dingen doe samen met mannen die onrecht bedrijven. Laat mij niet eten van hun lekkernijen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -14500,8 +14500,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "HEERE, houd mij in leven om Uw naam. Haal mijn ziel uit de nood, om Uw gerechtigheid.",
-                    "html": "<span class=\"direct-speech\"><i>HEERE, houd mij in leven om Uw naam. Haal mijn ziel uit de nood, om Uw gerechtigheid.</i></span>"
+                    "text": "HEERE, maak mij levend om Uw naam. Haal mijn ziel uit de nood, om Uw gerechtigheid.",
+                    "html": "<span class=\"direct-speech\"><i>HEERE, maak mij levend om Uw naam. Haal mijn ziel uit de nood, om Uw gerechtigheid.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -14535,8 +14535,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij is mijn trouwe helper en mijn burcht, mijn vesting en mijn bevrijder, mijn schild, op wie ik vertrouw, die mijn volk aan mij onderwerpt.",
-                    "html": "<span class=\"direct-speech\"><i>Hij is mijn trouwe helper en mijn burcht, mijn vesting en mijn bevrijder, mijn schild, op wie ik vertrouw, die mijn volk aan mij onderwerpt.</i></span>"
+                    "text": "Hij is mijn trouwe liefde en mijn burcht, mijn vesting en mijn bevrijder, mijn schild, op wie ik vertrouw, die mijn volk aan mij onderwerpt.",
+                    "html": "<span class=\"direct-speech\"><i>Hij is mijn trouwe liefde en mijn burcht, mijn vesting en mijn bevrijder, mijn schild, op wie ik vertrouw, die mijn volk aan mij onderwerpt.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -14585,18 +14585,18 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Dan zullen onze zonen zijn als planten die groot geworden zijn in hun jeugd, onze dochters als hoekstenen, uitgehouwen naar het voorbeeld van een paleis.",
-                    "html": "<span class=\"direct-speech\"><i>Dan zullen onze zonen zijn als planten die groot geworden zijn in hun jeugd, onze dochters als hoekstenen, uitgehouwen naar het voorbeeld van een paleis.</i></span>"
+                    "text": "Laat onze zonen zijn als planten die groot geworden zijn in hun jeugd, onze dochters als hoekstenen, uitgehouwen naar het voorbeeld van een paleis.",
+                    "html": "<span class=\"direct-speech\"><i>Laat onze zonen zijn als planten die groot geworden zijn in hun jeugd, onze dochters als hoekstenen, uitgehouwen naar het voorbeeld van een paleis.</i></span>"
                 },
                 {
                     "verse": 13,
-                    "text": "Onze voorraadschuren zullen vol zijn en van alles opleveren. Onze kudden zullen bij duizenden werpen, bij tienduizenden op onze weiden.",
-                    "html": "<span class=\"direct-speech\"><i>Onze voorraadschuren zullen vol zijn en van alles opleveren. Onze kudden zullen bij duizenden werpen, bij tienduizenden op onze weiden.</i></span>"
+                    "text": "Laat onze voorraadschuren vol zijn en de ene voorraad na de andere opleveren. Laat onze kudden bij duizenden werpen, bij tienduizenden op onze weiden.",
+                    "html": "<span class=\"direct-speech\"><i>Laat onze voorraadschuren vol zijn en de ene voorraad na de andere opleveren. Laat onze kudden bij duizenden werpen, bij tienduizenden op onze weiden.</i></span>"
                 },
                 {
                     "verse": 14,
-                    "text": "Onze runderen zullen goed beladen zijn. Er zal geen bres zijn, geen uitval, geen geschreeuw op onze straten.",
-                    "html": "<span class=\"direct-speech\"><i>Onze runderen zullen goed beladen zijn. Er zal geen bres zijn, geen uitval, geen geschreeuw op onze straten.</i></span>"
+                    "text": "Onze runderen zullen goed beladen zijn. Er zal geen bres zijn, geen uitval, geen gejammer op onze straten.",
+                    "html": "<span class=\"direct-speech\"><i>Onze runderen zullen goed beladen zijn. Er zal geen bres zijn, geen uitval, geen gejammer op onze straten.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -14670,8 +14670,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Al Uw werken zullen U prijzen, HEERE, en wie U trouw zijn zullen U zegenen.",
-                    "html": "<span class=\"direct-speech\"><i>Al Uw werken zullen U prijzen, HEERE, en wie U trouw zijn zullen U zegenen.</i></span>"
+                    "text": "Al Uw werken zullen U prijzen, HEERE, en wie Uw gunst ontvangen zullen U zegenen.",
+                    "html": "<span class=\"direct-speech\"><i>Al Uw werken zullen U prijzen, HEERE, en wie Uw gunst ontvangen zullen U zegenen.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -14705,8 +14705,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "De HEERE is rechtvaardig in al Zijn wegen en trouw in al Zijn werken.",
-                    "html": "<span class=\"direct-speech\"><i>De HEERE is rechtvaardig in al Zijn wegen en trouw in al Zijn werken.</i></span>"
+                    "text": "De HEERE is rechtvaardig in al Zijn wegen en vol trouwe liefde in al Zijn werken.",
+                    "html": "<span class=\"direct-speech\"><i>De HEERE is rechtvaardig in al Zijn wegen en vol trouwe liefde in al Zijn werken.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -14997,8 +14997,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Hij heeft de hoorn van Zijn volk verhoogd, tot roem van allen die Hem trouw zijn, van de Israëlieten, het volk dat dicht bij Hem is. Halleluja.",
-                    "html": "<span class=\"direct-speech\"><i>Hij heeft de hoorn van Zijn volk verhoogd, tot roem van allen die Hem trouw zijn, van de Israëlieten, het volk dat dicht bij Hem is. Halleluja.</i></span>"
+                    "text": "Hij heeft de hoorn van Zijn volk verhoogd, tot roem van allen die Zijn gunst ontvangen, van de Israëlieten, het volk dat dicht bij Hem is. Halleluja.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft de hoorn van Zijn volk verhoogd, tot roem van allen die Zijn gunst ontvangen, van de Israëlieten, het volk dat dicht bij Hem is. Halleluja.</i></span>"
                 }
             ]
         },
@@ -15018,8 +15018,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Halleluja. Zing voor de HEERE een nieuw lied. Laat Zijn lof klinken in de gemeente van wie Hem trouw zijn.",
-                    "html": "<span class=\"direct-speech\"><i>Halleluja. Zing voor de HEERE een nieuw lied. Laat Zijn lof klinken in de gemeente van wie Hem trouw zijn.</i></span>"
+                    "text": "Halleluja. Zing voor de HEERE een nieuw lied. Laat Zijn lof klinken in de gemeente van wie Zijn gunst ontvangen.",
+                    "html": "<span class=\"direct-speech\"><i>Halleluja. Zing voor de HEERE een nieuw lied. Laat Zijn lof klinken in de gemeente van wie Zijn gunst ontvangen.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -15038,8 +15038,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Laat wie Hem trouw zijn juichen om die eer. Laat zij jubelen op hun bed.",
-                    "html": "<span class=\"direct-speech\"><i>Laat wie Hem trouw zijn juichen om die eer. Laat zij jubelen op hun bed.</i></span>"
+                    "text": "Laat wie Zijn gunst ontvangen juichen om die eer. Laat zij jubelen op hun bed.",
+                    "html": "<span class=\"direct-speech\"><i>Laat wie Zijn gunst ontvangen juichen om die eer. Laat zij jubelen op hun bed.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -15058,8 +15058,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "om aan hen het opgeschreven recht te voltrekken. Dat zal de eer zijn van allen die Hem trouw zijn. Halleluja.",
-                    "html": "<span class=\"direct-speech\"><i>om aan hen het opgeschreven recht te voltrekken. Dat zal de eer zijn van allen die Hem trouw zijn. Halleluja.</i></span>"
+                    "text": "om aan hen het opgeschreven recht te voltrekken. Dat zal de eer zijn van allen die Zijn gunst ontvangen. Halleluja.",
+                    "html": "<span class=\"direct-speech\"><i>om aan hen het opgeschreven recht te voltrekken. Dat zal de eer zijn van allen die Zijn gunst ontvangen. Halleluja.</i></span>"
                 }
             ]
         },

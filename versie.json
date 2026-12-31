@@ -1,7 +1,7 @@
 {
     "edition": "opv",
     "name": "OpenWoord",
-    "version": "1.1.11",
+    "version": "1.1.14",
     "license": "publiek domein",
     "source": "https://openvertaling.nl",
     "books": 82,

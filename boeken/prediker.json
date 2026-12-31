@@ -57,8 +57,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Alle dingen zijn zo vermoeiend dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol.",
-                    "html": "Alle dingen zijn zo vermoeiend dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol."
+                    "text": "Alle dingen worden zo moe dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol.",
+                    "html": "Alle dingen worden zo moe dat niemand het kan zeggen. Het oog kijkt zich niet vol en het oor luistert zich niet vol."
                 },
                 {
                     "verse": 9,
@@ -162,8 +162,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Ik kocht slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was.",
-                    "html": "Ik kocht slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was."
+                    "text": "Ik kreeg slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was.",
+                    "html": "Ik kreeg slaven en slavinnen, en er werden er ook bij mij thuis geboren. Ook had ik meer runderen en schapen dan iedereen die voor mij in Jeruzalem was."
                 },
                 {
                     "verse": 8,
@@ -202,13 +202,13 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Daarom zei ik bij mijzelf: Wat de dwaas overkomt, overkomt ook mij. Waarom ben ik dan zo wijs geweest? En ik dacht dat ook dat leegte was.",
-                    "html": "Daarom zei ik bij mijzelf: <span class=\"direct-speech\"><i>Wat de dwaas overkomt, overkomt ook mij. Waarom ben ik dan zo wijs geweest?</i></span> En ik dacht dat ook dat leegte was."
+                    "text": "Daarom zei ik bij mijzelf: Wat de dwaas overkomt, overkomt ook mij. Waarom heb ik dan zo naar wijsheid gezocht? En ik dacht dat ook dat leegte was.",
+                    "html": "Daarom zei ik bij mijzelf: <span class=\"direct-speech\"><i>Wat de dwaas overkomt, overkomt ook mij. Waarom heb ik dan zo naar wijsheid gezocht?</i></span> En ik dacht dat ook dat leegte was."
                 },
                 {
                     "verse": 16,
-                    "text": "Want aan de wijze wordt niet langer gedacht dan aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?",
-                    "html": "Want aan de wijze wordt niet langer gedacht dan aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?"
+                    "text": "Want aan de wijze wordt niet voor altijd gedacht, net zomin als aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?",
+                    "html": "Want aan de wijze wordt niet voor altijd gedacht, net zomin als aan de dwaas. In de dagen die komen, is alles allang vergeten. Hoe kan het dat de wijze net zo sterft als de dwaas?"
                 },
                 {
                     "verse": 17,
@@ -232,8 +232,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij zijn deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad.",
-                    "html": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij zijn deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad."
+                    "text": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij alles als deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad.",
+                    "html": "Want er is een mens die zwoegt met wijsheid, kennis en bekwaamheid. Toch moet hij alles als deel overlaten aan iemand die er niet voor gewerkt heeft. Ook dat is leegte en een groot kwaad."
                 },
                 {
                     "verse": 22,
@@ -448,7 +448,7 @@
                 {
                     "verse": 8,
                     "text": "Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Hij zegt niet: Voor wie zwoeg ik toch, en onthoud ik mijzelf het goede? Ook dat is leegte en een zware bezigheid.",
-                    "html": "Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Hij zegt niet: Voor wie zwoeg ik toch, en onthoud ik mijzelf het goede? Ook dat is leegte en een zware bezigheid."
+                    "html": "Er is iemand die helemaal alleen is, zonder zoon en zonder broer. Toch komt er geen einde aan zijn gezwoeg, en zijn ogen krijgen geen genoeg van rijkdom. Hij zegt niet: <span class=\"direct-speech\"><i>Voor wie zwoeg ik toch, en onthoud ik mijzelf het goede?</i></span> Ook dat is leegte en een zware bezigheid."
                 },
                 {
                     "verse": 9,
@@ -487,8 +487,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en kwelling van de geest.",
-                    "html": "Er kwam geen einde aan al het volk dat voor hen uit ging. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en kwelling van de geest."
+                    "text": "Er kwam geen einde aan al het volk dat er voor hen geweest is. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en kwelling van de geest.",
+                    "html": "Er kwam geen einde aan al het volk dat er voor hen geweest is. Toch zullen wie na hem komen niet blij met hem zijn. Ook dat is leegte en kwelling van de geest."
                 },
                 {
                     "verse": 17,
@@ -659,8 +659,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme eraan die weet hoe je onder de levenden moet leven?",
-                    "html": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme eraan die weet hoe je onder de levenden moet leven?"
+                    "text": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme meer, die weet hoe je onder de levenden moet leven?",
+                    "html": "Wat heeft een wijze dan meer dan een dwaas? Wat heeft een arme meer, die weet hoe je onder de levenden moet leven?"
                 },
                 {
                     "verse": 9,
@@ -730,8 +730,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Afpersing maakt zelfs een wijze dol, en omkoping bederft het hart.",
-                    "html": "Afpersing maakt zelfs een wijze dol, en omkoping bederft het hart."
+                    "text": "Onderdrukking maakt zelfs een wijze dol, en omkoping bederft het hart.",
+                    "html": "Onderdrukking maakt zelfs een wijze dol, en omkoping bederft het hart."
                 },
                 {
                     "verse": 8,
@@ -770,8 +770,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt ondanks zijn rechtvaardigheid, en een goddeloze die lang leeft ondanks zijn slechtheid.",
-                    "html": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt ondanks zijn rechtvaardigheid, en een goddeloze die lang leeft ondanks zijn slechtheid."
+                    "text": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt in zijn rechtvaardigheid, en een goddeloze die lang leeft in zijn slechtheid.",
+                    "html": "Dit alles heb ik gezien in de dagen van mijn leegte. Er is een rechtvaardige die omkomt in zijn rechtvaardigheid, en een goddeloze die lang leeft in zijn slechtheid."
                 },
                 {
                     "verse": 16,
@@ -780,8 +780,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Wees ook niet al te goddeloos en wees geen dwaas. Waarom zou je sterven voor je tijd?",
-                    "html": "Wees ook niet al te goddeloos en wees geen dwaas. Waarom zou je sterven voor je tijd?"
+                    "text": "Wees ook niet al te goddeloos en ook niet al te dwaas. Waarom zou je sterven voor je tijd?",
+                    "html": "Wees ook niet al te goddeloos en ook niet al te dwaas. Waarom zou je sterven voor je tijd?"
                 },
                 {
                     "verse": 18,
@@ -820,8 +820,8 @@
                 },
                 {
                     "verse": 25,
-                    "text": "Ik zette mij ertoe om wijsheid en samenhang te zoeken en te onderzoeken. Ook wilde ik de goddeloosheid van de dwaasheid leren kennen en de dwaasheid van de onzin.",
-                    "html": "Ik zette mij ertoe om wijsheid en samenhang te zoeken en te onderzoeken. Ook wilde ik de goddeloosheid van de dwaasheid leren kennen en de dwaasheid van de onzin."
+                    "text": "Ik zette mij ertoe om wijsheid en een conclusie te zoeken en te onderzoeken. Ook wilde ik de goddeloosheid van de dwaasheid leren kennen en de dwaasheid van de onzin.",
+                    "html": "Ik zette mij ertoe om wijsheid en een conclusie te zoeken en te onderzoeken. Ook wilde ik de goddeloosheid van de dwaasheid leren kennen en de dwaasheid van de onzin."
                 },
                 {
                     "verse": 26,
@@ -966,8 +966,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Ook liefde en haat kent de mens niet van wat voor hem ligt.",
-                    "html": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Ook liefde en haat kent de mens niet van wat voor hem ligt."
+                    "text": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Uit wat hij voor zich ziet, kan een mens ook geen liefde of haat kennen.",
+                    "html": "Dit alles heb ik in mijn hart gelegd om het goed te begrijpen. De rechtvaardigen en de wijzen en hun werken zijn in Gods hand. Uit wat hij voor zich ziet, kan een mens ook geen liefde of haat kennen."
                 },
                 {
                     "verse": 2,
@@ -1166,8 +1166,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Men houdt maaltijden om te lachen, en wijn maakt het leven blij. Geld geeft antwoord op alles.",
-                    "html": "Men houdt maaltijden om te lachen, en wijn maakt het leven blij. Geld geeft antwoord op alles."
+                    "text": "Men houdt maaltijden om te lachen, en wijn maakt de levenden blij. Geld geeft antwoord op alles.",
+                    "html": "Men houdt maaltijden om te lachen, en wijn maakt de levenden blij. Geld geeft antwoord op alles."
                 },
                 {
                     "verse": 20,
@@ -1237,8 +1237,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Doe daarom de ergernis weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte.",
-                    "html": "Doe daarom de ergernis weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte."
+                    "text": "Doe daarom de boosheid weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte.",
+                    "html": "Doe daarom de boosheid weg uit je hart en houd het kwaad weg van je lichaam. Want jeugd en jonge jaren zijn leegte."
                 }
             ]
         },
@@ -1273,8 +1273,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "De deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen klinken gedempt.",
-                    "html": "De deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen klinken gedempt."
+                    "text": "De twee deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen buigen zich neer.",
+                    "html": "De twee deuren naar de straat gaan dicht en het geluid van de molen wordt zacht. Men staat op bij de stem van een vogeltje, en alle zangeressen buigen zich neer."
                 },
                 {
                     "verse": 5,

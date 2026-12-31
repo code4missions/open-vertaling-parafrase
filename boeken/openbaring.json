@@ -147,7 +147,7 @@
                 {
                     "verse": 1,
                     "text": "Schrijf aan de engel van de gemeente in Efeze. Dit zegt Hij die de zeven sterren in Zijn rechterhand houdt en tussen de zeven gouden kandelaars loopt.",
-                    "html": "Schrijf aan de engel van de gemeente in Efeze. <span class=\"god-speaks\"><i>Dit zegt Hij die de zeven sterren in Zijn rechterhand houdt en tussen de zeven gouden kandelaars loopt.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Efeze. Dit zegt Hij die de zeven sterren in Zijn rechterhand houdt en tussen de zeven gouden kandelaars loopt.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -182,7 +182,7 @@
                 {
                     "verse": 8,
                     "text": "Schrijf aan de engel van de gemeente in Smyrna: Dit zegt de eerste en de laatste, die dood geweest is en weer levend geworden is.",
-                    "html": "Schrijf aan de engel van de gemeente in Smyrna: <span class=\"god-speaks\"><i>Dit zegt de eerste en de laatste, die dood geweest is en weer levend geworden is.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Smyrna: Dit zegt de eerste en de laatste, die dood geweest is en weer levend geworden is.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -191,8 +191,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Wees niet bang voor wat je zult lijden. Kijk, de duivel zal sommigen van jullie in de gevangenis gooien om jullie te beproeven. Tien dagen lang zullen jullie verdrukking hebben. Wees trouw tot de dood, dan geef ik je de krans van het leven.",
-                    "html": "<span class=\"god-speaks\"><i>Wees niet bang voor wat je zult lijden. Kijk, de duivel zal sommigen van jullie in de gevangenis gooien om jullie te beproeven. Tien dagen lang zullen jullie verdrukking hebben. Wees trouw tot de dood, dan geef ik je de krans van het leven.</i></span>"
+                    "text": "Wees niet bang voor wat je zult lijden. Kijk, de duivel zal sommigen van jullie in de gevangenis gooien, zodat jullie verzocht worden. Tien dagen lang zullen jullie verdrukking hebben. Wees trouw tot de dood, dan geef ik je de krans van het leven.",
+                    "html": "<span class=\"god-speaks\"><i>Wees niet bang voor wat je zult lijden. Kijk, de duivel zal sommigen van jullie in de gevangenis gooien, zodat jullie verzocht worden. Tien dagen lang zullen jullie verdrukking hebben. Wees trouw tot de dood, dan geef ik je de krans van het leven.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -202,7 +202,7 @@
                 {
                     "verse": 12,
                     "text": "Schrijf aan de engel van de gemeente in Pergamum: Dit zegt Hij die het scherpe tweesnijdende zwaard heeft.",
-                    "html": "Schrijf aan de engel van de gemeente in Pergamum: <span class=\"god-speaks\"><i>Dit zegt Hij die het scherpe tweesnijdende zwaard heeft.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Pergamum: Dit zegt Hij die het scherpe tweesnijdende zwaard heeft.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -216,8 +216,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Zo heb ook jij mensen die vasthouden aan de leer van de Nikolaïeten, en die haat ik.",
-                    "html": "<span class=\"god-speaks\"><i>Zo heb ook jij mensen die vasthouden aan de leer van de Nikolaïeten, en die haat ik.</i></span>"
+                    "text": "Zo heb ook jij mensen die vasthouden aan de leer van de Nikolaïeten, en die leer haat ik.",
+                    "html": "<span class=\"god-speaks\"><i>Zo heb ook jij mensen die vasthouden aan de leer van de Nikolaïeten, en die leer haat ik.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -232,12 +232,12 @@
                 {
                     "verse": 18,
                     "text": "Schrijf aan de engel van de gemeente in Thyatira. Dit zegt de Zoon van God. Hij heeft ogen als een vlam van vuur en voeten als glanzend koper.",
-                    "html": "Schrijf aan de engel van de gemeente in Thyatira. <span class=\"god-speaks\"><i>Dit zegt de Zoon van God. Hij heeft ogen als een vlam van vuur en voeten als glanzend koper.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Thyatira. Dit zegt de Zoon van God. Hij heeft ogen als een vlam van vuur en voeten als glanzend koper.</i></span>"
                 },
                 {
                     "verse": 19,
-                    "text": "Ik ken je werken, je liefde, je dienst, je geloof en je volharding. En je laatste werken zijn beter dan je eerste.",
-                    "html": "<span class=\"god-speaks\"><i>Ik ken je werken, je liefde, je dienst, je geloof en je volharding. En je laatste werken zijn beter dan je eerste.</i></span>"
+                    "text": "Ik ken je werken, je liefde, je dienst, je geloof en je volharding. En je laatste werken zijn meer dan je eerste.",
+                    "html": "<span class=\"god-speaks\"><i>Ik ken je werken, je liefde, je dienst, je geloof en je volharding. En je laatste werken zijn meer dan je eerste.</i></span>"
                 },
                 {
                     "verse": 20,
@@ -312,17 +312,17 @@
                 {
                     "verse": 1,
                     "text": "Schrijf aan de engel van de gemeente in Sardes: Dit zegt Hij die de zeven geesten van God heeft en de zeven sterren. Ik ken je werken. Je hebt de naam dat je leeft, en je bent dood.",
-                    "html": "Schrijf aan de engel van de gemeente in Sardes: <span class=\"god-speaks\"><i>Dit zegt Hij die de zeven geesten van God heeft en de zeven sterren. Ik ken je werken. Je hebt de naam dat je leeft, en je bent dood.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Sardes: Dit zegt Hij die de zeven geesten van God heeft en de zeven sterren. Ik ken je werken. Je hebt de naam dat je leeft, en je bent dood.</i></span>"
                 },
                 {
                     "verse": 2,
-                    "text": "Word wakker en versterk wat nog over is en op sterven staat. Ik heb je werken namelijk niet volmaakt bevonden voor God.",
-                    "html": "<span class=\"god-speaks\"><i>Word wakker en versterk wat nog over is en op sterven staat. Ik heb je werken namelijk niet volmaakt bevonden voor God.</i></span>"
+                    "text": "Wees waakzaam en versterk wat nog over is en op sterven staat. Ik heb je werken namelijk niet vol bevonden voor God.",
+                    "html": "<span class=\"god-speaks\"><i>Wees waakzaam en versterk wat nog over is en op sterven staat. Ik heb je werken namelijk niet vol bevonden voor God.</i></span>"
                 },
                 {
                     "verse": 3,
-                    "text": "Denk dus terug aan wat je ontvangen en gehoord hebt. Bewaar het en bekeer je. Word je niet wakker, dan kom ik als een dief. Dan weet je niet op welk uur ik bij je kom.",
-                    "html": "<span class=\"god-speaks\"><i>Denk dus terug aan wat je ontvangen en gehoord hebt. Bewaar het en bekeer je. Word je niet wakker, dan kom ik als een dief. Dan weet je niet op welk uur ik bij je kom.</i></span>"
+                    "text": "Denk dus terug aan wat je ontvangen en gehoord hebt. Bewaar het en bekeer je. Waak je niet, dan kom ik als een dief. Dan weet je niet op welk uur ik bij je kom.",
+                    "html": "<span class=\"god-speaks\"><i>Denk dus terug aan wat je ontvangen en gehoord hebt. Bewaar het en bekeer je. Waak je niet, dan kom ik als een dief. Dan weet je niet op welk uur ik bij je kom.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -342,7 +342,7 @@
                 {
                     "verse": 7,
                     "text": "Schrijf aan de engel van de gemeente in Filadelfia: Dit zegt de Heilige, de Waarachtige, die de sleutel van David heeft. Wat Hij opent, sluit niemand, en wat Hij sluit, opent niemand.",
-                    "html": "Schrijf aan de engel van de gemeente in Filadelfia: <span class=\"god-speaks\"><i>Dit zegt de Heilige, de Waarachtige, die de sleutel van David heeft. Wat Hij opent, sluit niemand, en wat Hij sluit, opent niemand.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Filadelfia: Dit zegt de Heilige, de Waarachtige, die de sleutel van David heeft. Wat Hij opent, sluit niemand, en wat Hij sluit, opent niemand.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -356,8 +356,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Je hebt mijn woord van volharding bewaard. Daarom zal ik jou ook bewaren voor het uur van de beproeving. Dat komt over de hele wereld, om te beproeven wie op de aarde wonen.",
-                    "html": "<span class=\"god-speaks\"><i>Je hebt mijn woord van volharding bewaard. Daarom zal ik jou ook bewaren voor het uur van de beproeving. Dat komt over de hele wereld, om te beproeven wie op de aarde wonen.</i></span>"
+                    "text": "Je hebt het woord van mijn volharding bewaard. Daarom zal ik jou ook bewaren voor het uur van de verzoeking. Dat komt over de hele wereld, om te verzoeken wie op de aarde wonen.",
+                    "html": "<span class=\"god-speaks\"><i>Je hebt het woord van mijn volharding bewaard. Daarom zal ik jou ook bewaren voor het uur van de verzoeking. Dat komt over de hele wereld, om te verzoeken wie op de aarde wonen.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -377,7 +377,7 @@
                 {
                     "verse": 14,
                     "text": "Schrijf aan de engel van de gemeente in Laodicea: Dit zegt de Amen, de trouwe en waarachtige Getuige, het begin van de schepping van God.",
-                    "html": "Schrijf aan de engel van de gemeente in Laodicea: <span class=\"god-speaks\"><i>Dit zegt de Amen, de trouwe en waarachtige Getuige, het begin van de schepping van God.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Schrijf aan de engel van de gemeente in Laodicea: Dit zegt de Amen, de trouwe en waarachtige Getuige, het begin van de schepping van God.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -396,8 +396,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Ik raad je aan om van mij goud te kopen dat door vuur gelouterd is, zodat je echt rijk wordt. Koop ook witte kleren, zodat je bedekt bent en de schande van je naaktheid niet te zien is. En zalf je ogen met ogenzalf, zodat je kunt zien.",
-                    "html": "<span class=\"god-speaks\"><i>Ik raad je aan om van mij goud te kopen dat door vuur gelouterd is, zodat je echt rijk wordt. Koop ook witte kleren, zodat je bedekt bent en de schande van je naaktheid niet te zien is. En zalf je ogen met ogenzalf, zodat je kunt zien.</i></span>"
+                    "text": "Ik raad je aan om van mij goud te kopen dat door vuur gelouterd is, zodat je rijk wordt. Koop ook witte kleren, zodat je bedekt bent en de schande van je naaktheid niet te zien is. En zalf je ogen met ogenzalf, zodat je kunt zien.",
+                    "html": "<span class=\"god-speaks\"><i>Ik raad je aan om van mij goud te kopen dat door vuur gelouterd is, zodat je rijk wordt. Koop ook witte kleren, zodat je bedekt bent en de schande van je naaktheid niet te zien is. En zalf je ogen met ogenzalf, zodat je kunt zien.</i></span>"
                 },
                 {
                     "verse": 19,
@@ -438,7 +438,7 @@
                 {
                     "verse": 1,
                     "text": "Daarna zag ik een deur open staan in de hemel. De eerste stem die ik gehoord had, als van een bazuin, sprak weer met mij. Hij zei: Kom hier omhoog, dan laat ik je zien wat hierna moet gebeuren.",
-                    "html": "Daarna zag ik een deur open staan in de hemel. De eerste stem die ik gehoord had, als van een bazuin, sprak weer met mij. Hij zei: <span class=\"direct-speech\"><i>Kom hier omhoog, dan laat ik je zien wat hierna moet gebeuren.</i></span>"
+                    "html": "Daarna zag ik een deur open staan in de hemel. De eerste stem die ik gehoord had, als van een bazuin, sprak weer met mij. Hij zei: <span class=\"god-speaks\"><i>Kom hier omhoog, dan laat ik je zien wat hierna moet gebeuren.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -462,8 +462,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Voor de troon lag een glazen zee, als kristal. Midden voor de troon en eromheen waren vier levende wezens, vol ogen van voren en van achteren.",
-                    "html": "Voor de troon lag een glazen zee, als kristal. Midden voor de troon en eromheen waren vier levende wezens, vol ogen van voren en van achteren."
+                    "text": "Voor de troon lag een glazen zee, als kristal. In het midden van de troon en eromheen waren vier levende wezens, vol ogen van voren en van achteren.",
+                    "html": "Voor de troon lag een glazen zee, als kristal. In het midden van de troon en eromheen waren vier levende wezens, vol ogen van voren en van achteren."
                 },
                 {
                     "verse": 7,
@@ -615,8 +615,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Ik zag een wit paard. Wie daarop zat, had een boog. Hem werd een krans gegeven, en hij trok uit als overwinnaar om te overwinnen.",
-                    "html": "Ik zag een wit paard. Wie daarop zat, had een boog. Hem werd een krans gegeven, en hij trok uit als overwinnaar om te overwinnen."
+                    "text": "Ik zag een wit paard. Wie daarop zat, had een boog. Hem werd een krans gegeven, en Hij trok uit als overwinnaar om te overwinnen.",
+                    "html": "Ik zag een wit paard. Wie daarop zat, had een boog. Hem werd een krans gegeven, en Hij trok uit als overwinnaar om te overwinnen."
                 },
                 {
                     "verse": 3,
@@ -660,8 +660,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ieder kreeg lange witte kleren. Er werd tegen hen gezegd dat zij nog een korte tijd moesten rusten. Dat duurde tot ook het aantal vol was van hun mededienaren en hun broeders, die gedood zouden worden, net als zij.",
-                    "html": "Ieder kreeg lange witte kleren. Er werd tegen hen gezegd dat zij nog een korte tijd moesten rusten. Dat duurde tot ook het aantal vol was van hun mededienaren en hun broeders, die gedood zouden worden, net als zij."
+                    "text": "Ieder kreeg lange witte kleren. Er werd tegen hen gezegd dat zij nog een korte tijd moesten rusten. Dat duurt tot ook het aantal vol is van hun mededienaren en hun broeders, die gedood zouden worden, net als zij.",
+                    "html": "Ieder kreeg lange witte kleren. Er werd tegen hen gezegd dat zij nog een korte tijd moesten rusten. Dat duurt tot ook het aantal vol is van hun mededienaren en hun broeders, die gedood zouden worden, net als zij."
                 },
                 {
                     "verse": 12,
@@ -776,8 +776,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Ik zei tegen hem: Heere, u weet het. En hij zei tegen mij: Dit zijn de mensen die uit de grote verdrukking komen. Zij hebben hun kleren gewassen en wit gemaakt in het bloed van het Lam.",
-                    "html": "Ik zei tegen hem: <span class=\"direct-speech\"><i>Heere, u weet het.</i></span> En hij zei tegen mij: <span class=\"direct-speech\"><i>Dit zijn de mensen die uit de grote verdrukking komen. Zij hebben hun kleren gewassen en wit gemaakt in het bloed van het Lam.</i></span>"
+                    "text": "Ik zei tegen hem: Heer, u weet het. En hij zei tegen mij: Dit zijn de mensen die uit de grote verdrukking komen. Zij hebben hun kleren gewassen en wit gemaakt in het bloed van het Lam.",
+                    "html": "Ik zei tegen hem: <span class=\"direct-speech\"><i>Heer, u weet het.</i></span> En hij zei tegen mij: <span class=\"direct-speech\"><i>Dit zijn de mensen die uit de grote verdrukking komen. Zij hebben hun kleren gewassen en wit gemaakt in het bloed van het Lam.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -1009,8 +1009,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Zij bekeerden zich ook niet van hun moorden, hun gifmengerij, hun ontucht en hun diefstallen.",
-                    "html": "Zij bekeerden zich ook niet van hun moorden, hun gifmengerij, hun ontucht en hun diefstallen."
+                    "text": "Zij bekeerden zich ook niet van hun moorden, hun toverij, hun ontucht en hun diefstallen.",
+                    "html": "Zij bekeerden zich ook niet van hun moorden, hun toverij, hun ontucht en hun diefstallen."
                 }
             ]
         },
@@ -1055,8 +1055,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Hij zwoer bij Hem die leeft tot in alle eeuwigheid. Die heeft de hemel, de aarde en de zee gemaakt, met alles wat daarin is. Hij zwoer dat er geen tijd meer zou zijn.",
-                    "html": "Hij zwoer bij Hem die leeft tot in alle eeuwigheid. Die heeft de hemel, de aarde en de zee gemaakt, met alles wat daarin is. Hij zwoer dat er geen tijd meer zou zijn."
+                    "text": "Hij zwoer bij Hem die leeft tot in alle eeuwigheid. Die heeft de hemel, de aarde en de zee geschapen, met alles wat daarin is. Hij zwoer dat er geen tijd meer zou zijn.",
+                    "html": "Hij zwoer bij Hem die leeft tot in alle eeuwigheid. Die heeft de hemel, de aarde en de zee geschapen, met alles wat daarin is. Hij zwoer dat er geen tijd meer zou zijn."
                 },
                 {
                     "verse": 7,
@@ -1185,8 +1185,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Zij zeiden: Wij danken U, Heere God, Almachtige, die is en die was en die komen zal. U hebt Uw grote kracht opgenomen en als Koning geheerst.",
-                    "html": "Zij zeiden: <span class=\"direct-speech\"><i>Wij danken U, Heere God, Almachtige, die is en die was en die komen zal. U hebt Uw grote kracht opgenomen en als Koning geheerst.</i></span>"
+                    "text": "Zij zeiden: Wij danken U, Heere God, Almachtige, die is en die was en die komen zal. U hebt Uw grote kracht opgenomen en bent als Koning gaan heersen.",
+                    "html": "Zij zeiden: <span class=\"direct-speech\"><i>Wij danken U, Heere God, Almachtige, die is en die was en die komen zal. U hebt Uw grote kracht opgenomen en bent als Koning gaan heersen.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -1446,8 +1446,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zij zongen een nieuw lied voor de troon, voor de vier wezens en voor de oudsten. Niemand kon dat lied leren, behalve de honderdvierenveertigduizend die van de aarde gekocht waren.",
-                    "html": "Zij zongen een nieuw lied voor de troon, voor de vier wezens en voor de oudsten. Niemand kon dat lied leren, behalve de honderdvierenveertigduizend die van de aarde gekocht waren."
+                    "text": "Zij zongen iets als een nieuw lied voor de troon, voor de vier wezens en voor de oudsten. Niemand kon dat lied leren, behalve de honderdvierenveertigduizend die van de aarde gekocht waren.",
+                    "html": "Zij zongen iets als een nieuw lied voor de troon, voor de vier wezens en voor de oudsten. Niemand kon dat lied leren, behalve de honderdvierenveertigduizend die van de aarde gekocht waren."
                 },
                 {
                     "verse": 4,
@@ -1491,8 +1491,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Hier is de volharding van de heiligen. Hier zijn zij die de geboden van God bewaren en het geloof in Jezus.",
-                    "html": "Hier is de volharding van de heiligen. Hier zijn zij die de geboden van God bewaren en het geloof in Jezus."
+                    "text": "Hier is de volharding van de heiligen. Hier zijn zij die de geboden van God bewaren en het geloof van Jezus.",
+                    "html": "Hier is de volharding van de heiligen. Hier zijn zij die de geboden van God bewaren en het geloof van Jezus."
                 },
                 {
                     "verse": 13,
@@ -1501,8 +1501,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toen zag ik een witte wolk. Op die wolk zat Iemand die op een mensenzoon leek. Hij had een gouden krans op Zijn hoofd en een scherpe sikkel in Zijn hand.",
-                    "html": "Toen zag ik een witte wolk. Op die wolk zat Iemand die op een mensenzoon leek. Hij had een gouden krans op Zijn hoofd en een scherpe sikkel in Zijn hand."
+                    "text": "Toen zag ik een witte wolk. Op die wolk zat Iemand die aan de Mensenzoon gelijk was. Hij had een gouden krans op Zijn hoofd en een scherpe sikkel in Zijn hand.",
+                    "html": "Toen zag ik een witte wolk. Op die wolk zat Iemand die aan de Mensenzoon gelijk was. Hij had een gouden krans op Zijn hoofd en een scherpe sikkel in Zijn hand."
                 },
                 {
                     "verse": 15,
@@ -1563,8 +1563,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wie zou geen ontzag voor U hebben, Heere, en Uw Naam niet eren? U alleen bent heilig. Alle volken zullen komen en zich voor U buigen, want Uw oordelen zijn zichtbaar geworden.",
-                    "html": "<span class=\"direct-speech\"><i>Wie zou geen ontzag voor U hebben, Heere, en Uw Naam niet eren? U alleen bent heilig. Alle volken zullen komen en zich voor U buigen, want Uw oordelen zijn zichtbaar geworden.</i></span>"
+                    "text": "Wie zou geen ontzag voor U hebben, Heere, en Uw Naam niet eren? U alleen bent heilig. Alle volken zullen komen en voor U aanbidden, want Uw oordelen zijn zichtbaar geworden.",
+                    "html": "<span class=\"direct-speech\"><i>Wie zou geen ontzag voor U hebben, Heere, en Uw Naam niet eren? U alleen bent heilig. Alle volken zullen komen en voor U aanbidden, want Uw oordelen zijn zichtbaar geworden.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -1769,8 +1769,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Op haar voorhoofd stond een naam geschreven, een geheim: het grote Babylon, de moeder van de ontucht en van de gruwelen van de aarde.",
-                    "html": "Op haar voorhoofd stond een naam geschreven, een geheim: het grote Babylon, de moeder van de ontucht en van de gruwelen van de aarde."
+                    "text": "Op haar voorhoofd stond een naam geschreven: Geheim, het grote Babylon, de moeder van de ontucht en van de gruwelen van de aarde.",
+                    "html": "Op haar voorhoofd stond een naam geschreven: Geheim, het grote Babylon, de moeder van de ontucht en van de gruwelen van de aarde."
                 },
                 {
                     "verse": 6,
@@ -1864,8 +1864,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Hij riep krachtig, met luide stem: Gevallen, gevallen is het grote Babylon. Zij is een woonplaats van boze geesten geworden en een schuilplaats van alle onreine geesten en van alle onreine en verfoeilijke vogels.",
-                    "html": "Hij riep krachtig, met luide stem: <span class=\"angel-speaks\"><i>Gevallen, gevallen is het grote Babylon. Zij is een woonplaats van boze geesten geworden en een schuilplaats van alle onreine geesten en van alle onreine en verfoeilijke vogels.</i></span>"
+                    "text": "Hij riep krachtig, met luide stem: Gevallen, gevallen is het grote Babylon. Zij is een woonplaats van boze geesten geworden en een bewaarplaats van alle onreine geesten en van alle onreine en verfoeilijke vogels.",
+                    "html": "Hij riep krachtig, met luide stem: <span class=\"angel-speaks\"><i>Gevallen, gevallen is het grote Babylon. Zij is een woonplaats van boze geesten geworden en een bewaarplaats van alle onreine geesten en van alle onreine en verfoeilijke vogels.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -1875,27 +1875,27 @@
                 {
                     "verse": 4,
                     "text": "En ik hoorde een andere stem uit de hemel zeggen: Ga weg uit haar, mijn volk. Dan deel je niet in haar zonden en krijg je niets van haar plagen.",
-                    "html": "En ik hoorde een andere stem uit de hemel zeggen: <span class=\"direct-speech\"><i>Ga weg uit haar, mijn volk. Dan deel je niet in haar zonden en krijg je niets van haar plagen.</i></span>"
+                    "html": "En ik hoorde een andere stem uit de hemel zeggen: <span class=\"god-speaks\"><i>Ga weg uit haar, mijn volk. Dan deel je niet in haar zonden en krijg je niets van haar plagen.</i></span>"
                 },
                 {
                     "verse": 5,
                     "text": "Haar zonden zijn namelijk opgestapeld tot aan de hemel, en God heeft aan haar onrecht gedacht.",
-                    "html": "<span class=\"direct-speech\"><i>Haar zonden zijn namelijk opgestapeld tot aan de hemel, en God heeft aan haar onrecht gedacht.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Haar zonden zijn namelijk opgestapeld tot aan de hemel, en God heeft aan haar onrecht gedacht.</i></span>"
                 },
                 {
                     "verse": 6,
                     "text": "Vergeld haar zoals zij jullie vergolden heeft en geef haar dubbel terug naar haar werken. Schenk haar dubbel in de beker waarin zij geschonken heeft.",
-                    "html": "<span class=\"direct-speech\"><i>Vergeld haar zoals zij jullie vergolden heeft en geef haar dubbel terug naar haar werken. Schenk haar dubbel in de beker waarin zij geschonken heeft.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Vergeld haar zoals zij jullie vergolden heeft en geef haar dubbel terug naar haar werken. Schenk haar dubbel in de beker waarin zij geschonken heeft.</i></span>"
                 },
                 {
                     "verse": 7,
                     "text": "Geef haar net zoveel pijn en rouw als zij zichzelf luister en weelde gegeven heeft. Zij zegt namelijk in haar hart: Ik zit als koningin, ik ben geen weduwe en ik zal geen rouw zien.",
-                    "html": "<span class=\"direct-speech\"><i>Geef haar net zoveel pijn en rouw als zij zichzelf luister en weelde gegeven heeft. Zij zegt namelijk in haar hart: <span class=\"direct-speech\"><i>Ik zit als koningin, ik ben geen weduwe en ik zal geen rouw zien.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Geef haar net zoveel pijn en rouw als zij zichzelf luister en weelde gegeven heeft. Zij zegt namelijk in haar hart: <span class=\"direct-speech\"><i>Ik zit als koningin, ik ben geen weduwe en ik zal geen rouw zien.</i></span></i></span>"
                 },
                 {
                     "verse": 8,
                     "text": "Daarom komen haar plagen op één dag: dood, rouw en honger. En zij zal met vuur verbrand worden, want sterk is de Heere God, die haar oordeelt.",
-                    "html": "<span class=\"direct-speech\"><i>Daarom komen haar plagen op één dag: dood, rouw en honger. En zij zal met vuur verbrand worden, want sterk is de Heere God, die haar oordeelt.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Daarom komen haar plagen op één dag: dood, rouw en honger. En zij zal met vuur verbrand worden, want sterk is de Heere God, die haar oordeelt.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -2025,8 +2025,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Laten wij blij zijn en juichen en Hem de eer geven. De bruiloft van het Lam is namelijk gekomen, en Zijn bruid heeft zich klaargemaakt.",
-                    "html": "<span class=\"direct-speech\"><i>Laten wij blij zijn en juichen en Hem de eer geven. De bruiloft van het Lam is namelijk gekomen, en Zijn bruid heeft zich klaargemaakt.</i></span>"
+                    "text": "Laten wij blij zijn en juichen en Hem de eer geven. De bruiloft van het Lam is namelijk gekomen, en Zijn vrouw heeft zich klaargemaakt.",
+                    "html": "<span class=\"direct-speech\"><i>Laten wij blij zijn en juichen en Hem de eer geven. De bruiloft van het Lam is namelijk gekomen, en Zijn vrouw heeft zich klaargemaakt.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -2145,8 +2145,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Gelukkig en heilig is wie deel heeft aan de eerste opstanding. Over hen heeft de tweede dood geen macht. Zij zullen priesters van God en van Christus zijn en duizend jaar met Hem heersen.",
-                    "html": "Gelukkig en heilig is wie deel heeft aan de eerste opstanding. Over hen heeft de tweede dood geen macht. Zij zullen priesters van God en van Christus zijn en duizend jaar met Hem heersen."
+                    "text": "Gelukkig en heilig is wie deel heeft aan de eerste opstanding. Over hen heeft de tweede dood geen macht. Zij zullen priesters van God en van Christus zijn en duizend jaar met Hem als koningen heersen.",
+                    "html": "Gelukkig en heilig is wie deel heeft aan de eerste opstanding. Over hen heeft de tweede dood geen macht. Zij zullen priesters van God en van Christus zijn en duizend jaar met Hem als koningen heersen."
                 },
                 {
                     "verse": 7,
@@ -2421,7 +2421,7 @@
                 {
                     "verse": 11,
                     "text": "Wie onrecht doet, laat hij nog onrecht doen. Wie vuil is, laat hij nog vuil worden. Wie rechtvaardig is, laat hij nog gerechtvaardigd worden. En wie heilig is, laat hij nog heiliger worden.",
-                    "html": "<span class=\"god-speaks\"><i>Wie onrecht doet, laat hij nog onrecht doen. Wie vuil is, laat hij nog vuil worden. Wie rechtvaardig is, laat hij nog gerechtvaardigd worden. En wie heilig is, laat hij nog heiliger worden.</i></span>"
+                    "html": "<span class=\"angel-speaks\"><i>Wie onrecht doet, laat hij nog onrecht doen. Wie vuil is, laat hij nog vuil worden. Wie rechtvaardig is, laat hij nog gerechtvaardigd worden. En wie heilig is, laat hij nog heiliger worden.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -2451,17 +2451,17 @@
                 {
                     "verse": 17,
                     "text": "De Geest en de bruid zeggen: Kom. En wie het hoort, moet zeggen: Kom. Wie dorst heeft, mag komen. En wie wil, mag het water van het leven voor niets nemen.",
-                    "html": "De Geest en de bruid zeggen: <span class=\"direct-speech\"><i>Kom.</i></span> En wie het hoort, moet zeggen: <span class=\"direct-speech\"><i>Kom.</i></span> Wie dorst heeft, mag komen. En wie wil, mag het water van het leven voor niets nemen."
+                    "html": "<span class=\"god-speaks\"><i>De Geest en de bruid zeggen: <span class=\"direct-speech\"><i>Kom.</i></span> En wie het hoort, moet zeggen: <span class=\"direct-speech\"><i>Kom.</i></span> Wie dorst heeft, mag komen. En wie wil, mag het water van het leven voor niets nemen.</i></span>"
                 },
                 {
                     "verse": 18,
                     "text": "Ik verklaar aan iedereen die de woorden van de profetie van dit boek hoort: voegt iemand er iets aan toe? Dan zal God hem de plagen toevoegen die in dit boek staan.",
-                    "html": "Ik verklaar aan iedereen die de woorden van de profetie van dit boek hoort: voegt iemand er iets aan toe? Dan zal God hem de plagen toevoegen die in dit boek staan."
+                    "html": "<span class=\"god-speaks\"><i>Ik verklaar aan iedereen die de woorden van de profetie van dit boek hoort: voegt iemand er iets aan toe? Dan zal God hem de plagen toevoegen die in dit boek staan.</i></span>"
                 },
                 {
                     "verse": 19,
                     "text": "En haalt iemand iets weg van de woorden van het boek van deze profetie? Dan zal God zijn deel weghalen uit het boek van het leven, uit de heilige stad en uit wat in dit boek geschreven is.",
-                    "html": "En haalt iemand iets weg van de woorden van het boek van deze profetie? Dan zal God zijn deel weghalen uit het boek van het leven, uit de heilige stad en uit wat in dit boek geschreven is."
+                    "html": "<span class=\"god-speaks\"><i>En haalt iemand iets weg van de woorden van het boek van deze profetie? Dan zal God zijn deel weghalen uit het boek van het leven, uit de heilige stad en uit wat in dit boek geschreven is.</i></span>"
                 },
                 {
                     "verse": 20,

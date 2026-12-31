@@ -64,7 +64,7 @@
                 {
                     "verse": 10,
                     "text": "Toch zal het aantal Israëlieten zijn als het zand van de zee, dat niet te meten en niet te tellen is. Op de plaats waar tegen hen gezegd is: jullie zijn mijn volk niet, zal tegen hen gezegd worden: jullie zijn kinderen van de levende God.",
-                    "html": "<span class=\"god-speaks\"><i>Toch zal het aantal Israëlieten zijn als het zand van de zee, dat niet te meten en niet te tellen is. Op de plaats waar tegen hen gezegd is: <span class=\"god-speaks\"><i>jullie zijn mijn volk niet, zal tegen hen gezegd worden:</i></span> <span class=\"god-speaks\"><i>jullie zijn kinderen van de levende God.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Toch zal het aantal Israëlieten zijn als het zand van de zee, dat niet te meten en niet te tellen is. Op de plaats waar tegen hen gezegd is: <span class=\"god-speaks\"><i>jullie zijn mijn volk niet,</i></span> zal tegen hen gezegd worden: <span class=\"god-speaks\"><i>jullie zijn kinderen van de levende God.</i></span></i></span>"
                 },
                 {
                     "verse": 11,
@@ -144,13 +144,13 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Ik zal haar wijnstok en haar vijgenboom verwoesten, waarvan zij zegt: dit is het loon dat mijn minnaars mij gegeven hebben. Ik zal ze tot een wildernis maken en de dieren van het veld zullen ze opeten.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal haar wijnstok en haar vijgenboom verwoesten, waarvan zij zegt: <span class=\"direct-speech\"><i>dit is het loon dat mijn minnaars mij gegeven hebben. Ik zal ze tot een wildernis maken en de dieren van het veld zullen ze opeten.</i></span></i></span>"
+                    "text": "Ik zal haar wijnstok en haar vijgenboom verwoesten, waarvan zij zegt: dit is het hoerenloon dat mijn minnaars mij gegeven hebben. Ik zal ze tot een wildernis maken en de dieren van het veld zullen ze opeten.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal haar wijnstok en haar vijgenboom verwoesten, waarvan zij zegt: <span class=\"direct-speech\"><i>dit is het hoerenloon dat mijn minnaars mij gegeven hebben.</i></span> Ik zal ze tot een wildernis maken en de dieren van het veld zullen ze opeten.</i></span>"
                 },
                 {
                     "verse": 12,
-                    "text": "Ik zal bij haar de dagen van de Baäls bezoeken. Toen brandde zij wierook voor hen en tooide zij zich met haar ringen en haar halssieraad. Zij liep achter haar minnaars aan, maar mij vergat zij, zegt de HEERE.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal bij haar de dagen van de Baäls bezoeken. Toen brandde zij wierook voor hen en tooide zij zich met haar ringen en haar halssieraad. Zij liep achter haar minnaars aan, maar mij vergat zij, zegt de HEERE.</i></span>"
+                    "text": "Ik zal bij haar de dagen van de Baäls bezoeken. Toen brandde zij wierook voor hen en tooide zij zich met haar voorhoofdsiersel en haar halssieraad. Zij liep achter haar minnaars aan, maar mij vergat zij, zegt de HEERE.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zal bij haar de dagen van de Baäls bezoeken. Toen brandde zij wierook voor hen en tooide zij zich met haar voorhoofdsiersel en haar halssieraad. Zij liep achter haar minnaars aan, maar mij vergat zij, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -200,7 +200,7 @@
                 {
                     "verse": 22,
                     "text": "Ik zal haar voor mijzelf in het land zaaien. Ik zal mij ontfermen over Lo-Ruchama. Ik zal tegen Lo-Ammi zeggen: jij bent mijn volk. En hij zal zeggen: mijn God!",
-                    "html": "<span class=\"god-speaks\"><i>Ik zal haar voor mijzelf in het land zaaien. Ik zal mij ontfermen over Lo-Ruchama. Ik zal tegen Lo-Ammi zeggen: <span class=\"god-speaks\"><i>jij bent mijn volk. En hij zal zeggen:</i></span> <span class=\"direct-speech\"><i>mijn God!</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Ik zal haar voor mijzelf in het land zaaien. Ik zal mij ontfermen over Lo-Ruchama. Ik zal tegen Lo-Ammi zeggen: <span class=\"god-speaks\"><i>jij bent mijn volk.</i></span> En hij zal zeggen: <span class=\"direct-speech\"><i>mijn God!</i></span></i></span>"
                 }
             ]
         },
@@ -236,8 +236,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarna zullen de Israëlieten zich bekeren. Zij zullen de HEERE, hun God, zoeken, en David, hun koning. Met ontzag zullen zij komen tot de HEERE en tot Zijn goedheid, aan het einde van de dagen.",
-                    "html": "Daarna zullen de Israëlieten zich bekeren. Zij zullen de HEERE, hun God, zoeken, en David, hun koning. Met ontzag zullen zij komen tot de HEERE en tot Zijn goedheid, aan het einde van de dagen."
+                    "text": "Daarna zullen de Israëlieten zich bekeren. Zij zullen de HEERE, hun God, zoeken, en David, hun Koning. Met ontzag zullen zij komen tot de HEERE en tot Zijn goedheid, aan het einde van de dagen.",
+                    "html": "Daarna zullen de Israëlieten zich bekeren. Zij zullen de HEERE, hun God, zoeken, en David, hun Koning. Met ontzag zullen zij komen tot de HEERE en tot Zijn goedheid, aan het einde van de dagen."
                 }
             ]
         },
@@ -257,8 +257,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Hoor het woord van de HEERE, Israëlieten. Want de HEERE heeft een rechtszaak met de bewoners van het land. Er is geen trouw, geen liefde en geen kennis van God in het land.",
-                    "html": "<span class=\"god-speaks\"><i>Hoor het woord van de HEERE, Israëlieten. Want de HEERE heeft een rechtszaak met de bewoners van het land. Er is geen trouw, geen liefde en geen kennis van God in het land.</i></span>"
+                    "text": "Hoor het woord van de HEERE, Israëlieten. Want de HEERE heeft een rechtszaak met de bewoners van het land. Er is geen trouw, geen trouwe liefde en geen kennis van God in het land.",
+                    "html": "<span class=\"god-speaks\"><i>Hoor het woord van de HEERE, Israëlieten. Want de HEERE heeft een rechtszaak met de bewoners van het land. Er is geen trouw, geen trouwe liefde en geen kennis van God in het land.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -277,8 +277,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Daarom zul je overdag struikelen. Ook de profeet zal met je struikelen in de nacht. En ik zal je moeder uitroeien.",
-                    "html": "<span class=\"god-speaks\"><i>Daarom zul je overdag struikelen. Ook de profeet zal met je struikelen in de nacht. En ik zal je moeder uitroeien.</i></span>"
+                    "text": "Daarom zul je overdag vallen. Ook de profeet zal met je vallen in de nacht. En ik zal je moeder uitroeien.",
+                    "html": "<span class=\"god-speaks\"><i>Daarom zul je overdag vallen. Ook de profeet zal met je vallen in de nacht. En ik zal je moeder uitroeien.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -328,7 +328,7 @@
                 {
                     "verse": 15,
                     "text": "Israël, als jij ontrouw wilt zijn, laat Juda dan niet schuldig worden. Kom niet naar Gilgal en ga niet op naar Beth-Aven. Zweer niet: zo waar de HEERE leeft.",
-                    "html": "<span class=\"god-speaks\"><i>Israël, als jij ontrouw wilt zijn, laat Juda dan niet schuldig worden. Kom niet naar Gilgal en ga niet op naar Beth-Aven. Zweer niet: <span class=\"god-speaks\"><i>zo waar de HEERE leeft.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Israël, als jij ontrouw wilt zijn, laat Juda dan niet schuldig worden. Kom niet naar Gilgal en ga niet op naar Beth-Aven. Zweer niet: <span class=\"direct-speech\"><i>zo waar de HEERE leeft.</i></span></i></span>"
                 },
                 {
                     "verse": 16,
@@ -383,13 +383,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Hun daden laten niet toe dat zij terugkeren naar hun God. Want in hun midden heerst een geest van ontrouw. De HEERE kennen zij niet.",
-                    "html": "<span class=\"god-speaks\"><i>Hun daden laten niet toe dat zij terugkeren naar hun God. Want in hun midden heerst een geest van ontrouw. De HEERE kennen zij niet.</i></span>"
+                    "text": "Zij richten hun daden er niet op om terug te keren naar hun God. Want in hun midden heerst een geest van ontrouw. De HEERE kennen zij niet.",
+                    "html": "<span class=\"god-speaks\"><i>Zij richten hun daden er niet op om terug te keren naar hun God. Want in hun midden heerst een geest van ontrouw. De HEERE kennen zij niet.</i></span>"
                 },
                 {
                     "verse": 5,
-                    "text": "De hoogmoed van Israël getuigt tegen hem. Israël en Efraïm zullen struikelen door hun schuld. Ook Juda zal met hen struikelen.",
-                    "html": "<span class=\"god-speaks\"><i>De hoogmoed van Israël getuigt tegen hem. Israël en Efraïm zullen struikelen door hun schuld. Ook Juda zal met hen struikelen.</i></span>"
+                    "text": "De hoogmoed van Israël getuigt tegen hem. Israël en Efraïm zullen vallen door hun schuld. Ook Juda zal met hen vallen.",
+                    "html": "<span class=\"god-speaks\"><i>De hoogmoed van Israël getuigt tegen hem. Israël en Efraïm zullen vallen door hun schuld. Ook Juda zal met hen vallen.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -428,8 +428,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Efraïm zag zijn ziekte en Juda zijn wond. Toen ging Efraïm naar Assur en stuurde hij een bode naar koning Jareb. Maar die kan jullie niet genezen en jullie wond niet helen.",
-                    "html": "<span class=\"god-speaks\"><i>Efraïm zag zijn ziekte en Juda zijn wond. Toen ging Efraïm naar Assur en stuurde hij een bode naar koning Jareb. Maar die kan jullie niet genezen en jullie wond niet helen.</i></span>"
+                    "text": "Efraïm zag zijn ziekte en Juda zijn gezwel. Toen ging Efraïm naar Assur en stuurde hij een bode naar koning Jareb. Maar die kan jullie niet beter maken en jullie gezwel niet genezen.",
+                    "html": "<span class=\"god-speaks\"><i>Efraïm zag zijn ziekte en Juda zijn gezwel. Toen ging Efraïm naar Assur en stuurde hij een bode naar koning Jareb. Maar die kan jullie niet beter maken en jullie gezwel niet genezen.</i></span>"
                 },
                 {
                     "verse": 14,
@@ -474,8 +474,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Wat moet ik met je doen, Efraïm? Wat moet ik met je doen, Juda? Jullie liefde is als een morgenwolk en als dauw die vroeg verdwijnt.",
-                    "html": "<span class=\"god-speaks\"><i>Wat moet ik met je doen, Efraïm? Wat moet ik met je doen, Juda? Jullie liefde is als een morgenwolk en als dauw die vroeg verdwijnt.</i></span>"
+                    "text": "Wat moet ik met je doen, Efraïm? Wat moet ik met je doen, Juda? Jullie trouwe liefde is als een morgenwolk en als dauw die vroeg verdwijnt.",
+                    "html": "<span class=\"god-speaks\"><i>Wat moet ik met je doen, Efraïm? Wat moet ik met je doen, Juda? Jullie trouwe liefde is als een morgenwolk en als dauw die vroeg verdwijnt.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -605,8 +605,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Zij keren terug, maar niet naar de Allerhoogste. Zij zijn als een bedrieglijke boog. Hun vorsten vallen door het zwaard om hun brutale taal. Daarom worden zij bespot in Egypte.",
-                    "html": "<span class=\"god-speaks\"><i>Zij keren terug, maar niet naar de Allerhoogste. Zij zijn als een bedrieglijke boog. Hun vorsten vallen door het zwaard om hun brutale taal. Daarom worden zij bespot in Egypte.</i></span>"
+                    "text": "Zij keren terug, maar niet naar de Allerhoogste. Zij zijn als een bedrieglijke boog. Hun vorsten vallen door het zwaard om de toorn van hun tong. Daarom worden zij bespot in Egypte.",
+                    "html": "<span class=\"god-speaks\"><i>Zij keren terug, maar niet naar de Allerhoogste. Zij zijn als een bedrieglijke boog. Hun vorsten vallen door het zwaard om de toorn van hun tong. Daarom worden zij bespot in Egypte.</i></span>"
                 }
             ]
         },
@@ -646,8 +646,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Samaria, je kalf heeft je verstoten. Mijn toorn brandt tegen hen. Hoelang duurt het nog voordat zij rein kunnen zijn?",
-                    "html": "<span class=\"god-speaks\"><i>Samaria, je kalf heeft je verstoten. Mijn toorn brandt tegen hen. Hoelang duurt het nog voordat zij rein kunnen zijn?</i></span>"
+                    "text": "Samaria, je kalf heeft je verstoten. Mijn toorn brandt tegen hen. Hoelang nog zullen zij de reinheid niet verdragen?",
+                    "html": "<span class=\"god-speaks\"><i>Samaria, je kalf heeft je verstoten. Mijn toorn brandt tegen hen. Hoelang nog zullen zij de reinheid niet verdragen?</i></span>"
                 },
                 {
                     "verse": 6,
@@ -671,8 +671,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij huurden minnaars onder de volken. Daarom zal ik die nu ook bijeenbrengen. Zij zijn al een beetje begonnen, door de last van de koning van de vorsten.",
-                    "html": "<span class=\"god-speaks\"><i>Zij huurden minnaars onder de volken. Daarom zal ik die nu ook bijeenbrengen. Zij zijn al een beetje begonnen, door de last van de koning van de vorsten.</i></span>"
+                    "text": "Zij huurden minnaars onder de volken voor hoerenloon. Daarom zal ik die nu ook bijeenbrengen. Zij zijn al een beetje begonnen, door de last van de koning van de vorsten.",
+                    "html": "<span class=\"god-speaks\"><i>Zij huurden minnaars onder de volken voor hoerenloon. Daarom zal ik die nu ook bijeenbrengen. Zij zijn al een beetje begonnen, door de last van de koning van de vorsten.</i></span>"
                 },
                 {
                     "verse": 11,
@@ -712,8 +712,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Israël, wees niet blij en juich niet zoals de volken. Want je bent ontrouw geworden aan je God. Je houdt van het loon van ontrouw, op elke dorsvloer van het koren.",
-                    "html": "<span class=\"god-speaks\"><i>Israël, wees niet blij en juich niet zoals de volken. Want je bent ontrouw geworden aan je God. Je houdt van het loon van ontrouw, op elke dorsvloer van het koren.</i></span>"
+                    "text": "Israël, wees niet blij en juich niet zoals de volken. Want je bent ontrouw geworden aan je God. Je houdt van hoerenloon, op elke dorsvloer van het koren.",
+                    "html": "<span class=\"god-speaks\"><i>Israël, wees niet blij en juich niet zoals de volken. Want je bent ontrouw geworden aan je God. Je houdt van hoerenloon, op elke dorsvloer van het koren.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -748,7 +748,7 @@
                 {
                     "verse": 8,
                     "text": "De wachter van Efraïm hoort bij mijn God. Toch is de profeet op al zijn wegen een vogelvangersval; er is vijandschap in het huis van zijn God.",
-                    "html": "<span class=\"god-speaks\"><i>De wachter van Efraïm hoort bij mijn God. Toch is de profeet op al zijn wegen een vogelvangersval; er is vijandschap in het huis van zijn God.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i>De wachter van Efraïm hoort bij mijn God. Toch is de profeet op al zijn wegen een vogelvangersval; er is vijandschap in het huis van zijn God.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -777,8 +777,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Geef hun, HEERE! Wat zult U geven? Geef hun een schoot die geen kind draagt en borsten die opdrogen.",
-                    "html": "<span class=\"direct-speech\"><i>Geef hun, HEERE! Wat zult U geven? Geef hun een schoot die geen kind draagt en borsten die opdrogen.</i></span>"
+                    "text": "Geef hun, HEERE! Wat zult U geven? Geef hun een schoot die haar kinderen verliest en borsten die opdrogen.",
+                    "html": "<span class=\"direct-speech\"><i>Geef hun, HEERE! Wat zult U geven? Geef hun een schoot die haar kinderen verliest en borsten die opdrogen.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -793,7 +793,7 @@
                 {
                     "verse": 17,
                     "text": "Mijn God zal hen verwerpen, omdat zij niet naar Hem luisteren. Zij zullen zwerven onder de volken.",
-                    "html": "<span class=\"god-speaks\"><i>Mijn God zal hen verwerpen, omdat zij niet naar Hem luisteren. Zij zullen zwerven onder de volken.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Mijn God zal hen verwerpen, omdat zij niet naar Hem luisteren. Zij zullen zwerven onder de volken.</i></span>"
                 }
             ]
         },
@@ -813,13 +813,13 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Israël is een leeggeplukte wijnstok; hij draagt weer vrucht voor zichzelf. Maar hoe meer vrucht hij droeg, hoe meer altaren hij bouwde. Hoe rijker zijn land werd, hoe mooier hij de gedenkstenen maakte.",
-                    "html": "<span class=\"god-speaks\"><i>Israël is een leeggeplukte wijnstok; hij draagt weer vrucht voor zichzelf. Maar hoe meer vrucht hij droeg, hoe meer altaren hij bouwde. Hoe rijker zijn land werd, hoe mooier hij de gedenkstenen maakte.</i></span>"
+                    "text": "Israël is een leeggeplukte wijnstok; hij draagt weer vrucht voor zichzelf. Maar hoe meer vrucht hij droeg, hoe meer altaren hij bouwde. Hoe rijker zijn land werd, hoe mooier hij de opgerichte beelden maakte.",
+                    "html": "<span class=\"god-speaks\"><i>Israël is een leeggeplukte wijnstok; hij draagt weer vrucht voor zichzelf. Maar hoe meer vrucht hij droeg, hoe meer altaren hij bouwde. Hoe rijker zijn land werd, hoe mooier hij de opgerichte beelden maakte.</i></span>"
                 },
                 {
                     "verse": 2,
-                    "text": "Hij heeft hun hart verdeeld; nu zullen zij verwoest worden. Hij zal hun altaren stukslaan en hun gedenkstenen vernielen.",
-                    "html": "<span class=\"god-speaks\"><i>Hij heeft hun hart verdeeld; nu zullen zij verwoest worden. Hij zal hun altaren stukslaan en hun gedenkstenen vernielen.</i></span>"
+                    "text": "Hij heeft hun hart verdeeld; nu zullen zij verwoest worden. Hij zal hun altaren stukslaan en hun opgerichte beelden vernielen.",
+                    "html": "<span class=\"god-speaks\"><i>Hij heeft hun hart verdeeld; nu zullen zij verwoest worden. Hij zal hun altaren stukslaan en hun opgerichte beelden vernielen.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -849,7 +849,7 @@
                 {
                     "verse": 8,
                     "text": "De offerhoogten van Aven, de zonde van Israël, zullen vernietigd worden. Doorns en distels zullen op hun altaren opkomen. Dan zullen zij tegen de bergen zeggen: bedek ons! en tegen de heuvels: val op ons!",
-                    "html": "<span class=\"god-speaks\"><i>De offerhoogten van Aven, de zonde van Israël, zullen vernietigd worden. Doorns en distels zullen op hun altaren opkomen. Dan zullen zij tegen de bergen zeggen: <span class=\"direct-speech\"><i>bedek ons! en tegen de heuvels:</i></span> <span class=\"direct-speech\"><i>val op ons!</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>De offerhoogten van Aven, de zonde van Israël, zullen vernietigd worden. Doorns en distels zullen op hun altaren opkomen. Dan zullen zij tegen de bergen zeggen: <span class=\"direct-speech\"><i>bedek ons!</i></span> en tegen de heuvels: <span class=\"direct-speech\"><i>val op ons!</i></span></i></span>"
                 },
                 {
                     "verse": 9,
@@ -915,7 +915,7 @@
                 {
                     "verse": 3,
                     "text": "Toch was ik het die Efraïm leerde lopen. Hij nam hen op Zijn armen. Maar zij beseften niet dat ik hen genas.",
-                    "html": "<span class=\"god-speaks\"><i>Toch was ik het die Efraïm leerde lopen. Hij nam hen op Zijn armen. Maar zij beseften niet dat ik hen genas.</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Toch was ik het die Efraïm leerde lopen.</i></span> <span class=\"direct-speech\"><i>Hij nam hen op Zijn armen.</i></span> <span class=\"god-speaks\"><i>Maar zij beseften niet dat ik hen genas.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -939,8 +939,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Hoe zou ik je kunnen prijsgeven, Efraïm? Hoe zou ik je kunnen overleveren, Israël? Hoe zou ik je kunnen maken als Adama en je behandelen als Zeboïm? Mijn hart keert zich in mij om; heel mijn medelijden laait op.",
-                    "html": "<span class=\"god-speaks\"><i>Hoe zou ik je kunnen prijsgeven, Efraïm? Hoe zou ik je kunnen overleveren, Israël? Hoe zou ik je kunnen maken als Adama en je behandelen als Zeboïm? Mijn hart keert zich in mij om; heel mijn medelijden laait op.</i></span>"
+                    "text": "Hoe zou ik je kunnen prijsgeven, Efraïm? Hoe zou ik je kunnen overleveren, Israël? Hoe zou ik je kunnen maken als Adama en je behandelen als Zeboïm? Mijn hart keert zich in mij om; heel mijn berouw laait op.",
+                    "html": "<span class=\"god-speaks\"><i>Hoe zou ik je kunnen prijsgeven, Efraïm? Hoe zou ik je kunnen overleveren, Israël? Hoe zou ik je kunnen maken als Adama en je behandelen als Zeboïm? Mijn hart keert zich in mij om; heel mijn berouw laait op.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -980,8 +980,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Efraïm voedt zich met wind en jaagt de oostenwind na. De hele dag stapelt hij leugen op geweld. Zij sluiten een verbond met Assur en brengen olie naar Egypte.",
-                    "html": "<span class=\"god-speaks\"><i>Efraïm voedt zich met wind en jaagt de oostenwind na. De hele dag stapelt hij leugen op geweld. Zij sluiten een verbond met Assur en brengen olie naar Egypte.</i></span>"
+                    "text": "Efraïm voedt zich met wind en jaagt de oostenwind na. De hele dag stapelt hij leugen en verwoesting op. Zij sluiten een verbond met Assur en brengen olie naar Egypte.",
+                    "html": "<span class=\"god-speaks\"><i>Efraïm voedt zich met wind en jaagt de oostenwind na. De hele dag stapelt hij leugen en verwoesting op. Zij sluiten een verbond met Assur en brengen olie naar Egypte.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -990,13 +990,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "In de buik van zijn moeder pakte hij zijn broer bij de hiel. Met zijn kracht streed hij met God.",
-                    "html": "<span class=\"god-speaks\"><i>In de buik van zijn moeder pakte hij zijn broer bij de hiel. Met zijn kracht streed hij met God.</i></span>"
+                    "text": "In de buik van zijn moeder pakte hij zijn broer bij de hiel. Met zijn kracht gedroeg hij zich als een vorst met God.",
+                    "html": "<span class=\"god-speaks\"><i>In de buik van zijn moeder pakte hij zijn broer bij de hiel. Met zijn kracht gedroeg hij zich als een vorst met God.</i></span>"
                 },
                 {
                     "verse": 5,
-                    "text": "Ja, hij streed met de Engel en overwon. Hij huilde en smeekte Hem. In Beth-El vond hij Hem en daar sprak Hij met ons.",
-                    "html": "<span class=\"god-speaks\"><i>Ja, hij streed met de Engel en overwon. Hij huilde en smeekte Hem. In Beth-El vond hij Hem en daar sprak Hij met ons.</i></span>"
+                    "text": "Ja, hij gedroeg zich als een vorst met de Engel en overwon. Hij huilde en smeekte Hem. In Beth-El vond hij Hem en daar sprak Hij met ons.",
+                    "html": "<span class=\"direct-speech\"><i>Ja, hij gedroeg zich als een vorst met de Engel en overwon. Hij huilde en smeekte Hem. In Beth-El vond hij Hem en daar sprak Hij met ons.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -1015,8 +1015,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Toch zegt Efraïm: ik ben rijk geworden en ik heb veel bezit verworven. In al mijn werk zal men bij mij geen onrecht vinden waarvoor ik zou moeten boeten.",
-                    "html": "<span class=\"god-speaks\"><i>Toch zegt Efraïm: <span class=\"direct-speech\"><i>ik ben rijk geworden en ik heb veel bezit verworven. In al mijn werk zal men bij mij geen onrecht vinden waarvoor ik zou moeten boeten.</i></span></i></span>"
+                    "text": "Toch zegt Efraïm: ik ben rijk geworden en ik heb veel bezit verworven. In al mijn werk zal men bij mij geen onrecht vinden dat zonde is.",
+                    "html": "<span class=\"god-speaks\"><i>Toch zegt Efraïm: <span class=\"direct-speech\"><i>ik ben rijk geworden en ik heb veel bezit verworven. In al mijn werk zal men bij mij geen onrecht vinden dat zonde is.</i></span></i></span>"
                 },
                 {
                     "verse": 10,
@@ -1101,8 +1101,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Ik kwam op hen af als een berin die haar jongen kwijt is. Ik scheurde hun borst open. Ik verslond hen daar als een leeuwin; de wilde dieren van het veld verscheurden hen.",
-                    "html": "<span class=\"god-speaks\"><i>Ik kwam op hen af als een berin die haar jongen kwijt is. Ik scheurde hun borst open. Ik verslond hen daar als een leeuwin; de wilde dieren van het veld verscheurden hen.</i></span>"
+                    "text": "Ik kwam op hen af als een berin die haar jongen kwijt is. Ik scheurde hun borst open. Ik verslond hen daar als een oude leeuw; de wilde dieren van het veld verscheurden hen.",
+                    "html": "<span class=\"god-speaks\"><i>Ik kwam op hen af als een berin die haar jongen kwijt is. Ik scheurde hun borst open. Ik verslond hen daar als een oude leeuw; de wilde dieren van het veld verscheurden hen.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -1131,8 +1131,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Toch zal ik hen vrijkopen uit de macht van de hel. Ik zal hen loskopen van de dood. Dood, waar zijn je plagen? Hel, waar is je verderf? Berouw zal voor mijn ogen verborgen zijn.",
-                    "html": "<span class=\"god-speaks\"><i>Toch zal ik hen vrijkopen uit de macht van de hel. Ik zal hen loskopen van de dood. Dood, waar zijn je plagen? Hel, waar is je verderf? Berouw zal voor mijn ogen verborgen zijn.</i></span>"
+                    "text": "Toch zal ik hen vrijkopen uit de macht van het dodenrijk. Ik zal hen loskopen van de dood. Dood, waar zijn je plagen? Dodenrijk, waar is je verderf? Berouw zal voor mijn ogen verborgen zijn.",
+                    "html": "<span class=\"god-speaks\"><i>Toch zal ik hen vrijkopen uit de macht van het dodenrijk. Ik zal hen loskopen van de dood. Dood, waar zijn je plagen? Dodenrijk, waar is je verderf? Berouw zal voor mijn ogen verborgen zijn.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -1167,13 +1167,13 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Neem deze woorden mee en keer terug naar de HEERE. Zeg tegen Hem: Neem alle schuld weg en geef het goede. Dan zullen wij U danken met de woorden van onze lippen.",
-                    "html": "<span class=\"direct-speech\"><i>Neem deze woorden mee en keer terug naar de HEERE. Zeg tegen Hem: <span class=\"direct-speech\"><i>Neem alle schuld weg en geef het goede. Dan zullen wij U danken met de woorden van onze lippen.</i></span></i></span>"
+                    "text": "Neem deze woorden mee en keer terug naar de HEERE. Zeg tegen Hem: Neem alle schuld weg en geef het goede. Dan zullen wij U betalen met de stieren van onze lippen.",
+                    "html": "<span class=\"direct-speech\"><i>Neem deze woorden mee en keer terug naar de HEERE. Zeg tegen Hem: <span class=\"direct-speech\"><i>Neem alle schuld weg en geef het goede. Dan zullen wij U betalen met de stieren van onze lippen.</i></span></i></span>"
                 },
                 {
                     "verse": 4,
                     "text": "Assur zal ons niet redden. Wij zullen niet op paarden rijden. Wij zullen niet meer zeggen tegen het werk van onze handen: jij bent onze god. Want bij U vindt de wees ontferming.",
-                    "html": "<span class=\"direct-speech\"><i>Assur zal ons niet redden. Wij zullen niet op paarden rijden. Wij zullen niet meer zeggen tegen het werk van onze handen: <span class=\"direct-speech\"><i>jij bent onze god. Want bij U vindt de wees ontferming.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Assur zal ons niet redden. Wij zullen niet op paarden rijden. Wij zullen niet meer zeggen tegen het werk van onze handen: <span class=\"direct-speech\"><i>jij bent onze god.</i></span> Want bij U vindt de wees ontferming.</i></span></i></span>"
                 },
                 {
                     "verse": 5,
@@ -1202,8 +1202,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Wie is wijs? Laat die dit begrijpen. Wie is verstandig? Laat die dit erkennen. Want de wegen van de HEERE zijn recht. De rechtvaardigen zullen daarop lopen, maar de overtreders zullen erop struikelen.",
-                    "html": "Wie is wijs? Laat die dit begrijpen. Wie is verstandig? Laat die dit erkennen. Want de wegen van de HEERE zijn recht. De rechtvaardigen zullen daarop lopen, maar de overtreders zullen erop struikelen."
+                    "text": "Wie is wijs? Laat die dit begrijpen. Wie is verstandig? Laat die dit erkennen. Want de wegen van de HEERE zijn recht. De rechtvaardigen zullen daarop lopen, maar de overtreders zullen daar vallen.",
+                    "html": "Wie is wijs? Laat die dit begrijpen. Wie is verstandig? Laat die dit erkennen. Want de wegen van de HEERE zijn recht. De rechtvaardigen zullen daarop lopen, maar de overtreders zullen daar vallen."
                 }
             ]
         }

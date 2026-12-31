@@ -47,8 +47,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "De jongen die hem het nieuws bracht, zei: Ik kwam toevallig op het Gilboagebergte. Daar leunde Saul op zijn speer, en de wagens en ruiters zaten hem dicht op de hielen.",
-                    "html": "De jongen die hem het nieuws bracht, zei: <span class=\"direct-speech\"><i>Ik kwam toevallig op het Gilboagebergte. Daar leunde Saul op zijn speer, en de wagens en ruiters zaten hem dicht op de hielen.</i></span>"
+                    "text": "De jongen die hem het nieuws bracht, zei: Ik kwam toevallig op het Gilboagebergte. Daar leunde Saul op zijn speer, en de wagens en de aanvoerders van de ruiters zaten hem dicht op de hielen.",
+                    "html": "De jongen die hem het nieuws bracht, zei: <span class=\"direct-speech\"><i>Ik kwam toevallig op het Gilboagebergte. Daar leunde Saul op zijn speer, en de wagens en de aanvoerders van de ruiters zaten hem dicht op de hielen.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -147,8 +147,8 @@
                 },
                 {
                     "verse": 26,
-                    "text": "Ik heb verdriet om jou, mijn broer Jonathan! Je was mij heel dierbaar. Jouw liefde was mij kostbaarder dan de liefde van vrouwen.",
-                    "html": "<span class=\"direct-speech\"><i>Ik heb verdriet om jou, mijn broer Jonathan! Je was mij heel dierbaar. Jouw liefde was mij kostbaarder dan de liefde van vrouwen.</i></span>"
+                    "text": "Ik heb verdriet om jou, mijn broer Jonathan! Je was mij heel dierbaar. Jouw liefde was voor mij wonderlijker dan de liefde van vrouwen.",
+                    "html": "<span class=\"direct-speech\"><i>Ik heb verdriet om jou, mijn broer Jonathan! Je was mij heel dierbaar. Jouw liefde was voor mij wonderlijker dan de liefde van vrouwen.</i></span>"
                 },
                 {
                     "verse": 27,
@@ -392,8 +392,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Toen werd Abner woedend om de woorden van Isboseth en zei: Ben ik soms een hondenkop? Tegen Juda in blijf ik vandaag trouw aan het huis van uw vader Saul, aan zijn broers en zijn vrienden. Ik heb u niet aan David uitgeleverd. En nu verwijt u mij vandaag iets met een vrouw?",
-                    "html": "Toen werd Abner woedend om de woorden van Isboseth en zei: <span class=\"direct-speech\"><i>Ben ik soms een hondenkop? Tegen Juda in blijf ik vandaag trouw aan het huis van uw vader Saul, aan zijn broers en zijn vrienden. Ik heb u niet aan David uitgeleverd. En nu verwijt u mij vandaag iets met een vrouw?</i></span>"
+                    "text": "Toen werd Abner woedend om de woorden van Isboseth en zei: Ben ik soms een hondenkop? Tegen Juda in blijf ik vandaag trouw aan het huis van uw vader Saul, aan zijn broers en zijn vrienden. Ik heb u niet aan David uitgeleverd. En nu verwijt u mij vandaag een misdaad met een vrouw?",
+                    "html": "Toen werd Abner woedend om de woorden van Isboseth en zei: <span class=\"direct-speech\"><i>Ben ik soms een hondenkop? Tegen Juda in blijf ik vandaag trouw aan het huis van uw vader Saul, aan zijn broers en zijn vrienden. Ik heb u niet aan David uitgeleverd. En nu verwijt u mij vandaag een misdaad met een vrouw?</i></span>"
                 },
                 {
                     "verse": 9,
@@ -507,8 +507,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "David zei tegen Joab en tegen al het volk dat bij hem was: Scheur jullie kleren, trek rouwgewaden aan en treur om Abner. Koning David liep zelf achter de baar.",
-                    "html": "David zei tegen Joab en tegen al het volk dat bij hem was: <span class=\"direct-speech\"><i>Scheur jullie kleren, trek rouwgewaden aan en treur om Abner.</i></span> Koning David liep zelf achter de baar."
+                    "text": "David zei tegen Joab en tegen al het volk dat bij hem was: Scheur jullie kleren, trek rouwgewaden aan en loop treurend voor Abner uit. Koning David liep zelf achter de baar.",
+                    "html": "David zei tegen Joab en tegen al het volk dat bij hem was: <span class=\"direct-speech\"><i>Scheur jullie kleren, trek rouwgewaden aan en loop treurend voor Abner uit.</i></span> Koning David liep zelf achter de baar."
                 },
                 {
                     "verse": 32,
@@ -547,8 +547,8 @@
                 },
                 {
                     "verse": 39,
-                    "text": "Ik ben vandaag nog zwak, al ben ik tot koning gezalfd. Deze mannen, de zonen van Zeruja, zijn te hard voor mij. Laat de HEERE de boosdoener vergelden naar zijn boosheid.",
-                    "html": "<span class=\"direct-speech\"><i>Ik ben vandaag nog zwak, al ben ik tot koning gezalfd. Deze mannen, de zonen van Zeruja, zijn te hard voor mij. Laat de HEERE de boosdoener vergelden naar zijn boosheid.</i></span>"
+                    "text": "Ik ben vandaag nog zwak, al ben ik tot koning gezalfd. Deze mannen, de zonen van Zeruja, zijn te hard voor mij. De HEERE zal de boosdoener vergelden naar zijn boosheid.",
+                    "html": "<span class=\"direct-speech\"><i>Ik ben vandaag nog zwak, al ben ik tot koning gezalfd. Deze mannen, de zonen van Zeruja, zijn te hard voor mij. De HEERE zal de boosdoener vergelden naar zijn boosheid.</i></span>"
                 }
             ]
         },
@@ -708,8 +708,8 @@
                 },
                 {
                     "verse": 13,
-                    "text": "Nadat David uit Hebron was gekomen, nam hij in Jeruzalem nog meer bijvrouwen en vrouwen. Er werden David nog meer zonen en dochters geboren.",
-                    "html": "Nadat David uit Hebron was gekomen, nam hij in Jeruzalem nog meer bijvrouwen en vrouwen. Er werden David nog meer zonen en dochters geboren."
+                    "text": "Nadat David uit Hebron was gekomen, nam hij nog meer bijvrouwen, en vrouwen uit Jeruzalem. Er werden David nog meer zonen en dochters geboren.",
+                    "html": "Nadat David uit Hebron was gekomen, nam hij nog meer bijvrouwen, en vrouwen uit Jeruzalem. Er werden David nog meer zonen en dochters geboren."
                 },
                 {
                     "verse": 14,
@@ -879,8 +879,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Hij deelde uit aan het hele volk, aan heel de menigte van Israël, mannen en vrouwen. Ieder kreeg een broodkoek, een stuk vlees en een kruik wijn. Daarna ging het hele volk naar huis, ieder naar zijn eigen huis.",
-                    "html": "Hij deelde uit aan het hele volk, aan heel de menigte van Israël, mannen en vrouwen. Ieder kreeg een broodkoek, een stuk vlees en een kruik wijn. Daarna ging het hele volk naar huis, ieder naar zijn eigen huis."
+                    "text": "Hij deelde uit aan het hele volk, aan heel de menigte van Israël, mannen en vrouwen. Ieder kreeg een broodkoek, een mooi stuk vlees en een kruik wijn. Daarna ging het hele volk naar huis, ieder naar zijn eigen huis.",
+                    "html": "Hij deelde uit aan het hele volk, aan heel de menigte van Israël, mannen en vrouwen. Ieder kreeg een broodkoek, een mooi stuk vlees en een kruik wijn. Daarna ging het hele volk naar huis, ieder naar zijn eigen huis."
                 },
                 {
                     "verse": 20,
@@ -889,8 +889,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Maar David zei tegen Michal: Het was voor de HEERE, Die mij heeft gekozen boven je vader en zijn hele familie. Hij heeft mij aangesteld als leider over het volk van de HEERE, over Israël. Voor de HEERE zal ik dansen.",
-                    "html": "Maar David zei tegen Michal: <span class=\"direct-speech\"><i>Het was voor de HEERE, Die mij heeft gekozen boven je vader en zijn hele familie. Hij heeft mij aangesteld als leider over het volk van de HEERE, over Israël. Voor de HEERE zal ik dansen.</i></span>"
+                    "text": "Maar David zei tegen Michal: Het was voor de HEERE, Die mij heeft gekozen boven je vader en zijn hele familie. Hij heeft mij aangesteld als leider over het volk van de HEERE, over Israël. Voor de HEERE zal ik feestvieren.",
+                    "html": "Maar David zei tegen Michal: <span class=\"direct-speech\"><i>Het was voor de HEERE, Die mij heeft gekozen boven je vader en zijn hele familie. Hij heeft mij aangesteld als leider over het volk van de HEERE, over Israël. Voor de HEERE zal ik feestvieren.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -1034,8 +1034,8 @@
                 },
                 {
                     "verse": 23,
-                    "text": "Welk volk op aarde is zoals Uw volk Israël? God is zelf gegaan om het voor zich als volk te verlossen en zich een naam te maken. Hij deed voor hen grote en ontzagwekkende dingen voor Uw land. U hebt Uw volk voor U verlost uit Egypte en volken met hun goden verdreven.",
-                    "html": "<span class=\"direct-speech\"><i>Welk volk op aarde is zoals Uw volk Israël? God is zelf gegaan om het voor zich als volk te verlossen en zich een naam te maken. Hij deed voor hen grote en ontzagwekkende dingen voor Uw land. U hebt Uw volk voor U verlost uit Egypte en volken met hun goden verdreven.</i></span>"
+                    "text": "Welk volk op aarde is zoals Uw volk Israël? God is zelf gegaan om het voor zich als volk te verlossen en zich een naam te maken. Hij deed voor hen grote en ontzagwekkende dingen voor Uw land. Voor de ogen van Uw volk, dat U voor U uit Egypte hebt verlost, hebt U volken met hun goden verdreven.",
+                    "html": "<span class=\"direct-speech\"><i>Welk volk op aarde is zoals Uw volk Israël? God is zelf gegaan om het voor zich als volk te verlossen en zich een naam te maken. Hij deed voor hen grote en ontzagwekkende dingen voor Uw land. Voor de ogen van Uw volk, dat U voor U uit Egypte hebt verlost, hebt U volken met hun goden verdreven.</i></span>"
                 },
                 {
                     "verse": 24,
@@ -1095,8 +1095,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "David versloeg ook Hadad-Ezer, de zoon van Rechob, de koning van Zoba. Dat gebeurde toen die op weg was om zijn macht uit te breiden tot de rivier de Eufraat.",
-                    "html": "David versloeg ook Hadad-Ezer, de zoon van Rechob, de koning van Zoba. Dat gebeurde toen die op weg was om zijn macht uit te breiden tot de rivier de Eufraat."
+                    "text": "David versloeg ook Hadad-Ezer, de zoon van Rechob, de koning van Zoba. Dat gebeurde toen hij op weg was om zijn macht uit te breiden tot de rivier de Eufraat.",
+                    "html": "David versloeg ook Hadad-Ezer, de zoon van Rechob, de koning van Zoba. Dat gebeurde toen hij op weg was om zijn macht uit te breiden tot de rivier de Eufraat."
                 },
                 {
                     "verse": 4,
@@ -1227,8 +1227,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Toen riep de koning Ziba, de dienaar van Saul. Hij zei tegen hem: Alles wat van Saul en zijn hele familie was, heb ik aan de kleinzoon van je heer gegeven.",
-                    "html": "Toen riep de koning Ziba, de dienaar van Saul. Hij zei tegen hem: <span class=\"direct-speech\"><i>Alles wat van Saul en zijn hele familie was, heb ik aan de kleinzoon van je heer gegeven.</i></span>"
+                    "text": "Toen riep de koning Ziba, de dienaar van Saul. Hij zei tegen hem: Alles wat van Saul en zijn hele familie was, heb ik aan de zoon van je heer gegeven.",
+                    "html": "Toen riep de koning Ziba, de dienaar van Saul. Hij zei tegen hem: <span class=\"direct-speech\"><i>Alles wat van Saul en zijn hele familie was, heb ik aan de zoon van je heer gegeven.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -1238,7 +1238,7 @@
                 {
                     "verse": 11,
                     "text": "Ziba zei tegen de koning: Uw dienaar zal alles doen wat mijn heer de koning zijn dienaar opdraagt. Ook Mefiboseth zou, als hij aan mijn tafel at, als een van de zonen van de koning zijn.",
-                    "html": "Ziba zei tegen de koning: <span class=\"direct-speech\"><i>Uw dienaar zal alles doen wat mijn heer de koning zijn dienaar opdraagt.</i></span> Ook Mefiboseth zou, als hij aan mijn tafel at, als een van de zonen van de koning zijn."
+                    "html": "Ziba zei tegen de koning: <span class=\"direct-speech\"><i>Uw dienaar zal alles doen wat mijn heer de koning zijn dienaar opdraagt. Ook Mefiboseth zou, als hij aan mijn tafel at, als een van de zonen van de koning zijn.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -1298,8 +1298,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Toen David dat hoorde, stuurde hij Joab erop af met het hele leger van helden.",
-                    "html": "Toen David dat hoorde, stuurde hij Joab erop af met het hele leger van helden."
+                    "text": "Toen David dat hoorde, stuurde hij Joab erop af met het hele leger en de helden.",
+                    "html": "Toen David dat hoorde, stuurde hij Joab erop af met het hele leger en de helden."
                 },
                 {
                     "verse": 8,
@@ -1479,8 +1479,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Wie heeft Abimelech gedood, de zoon van Jerubbeseth? Heeft niet een vrouw vanaf de muur een molensteen op hem gegooid, zodat hij in Thebez stierf? Waarom zijn jullie zo dicht bij de muur gekomen? Zeg dan: Ook uw dienaar Uria, de Hethiet, is dood.",
-                    "html": "<span class=\"direct-speech\"><i>Wie heeft Abimelech gedood, de zoon van Jerubbeseth? Heeft niet een vrouw vanaf de muur een molensteen op hem gegooid, zodat hij in Thebez stierf? Waarom zijn jullie zo dicht bij de muur gekomen? Zeg dan: Ook uw dienaar Uria, de Hethiet, is dood.</i></span>"
+                    "text": "Wie heeft Abimelech gedood, de zoon van Jerubbeseth? Heeft niet een vrouw vanaf de muur een stuk van een molensteen op hem gegooid, zodat hij in Thebez stierf? Waarom zijn jullie zo dicht bij de muur gekomen? Zeg dan: Ook uw dienaar Uria, de Hethiet, is dood.",
+                    "html": "<span class=\"direct-speech\"><i>Wie heeft Abimelech gedood, de zoon van Jerubbeseth? Heeft niet een vrouw vanaf de muur een stuk van een molensteen op hem gegooid, zodat hij in Thebez stierf? Waarom zijn jullie zo dicht bij de muur gekomen? Zeg dan: Ook uw dienaar Uria, de Hethiet, is dood.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -1599,8 +1599,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Maar door wat u gedaan hebt, hebt u de vijanden van de HEERE alle reden gegeven om te lasteren. Daarom zal de zoon die u geboren is, zeker sterven.",
-                    "html": "<span class=\"direct-speech\"><i>Maar door wat u gedaan hebt, hebt u de vijanden van de HEERE alle reden gegeven om te lasteren. Daarom zal de zoon die u geboren is, zeker sterven.</i></span>"
+                    "text": "Maar door wat u gedaan hebt, hebt u de vijanden van de HEERE zwaar laten lasteren. Daarom zal de zoon die u geboren is, zeker sterven.",
+                    "html": "<span class=\"direct-speech\"><i>Maar door wat u gedaan hebt, hebt u de vijanden van de HEERE zwaar laten lasteren. Daarom zal de zoon die u geboren is, zeker sterven.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -1710,8 +1710,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Amnon werd er ziek van, zo verlangde hij naar zijn zus Tamar. Want zij was nog maagd, en het leek Amnon onmogelijk haar iets te doen.",
-                    "html": "Amnon werd er ziek van, zo verlangde hij naar zijn zus Tamar. Want zij was nog maagd, en het leek Amnon onmogelijk haar iets te doen."
+                    "text": "Amnon kreeg het zo benauwd om zijn zus Tamar dat hij er ziek van werd. Want zij was nog maagd, en het leek Amnon onmogelijk haar iets te doen.",
+                    "html": "Amnon kreeg het zo benauwd om zijn zus Tamar dat hij er ziek van werd. Want zij was nog maagd, en het leek Amnon onmogelijk haar iets te doen."
                 },
                 {
                     "verse": 3,
@@ -1720,8 +1720,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Die vroeg hem: Waarom zie je er elke morgen zo slecht uit, prins? Wil je het mij niet vertellen? Amnon zei tegen hem: Ik ben verliefd op Tamar, de zus van mijn broer Absalom.",
-                    "html": "Die vroeg hem: <span class=\"direct-speech\"><i>Waarom zie je er elke morgen zo slecht uit, prins? Wil je het mij niet vertellen?</i></span> Amnon zei tegen hem: <span class=\"direct-speech\"><i>Ik ben verliefd op Tamar, de zus van mijn broer Absalom.</i></span>"
+                    "text": "Die vroeg hem: Waarom zie je er elke morgen zo mager uit, prins? Wil je het mij niet vertellen? Amnon zei tegen hem: Ik ben verliefd op Tamar, de zus van mijn broer Absalom.",
+                    "html": "Die vroeg hem: <span class=\"direct-speech\"><i>Waarom zie je er elke morgen zo mager uit, prins? Wil je het mij niet vertellen?</i></span> Amnon zei tegen hem: <span class=\"direct-speech\"><i>Ik ben verliefd op Tamar, de zus van mijn broer Absalom.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -1956,8 +1956,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "De vrouw uit Tekoa zei tegen de koning: Mijn heer de koning, laat de schuld op mij en op de familie van mijn vader rusten. Maar de koning en zijn troon zijn onschuldig.",
-                    "html": "De vrouw uit Tekoa zei tegen de koning: <span class=\"direct-speech\"><i>Mijn heer de koning, laat de schuld op mij en op de familie van mijn vader rusten. Maar de koning en zijn troon zijn onschuldig.</i></span>"
+                    "text": "De vrouw uit Tekoa zei tegen de koning: Mijn heer de koning, laat de schuld op mij en op de familie van mijn vader rusten. Maar laat de koning en zijn troon onschuldig zijn.",
+                    "html": "De vrouw uit Tekoa zei tegen de koning: <span class=\"direct-speech\"><i>Mijn heer de koning, laat de schuld op mij en op de familie van mijn vader rusten. Maar laat de koning en zijn troon onschuldig zijn.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -1981,8 +1981,8 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Wij moeten allemaal sterven, en zijn als water dat op de grond is uitgegoten en dat niet meer bijeen te brengen is. Maar God neemt het leven niet weg. Hij bedenkt plannen om een verstotene niet voorgoed te verstoten.",
-                    "html": "<span class=\"direct-speech\"><i>Wij moeten allemaal sterven, en zijn als water dat op de grond is uitgegoten en dat niet meer bijeen te brengen is. Maar God neemt het leven niet weg. Hij bedenkt plannen om een verstotene niet voorgoed te verstoten.</i></span>"
+                    "text": "Wij moeten allemaal sterven, en zijn als water dat op de grond is uitgegoten en dat niet meer bijeen te brengen is. Maar God neemt het leven niet weg. Hij bedenkt plannen om een verstotene niet van Zich te verstoten.",
+                    "html": "<span class=\"direct-speech\"><i>Wij moeten allemaal sterven, en zijn als water dat op de grond is uitgegoten en dat niet meer bijeen te brengen is. Maar God neemt het leven niet weg. Hij bedenkt plannen om een verstotene niet van Zich te verstoten.</i></span>"
                 },
                 {
                     "verse": 15,
@@ -2097,8 +2097,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Daarna schafte Absalom zich wagens en paarden aan, en vijftig mannen die voor hem uit renden.",
-                    "html": "Daarna schafte Absalom zich wagens en paarden aan, en vijftig mannen die voor hem uit renden."
+                    "text": "Daarna schafte Absalom zich een wagen en paarden aan, en vijftig mannen die voor hem uit renden.",
+                    "html": "Daarna schafte Absalom zich een wagen en paarden aan, en vijftig mannen die voor hem uit renden."
                 },
                 {
                     "verse": 2,
@@ -2262,8 +2262,8 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Maar als je naar de stad teruggaat, zeg dan tegen Absalom: Ik zal uw dienaar zijn, koning. Vroeger was ik de dienaar van uw vader, maar nu zal ik uw dienaar zijn. Dan kun je de raad van Achitofel voor mij verijdelen.",
-                    "html": "<span class=\"direct-speech\"><i>Maar als je naar de stad teruggaat, zeg dan tegen Absalom: Ik zal uw dienaar zijn, koning. Vroeger was ik de dienaar van uw vader, maar nu zal ik uw dienaar zijn. Dan kun je de raad van Achitofel voor mij verijdelen.</i></span>"
+                    "text": "Maar als je naar de stad teruggaat, zeg dan tegen Absalom: Ik ben uw dienaar, ik zal van de koning zijn. Vroeger was ik de dienaar van uw vader, maar nu zal ik uw dienaar zijn. Dan kun je de raad van Achitofel voor mij verijdelen.",
+                    "html": "<span class=\"direct-speech\"><i>Maar als je naar de stad teruggaat, zeg dan tegen Absalom: Ik ben uw dienaar, ik zal van de koning zijn. Vroeger was ik de dienaar van uw vader, maar nu zal ik uw dienaar zijn. Dan kun je de raad van Achitofel voor mij verijdelen.</i></span>"
                 },
                 {
                     "verse": 35,
@@ -2352,8 +2352,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "David zei tegen Abisai en tegen al zijn dienaren: Kijk, mijn eigen zoon, die uit mij geboren is, staat mij naar het leven. Hoeveel te meer dan deze Benjaminiet! Laat hem maar vloeken, want de HEERE heeft het hem opgedragen.",
-                    "html": "David zei tegen Abisai en tegen al zijn dienaren: <span class=\"direct-speech\"><i>Kijk, mijn eigen zoon, die uit mij geboren is, staat mij naar het leven. Hoeveel te meer dan deze Benjaminiet! Laat hem maar vloeken, want de HEERE heeft het hem opgedragen.</i></span>"
+                    "text": "David zei tegen Abisai en tegen al zijn dienaren: Kijk, mijn eigen zoon, die uit mij geboren is, staat mij naar het leven. Hoeveel te meer dan deze Benjaminiet! Laat hem maar vloeken, want de HEERE heeft het hem gezegd.",
+                    "html": "David zei tegen Abisai en tegen al zijn dienaren: <span class=\"direct-speech\"><i>Kijk, mijn eigen zoon, die uit mij geboren is, staat mij naar het leven. Hoeveel te meer dan deze Benjaminiet! Laat hem maar vloeken, want de HEERE heeft het hem gezegd.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -2492,8 +2492,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Dan overvallen wij hem op de plaats waar hij zich bevindt. Wij vallen op hem zoals de dauw op de aarde valt. Van hem en van al de mannen bij hem blijft er niet één over.",
-                    "html": "<span class=\"direct-speech\"><i>Dan overvallen wij hem op de plaats waar hij zich bevindt. Wij vallen op hem zoals de dauw op de aarde valt. Van hem en van al de mannen bij hem blijft er niet één over.</i></span>"
+                    "text": "Dan overvallen wij hem gemakkelijk op de plaats waar hij zich bevindt. Wij vallen op hem zoals de dauw op de aarde valt. Van hem en van al de mannen bij hem blijft er niet één over.",
+                    "html": "<span class=\"direct-speech\"><i>Dan overvallen wij hem gemakkelijk op de plaats waar hij zich bevindt. Wij vallen op hem zoals de dauw op de aarde valt. Van hem en van al de mannen bij hem blijft er niet één over.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -2698,18 +2698,18 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Joab zei tegen de Cuschiet: Ga de koning vertellen wat je gezien hebt. De Cuschiet boog zich voor Joab en rende weg.",
-                    "html": "Joab zei tegen de Cuschiet: <span class=\"direct-speech\"><i>Ga de koning vertellen wat je gezien hebt.</i></span> De Cuschiet boog zich voor Joab en rende weg."
+                    "text": "Joab zei tegen Cuschi: Ga de koning vertellen wat je gezien hebt. Cuschi boog zich voor Joab en rende weg.",
+                    "html": "Joab zei tegen Cuschi: <span class=\"direct-speech\"><i>Ga de koning vertellen wat je gezien hebt.</i></span> Cuschi boog zich voor Joab en rende weg."
                 },
                 {
                     "verse": 22,
-                    "text": "Maar Ahimaäz, de zoon van Zadok, zei nog eens tegen Joab: Wat er ook gebeurt, laat mij ook achter de Cuschiet aan rennen. Joab zei: Waarom wil je rennen, mijn zoon? Je hebt toch geen geschikte boodschap.",
-                    "html": "Maar Ahimaäz, de zoon van Zadok, zei nog eens tegen Joab: <span class=\"direct-speech\"><i>Wat er ook gebeurt, laat mij ook achter de Cuschiet aan rennen.</i></span> Joab zei: <span class=\"direct-speech\"><i>Waarom wil je rennen, mijn zoon? Je hebt toch geen geschikte boodschap.</i></span>"
+                    "text": "Maar Ahimaäz, de zoon van Zadok, zei nog eens tegen Joab: Wat er ook gebeurt, laat mij ook achter Cuschi aan rennen. Joab zei: Waarom wil je rennen, mijn zoon? Je hebt toch geen geschikte boodschap.",
+                    "html": "Maar Ahimaäz, de zoon van Zadok, zei nog eens tegen Joab: <span class=\"direct-speech\"><i>Wat er ook gebeurt, laat mij ook achter Cuschi aan rennen.</i></span> Joab zei: <span class=\"direct-speech\"><i>Waarom wil je rennen, mijn zoon? Je hebt toch geen geschikte boodschap.</i></span>"
                 },
                 {
                     "verse": 23,
-                    "text": "Hij zei: Wat er ook gebeurt, laat mij rennen. Toen zei Joab tegen hem: Ren dan. Ahimaäz rende over de weg door de vlakte en haalde de Cuschiet in.",
-                    "html": "Hij zei: <span class=\"direct-speech\"><i>Wat er ook gebeurt, laat mij rennen.</i></span> Toen zei Joab tegen hem: <span class=\"direct-speech\"><i>Ren dan.</i></span> Ahimaäz rende over de weg door de vlakte en haalde de Cuschiet in."
+                    "text": "Hij zei: Wat er ook gebeurt, laat mij rennen. Toen zei Joab tegen hem: Ren dan. Ahimaäz rende over de weg door de vlakte en haalde Cuschi in.",
+                    "html": "Hij zei: <span class=\"direct-speech\"><i>Wat er ook gebeurt, laat mij rennen.</i></span> Toen zei Joab tegen hem: <span class=\"direct-speech\"><i>Ren dan.</i></span> Ahimaäz rende over de weg door de vlakte en haalde Cuschi in."
                 },
                 {
                     "verse": 24,
@@ -2748,13 +2748,13 @@
                 },
                 {
                     "verse": 31,
-                    "text": "Toen kwam de Cuschiet aan. De Cuschiet zei: Goed nieuws voor mijn heer de koning! Want de HEERE heeft u vandaag recht gedaan tegenover allen die tegen u opstonden.",
-                    "html": "Toen kwam de Cuschiet aan. De Cuschiet zei: <span class=\"direct-speech\"><i>Goed nieuws voor mijn heer de koning! Want de HEERE heeft u vandaag recht gedaan tegenover allen die tegen u opstonden.</i></span>"
+                    "text": "Toen kwam Cuschi aan. Cuschi zei: Goed nieuws voor mijn heer de koning! Want de HEERE heeft u vandaag recht gedaan tegenover allen die tegen u opstonden.",
+                    "html": "Toen kwam Cuschi aan. Cuschi zei: <span class=\"direct-speech\"><i>Goed nieuws voor mijn heer de koning! Want de HEERE heeft u vandaag recht gedaan tegenover allen die tegen u opstonden.</i></span>"
                 },
                 {
                     "verse": 32,
-                    "text": "De koning vroeg de Cuschiet: Is alles goed met de jonge Absalom? De Cuschiet zei: Laat het de vijanden van mijn heer de koning vergaan zoals die jonge man! Zo moet het allen vergaan die tegen u opstaan om u kwaad te doen.",
-                    "html": "De koning vroeg de Cuschiet: <span class=\"direct-speech\"><i>Is alles goed met de jonge Absalom?</i></span> De Cuschiet zei: <span class=\"direct-speech\"><i>Laat het de vijanden van mijn heer de koning vergaan zoals die jonge man! Zo moet het allen vergaan die tegen u opstaan om u kwaad te doen.</i></span>"
+                    "text": "De koning vroeg Cuschi: Is alles goed met de jonge Absalom? Cuschi zei: Laat het de vijanden van mijn heer de koning vergaan zoals die jonge man! Zo moet het allen vergaan die tegen u opstaan om u kwaad te doen.",
+                    "html": "De koning vroeg Cuschi: <span class=\"direct-speech\"><i>Is alles goed met de jonge Absalom?</i></span> Cuschi zei: <span class=\"direct-speech\"><i>Laat het de vijanden van mijn heer de koning vergaan zoals die jonge man! Zo moet het allen vergaan die tegen u opstaan om u kwaad te doen.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -2792,8 +2792,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "Zo werd de overwinning die dag voor het hele volk een dag van rouw. Want het volk hoorde die dag zeggen: De koning heeft verdriet om zijn zoon.",
-                    "html": "Zo werd de overwinning die dag voor het hele volk een dag van rouw. Want het volk hoorde die dag zeggen: <span class=\"direct-speech\"><i>De koning heeft verdriet om zijn zoon.</i></span>"
+                    "text": "Zo werd de verlossing die dag voor het hele volk een dag van rouw. Want het volk hoorde die dag zeggen: De koning heeft verdriet om zijn zoon.",
+                    "html": "Zo werd de verlossing die dag voor het hele volk een dag van rouw. Want het volk hoorde die dag zeggen: <span class=\"direct-speech\"><i>De koning heeft verdriet om zijn zoon.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -2872,8 +2872,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De veerpont voer over om de familie van de koning over te zetten en te doen wat hij wilde. Toen de koning de Jordaan overstak, viel Simeï, de zoon van Gera, voor hem neer.",
-                    "html": "De veerpont voer over om de familie van de koning over te zetten en te doen wat hij wilde. Toen de koning de Jordaan overstak, viel Simeï, de zoon van Gera, voor hem neer."
+                    "text": "Ze staken de doorwaadbare plaats over om de familie van de koning over te brengen en te doen wat hij wilde. Toen de koning de Jordaan overstak, viel Simeï, de zoon van Gera, voor hem neer.",
+                    "html": "Ze staken de doorwaadbare plaats over om de familie van de koning over te brengen en te doen wat hij wilde. Toen de koning de Jordaan overstak, viel Simeï, de zoon van Gera, voor hem neer."
                 },
                 {
                     "verse": 19,
@@ -2982,8 +2982,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "De koning trok verder naar Gilgal, en Chimham ging met hem mee. Het hele volk van Juda had de koning begeleid, en ook een deel van het volk van Israël.",
-                    "html": "De koning trok verder naar Gilgal, en Chimham ging met hem mee. Het hele volk van Juda had de koning begeleid, en ook een deel van het volk van Israël."
+                    "text": "De koning trok verder naar Gilgal, en Chimham ging met hem mee. Het hele volk van Juda had de koning overgezet, en ook een deel van het volk van Israël.",
+                    "html": "De koning trok verder naar Gilgal, en Chimham ging met hem mee. Het hele volk van Juda had de koning overgezet, en ook een deel van het volk van Israël."
                 },
                 {
                     "verse": 41,
@@ -2997,8 +2997,8 @@
                 },
                 {
                     "verse": 43,
-                    "text": "De mannen van Israël antwoordden de mannen van Juda: Wij hebben tien delen aan de koning, en dus ook meer recht op David dan jullie. Waarom hebben jullie ons dan geminacht? Wij hadden als eersten willen voorstellen onze koning terug te halen. Maar de woorden van de mannen van Juda waren krachtiger dan die van de mannen van Israël.",
-                    "html": "De mannen van Israël antwoordden de mannen van Juda: <span class=\"direct-speech\"><i>Wij hebben tien delen aan de koning, en dus ook meer recht op David dan jullie. Waarom hebben jullie ons dan geminacht? Wij hadden als eersten willen voorstellen onze koning terug te halen.</i></span> Maar de woorden van de mannen van Juda waren krachtiger dan die van de mannen van Israël."
+                    "text": "De mannen van Israël antwoordden de mannen van Juda: Wij hebben tien delen aan de koning, en dus ook meer recht op David dan jullie. Waarom hebben jullie ons dan geminacht? Was ons woord niet het eerste om onze koning terug te halen? Maar de woorden van de mannen van Juda waren krachtiger dan die van de mannen van Israël.",
+                    "html": "De mannen van Israël antwoordden de mannen van Juda: <span class=\"direct-speech\"><i>Wij hebben tien delen aan de koning, en dus ook meer recht op David dan jullie. Waarom hebben jullie ons dan geminacht? Was ons woord niet het eerste om onze koning terug te halen?</i></span> Maar de woorden van de mannen van Juda waren krachtiger dan die van de mannen van Israël."
                 }
             ]
         },
@@ -3096,8 +3096,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Zij kwamen en belegerden hem in Abel-Beth-Maächa. Zij wierpen een wal op tegen de stad, die tot aan de buitenmuur reikte. Al het volk bij Joab probeerde de muur te ondermijnen om hem te laten instorten.",
-                    "html": "Zij kwamen en belegerden hem in Abel-Beth-Maächa. Zij wierpen een wal op tegen de stad, die tot aan de buitenmuur reikte. Al het volk bij Joab probeerde de muur te ondermijnen om hem te laten instorten."
+                    "text": "Zij kwamen en belegerden hem in Abel-Beth-Maächa. Zij wierpen een wal op tegen de stad, die tot aan de buitenmuur reikte. Al het volk bij Joab beschadigde de muur om hem te laten instorten.",
+                    "html": "Zij kwamen en belegerden hem in Abel-Beth-Maächa. Zij wierpen een wal op tegen de stad, die tot aan de buitenmuur reikte. Al het volk bij Joab beschadigde de muur om hem te laten instorten."
                 },
                 {
                     "verse": 16,
@@ -3217,8 +3217,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Toen nam Rizpa, de dochter van Aja, een rouwgewaad en spreidde dat voor zich uit op de rots. Zo bleef zij daar vanaf het begin van de oogst tot er regen uit de hemel op hen viel. Overdag liet zij de vogels niet op hen neerstrijken, en 's nachts de wilde dieren niet.",
-                    "html": "Toen nam Rizpa, de dochter van Aja, een rouwgewaad en spreidde dat voor zich uit op de rots. Zo bleef zij daar vanaf het begin van de oogst tot er regen uit de hemel op hen viel. Overdag liet zij de vogels niet op hen neerstrijken, en &apos;s nachts de wilde dieren niet."
+                    "text": "Toen nam Rizpa, de dochter van Aja, een grof kleed en spreidde dat voor zich uit op de rots. Zo bleef zij daar vanaf het begin van de oogst tot er regen uit de hemel op hen viel. Overdag liet zij de vogels niet op hen neerstrijken, en 's nachts de wilde dieren niet.",
+                    "html": "Toen nam Rizpa, de dochter van Aja, een grof kleed en spreidde dat voor zich uit op de rots. Zo bleef zij daar vanaf het begin van de oogst tot er regen uit de hemel op hen viel. Overdag liet zij de vogels niet op hen neerstrijken, en 's nachts de wilde dieren niet."
                 },
                 {
                     "verse": 11,
@@ -3272,8 +3272,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Hij daagde Israël uit, maar Jonathan, de zoon van Simea, de broer van David, doodde hem.",
-                    "html": "Hij daagde Israël uit, maar Jonathan, de zoon van Simea, de broer van David, doodde hem."
+                    "text": "Hij beledigde Israël, maar Jonathan, de zoon van Simea, de broer van David, doodde hem.",
+                    "html": "Hij beledigde Israël, maar Jonathan, de zoon van Simea, de broer van David, doodde hem."
                 },
                 {
                     "verse": 22,
@@ -3322,13 +3322,13 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Want de golven van de dood omringden mij, de stromen van het verderf joegen mij angst aan.",
-                    "html": "<span class=\"direct-speech\"><i>Want de golven van de dood omringden mij, de stromen van het verderf joegen mij angst aan.</i></span>"
+                    "text": "Want de golven van de dood omringden mij, de stromen van Belial joegen mij angst aan.",
+                    "html": "<span class=\"direct-speech\"><i>Want de golven van de dood omringden mij, de stromen van Belial joegen mij angst aan.</i></span>"
                 },
                 {
                     "verse": 6,
-                    "text": "De touwen van de hel omsloten mij, de strikken van de dood kwamen op mij af.",
-                    "html": "<span class=\"direct-speech\"><i>De touwen van de hel omsloten mij, de strikken van de dood kwamen op mij af.</i></span>"
+                    "text": "De touwen van het dodenrijk omsloten mij, de strikken van de dood kwamen op mij af.",
+                    "html": "<span class=\"direct-speech\"><i>De touwen van het dodenrijk omsloten mij, de strikken van de dood kwamen op mij af.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -3382,8 +3382,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Hij reikte uit de hoogte en greep mij. Hij trok mij op uit diepe wateren.",
-                    "html": "<span class=\"direct-speech\"><i>Hij reikte uit de hoogte en greep mij. Hij trok mij op uit diepe wateren.</i></span>"
+                    "text": "Hij zond hulp uit de hoogte en greep mij. Hij trok mij op uit diepe wateren.",
+                    "html": "<span class=\"direct-speech\"><i>Hij zond hulp uit de hoogte en greep mij. Hij trok mij op uit diepe wateren.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -3432,8 +3432,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Tegenover de reine bent U rein, maar tegenover de verdorvene bent U onbuigzaam.",
-                    "html": "<span class=\"direct-speech\"><i>Tegenover de reine bent U rein, maar tegenover de verdorvene bent U onbuigzaam.</i></span>"
+                    "text": "Tegenover de reine bent U rein, maar tegenover de verkeerde bent U een worstelaar.",
+                    "html": "<span class=\"direct-speech\"><i>Tegenover de reine bent U rein, maar tegenover de verkeerde bent U een worstelaar.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -3447,8 +3447,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Want met U storm ik op een bende af. Met mijn God spring ik over een muur.",
-                    "html": "<span class=\"direct-speech\"><i>Want met U storm ik op een bende af. Met mijn God spring ik over een muur.</i></span>"
+                    "text": "Want met U ren ik door een bende heen. Met mijn God spring ik over een muur.",
+                    "html": "<span class=\"direct-speech\"><i>Want met U ren ik door een bende heen. Met mijn God spring ik over een muur.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -3583,8 +3583,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "De God van Israël heeft gesproken, de rots van Israël heeft tegen mij gezegd: Er zal een heerser over de mensen zijn, een rechtvaardige. Hij zal heersen in ontzag voor God.",
-                    "html": "<span class=\"direct-speech\"><i>De God van Israël heeft gesproken, de rots van Israël heeft tegen mij gezegd: Er zal een heerser over de mensen zijn, een rechtvaardige. Hij zal heersen in ontzag voor God.</i></span>"
+                    "text": "De God van Israël heeft gesproken, de rots van Israël heeft tegen mij gezegd: Er zal een Heerser over de mensen zijn, een Rechtvaardige. Hij zal heersen in ontzag voor God.",
+                    "html": "<span class=\"direct-speech\"><i>De God van Israël heeft gesproken, de rots van Israël heeft tegen mij gezegd: Er zal een Heerser over de mensen zijn, een Rechtvaardige. Hij zal heersen in ontzag voor God.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -3608,18 +3608,18 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Dit zijn de namen van de helden van David. Joscheb-Baschebeth, de Tachkemoniet, was de voornaamste van de aanvoerders. Hij was Adino, de Ezniet, die in één keer 800 man versloeg.",
-                    "html": "Dit zijn de namen van de helden van David. Joscheb-Baschebeth, de Tachkemoniet, was de voornaamste van de aanvoerders. Hij was Adino, de Ezniet, die in één keer 800 man versloeg."
+                    "text": "Dit zijn de namen van de helden van David. Joscheb-Baschebeth, de zoon van Tachkemoni, was de voornaamste van de aanvoerders. Hij was Adino, de Ezniet, die in één keer 800 man versloeg.",
+                    "html": "Dit zijn de namen van de helden van David. Joscheb-Baschebeth, de zoon van Tachkemoni, was de voornaamste van de aanvoerders. Hij was Adino, de Ezniet, die in één keer 800 man versloeg."
                 },
                 {
                     "verse": 9,
-                    "text": "Na hem kwam Eleazar, de zoon van Dodo, de Ahohiet. Hij was een van de drie helden bij David, toen zij de Filistijnen uitdaagden die zich daar voor de strijd hadden verzameld. De mannen van Israël waren teruggetrokken.",
-                    "html": "Na hem kwam Eleazar, de zoon van Dodo, de Ahohiet. Hij was een van de drie helden bij David, toen zij de Filistijnen uitdaagden die zich daar voor de strijd hadden verzameld. De mannen van Israël waren teruggetrokken."
+                    "text": "Na hem kwam Eleazar, de zoon van Dodo, de Ahohiet. Hij was een van de drie helden bij David, toen zij de Filistijnen beschimpten die zich daar voor de strijd hadden verzameld. De mannen van Israël waren opgetrokken.",
+                    "html": "Na hem kwam Eleazar, de zoon van Dodo, de Ahohiet. Hij was een van de drie helden bij David, toen zij de Filistijnen beschimpten die zich daar voor de strijd hadden verzameld. De mannen van Israël waren opgetrokken."
                 },
                 {
                     "verse": 10,
-                    "text": "Hij stond op en versloeg de Filistijnen tot zijn hand moe werd en aan het zwaard vastkleefde. Die dag bracht de HEERE een grote overwinning. Het volk keerde terug achter hem aan, alleen om te plunderen.",
-                    "html": "Hij stond op en versloeg de Filistijnen tot zijn hand moe werd en aan het zwaard vastkleefde. Die dag bracht de HEERE een grote overwinning. Het volk keerde terug achter hem aan, alleen om te plunderen."
+                    "text": "Hij stond op en versloeg de Filistijnen tot zijn hand moe werd en aan het zwaard vastkleefde. Die dag bracht de HEERE een grote redding. Het volk keerde terug achter hem aan, alleen om te plunderen.",
+                    "html": "Hij stond op en versloeg de Filistijnen tot zijn hand moe werd en aan het zwaard vastkleefde. Die dag bracht de HEERE een grote redding. Het volk keerde terug achter hem aan, alleen om te plunderen."
                 },
                 {
                     "verse": 11,
@@ -3628,8 +3628,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Maar hij ging midden op die akker staan, verdedigde hem en versloeg de Filistijnen. Zo bracht de HEERE een grote overwinning.",
-                    "html": "Maar hij ging midden op die akker staan, verdedigde hem en versloeg de Filistijnen. Zo bracht de HEERE een grote overwinning."
+                    "text": "Maar hij ging midden op die akker staan, verdedigde hem en versloeg de Filistijnen. Zo bracht de HEERE een grote redding.",
+                    "html": "Maar hij ging midden op die akker staan, verdedigde hem en versloeg de Filistijnen. Zo bracht de HEERE een grote redding."
                 },
                 {
                     "verse": 13,
@@ -3658,8 +3658,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "Abisai, de broer van Joab en zoon van Zeruja, was de aanvoerder van de drie. Hij zwaaide zijn speer tegen 300 man en versloeg hen. Hij had naam onder de drie.",
-                    "html": "Abisai, de broer van Joab en zoon van Zeruja, was de aanvoerder van de drie. Hij zwaaide zijn speer tegen 300 man en versloeg hen. Hij had naam onder de drie."
+                    "text": "Abisai, de broer van Joab en zoon van Zeruja, was ook een aanvoerder van drie mannen. Hij zwaaide zijn speer tegen 300 man en versloeg hen. Hij had naam onder de drie.",
+                    "html": "Abisai, de broer van Joab en zoon van Zeruja, was ook een aanvoerder van drie mannen. Hij zwaaide zijn speer tegen 300 man en versloeg hen. Hij had naam onder de drie."
                 },
                 {
                     "verse": 19,

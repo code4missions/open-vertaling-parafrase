@@ -83,12 +83,12 @@
                 {
                     "verse": 13,
                     "text": "Toen sprak Haggai, de bode van de HEERE, de boodschap van de HEERE tot het volk: Ik ben met jullie, zegt de HEERE.",
-                    "html": "Toen sprak Haggai, de bode van de HEERE, de boodschap van de HEERE tot het volk: <span class=\"direct-speech\"><i>Ik ben met jullie, zegt de HEERE.</i></span>"
+                    "html": "Toen sprak Haggai, de bode van de HEERE, de boodschap van de HEERE tot het volk: <span class=\"god-speaks\"><i>Ik ben met jullie, zegt de HEERE.</i></span>"
                 },
                 {
                     "verse": 14,
-                    "text": "De HEERE wekte de geest van Zerubbabel, de vorst van Juda, en de geest van Jozua, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God.",
-                    "html": "De HEERE wekte de geest van Zerubbabel, de vorst van Juda, en de geest van Jozua, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God."
+                    "text": "De HEERE wekte de geest van Zerubbabel, de zoon van Sealthiël, de vorst van Juda, en de geest van Jozua, de zoon van Jozadak, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God.",
+                    "html": "De HEERE wekte de geest van Zerubbabel, de zoon van Sealthiël, de vorst van Juda, en de geest van Jozua, de zoon van Jozadak, de hogepriester. Hij wekte ook de geest van heel de rest van het volk. Zij kwamen en gingen aan het werk in het huis van de HEERE van de legermachten, hun God."
                 }
             ]
         },
@@ -163,7 +163,7 @@
                 {
                     "verse": 11,
                     "text": "Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de HEERE door de profeet Haggai.",
-                    "html": "<span class=\"god-speaks\"><i>Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de HEERE door de profeet Haggai.</i></span>"
+                    "html": "Op de vierentwintigste dag van de negende maand, in het tweede jaar van Darius, kwam het woord van de HEERE door de profeet Haggai."
                 },
                 {
                     "verse": 12,
@@ -173,17 +173,17 @@
                 {
                     "verse": 13,
                     "text": "Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig? De priesters antwoordden: Nee.",
-                    "html": "<span class=\"god-speaks\"><i>Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig? De priesters antwoordden: <span class=\"direct-speech\"><i>Nee.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Stel dat iemand heilig vlees in de punt van zijn kleed draagt. Hij raakt met die punt brood, soep, wijn, olie of ander voedsel aan. Wordt dat dan heilig?</i></span> De priesters antwoordden: <span class=\"direct-speech\"><i>Nee.</i></span>"
                 },
                 {
                     "verse": 14,
                     "text": "Haggai zei: Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein? De priesters antwoordden: Het wordt onrein.",
-                    "html": "<span class=\"god-speaks\"><i>Haggai zei: <span class=\"direct-speech\"><i>Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein? De priesters antwoordden:</i></span> <span class=\"direct-speech\"><i>Het wordt onrein.</i></span></i></span>"
+                    "html": "Haggai zei: <span class=\"direct-speech\"><i>Stel dat iemand die onrein is door een dood lichaam, iets van die dingen aanraakt. Wordt het dan onrein?</i></span> De priesters antwoordden: <span class=\"direct-speech\"><i>Het wordt onrein.</i></span>"
                 },
                 {
                     "verse": 15,
                     "text": "Toen zei Haggai: Zo is dit volk en zo is deze natie voor mij, zegt de HEERE. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.",
-                    "html": "<span class=\"god-speaks\"><i>Toen zei Haggai: <span class=\"direct-speech\"><i>Zo is dit volk en zo is deze natie voor mij, zegt de HEERE. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.</i></span></i></span>"
+                    "html": "Toen zei Haggai: <span class=\"god-speaks\"><i>Zo is dit volk en zo is deze natie voor mij, zegt de HEERE. En zo is al het werk van hun handen. Wat zij daar offeren, is onrein.</i></span>"
                 },
                 {
                     "verse": 16,

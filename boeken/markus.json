@@ -147,8 +147,8 @@
                 },
                 {
                     "verse": 22,
-                    "text": "De mensen waren diep onder de indruk van Zijn onderwijs. Hij sprak namelijk met gezag, anders dan de schriftgeleerden.",
-                    "html": "De mensen waren diep onder de indruk van Zijn onderwijs. Hij sprak namelijk met gezag, anders dan de schriftgeleerden."
+                    "text": "De mensen stonden versteld van Zijn onderwijs. Hij sprak namelijk met gezag, anders dan de schriftgeleerden.",
+                    "html": "De mensen stonden versteld van Zijn onderwijs. Hij sprak namelijk met gezag, anders dan de schriftgeleerden."
                 },
                 {
                     "verse": 23,
@@ -257,13 +257,13 @@
                 },
                 {
                     "verse": 44,
-                    "text": "Hij zei: Vertel dit aan niemand. Ga naar de priester en laat je aan hem zien. Breng daarna het offer dat Mozes heeft voorgeschreven. Zo zien zij dat je rein bent.",
-                    "html": "Hij zei: <span class=\"god-speaks\"><i>Vertel dit aan niemand. Ga naar de priester en laat je aan hem zien. Breng daarna het offer dat Mozes heeft voorgeschreven. Zo zien zij dat je rein bent.</i></span>"
+                    "text": "Hij zei: Vertel dit aan niemand. Ga naar de priester en laat je aan hem zien. Breng daarna voor je reiniging het offer dat Mozes heeft voorgeschreven, als getuigenis voor hen.",
+                    "html": "Hij zei: <span class=\"god-speaks\"><i>Vertel dit aan niemand. Ga naar de priester en laat je aan hem zien. Breng daarna voor je reiniging het offer dat Mozes heeft voorgeschreven, als getuigenis voor hen.</i></span>"
                 },
                 {
                     "verse": 45,
-                    "text": "Maar de man ging overal rondvertellen wat er gebeurd was. Daardoor kon Jezus niet meer openlijk een stad binnengaan. Hij verbleef buiten op eenzame plaatsen. Toch kwamen mensen van alle kanten naar Hem toe.",
-                    "html": "Maar de man ging overal rondvertellen wat er gebeurd was. Daardoor kon Jezus niet meer openlijk een stad binnengaan. Hij verbleef buiten op eenzame plaatsen. Toch kwamen mensen van alle kanten naar Hem toe."
+                    "text": "Maar de man ging overal rondvertellen wat er gebeurd was. Daardoor kon Jezus niet meer openlijk de stad binnengaan. Hij verbleef buiten op eenzame plaatsen. Toch kwamen mensen van alle kanten naar Hem toe.",
+                    "html": "Maar de man ging overal rondvertellen wat er gebeurd was. Daardoor kon Jezus niet meer openlijk de stad binnengaan. Hij verbleef buiten op eenzame plaatsen. Toch kwamen mensen van alle kanten naar Hem toe."
                 }
             ]
         },
@@ -291,8 +291,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Enkele dagen later kwam Jezus weer in Kapernaüm. Mensen hoorden al snel dat Hij in een huis was.",
-                    "html": "Enkele dagen later kwam Jezus weer in Kapernaüm. Mensen hoorden al snel dat Hij in een huis was."
+                    "text": "Enkele dagen later kwam Jezus weer in Kapernaüm. Mensen hoorden al snel dat Hij thuis was.",
+                    "html": "Enkele dagen later kwam Jezus weer in Kapernaüm. Mensen hoorden al snel dat Hij thuis was."
                 },
                 {
                     "verse": 2,
@@ -422,7 +422,7 @@
                 {
                     "verse": 27,
                     "text": "Hij zei tegen hen: De sabbat is er voor de mens. De mens is er niet voor de sabbat.",
-                    "html": "<span class=\"god-speaks\"><i>Hij zei tegen hen: De sabbat is er voor de mens. De mens is er niet voor de sabbat.</i></span>"
+                    "html": "Hij zei tegen hen: <span class=\"god-speaks\"><i>De sabbat is er voor de mens. De mens is er niet voor de sabbat.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -510,7 +510,7 @@
                 {
                     "verse": 11,
                     "text": "Wanneer onreine geesten Hem zagen, vielen zij voor Hem neer en riepen: U bent de Zoon van God!",
-                    "html": "Wanneer onreine geesten Hem zagen, vielen zij voor Hem neer en riepen: <span class=\"direct-speech\"><i>U bent de Zoon van God!</i></span>"
+                    "html": "Wanneer onreine geesten Hem zagen, vielen zij voor Hem neer en riepen: <span class=\"devil-speaks\"><i>U bent de Zoon van God!</i></span>"
                 },
                 {
                     "verse": 12,
@@ -554,8 +554,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "Daarna gingen zij een huis binnen. Opnieuw kwam er zoveel volk bijeen dat Hij en Zijn leerlingen niet eens konden eten.",
-                    "html": "Daarna gingen zij een huis binnen. Opnieuw kwam er zoveel volk bijeen dat Hij en Zijn leerlingen niet eens konden eten."
+                    "text": "Daarna kwamen zij thuis. Opnieuw kwam er zoveel volk bijeen dat Hij en Zijn leerlingen niet eens konden eten.",
+                    "html": "Daarna kwamen zij thuis. Opnieuw kwam er zoveel volk bijeen dat Hij en Zijn leerlingen niet eens konden eten."
                 },
                 {
                     "verse": 21,
@@ -594,8 +594,8 @@
                 },
                 {
                     "verse": 28,
-                    "text": "Ik verzeker jullie: alle zonden en alle lasteringen van mensen kunnen worden vergeven.",
-                    "html": "<span class=\"god-speaks\"><i>Ik verzeker jullie: alle zonden en alle lasteringen van mensen kunnen worden vergeven.</i></span>"
+                    "text": "Ik verzeker jullie: alle zonden en alle lasteringen van mensen zullen vergeven worden.",
+                    "html": "<span class=\"god-speaks\"><i>Ik verzeker jullie: alle zonden en alle lasteringen van mensen zullen vergeven worden.</i></span>"
                 },
                 {
                     "verse": 29,
@@ -716,13 +716,13 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Hij zei tegen hen: Jullie mogen het geheim van Gods koninkrijk begrijpen. Voor de buitenstaanders wordt alles in gelijkenissen verteld.",
-                    "html": "Hij zei tegen hen: <span class=\"god-speaks\"><i>Jullie mogen het geheim van Gods koninkrijk begrijpen. Voor de buitenstaanders wordt alles in gelijkenissen verteld.</i></span>"
+                    "text": "Hij zei tegen hen: Aan jullie is het gegeven het geheim van Gods koninkrijk te begrijpen. Voor de buitenstaanders wordt alles in gelijkenissen verteld.",
+                    "html": "Hij zei tegen hen: <span class=\"god-speaks\"><i>Aan jullie is het gegeven het geheim van Gods koninkrijk te begrijpen. Voor de buitenstaanders wordt alles in gelijkenissen verteld.</i></span>"
                 },
                 {
                     "verse": 12,
-                    "text": "Zo kijken ze wel, maar zien ze niet. Ze horen wel, maar begrijpen niets. Anders zouden ze zich bekeren en hun zonden vergeven worden.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Zo kijken ze wel, maar zien ze niet. Ze horen wel, maar begrijpen niets. Anders zouden ze zich bekeren en hun zonden vergeven worden.</i></span></i></span></i></span>"
+                    "text": "Dat is opdat ze wel kijken, maar niet zien, en wel horen, maar niets begrijpen, opdat ze zich niet bekeren en hun zonden niet vergeven worden.",
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Dat is opdat ze wel kijken, maar niet zien, en wel horen, maar niets begrijpen, opdat ze zich niet bekeren en hun zonden niet vergeven worden.</i></span></i></span></i></span>"
                 },
                 {
                     "verse": 13,
@@ -746,8 +746,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Maar het schiet geen wortel in hen. Ze houden het maar kort vol. Bij verdrukking of vervolging om het woord laten ze het meteen los.",
-                    "html": "<span class=\"god-speaks\"><i>Maar het schiet geen wortel in hen. Ze houden het maar kort vol. Bij verdrukking of vervolging om het woord laten ze het meteen los.</i></span>"
+                    "text": "Maar het schiet geen wortel in hen. Ze houden het maar kort vol. Bij verdrukking of vervolging om het woord komen ze meteen ten val.",
+                    "html": "<span class=\"god-speaks\"><i>Maar het schiet geen wortel in hen. Ze houden het maar kort vol. Bij verdrukking of vervolging om het woord komen ze meteen ten val.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -781,8 +781,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Hij zei ook: Let goed op wat jullie horen. Met de maat waarmee jullie meten, zal voor jullie gemeten worden. Jullie zullen zelfs meer ontvangen.",
-                    "html": "Hij zei ook: <span class=\"god-speaks\"><i>Let goed op wat jullie horen. Met de maat waarmee jullie meten, zal voor jullie gemeten worden. Jullie zullen zelfs meer ontvangen.</i></span>"
+                    "text": "Hij zei ook: Let goed op wat jullie horen. Met de maat waarmee jullie meten, zal voor jullie gemeten worden. En jullie die luisteren, zullen nog meer ontvangen.",
+                    "html": "Hij zei ook: <span class=\"god-speaks\"><i>Let goed op wat jullie horen. Met de maat waarmee jullie meten, zal voor jullie gemeten worden. En jullie die luisteren, zullen nog meer ontvangen.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -911,8 +911,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Dag en nacht zwierf hij over de bergen en tussen de graven. Hij schreeuwde en verwondde zichzelf met stenen.",
-                    "html": "Dag en nacht zwierf hij over de bergen en tussen de graven. Hij schreeuwde en verwondde zichzelf met stenen."
+                    "text": "Dag en nacht zwierf hij over de bergen en tussen de graven. Hij schreeuwde en sloeg zichzelf met stenen.",
+                    "html": "Dag en nacht zwierf hij over de bergen en tussen de graven. Hij schreeuwde en sloeg zichzelf met stenen."
                 },
                 {
                     "verse": 6,
@@ -947,7 +947,7 @@
                 {
                     "verse": 12,
                     "text": "Alle demonen smeekten Hem: Stuur ons naar die varkens, zodat wij in hen kunnen gaan.",
-                    "html": "Alle demonen smeekten Hem: <span class=\"direct-speech\"><i>Stuur ons naar die varkens, zodat wij in hen kunnen gaan.</i></span>"
+                    "html": "Alle demonen smeekten Hem: <span class=\"devil-speaks\"><i>Stuur ons naar die varkens, zodat wij in hen kunnen gaan.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -1096,8 +1096,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Meteen stond het twaalfjarige meisje op en liep rond. Iedereen was diep onder de indruk.",
-                    "html": "Meteen stond het twaalfjarige meisje op en liep rond. Iedereen was diep onder de indruk."
+                    "text": "Meteen stond het twaalfjarige meisje op en liep rond. Iedereen was volkomen verbijsterd.",
+                    "html": "Meteen stond het twaalfjarige meisje op en liep rond. Iedereen was volkomen verbijsterd."
                 },
                 {
                     "verse": 43,
@@ -1228,8 +1228,8 @@
                 },
                 {
                     "verse": 19,
-                    "text": "Daarom haatte Herodias Johannes en wilde ze hem doden, maar dat kon ze niet.",
-                    "html": "Daarom haatte Herodias Johannes en wilde ze hem doden, maar dat kon ze niet."
+                    "text": "Daarom had Herodias het op Johannes gemunt en wilde ze hem doden, maar dat kon ze niet.",
+                    "html": "Daarom had Herodias het op Johannes gemunt en wilde ze hem doden, maar dat kon ze niet."
                 },
                 {
                     "verse": 20,
@@ -1338,8 +1338,8 @@
                 },
                 {
                     "verse": 41,
-                    "text": "Jezus nam de vijf broden en twee vissen. Hij keek naar de hemel, sprak de zegen uit en brak de broden. Hij gaf ze aan Zijn leerlingen om uit te delen. Ook verdeelde Hij de twee vissen onder allen.",
-                    "html": "Jezus nam de vijf broden en twee vissen. Hij keek naar de hemel, sprak de zegen uit en brak de broden. Hij gaf ze aan Zijn leerlingen om uit te delen. Ook verdeelde Hij de twee vissen onder allen."
+                    "text": "Jezus nam de vijf broden en twee vissen. Hij keek naar de hemel, zegende en brak de broden. Hij gaf ze aan Zijn leerlingen om uit te delen. Ook verdeelde Hij de twee vissen onder allen.",
+                    "html": "Jezus nam de vijf broden en twee vissen. Hij keek naar de hemel, zegende en brak de broden. Hij gaf ze aan Zijn leerlingen om uit te delen. Ook verdeelde Hij de twee vissen onder allen."
                 },
                 {
                     "verse": 42,
@@ -1492,8 +1492,8 @@
                 },
                 {
                     "verse": 11,
-                    "text": "Maar jullie leren dat iemand tegen zijn vader of moeder mag zeggen: Wat u van mij kon krijgen, is korban. Dat betekent: een gave aan God.",
-                    "html": "<span class=\"god-speaks\"><i>Maar jullie leren dat iemand tegen zijn vader of moeder mag zeggen: <span class=\"direct-speech\"><i>Wat u van mij kon krijgen, is korban. Dat betekent: een gave aan God.</i></span></i></span>"
+                    "text": "Maar jullie leren dat iemand tegen zijn vader of moeder mag zeggen: Wat u van mij kon krijgen, is korban. Dat betekent: een gave aan God. Dan heeft hij aan zijn plicht voldaan.",
+                    "html": "<span class=\"god-speaks\"><i>Maar jullie leren dat iemand tegen zijn vader of moeder mag zeggen: <span class=\"direct-speech\"><i>Wat u van mij kon krijgen, is korban.</i></span> Dat betekent: een gave aan God. Dan heeft hij aan zijn plicht voldaan.</i></span>"
                 },
                 {
                     "verse": 12,
@@ -1608,7 +1608,7 @@
                 {
                     "verse": 34,
                     "text": "Hij keek omhoog naar de hemel, zuchtte en zei tegen hem: Effatha! Dat betekent: ga open!",
-                    "html": "Hij keek omhoog naar de hemel, zuchtte en zei tegen hem: <span class=\"god-speaks\"><i>Effatha! Dat betekent: ga open!</i></span>"
+                    "html": "Hij keek omhoog naar de hemel, zuchtte en zei tegen hem: <span class=\"god-speaks\"><i>Effatha!</i></span> Dat betekent: ga open!"
                 },
                 {
                     "verse": 35,
@@ -1622,8 +1622,8 @@
                 },
                 {
                     "verse": 37,
-                    "text": "Ze waren diep onder de indruk en zeiden: Alles wat Hij doet, is goed. Hij laat zelfs doven horen en mensen die niet kunnen spreken, praten.",
-                    "html": "Ze waren diep onder de indruk en zeiden: <span class=\"direct-speech\"><i>Alles wat Hij doet, is goed. Hij laat zelfs doven horen en mensen die niet kunnen spreken, praten.</i></span>"
+                    "text": "Ze stonden buitengewoon versteld en zeiden: Alles wat Hij doet, is goed. Hij laat zelfs doven horen en mensen die niet kunnen spreken, praten.",
+                    "html": "Ze stonden buitengewoon versteld en zeiden: <span class=\"direct-speech\"><i>Alles wat Hij doet, is goed. Hij laat zelfs doven horen en mensen die niet kunnen spreken, praten.</i></span>"
                 }
             ]
         },
@@ -1710,8 +1710,8 @@
                 },
                 {
                     "verse": 12,
-                    "text": "Hij zuchtte diep en zei: Waarom verlangt deze generatie een teken? Ik verzeker jullie: deze generatie zal beslist geen teken krijgen.",
-                    "html": "Hij zuchtte diep en zei: <span class=\"god-speaks\"><i>Waarom verlangt deze generatie een teken? Ik verzeker jullie: deze generatie zal beslist geen teken krijgen.</i></span>"
+                    "text": "Hij zuchtte diep in Zijn geest en zei: Waarom verlangt deze generatie een teken? Ik verzeker jullie: deze generatie zal beslist geen teken krijgen.",
+                    "html": "Hij zuchtte diep in Zijn geest en zei: <span class=\"god-speaks\"><i>Waarom verlangt deze generatie een teken? Ik verzeker jullie: deze generatie zal beslist geen teken krijgen.</i></span>"
                 },
                 {
                     "verse": 13,
@@ -1810,8 +1810,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Hij sprak hier openlijk over. Petrus nam Hem apart en begon Hem tegen te spreken.",
-                    "html": "Hij sprak hier openlijk over. Petrus nam Hem apart en begon Hem tegen te spreken."
+                    "text": "Hij sprak hier openlijk over. Petrus nam Hem apart en begon Hem te bestraffen.",
+                    "html": "Hij sprak hier openlijk over. Petrus nam Hem apart en begon Hem te bestraffen."
                 },
                 {
                     "verse": 33,
@@ -1830,18 +1830,18 @@
                 },
                 {
                     "verse": 36,
-                    "text": "Wat heeft een mens eraan de hele wereld te winnen als zijn ziel verloren gaat?",
-                    "html": "<span class=\"god-speaks\"><i>Wat heeft een mens eraan de hele wereld te winnen als zijn ziel verloren gaat?</i></span>"
+                    "text": "Wat heeft een mens eraan de hele wereld te winnen als hij schade lijdt aan zijn ziel?",
+                    "html": "<span class=\"god-speaks\"><i>Wat heeft een mens eraan de hele wereld te winnen als hij schade lijdt aan zijn ziel?</i></span>"
                 },
                 {
                     "verse": 37,
-                    "text": "Wat kan een mens geven in ruil voor zijn ziel?",
-                    "html": "<span class=\"god-speaks\"><i>Wat kan een mens geven in ruil voor zijn ziel?</i></span>"
+                    "text": "Wat kan een mens geven als losprijs voor zijn ziel?",
+                    "html": "<span class=\"god-speaks\"><i>Wat kan een mens geven als losprijs voor zijn ziel?</i></span>"
                 },
                 {
                     "verse": 38,
-                    "text": "Wie zich in deze zondige en ontrouwe generatie voor mij en mijn woorden schaamt, voor hem zal de Mensenzoon zich ook schamen. Dat gebeurt wanneer Hij komt in de heerlijkheid van Zijn Vader, samen met de heilige engelen.",
-                    "html": "<span class=\"god-speaks\"><i>Wie zich in deze zondige en ontrouwe generatie voor mij en mijn woorden schaamt, voor hem zal de Mensenzoon zich ook schamen. Dat gebeurt wanneer Hij komt in de heerlijkheid van Zijn Vader, samen met de heilige engelen.</i></span>"
+                    "text": "Wie zich in deze overspelige en zondige generatie voor mij en mijn woorden schaamt, voor hem zal de Mensenzoon zich ook schamen. Dat gebeurt wanneer Hij komt in de heerlijkheid van Zijn Vader, samen met de heilige engelen.",
+                    "html": "<span class=\"god-speaks\"><i>Wie zich in deze overspelige en zondige generatie voor mij en mijn woorden schaamt, voor hem zal de Mensenzoon zich ook schamen. Dat gebeurt wanneer Hij komt in de heerlijkheid van Zijn Vader, samen met de heilige engelen.</i></span>"
                 }
             ]
         },
@@ -1973,8 +1973,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Jezus vroeg zijn vader: Hoelang heeft hij dit al? De vader antwoordde: Al sinds zijn jeugd.",
-                    "html": "Jezus vroeg zijn vader: <span class=\"god-speaks\"><i>Hoelang heeft hij dit al?</i></span> De vader antwoordde: <span class=\"direct-speech\"><i>Al sinds zijn jeugd.</i></span>"
+                    "text": "Jezus vroeg zijn vader: Hoelang heeft hij dit al? De vader antwoordde: Al van kleins af aan.",
+                    "html": "Jezus vroeg zijn vader: <span class=\"god-speaks\"><i>Hoelang heeft hij dit al?</i></span> De vader antwoordde: <span class=\"direct-speech\"><i>Al van kleins af aan.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -2043,8 +2043,8 @@
                 },
                 {
                     "verse": 35,
-                    "text": "Jezus ging zitten en riep de twaalf bij zich. Hij zei: Wie de eerste wil zijn, moet de laatste van iedereen zijn en iedereen dienen.",
-                    "html": "Jezus ging zitten en riep de twaalf bij zich. Hij zei: <span class=\"god-speaks\"><i>Wie de eerste wil zijn, moet de laatste van iedereen zijn en iedereen dienen.</i></span>"
+                    "text": "Jezus ging zitten en riep de twaalf bij zich. Hij zei: Wie de eerste wil zijn, zal de laatste van iedereen zijn en iedereen dienen.",
+                    "html": "Jezus ging zitten en riep de twaalf bij zich. Hij zei: <span class=\"god-speaks\"><i>Wie de eerste wil zijn, zal de laatste van iedereen zijn en iedereen dienen.</i></span>"
                 },
                 {
                     "verse": 36,
@@ -2181,7 +2181,7 @@
                 {
                     "verse": 6,
                     "text": "Maar vanaf het begin van de schepping maakte God mensen als man en vrouw.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Maar vanaf het begin van de schepping maakte God mensen als man en vrouw.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Maar vanaf het begin van de schepping maakte God mensen als man en vrouw.</i></span>"
                 },
                 {
                     "verse": 7,
@@ -2191,7 +2191,7 @@
                 {
                     "verse": 8,
                     "text": "Die twee zullen één lichaam worden. Zo zijn zij niet langer twee, maar één.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Die twee zullen één lichaam worden. Zo zijn zij niet langer twee, maar één.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Die twee zullen één lichaam worden.</i></span> Zo zijn zij niet langer twee, maar één.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -2270,8 +2270,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "De leerlingen schrokken van Zijn woorden. Jezus zei opnieuw: Kinderen, wat is het moeilijk voor mensen die op hun rijkdom vertrouwen om Gods koninkrijk binnen te gaan!",
-                    "html": "De leerlingen schrokken van Zijn woorden. Jezus zei opnieuw: <span class=\"god-speaks\"><i>Kinderen, wat is het moeilijk voor mensen die op hun rijkdom vertrouwen om Gods koninkrijk binnen te gaan!</i></span>"
+                    "text": "De leerlingen stonden versteld van Zijn woorden. Jezus zei opnieuw: Kinderen, wat is het moeilijk voor mensen die op hun rijkdom vertrouwen om Gods koninkrijk binnen te gaan!",
+                    "html": "De leerlingen stonden versteld van Zijn woorden. Jezus zei opnieuw: <span class=\"god-speaks\"><i>Kinderen, wat is het moeilijk voor mensen die op hun rijkdom vertrouwen om Gods koninkrijk binnen te gaan!</i></span>"
                 },
                 {
                     "verse": 25,
@@ -2454,7 +2454,7 @@
                 {
                     "verse": 3,
                     "text": "Als iemand jullie vraagt: Waarom doen jullie dat? antwoord dan: De Heere heeft het nodig. Daarna zal hij het meteen hierheen sturen.",
-                    "html": "<span class=\"god-speaks\"><i>Als iemand jullie vraagt: <span class=\"direct-speech\"><i>Waarom doen jullie dat?</i></span> antwoord dan: <span class=\"direct-speech\"><i>De Heere heeft het nodig. Daarna zal hij het meteen hierheen sturen.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Als iemand jullie vraagt: <span class=\"direct-speech\"><i>Waarom doen jullie dat?</i></span> antwoord dan: <span class=\"direct-speech\"><i>De Heere heeft het nodig.</i></span> Daarna zal hij het meteen hierheen sturen.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -2528,8 +2528,8 @@
                 },
                 {
                     "verse": 18,
-                    "text": "De schriftgeleerden en overpriesters hoorden dit en zochten een manier om Hem te doden. Ze waren bang voor Hem, want de hele menigte was diep onder de indruk van Zijn onderwijs.",
-                    "html": "De schriftgeleerden en overpriesters hoorden dit en zochten een manier om Hem te doden. Ze waren bang voor Hem, want de hele menigte was diep onder de indruk van Zijn onderwijs."
+                    "text": "De schriftgeleerden en overpriesters hoorden dit en zochten een manier om Hem te doden. Ze waren bang voor Hem, want de hele menigte stond versteld van Zijn onderwijs.",
+                    "html": "De schriftgeleerden en overpriesters hoorden dit en zochten een manier om Hem te doden. Ze waren bang voor Hem, want de hele menigte stond versteld van Zijn onderwijs."
                 },
                 {
                     "verse": 19,
@@ -2770,7 +2770,7 @@
                 {
                     "verse": 26,
                     "text": "Over de opstanding van de doden: hebben jullie in het boek van Mozes niet gelezen wat God bij de doornstruik zei? Ik ben de God van Abraham, de God van Izak en de God van Jakob.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>Over de opstanding van de doden: hebben jullie in het boek van Mozes niet gelezen wat God bij de doornstruik zei? <span class=\"god-speaks\"><i>Ik ben de God van Abraham, de God van Izak en de God van Jakob.</i></span></i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Over de opstanding van de doden: hebben jullie in het boek van Mozes niet gelezen wat God bij de doornstruik zei? <span class=\"god-speaks\"><i>Ik ben de God van Abraham, de God van Izak en de God van Jakob.</i></span></i></span>"
                 },
                 {
                     "verse": 27,
@@ -2790,7 +2790,7 @@
                 {
                     "verse": 30,
                     "text": "Heb de Heere, je God, lief met heel je hart, heel je ziel, heel je verstand en al je kracht. Dit is het belangrijkste gebod.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Heb de Heere, je God, lief met heel je hart, heel je ziel, heel je verstand en al je kracht. Dit is het belangrijkste gebod.</i></span></i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Heb de Heere, je God, lief met heel je hart, heel je ziel, heel je verstand en al je kracht.</i></span></i></span> Dit is het belangrijkste gebod.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -2976,8 +2976,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Wat verschrikkelijk voor vrouwen die in die tijd zwanger zijn of een kind voeden!",
-                    "html": "<span class=\"god-speaks\"><i>Wat verschrikkelijk voor vrouwen die in die tijd zwanger zijn of een kind voeden!</i></span>"
+                    "text": "Wee de vrouwen die in die tijd zwanger zijn of een kind voeden!",
+                    "html": "<span class=\"god-speaks\"><i>Wee de vrouwen die in die tijd zwanger zijn of een kind voeden!</i></span>"
                 },
                 {
                     "verse": 18,
@@ -3135,7 +3135,7 @@
                 {
                     "verse": 2,
                     "text": "Maar ze zeiden: Niet tijdens het feest, want anders ontstaat er misschien oproer onder het volk.",
-                    "html": "<span class=\"direct-speech\"><i>Maar ze zeiden: Niet tijdens het feest, want anders ontstaat er misschien oproer onder het volk.</i></span>"
+                    "html": "Maar ze zeiden: <span class=\"direct-speech\"><i>Niet tijdens het feest, want anders ontstaat er misschien oproer onder het volk.</i></span>"
                 },
                 {
                     "verse": 3,
@@ -3220,17 +3220,17 @@
                 {
                     "verse": 19,
                     "text": "Ze werden verdrietig en vroegen Hem een voor een: Ben ik het? En een ander: Ben ik het?",
-                    "html": "Ze werden verdrietig en vroegen Hem een voor een: <span class=\"direct-speech\"><i>Ben ik het? En een ander: Ben ik het?</i></span>"
+                    "html": "Ze werden verdrietig en vroegen Hem een voor een: <span class=\"direct-speech\"><i>Ben ik het?</i></span> En een ander: <span class=\"direct-speech\"><i>Ben ik het?</i></span>"
                 },
                 {
                     "verse": 20,
-                    "text": "Jezus antwoordde: Het is een van de twaalf, iemand die samen met mij zijn brood in de schaal doopt.",
-                    "html": "Jezus antwoordde: <span class=\"god-speaks\"><i>Het is een van de twaalf, iemand die samen met mij zijn brood in de schaal doopt.</i></span>"
+                    "text": "Jezus antwoordde: Het is een van de twaalf, iemand die samen met mij in de schaal doopt.",
+                    "html": "Jezus antwoordde: <span class=\"god-speaks\"><i>Het is een van de twaalf, iemand die samen met mij in de schaal doopt.</i></span>"
                 },
                 {
                     "verse": 21,
-                    "text": "De Mensenzoon gaat heen zoals over Hem geschreven staat. Maar wat verschrikkelijk voor de man die Hem verraadt! Voor hem was het beter als hij nooit geboren was.",
-                    "html": "<span class=\"god-speaks\"><i>De Mensenzoon gaat heen zoals over Hem geschreven staat. Maar wat verschrikkelijk voor de man die Hem verraadt! Voor hem was het beter als hij nooit geboren was.</i></span>"
+                    "text": "De Mensenzoon gaat heen zoals over Hem geschreven staat. Maar wee de man die Hem verraadt! Voor hem was het beter als hij nooit geboren was.",
+                    "html": "<span class=\"god-speaks\"><i>De Mensenzoon gaat heen zoals over Hem geschreven staat. Maar wee de man die Hem verraadt! Voor hem was het beter als hij nooit geboren was.</i></span>"
                 },
                 {
                     "verse": 22,
@@ -3289,8 +3289,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Hij nam Petrus, Jakobus en Johannes met zich mee. Jezus werd diep onrustig en angstig.",
-                    "html": "Hij nam Petrus, Jakobus en Johannes met zich mee. Jezus werd diep onrustig en angstig."
+                    "text": "Hij nam Petrus, Jakobus en Johannes met zich mee. Jezus werd ontzet en zeer angstig.",
+                    "html": "Hij nam Petrus, Jakobus en Johannes met zich mee. Jezus werd ontzet en zeer angstig."
                 },
                 {
                     "verse": 34,
@@ -3314,8 +3314,8 @@
                 },
                 {
                     "verse": 38,
-                    "text": "Blijf wakker en bid, zodat jullie niet in verzoeking komen. De geest wil wel, maar het lichaam is zwak.",
-                    "html": "<span class=\"god-speaks\"><i>Blijf wakker en bid, zodat jullie niet in verzoeking komen. De geest wil wel, maar het lichaam is zwak.</i></span>"
+                    "text": "Blijf wakker en bid, zodat jullie niet in verzoeking komen. De geest wil wel, maar het vlees is zwak.",
+                    "html": "<span class=\"god-speaks\"><i>Blijf wakker en bid, zodat jullie niet in verzoeking komen. De geest wil wel, maar het vlees is zwak.</i></span>"
                 },
                 {
                     "verse": 39,
@@ -3364,8 +3364,8 @@
                 },
                 {
                     "verse": 48,
-                    "text": "Jezus zei tegen de mannen: Jullie zijn met zwaarden en stokken gekomen om mij te arresteren, alsof ik een misdadiger ben.",
-                    "html": "Jezus zei tegen de mannen: <span class=\"god-speaks\"><i>Jullie zijn met zwaarden en stokken gekomen om mij te arresteren, alsof ik een misdadiger ben.</i></span>"
+                    "text": "Jezus zei tegen de mannen: Jullie zijn met zwaarden en stokken gekomen om mij te arresteren, alsof ik een moordenaar ben.",
+                    "html": "Jezus zei tegen de mannen: <span class=\"god-speaks\"><i>Jullie zijn met zwaarden en stokken gekomen om mij te arresteren, alsof ik een moordenaar ben.</i></span>"
                 },
                 {
                     "verse": 49,
@@ -3394,8 +3394,8 @@
                 },
                 {
                     "verse": 54,
-                    "text": "Petrus volgde Hem op een afstand tot op de binnenplaats van de hogepriester. Hij ging bij de dienaren zitten en warmde zich bij het vuur.",
-                    "html": "Petrus volgde Hem op een afstand tot op de binnenplaats van de hogepriester. Hij ging bij de dienaren zitten en warmde zich bij het vuur."
+                    "text": "Petrus volgde Hem op een afstand tot in de zaal van de hogepriester. Hij ging bij de dienaren zitten en warmde zich bij het vuur.",
+                    "html": "Petrus volgde Hem op een afstand tot in de zaal van de hogepriester. Hij ging bij de dienaren zitten en warmde zich bij het vuur."
                 },
                 {
                     "verse": 55,
@@ -3454,8 +3454,8 @@
                 },
                 {
                     "verse": 66,
-                    "text": "Terwijl Petrus beneden op de binnenplaats was, kwam een van de dienstmeisjes van de hogepriester naar hem toe.",
-                    "html": "Terwijl Petrus beneden op de binnenplaats was, kwam een van de dienstmeisjes van de hogepriester naar hem toe."
+                    "text": "Terwijl Petrus beneden in de zaal was, kwam een van de dienstmeisjes van de hogepriester naar hem toe.",
+                    "html": "Terwijl Petrus beneden in de zaal was, kwam een van de dienstmeisjes van de hogepriester naar hem toe."
                 },
                 {
                     "verse": 67,
@@ -3464,13 +3464,13 @@
                 },
                 {
                     "verse": 68,
-                    "text": "Petrus ontkende het en zei: Ik ken Hem niet en begrijp niet waar je het over hebt. Hij ging naar het voorportaal. Toen kraaide de haan.",
-                    "html": "Petrus ontkende het en zei: <span class=\"direct-speech\"><i>Ik ken Hem niet en begrijp niet waar je het over hebt.</i></span> Hij ging naar het voorportaal. Toen kraaide de haan."
+                    "text": "Petrus ontkende het en zei: Ik ken Hem niet en begrijp niet waar je het over hebt. Hij ging naar buiten, naar de voorzaal. Toen kraaide de haan.",
+                    "html": "Petrus ontkende het en zei: <span class=\"direct-speech\"><i>Ik ken Hem niet en begrijp niet waar je het over hebt.</i></span> Hij ging naar buiten, naar de voorzaal. Toen kraaide de haan."
                 },
                 {
                     "verse": 69,
-                    "text": "Het dienstmeisje zag hem daar en zei opnieuw tegen de omstanders: Deze man hoort bij hen.",
-                    "html": "Het dienstmeisje zag hem daar en zei opnieuw tegen de omstanders: <span class=\"direct-speech\"><i>Deze man hoort bij hen.</i></span>"
+                    "text": "Het dienstmeisje zag hem opnieuw en zei tegen de omstanders: Deze man hoort bij hen.",
+                    "html": "Het dienstmeisje zag hem opnieuw en zei tegen de omstanders: <span class=\"direct-speech\"><i>Deze man hoort bij hen.</i></span>"
                 },
                 {
                     "verse": 70,
@@ -3647,8 +3647,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Samen met Hem kruisigden ze twee misdadigers, één rechts en één links van Hem.",
-                    "html": "Samen met Hem kruisigden ze twee misdadigers, één rechts en één links van Hem."
+                    "text": "Samen met Hem kruisigden ze twee moordenaars, één rechts en één links van Hem.",
+                    "html": "Samen met Hem kruisigden ze twee moordenaars, één rechts en één links van Hem."
                 },
                 {
                     "verse": 28,
@@ -3871,8 +3871,8 @@
                 },
                 {
                     "verse": 20,
-                    "text": "De leerlingen gingen overal het goede nieuws verkondigen. De Heere werkte met hen mee en bevestigde hun boodschap door de tekenen die daarop volgden. Amen.",
-                    "html": "De leerlingen gingen overal het goede nieuws verkondigen. De Heere werkte met hen mee en bevestigde hun boodschap door de tekenen die daarop volgden. Amen."
+                    "text": "De leerlingen gingen overal het goede nieuws verkondigen. De Heere werkte met hen mee en bevestigde het Woord door de tekenen die daarop volgden. Amen.",
+                    "html": "De leerlingen gingen overal het goede nieuws verkondigen. De Heere werkte met hen mee en bevestigde het Woord door de tekenen die daarop volgden. Amen."
                 }
             ]
         }

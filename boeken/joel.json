@@ -102,8 +102,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "De zaden liggen verschrompeld onder de kluiten. De voorraadschuren staan leeg en de graanschuren zijn afgebroken, want het koren is verdord.",
-                    "html": "<span class=\"direct-speech\"><i>De zaden liggen verschrompeld onder de kluiten. De voorraadschuren staan leeg en de graanschuren zijn afgebroken, want het koren is verdord.</i></span>"
+                    "text": "De zaden zijn verrot onder de kluiten. De voorraadschuren staan leeg en de graanschuren zijn afgebroken, want het koren is verdord.",
+                    "html": "<span class=\"direct-speech\"><i>De zaden zijn verrot onder de kluiten. De voorraadschuren staan leeg en de graanschuren zijn afgebroken, want het koren is verdord.</i></span>"
                 },
                 {
                     "verse": 18,
@@ -147,7 +147,7 @@
                 {
                     "verse": 1,
                     "text": "Blaas de ramshoorn in Sion en roep luid op mijn heilige berg. Laat alle bewoners van het land beven. Want de dag van de HEERE komt; hij is nabij.",
-                    "html": "<span class=\"direct-speech\"><i>Blaas de ramshoorn in Sion en roep luid op mijn heilige berg. Laat alle bewoners van het land beven. Want de dag van de HEERE komt; hij is nabij.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Blaas de ramshoorn in Sion en roep luid op mijn heilige berg. Laat alle bewoners van het land beven. Want de dag van de HEERE komt; hij is nabij.</i></span></i></span>"
                 },
                 {
                     "verse": 2,
@@ -202,7 +202,7 @@
                 {
                     "verse": 12,
                     "text": "Maar zelfs nu nog, zegt de HEERE, keer met heel je hart naar mij terug. Doe dat met vasten, met huilen en met rouwklacht.",
-                    "html": "<span class=\"direct-speech\"><i>Maar zelfs nu nog, zegt de HEERE, keer met heel je hart naar mij terug. Doe dat met vasten, met huilen en met rouwklacht.</i></span>"
+                    "html": "<span class=\"direct-speech\"><i><span class=\"god-speaks\"><i>Maar zelfs nu nog, zegt de HEERE, keer met heel je hart naar mij terug. Doe dat met vasten, met huilen en met rouwklacht.</i></span></i></span>"
                 },
                 {
                     "verse": 13,
@@ -336,8 +336,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Zij hebben het lot geworpen over mijn volk. Zij gaven een jongen weg voor een ontuchtige vrouw en verkochten een meisje voor wijn, om te drinken.",
-                    "html": "<span class=\"god-speaks\"><i>Zij hebben het lot geworpen over mijn volk. Zij gaven een jongen weg voor een ontuchtige vrouw en verkochten een meisje voor wijn, om te drinken.</i></span>"
+                    "text": "Zij hebben het lot geworpen over mijn volk. Zij gaven een jongen weg voor een hoer en verkochten een meisje voor wijn, om te drinken.",
+                    "html": "<span class=\"god-speaks\"><i>Zij hebben het lot geworpen over mijn volk. Zij gaven een jongen weg voor een hoer en verkochten een meisje voor wijn, om te drinken.</i></span>"
                 },
                 {
                     "verse": 4,
@@ -377,7 +377,7 @@
                 {
                     "verse": 11,
                     "text": "Kom samen en kom hierheen, alle volken van rondom, en verzamel je. HEERE, laat Uw helden daarheen afdalen!",
-                    "html": "<span class=\"god-speaks\"><i>Kom samen en kom hierheen, alle volken van rondom, en verzamel je. HEERE, laat Uw helden daarheen afdalen!</i></span>"
+                    "html": "<span class=\"god-speaks\"><i>Kom samen en kom hierheen, alle volken van rondom, en verzamel je.</i></span> <span class=\"direct-speech\"><i>HEERE, laat Uw helden daarheen afdalen!</i></span>"
                 },
                 {
                     "verse": 12,

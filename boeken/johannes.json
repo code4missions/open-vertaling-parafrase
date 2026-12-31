@@ -112,8 +112,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Johannes getuigde over Jezus en riep luid: Dit is degene over wie ik sprak. Hij komt na mij, maar staat boven mij, want Hij bestond al vóór mij.",
-                    "html": "Johannes getuigde over Jezus en riep luid: <span class=\"direct-speech\"><i>Dit is degene over wie ik sprak. Hij komt na mij, maar staat boven mij, want Hij bestond al vóór mij.</i></span>"
+                    "text": "Johannes getuigde over Jezus en riep luid: Dit is degene over wie ik sprak. Hij komt na mij, maar is vóór mij gekomen, want Hij bestond al vóór mij.",
+                    "html": "Johannes getuigde over Jezus en riep luid: <span class=\"direct-speech\"><i>Dit is degene over wie ik sprak. Hij komt na mij, maar is vóór mij gekomen, want Hij bestond al vóór mij.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -172,8 +172,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Hij komt na mij, maar staat boven mij. Ik ben het niet eens waard om de riem van Zijn sandaal los te maken.",
-                    "html": "<span class=\"direct-speech\"><i>Hij komt na mij, maar staat boven mij. Ik ben het niet eens waard om de riem van Zijn sandaal los te maken.</i></span>"
+                    "text": "Hij komt na mij, maar is vóór mij gekomen. Ik ben het niet eens waard om de riem van Zijn sandaal los te maken.",
+                    "html": "<span class=\"direct-speech\"><i>Hij komt na mij, maar is vóór mij gekomen. Ik ben het niet eens waard om de riem van Zijn sandaal los te maken.</i></span>"
                 },
                 {
                     "verse": 28,
@@ -187,8 +187,8 @@
                 },
                 {
                     "verse": 30,
-                    "text": "Hij is degene over wie ik zei: Na mij komt een man die boven mij staat, want Hij was er eerder dan ik.",
-                    "html": "<span class=\"direct-speech\"><i>Hij is degene over wie ik zei: Na mij komt een man die boven mij staat, want Hij was er eerder dan ik.</i></span>"
+                    "text": "Hij is degene over wie ik zei: Na mij komt een man die vóór mij gekomen is, want Hij was er eerder dan ik.",
+                    "html": "<span class=\"direct-speech\"><i>Hij is degene over wie ik zei: Na mij komt een man die vóór mij gekomen is, want Hij was er eerder dan ik.</i></span>"
                 },
                 {
                     "verse": 31,
@@ -341,8 +341,8 @@
                 },
                 {
                     "verse": 4,
-                    "text": "Jezus zei tegen haar: Vrouw, waarom betrekt u mij hierin? Mijn tijd is nog niet gekomen.",
-                    "html": "Jezus zei tegen haar: <span class=\"god-speaks\"><i>Vrouw, waarom betrekt u mij hierin? Mijn tijd is nog niet gekomen.</i></span>"
+                    "text": "Jezus zei tegen haar: Vrouw, wat heb ik met u te maken? Mijn tijd is nog niet gekomen.",
+                    "html": "Jezus zei tegen haar: <span class=\"god-speaks\"><i>Vrouw, wat heb ik met u te maken? Mijn tijd is nog niet gekomen.</i></span>"
                 },
                 {
                     "verse": 5,
@@ -401,8 +401,8 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Tegen de duivenverkopers zei Hij: Haal deze dieren hier weg! Maak van het huis van mijn Vader geen marktplaats.",
-                    "html": "Tegen de duivenverkopers zei Hij: <span class=\"god-speaks\"><i>Haal deze dieren hier weg! Maak van het huis van mijn Vader geen marktplaats.</i></span>"
+                    "text": "Tegen de duivenverkopers zei Hij: Haal deze dingen hier weg! Maak van het huis van mijn Vader geen marktplaats.",
+                    "html": "Tegen de duivenverkopers zei Hij: <span class=\"god-speaks\"><i>Haal deze dingen hier weg! Maak van het huis van mijn Vader geen marktplaats.</i></span>"
                 },
                 {
                     "verse": 17,
@@ -904,8 +904,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Ze zeiden tegen de vrouw: We geloven nu niet meer alleen vanwege jouw verhaal, want we hebben Hem zelf gehoord. We weten dat Hij werkelijk de Christus is, de Redder van de wereld.",
-                    "html": "Ze zeiden tegen de vrouw: <span class=\"direct-speech\"><i>We geloven nu niet meer alleen vanwege jouw verhaal, want we hebben Hem zelf gehoord. We weten dat Hij werkelijk de Christus is, de Redder van de wereld.</i></span>"
+                    "text": "Ze zeiden tegen de vrouw: We geloven nu niet meer vanwege jouw verhaal, want we hebben Hem zelf gehoord. We weten dat Hij werkelijk de Christus is, de Redder van de wereld.",
+                    "html": "Ze zeiden tegen de vrouw: <span class=\"direct-speech\"><i>We geloven nu niet meer vanwege jouw verhaal, want we hebben Hem zelf gehoord. We weten dat Hij werkelijk de Christus is, de Redder van de wereld.</i></span>"
                 },
                 {
                     "verse": 43,
@@ -2014,8 +2014,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Jullie oordelen op een menselijke manier. Ik oordeel niemand.",
-                    "html": "<span class=\"god-speaks\"><i>Jullie oordelen op een menselijke manier. Ik oordeel niemand.</i></span>"
+                    "text": "Jullie oordelen naar het vlees. Ik oordeel niemand.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie oordelen naar het vlees. Ik oordeel niemand.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -2025,7 +2025,7 @@
                 {
                     "verse": 17,
                     "text": "In jullie wet staat bovendien geschreven dat het getuigenis van twee mensen betrouwbaar is.",
-                    "html": "<span class=\"god-speaks\"><i><span class=\"direct-speech\"><i>In jullie wet staat bovendien geschreven dat het getuigenis van twee mensen betrouwbaar is.</i></span></i></span>"
+                    "html": "<span class=\"god-speaks\"><i>In jullie wet staat bovendien geschreven dat <span class=\"direct-speech\"><i>het getuigenis van twee mensen betrouwbaar is.</i></span></i></span>"
                 },
                 {
                     "verse": 18,
@@ -2189,8 +2189,8 @@
                 },
                 {
                     "verse": 50,
-                    "text": "Ik zoek niet mijn eigen eer. God zoekt mijn eer en Hij oordeelt.",
-                    "html": "<span class=\"god-speaks\"><i>Ik zoek niet mijn eigen eer. God zoekt mijn eer en Hij oordeelt.</i></span>"
+                    "text": "Ik zoek niet mijn eigen eer. Er is Een die mijn eer zoekt, en Hij oordeelt.",
+                    "html": "<span class=\"god-speaks\"><i>Ik zoek niet mijn eigen eer. Er is Een die mijn eer zoekt, en Hij oordeelt.</i></span>"
                 },
                 {
                     "verse": 51,
@@ -2432,13 +2432,13 @@
                 },
                 {
                     "verse": 34,
-                    "text": "Ze antwoordden hem: Jij bent helemaal in zonde geboren, en nu wil jij ons de les lezen? Toen zetten ze hem buiten.",
-                    "html": "Ze antwoordden hem: <span class=\"direct-speech\"><i>Jij bent helemaal in zonde geboren, en nu wil jij ons de les lezen?</i></span> Toen zetten ze hem buiten."
+                    "text": "Ze antwoordden hem: Jij bent helemaal in zonde geboren, en nu wil jij ons onderwijzen? Toen zetten ze hem buiten.",
+                    "html": "Ze antwoordden hem: <span class=\"direct-speech\"><i>Jij bent helemaal in zonde geboren, en nu wil jij ons onderwijzen?</i></span> Toen zetten ze hem buiten."
                 },
                 {
                     "verse": 35,
-                    "text": "Jezus hoorde dat ze hem eruit hadden gegooid. Hij zocht hem op en vroeg: Geloof je in de Zoon van God?",
-                    "html": "Jezus hoorde dat ze hem eruit hadden gegooid. Hij zocht hem op en vroeg: <span class=\"god-speaks\"><i>Geloof je in de Zoon van God?</i></span>"
+                    "text": "Jezus hoorde dat ze hem eruit hadden gegooid. Toen Hij hem vond, vroeg Hij: Geloof je in de Zoon van God?",
+                    "html": "Jezus hoorde dat ze hem eruit hadden gegooid. Toen Hij hem vond, vroeg Hij: <span class=\"god-speaks\"><i>Geloof je in de Zoon van God?</i></span>"
                 },
                 {
                     "verse": 36,
@@ -2906,8 +2906,8 @@
                 },
                 {
                     "verse": 33,
-                    "text": "Jezus zag haar huilen en ook de Joden die met haar waren meegekomen. Hij raakte diep bewogen en werd innerlijk onrustig.",
-                    "html": "Jezus zag haar huilen en ook de Joden die met haar waren meegekomen. Hij raakte diep bewogen en werd innerlijk onrustig."
+                    "text": "Jezus zag haar huilen en ook de Joden die met haar waren meegekomen. Hij raakte diep bewogen in de geest en werd innerlijk onrustig.",
+                    "html": "Jezus zag haar huilen en ook de Joden die met haar waren meegekomen. Hij raakte diep bewogen in de geest en werd innerlijk onrustig."
                 },
                 {
                     "verse": 34,
@@ -3084,8 +3084,8 @@
                 },
                 {
                     "verse": 6,
-                    "text": "Hij zei dit niet omdat hij om de armen gaf. Hij was een dief, beheerde de geldkist en droeg wat er gegeven werd.",
-                    "html": "Hij zei dit niet omdat hij om de armen gaf. Hij was een dief, beheerde de geldkist en droeg wat er gegeven werd."
+                    "text": "Hij zei dit niet omdat hij om de armen gaf. Hij was een dief, beheerde de beurs en droeg wat er gegeven werd.",
+                    "html": "Hij zei dit niet omdat hij om de armen gaf. Hij was een dief, beheerde de beurs en droeg wat er gegeven werd."
                 },
                 {
                     "verse": 7,
@@ -3214,8 +3214,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Wanneer ik van de aarde verhoogd ben, zal ik alle mensen naar mij toe trekken.",
-                    "html": "<span class=\"god-speaks\"><i>Wanneer ik van de aarde verhoogd ben, zal ik alle mensen naar mij toe trekken.</i></span>"
+                    "text": "Wanneer ik van de aarde verhoogd ben, zal ik hen allen naar mij toe trekken.",
+                    "html": "<span class=\"god-speaks\"><i>Wanneer ik van de aarde verhoogd ben, zal ik hen allen naar mij toe trekken.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -3254,8 +3254,8 @@
                 },
                 {
                     "verse": 40,
-                    "text": "Hij heeft hun ogen blind gemaakt en hun hart hard gemaakt. Daardoor zien ze niet met hun ogen en begrijpen ze niet met hun hart. Anders zouden ze zich bekeren en zou ik hen genezen.",
-                    "html": "<span class=\"direct-speech\"><i>Hij heeft hun ogen blind gemaakt en hun hart hard gemaakt. Daardoor zien ze niet met hun ogen en begrijpen ze niet met hun hart. Anders zouden ze zich bekeren en <span class=\"god-speaks\"><i>zou ik hen genezen.</i></span></i></span>"
+                    "text": "Hij heeft hun ogen blind gemaakt en hun hart hard gemaakt, zodat ze niet met hun ogen zien en niet met hun hart begrijpen, en zich niet bekeren en ik hen niet genees.",
+                    "html": "<span class=\"direct-speech\"><i>Hij heeft hun ogen blind gemaakt en hun hart hard gemaakt, zodat ze niet met hun ogen zien en niet met hun hart begrijpen, en zich niet bekeren en <span class=\"god-speaks\"><i>ik hen niet genees.</i></span></i></span>"
                 },
                 {
                     "verse": 41,
@@ -3372,8 +3372,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Petrus zei: U zult mijn voeten nooit wassen! Jezus antwoordde: Als ik je niet was, hoor je niet bij mij.",
-                    "html": "Petrus zei: <span class=\"direct-speech\"><i>U zult mijn voeten nooit wassen!</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Als ik je niet was, hoor je niet bij mij.</i></span>"
+                    "text": "Petrus zei: U zult mijn voeten nooit wassen! Jezus antwoordde: Als ik je niet was, heb je geen deel met mij.",
+                    "html": "Petrus zei: <span class=\"direct-speech\"><i>U zult mijn voeten nooit wassen!</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Als ik je niet was, heb je geen deel met mij.</i></span>"
                 },
                 {
                     "verse": 9,
@@ -3477,8 +3477,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Judas beheerde de geldkist. Daarom dachten sommigen dat Jezus hem opdracht gaf te kopen wat ze voor het feest nodig hadden, of iets aan de armen te geven.",
-                    "html": "Judas beheerde de geldkist. Daarom dachten sommigen dat Jezus hem opdracht gaf te kopen wat ze voor het feest nodig hadden, of iets aan de armen te geven."
+                    "text": "Judas beheerde de beurs. Daarom dachten sommigen dat Jezus hem opdracht gaf te kopen wat ze voor het feest nodig hadden, of iets aan de armen te geven.",
+                    "html": "Judas beheerde de beurs. Daarom dachten sommigen dat Jezus hem opdracht gaf te kopen wat ze voor het feest nodig hadden, of iets aan de armen te geven."
                 },
                 {
                     "verse": 30,
@@ -3849,8 +3849,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Als ik onder hen niet de werken had gedaan die niemand anders deed, zouden zij niet schuldig zijn aan deze zonde. Nu hebben zij die werken gezien en toch mij en mijn Vader gehaat.",
-                    "html": "<span class=\"god-speaks\"><i>Als ik onder hen niet de werken had gedaan die niemand anders deed, zouden zij niet schuldig zijn aan deze zonde. Nu hebben zij die werken gezien en toch mij en mijn Vader gehaat.</i></span>"
+                    "text": "Als ik onder hen niet de werken had gedaan die niemand anders deed, zouden zij geen zonde hebben. Nu hebben zij die werken gezien en toch mij en mijn Vader gehaat.",
+                    "html": "<span class=\"god-speaks\"><i>Als ik onder hen niet de werken had gedaan die niemand anders deed, zouden zij geen zonde hebben. Nu hebben zij die werken gezien en toch mij en mijn Vader gehaat.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -4012,8 +4012,8 @@
                 },
                 {
                     "verse": 24,
-                    "text": "Tot nu toe hebben jullie niets in mijn naam gevraagd. Vraag en jullie zullen ontvangen, zodat jullie blijdschap compleet wordt.",
-                    "html": "<span class=\"god-speaks\"><i>Tot nu toe hebben jullie niets in mijn naam gevraagd. Vraag en jullie zullen ontvangen, zodat jullie blijdschap compleet wordt.</i></span>"
+                    "text": "Tot nu toe hebben jullie niet in mijn naam gevraagd. Vraag en jullie zullen ontvangen, zodat jullie blijdschap compleet wordt.",
+                    "html": "<span class=\"god-speaks\"><i>Tot nu toe hebben jullie niet in mijn naam gevraagd. Vraag en jullie zullen ontvangen, zodat jullie blijdschap compleet wordt.</i></span>"
                 },
                 {
                     "verse": 25,
@@ -4052,8 +4052,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Kijk, de tijd komt en is al gekomen dat jullie verspreid worden, ieder zijn eigen kant op. Jullie zullen mij alleen achterlaten. Toch ben ik niet alleen, want de Vader is bij mij.",
-                    "html": "<span class=\"god-speaks\"><i>Kijk, de tijd komt en is al gekomen dat jullie verspreid worden, ieder zijn eigen kant op. Jullie zullen mij alleen achterlaten. Toch ben ik niet alleen, want de Vader is bij mij.</i></span>"
+                    "text": "Kijk, de tijd komt en is al gekomen dat jullie verspreid worden, ieder naar zijn eigen plek. Jullie zullen mij alleen achterlaten. Toch ben ik niet alleen, want de Vader is bij mij.",
+                    "html": "<span class=\"god-speaks\"><i>Kijk, de tijd komt en is al gekomen dat jullie verspreid worden, ieder naar zijn eigen plek. Jullie zullen mij alleen achterlaten. Toch ben ik niet alleen, want de Vader is bij mij.</i></span>"
                 },
                 {
                     "verse": 33,
@@ -4318,8 +4318,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Simon Petrus volgde Jezus, samen met een andere leerling. Die leerling was bekend bij de hogepriester en ging met Jezus de binnenplaats van de hogepriester op.",
-                    "html": "Simon Petrus volgde Jezus, samen met een andere leerling. Die leerling was bekend bij de hogepriester en ging met Jezus de binnenplaats van de hogepriester op."
+                    "text": "Simon Petrus volgde Jezus, samen met een andere leerling. Die leerling was bekend bij de hogepriester en ging met Jezus de zaal van de hogepriester in.",
+                    "html": "Simon Petrus volgde Jezus, samen met een andere leerling. Die leerling was bekend bij de hogepriester en ging met Jezus de zaal van de hogepriester in."
                 },
                 {
                     "verse": 16,
@@ -4481,8 +4481,8 @@
                 },
                 {
                     "verse": 2,
-                    "text": "De soldaten vlochten een kroon van doornen en zetten die op Zijn hoofd. Ook sloegen ze Hem een purperen mantel om.",
-                    "html": "De soldaten vlochten een kroon van doornen en zetten die op Zijn hoofd. Ook sloegen ze Hem een purperen mantel om."
+                    "text": "De soldaten vlochten een kroon van doornen en zetten die op Zijn hoofd. Ook deden ze Hem een purperen kleed om.",
+                    "html": "De soldaten vlochten een kroon van doornen en zetten die op Zijn hoofd. Ook deden ze Hem een purperen kleed om."
                 },
                 {
                     "verse": 3,
@@ -4496,8 +4496,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Jezus kwam naar buiten met de doornenkroon en de purperen mantel. Pilatus zei: Kijk, de Mens!",
-                    "html": "Jezus kwam naar buiten met de doornenkroon en de purperen mantel. Pilatus zei: <span class=\"direct-speech\"><i>Kijk, de Mens!</i></span>"
+                    "text": "Jezus kwam naar buiten met de doornenkroon en het purperen kleed. Pilatus zei: Kijk, de Mens!",
+                    "html": "Jezus kwam naar buiten met de doornenkroon en het purperen kleed. Pilatus zei: <span class=\"direct-speech\"><i>Kijk, de Mens!</i></span>"
                 },
                 {
                     "verse": 6,
@@ -4556,8 +4556,8 @@
                 },
                 {
                     "verse": 17,
-                    "text": "Jezus droeg Zijn kruis en ging naar de plaats die de Schedelplaats heet, in het Aramees Golgotha.",
-                    "html": "Jezus droeg Zijn kruis en ging naar de plaats die de Schedelplaats heet, in het Aramees Golgotha."
+                    "text": "Jezus droeg Zijn kruis en ging naar de plaats die de Schedelplaats heet, in het Hebreeuws Golgotha.",
+                    "html": "Jezus droeg Zijn kruis en ging naar de plaats die de Schedelplaats heet, in het Hebreeuws Golgotha."
                 },
                 {
                     "verse": 18,
@@ -4616,8 +4616,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Daar stond een vat vol zure wijn. Ze vulden een spons ermee, staken die op een hysopstengel en brachten hem naar Zijn mond.",
-                    "html": "Daar stond een vat vol zure wijn. Ze vulden een spons ermee, staken die op een hysopstengel en brachten hem naar Zijn mond."
+                    "text": "Daar stond een vat vol zure wijn. Ze vulden een spons ermee, legden er hysop omheen en brachten hem naar Zijn mond.",
+                    "html": "Daar stond een vat vol zure wijn. Ze vulden een spons ermee, legden er hysop omheen en brachten hem naar Zijn mond."
                 },
                 {
                     "verse": 30,
@@ -4754,8 +4754,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Want zij begrepen nog niet uit de Schrift dat Hij uit de dood moest opstaan.",
-                    "html": "Want zij begrepen nog niet uit de Schrift dat Hij uit de dood moest opstaan."
+                    "text": "Want zij kenden de Schrift nog niet, dat Hij uit de dood moest opstaan.",
+                    "html": "Want zij kenden de Schrift nog niet, dat Hij uit de dood moest opstaan."
                 },
                 {
                     "verse": 10,

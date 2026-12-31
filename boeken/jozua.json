@@ -388,7 +388,7 @@
                 {
                     "verse": 3,
                     "text": "Geef hun dit bevel: Neem hier, midden uit de Jordaan, waar de voeten van de priesters staan, twaalf stenen. Neem ze mee en zet ze neer op de plek waar jullie vannacht overnachten.",
-                    "html": "<span class=\"god-speaks\"><i>Geef hun dit bevel:</i></span> Neem hier, midden uit de Jordaan, waar de voeten van de priesters staan, twaalf stenen. Neem ze mee en zet ze neer op de plek waar jullie vannacht overnachten."
+                    "html": "<span class=\"god-speaks\"><i>Geef hun dit bevel: <span class=\"direct-speech\"><i>Neem hier, midden uit de Jordaan, waar de voeten van de priesters staan, twaalf stenen. Neem ze mee en zet ze neer op de plek waar jullie vannacht overnachten.</i></span></i></span>"
                 },
                 {
                     "verse": 4,
@@ -397,8 +397,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "Jozua zei tegen hen: Ga naar de ark van de HEERE, jullie God, midden in de Jordaan. Ieder van jullie tilt een steen op zijn schouder, naar het aantal stammen van Israël.",
-                    "html": "Jozua zei tegen hen: <span class=\"direct-speech\"><i>Ga naar de ark van de HEERE, jullie God, midden in de Jordaan. Ieder van jullie tilt een steen op zijn schouder, naar het aantal stammen van Israël.</i></span>"
+                    "text": "Jozua zei tegen hen: Ga voor de ark van de HEERE, jullie God, uit tot midden in de Jordaan. Ieder van jullie tilt een steen op zijn schouder, naar het aantal stammen van Israël.",
+                    "html": "Jozua zei tegen hen: <span class=\"direct-speech\"><i>Ga voor de ark van de HEERE, jullie God, uit tot midden in de Jordaan. Ieder van jullie tilt een steen op zijn schouder, naar het aantal stammen van Israël.</i></span>"
                 },
                 {
                     "verse": 6,
@@ -582,13 +582,13 @@
                 },
                 {
                     "verse": 14,
-                    "text": "Hij antwoordde: Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen. Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: Wat zegt mijn Heere tegen Zijn dienaar?",
-                    "html": "Hij antwoordde: <span class=\"angel-speaks\"><i>Nee, ik ben de aanvoerder van het leger van de HEERE. Ik ben nu gekomen.</i></span> Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: <span class=\"direct-speech\"><i>Wat zegt mijn Heere tegen Zijn dienaar?</i></span>"
+                    "text": "Hij antwoordde: Nee, Ik ben de Vorst van het leger van de HEERE. Ik ben nu gekomen. Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: Wat zegt mijn Heere tegen Zijn dienaar?",
+                    "html": "Hij antwoordde: <span class=\"angel-speaks\"><i>Nee, Ik ben de Vorst van het leger van de HEERE. Ik ben nu gekomen.</i></span> Toen wierp Jozua zich met zijn gezicht ter aarde, aanbad en vroeg Hem: <span class=\"direct-speech\"><i>Wat zegt mijn Heere tegen Zijn dienaar?</i></span>"
                 },
                 {
                     "verse": 15,
-                    "text": "De aanvoerder van het leger van de HEERE zei tegen Jozua: Trek je sandalen uit, want de plaats waarop je staat, is heilig. Jozua deed dat.",
-                    "html": "De aanvoerder van het leger van de HEERE zei tegen Jozua: <span class=\"angel-speaks\"><i>Trek je sandalen uit, want de plaats waarop je staat, is heilig.</i></span> Jozua deed dat."
+                    "text": "De Vorst van het leger van de HEERE zei tegen Jozua: Trek je sandalen uit, want de plaats waarop je staat, is heilig. Jozua deed dat.",
+                    "html": "De Vorst van het leger van de HEERE zei tegen Jozua: <span class=\"angel-speaks\"><i>Trek je sandalen uit, want de plaats waarop je staat, is heilig.</i></span> Jozua deed dat."
                 }
             ]
         },
@@ -1116,8 +1116,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Het nieuws kwam ter ore van alle koningen ten westen van de Jordaan. Zij woonden in het bergland, in het laagland en langs de hele kust van de Grote Zee tot aan de Libanon. Het waren de koningen van de Hethieten, Amorieten, Kanaänieten, Ferezieten, Hevieten en Jebusieten.",
-                    "html": "Het nieuws kwam ter ore van alle koningen ten westen van de Jordaan. Zij woonden in het bergland, in het laagland en langs de hele kust van de Grote Zee tot aan de Libanon. Het waren de koningen van de Hethieten, Amorieten, Kanaänieten, Ferezieten, Hevieten en Jebusieten."
+                    "text": "Het nieuws kwam ter ore van alle koningen ten westen van de Jordaan. Zij woonden in het bergland, in het laagland en bij alle havens van de Grote Zee, tegenover de Libanon. Het waren de koningen van de Hethieten, Amorieten, Kanaänieten, Ferezieten, Hevieten en Jebusieten.",
+                    "html": "Het nieuws kwam ter ore van alle koningen ten westen van de Jordaan. Zij woonden in het bergland, in het laagland en bij alle havens van de Grote Zee, tegenover de Libanon. Het waren de koningen van de Hethieten, Amorieten, Kanaänieten, Ferezieten, Hevieten en Jebusieten."
                 },
                 {
                     "verse": 2,
@@ -1131,13 +1131,13 @@
                 },
                 {
                     "verse": 4,
-                    "text": "bedachten zij een list. Zij deden zich voor als gezanten. Zij laadden oude zakken op hun ezels, en oude, gescheurde en opgelapte leren wijnzakken.",
-                    "html": "bedachten zij een list. Zij deden zich voor als gezanten. Zij laadden oude zakken op hun ezels, en oude, gescheurde en opgelapte leren wijnzakken."
+                    "text": "bedachten zij een list. Zij deden zich voor als gezanten. Zij laadden oude zakken op hun ezels, en oude, gescheurde en samengebonden leren wijnzakken.",
+                    "html": "bedachten zij een list. Zij deden zich voor als gezanten. Zij laadden oude zakken op hun ezels, en oude, gescheurde en samengebonden leren wijnzakken."
                 },
                 {
                     "verse": 5,
-                    "text": "Zij droegen oude, versleten sandalen en oude kleren. Al het brood dat zij als proviand bij zich hadden, was droog en beschimmeld.",
-                    "html": "Zij droegen oude, versleten sandalen en oude kleren. Al het brood dat zij als proviand bij zich hadden, was droog en beschimmeld."
+                    "text": "Zij droegen oude, gelapte sandalen en oude kleren. Al het brood dat zij als proviand bij zich hadden, was droog en beschimmeld.",
+                    "html": "Zij droegen oude, gelapte sandalen en oude kleren. Al het brood dat zij als proviand bij zich hadden, was droog en beschimmeld."
                 },
                 {
                     "verse": 6,
@@ -1156,8 +1156,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Zij antwoordden hem: Uw dienaren zijn uit een heel ver land gekomen vanwege de naam van de HEERE, uw God. Want wij hebben gehoord wat Hij allemaal in Egypte gedaan heeft.",
-                    "html": "Zij antwoordden hem: <span class=\"direct-speech\"><i>Uw dienaren zijn uit een heel ver land gekomen vanwege de naam van de HEERE, uw God. Want wij hebben gehoord wat Hij allemaal in Egypte gedaan heeft.</i></span>"
+                    "text": "Zij antwoordden hem: Uw dienaren zijn uit een heel ver land gekomen vanwege de naam van de HEERE, uw God. Want wij hebben gehoord van Zijn roem en van alles wat Hij in Egypte gedaan heeft.",
+                    "html": "Zij antwoordden hem: <span class=\"direct-speech\"><i>Uw dienaren zijn uit een heel ver land gekomen vanwege de naam van de HEERE, uw God. Want wij hebben gehoord van Zijn roem en van alles wat Hij in Egypte gedaan heeft.</i></span>"
                 },
                 {
                     "verse": 10,
@@ -1167,7 +1167,7 @@
                 {
                     "verse": 11,
                     "text": "Daarom zeiden onze oudsten en alle inwoners van ons land tegen ons: Neem proviand mee voor onderweg en ga hen tegemoet. Zeg tegen hen: Wij zijn uw dienaren, sluit dus een verbond met ons.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Daarom zeiden onze oudsten en alle inwoners van ons land tegen ons: Neem proviand mee voor onderweg en ga hen tegemoet. Zeg tegen hen: Wij zijn uw dienaren, sluit dus een verbond met ons.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Daarom zeiden onze oudsten en alle inwoners van ons land tegen ons: <span class=\"direct-speech\"><i>Neem proviand mee voor onderweg en ga hen tegemoet. Zeg tegen hen: Wij zijn uw dienaren, sluit dus een verbond met ons.</i></span></i></span>"
                 },
                 {
                     "verse": 12,
@@ -1320,8 +1320,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "De HEERE bracht hen in verwarring voor Israël. Israël bracht hun bij Gibeon een zware nederlaag toe. Het achtervolgde hen over de weg omhoog naar Beth-Horon, en versloeg hen tot aan Azeka en Makkeda.",
-                    "html": "De HEERE bracht hen in verwarring voor Israël. Israël bracht hun bij Gibeon een zware nederlaag toe. Het achtervolgde hen over de weg omhoog naar Beth-Horon, en versloeg hen tot aan Azeka en Makkeda."
+                    "text": "De HEERE joeg hun schrik aan voor Israël. Israël bracht hun bij Gibeon een zware nederlaag toe. Het achtervolgde hen over de weg omhoog naar Beth-Horon, en versloeg hen tot aan Azeka en Makkeda.",
+                    "html": "De HEERE joeg hun schrik aan voor Israël. Israël bracht hun bij Gibeon een zware nederlaag toe. Het achtervolgde hen over de weg omhoog naar Beth-Horon, en versloeg hen tot aan Azeka en Makkeda."
                 },
                 {
                     "verse": 11,
@@ -1375,8 +1375,8 @@
                 },
                 {
                     "verse": 21,
-                    "text": "Toen keerde het hele volk behouden terug naar Jozua in het kamp bij Makkeda. Niemand durfde nog een woord tegen de Israëlieten te zeggen.",
-                    "html": "Toen keerde het hele volk behouden terug naar Jozua in het kamp bij Makkeda. Niemand durfde nog een woord tegen de Israëlieten te zeggen."
+                    "text": "Toen keerde het hele volk behouden terug naar Jozua in het kamp bij Makkeda. Niemand had een woord tegen de Israëlieten gezegd.",
+                    "html": "Toen keerde het hele volk behouden terug naar Jozua in het kamp bij Makkeda. Niemand had een woord tegen de Israëlieten gezegd."
                 },
                 {
                     "verse": 22,
@@ -1480,8 +1480,8 @@
                 },
                 {
                     "verse": 42,
-                    "text": "Al deze koningen en hun land nam Jozua in één veldtocht in. Want de HEERE, de God van Israël, streed voor Israël.",
-                    "html": "Al deze koningen en hun land nam Jozua in één veldtocht in. Want de HEERE, de God van Israël, streed voor Israël."
+                    "text": "Al deze koningen en hun land nam Jozua in één keer in. Want de HEERE, de God van Israël, streed voor Israël.",
+                    "html": "Al deze koningen en hun land nam Jozua in één keer in. Want de HEERE, de God van Israël, streed voor Israël."
                 },
                 {
                     "verse": 43,
@@ -1939,8 +1939,8 @@
                 },
                 {
                     "verse": 31,
-                    "text": "De helft van Gilead, met Astharoth en Edreï, de koninklijke steden van Og in Bazan, ging naar de nakomelingen van Machir, de zoon van Manasse. Het ging naar de helft van de nakomelingen van Machir, verdeeld naar hun families.",
-                    "html": "De helft van Gilead, met Astharoth en Edreï, de koninklijke steden van Og in Bazan, ging naar de nakomelingen van Machir, de zoon van Manasse. Het ging naar de helft van de nakomelingen van Machir, verdeeld naar hun families."
+                    "text": "De helft van Gilead, met Astharoth en Edreï, steden van het koninkrijk van Og in Bazan, ging naar de nakomelingen van Machir, de zoon van Manasse. Het ging naar de helft van de nakomelingen van Machir, verdeeld naar hun families.",
+                    "html": "De helft van Gilead, met Astharoth en Edreï, steden van het koninkrijk van Og in Bazan, ging naar de nakomelingen van Machir, de zoon van Manasse. Het ging naar de helft van de nakomelingen van Machir, verdeeld naar hun families."
                 },
                 {
                     "verse": 32,
@@ -2011,7 +2011,7 @@
                 {
                     "verse": 9,
                     "text": "Op die dag zwoer Mozes: Het land waar je je voet op gezet hebt, zal voor altijd het erfdeel zijn van jou en je kinderen. Want je bent de HEERE, mijn God, trouw gevolgd.",
-                    "html": "<span class=\"direct-speech\"><i><span class=\"direct-speech\"><i>Op die dag zwoer Mozes: Het land waar je je voet op gezet hebt, zal voor altijd het erfdeel zijn van jou en je kinderen. Want je bent de HEERE, mijn God, trouw gevolgd.</i></span></i></span>"
+                    "html": "<span class=\"direct-speech\"><i>Op die dag zwoer Mozes: <span class=\"direct-speech\"><i>Het land waar je je voet op gezet hebt, zal voor altijd het erfdeel zijn van jou en je kinderen. Want je bent de HEERE, mijn God, trouw gevolgd.</i></span></i></span>"
                 },
                 {
                     "verse": 10,
@@ -2436,8 +2436,8 @@
                 },
                 {
                     "verse": 9,
-                    "text": "Ook enkele steden midden in het erfdeel van Manasse waren apart gezet voor de nakomelingen van Efraïm, met hun dorpen.",
-                    "html": "Ook enkele steden midden in het erfdeel van Manasse waren apart gezet voor de nakomelingen van Efraïm, met hun dorpen."
+                    "text": "Ook waren er steden midden in het erfdeel van Manasse apart gezet voor de nakomelingen van Efraïm, al die steden met hun dorpen.",
+                    "html": "Ook waren er steden midden in het erfdeel van Manasse apart gezet voor de nakomelingen van Efraïm, al die steden met hun dorpen."
                 },
                 {
                     "verse": 10,
@@ -2586,8 +2586,8 @@
                 },
                 {
                     "verse": 3,
-                    "text": "Jozua zei tegen de Israëlieten: Hoe lang wachten jullie nog? De HEERE, de God van jullie voorouders, heeft jullie het land gegeven. Neem het dan in bezit!",
-                    "html": "Jozua zei tegen de Israëlieten: <span class=\"direct-speech\"><i>Hoe lang wachten jullie nog? De HEERE, de God van jullie voorouders, heeft jullie het land gegeven. Neem het dan in bezit!</i></span>"
+                    "text": "Jozua zei tegen de Israëlieten: Hoe lang blijven jullie nog zo slap? De HEERE, de God van jullie voorouders, heeft jullie het land gegeven. Neem het dan in bezit!",
+                    "html": "Jozua zei tegen de Israëlieten: <span class=\"direct-speech\"><i>Hoe lang blijven jullie nog zo slap? De HEERE, de God van jullie voorouders, heeft jullie het land gegeven. Neem het dan in bezit!</i></span>"
                 },
                 {
                     "verse": 4,
@@ -2651,13 +2651,13 @@
                 },
                 {
                     "verse": 16,
-                    "text": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel.",
-                    "html": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt ten noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel."
+                    "text": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt in het noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel.",
+                    "html": "Dan daalde de grens af naar de voet van de berg tegenover het dal van de zoon van Hinnom. Die ligt in het noorden van het dal van de Refaïeten. Zij liep door het dal van Hinnom, langs de zuidhelling van de Jebusieten, naar de bron van Rogel."
                 },
                 {
                     "verse": 17,
-                    "text": "Daarna boog zij af naar het noorden en liep naar En-Semes. Van daar liep zij naar Geliloth, tegenover de helling van Adummim, en daalde af naar de steen van Bohan, de zoon van Ruben.",
-                    "html": "Daarna boog zij af naar het noorden en liep naar En-Semes. Van daar liep zij naar Geliloth, tegenover de helling van Adummim, en daalde af naar de steen van Bohan, de zoon van Ruben."
+                    "text": "Daarna boog zij aan de noordkant af en liep naar En-Semes. Van daar liep zij naar Geliloth, tegenover de helling van Adummim, en daalde af naar de steen van Bohan, de zoon van Ruben.",
+                    "html": "Daarna boog zij aan de noordkant af en liep naar En-Semes. Van daar liep zij naar Geliloth, tegenover de helling van Adummim, en daalde af naar de steen van Bohan, de zoon van Ruben."
                 },
                 {
                     "verse": 18,
@@ -3394,8 +3394,8 @@
                 },
                 {
                     "verse": 10,
-                    "text": "Zij kwamen bij de oevers van de Jordaan in het land Kanaän. Daar bouwden de Rubenieten, de Gadieten en de halve stam van Manasse een altaar. Het was een groot altaar, dat van ver te zien was.",
-                    "html": "Zij kwamen bij de oevers van de Jordaan in het land Kanaän. Daar bouwden de Rubenieten, de Gadieten en de halve stam van Manasse een altaar. Het was een groot altaar, dat van ver te zien was."
+                    "text": "Zij kwamen bij de oevers van de Jordaan in het land Kanaän. Daar bouwden de Rubenieten, de Gadieten en de halve stam van Manasse een altaar. Het was een groot altaar, indrukwekkend om te zien.",
+                    "html": "Zij kwamen bij de oevers van de Jordaan in het land Kanaän. Daar bouwden de Rubenieten, de Gadieten en de halve stam van Manasse een altaar. Het was een groot altaar, indrukwekkend om te zien."
                 },
                 {
                     "verse": 11,
@@ -3569,8 +3569,8 @@
                 },
                 {
                     "verse": 7,
-                    "text": "Meng je niet met de volken die nog bij jullie zijn. Noem de naam van hun goden niet en zweer er niet bij. Dien die goden niet en buig je niet voor ze neer.",
-                    "html": "<span class=\"direct-speech\"><i>Meng je niet met de volken die nog bij jullie zijn. Noem de naam van hun goden niet en zweer er niet bij. Dien die goden niet en buig je niet voor ze neer.</i></span>"
+                    "text": "Meng je niet met de volken die nog bij jullie zijn. Denk niet aan de naam van hun goden en zweer er niet bij. Dien die goden niet en buig je niet voor ze neer.",
+                    "html": "<span class=\"direct-speech\"><i>Meng je niet met de volken die nog bij jullie zijn. Denk niet aan de naam van hun goden en zweer er niet bij. Dien die goden niet en buig je niet voor ze neer.</i></span>"
                 },
                 {
                     "verse": 8,
@@ -3773,8 +3773,8 @@
                 },
                 {
                     "verse": 27,
-                    "text": "Jozua zei tegen het hele volk: Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.",
-                    "html": "Jozua zei tegen het hele volk: <span class=\"direct-speech\"><i>Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie je God niet verloochenen.</i></span>"
+                    "text": "Jozua zei tegen het hele volk: Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie niet liegen tegen jullie God.",
+                    "html": "Jozua zei tegen het hele volk: <span class=\"direct-speech\"><i>Kijk, deze steen zal voor ons een getuige zijn. Want hij heeft alle woorden gehoord die de HEERE tegen ons gesproken heeft. Hij zal een getuige tegen jullie zijn, zodat jullie niet liegen tegen jullie God.</i></span>"
                 },
                 {
                     "verse": 28,

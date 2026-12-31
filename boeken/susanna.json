@@ -58,8 +58,8 @@
                 },
                 {
                     "verse": 5,
-                    "text": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten en rechters die het volk leken te leiden.",
-                    "html": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten en rechters die het volk leken te leiden."
+                    "text": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten die als rechters het volk leken te leiden.",
+                    "html": "In datzelfde jaar werden twee oudsten uit het volk als rechters aangesteld. Over hen had de Heere gezegd dat er onrecht was uitgegaan van Babel, van oudsten die als rechters het volk leken te leiden."
                 },
                 {
                     "verse": 6,
@@ -178,8 +178,8 @@
                 },
                 {
                     "verse": 29,
-                    "text": "Zij zeiden tegen het volk: Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim. En zij lieten haar halen.",
-                    "html": "Zij zeiden tegen het volk: <span class=\"direct-speech\"><i>Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim.</i></span> En zij lieten haar halen."
+                    "text": "Zij zeiden in het bijzijn van het volk: Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim. En zij lieten haar halen.",
+                    "html": "Zij zeiden in het bijzijn van het volk: <span class=\"direct-speech\"><i>Laat Susanna halen, de dochter van Chelkias, de vrouw van Jojakim.</i></span> En zij lieten haar halen."
                 },
                 {
                     "verse": 30,
@@ -263,8 +263,8 @@
                 },
                 {
                     "verse": 46,
-                    "text": "Hij riep met luide stem: Ik ben vrij van dit bloed.",
-                    "html": "Hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben vrij van dit bloed.</i></span>"
+                    "text": "Hij riep met luide stem: Ik ben vrij van het bloed van deze vrouw.",
+                    "html": "Hij riep met luide stem: <span class=\"direct-speech\"><i>Ik ben vrij van het bloed van deze vrouw.</i></span>"
                 },
                 {
                     "verse": 47,

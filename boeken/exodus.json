@@ -1527,8 +1527,8 @@
             "verses": [
                 {
                     "verse": 1,
-                    "text": "Daarna zei de HEERE tegen Mozes: Ga naar Farao. Ik heb zijn hart en de harten van zijn dienaren verhard, zodat ik deze tekenen in hun midden kan doen.",
-                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Ga naar Farao. Ik heb zijn hart en de harten van zijn dienaren verhard, zodat ik deze tekenen in hun midden kan doen.</i></span>"
+                    "text": "Daarna zei de HEERE tegen Mozes: Ga naar Farao. Ik heb zijn hart en de harten van zijn dienaren verhard, zodat ik deze tekenen in zijn midden kan doen.",
+                    "html": "Daarna zei de HEERE tegen Mozes: <span class=\"god-speaks\"><i>Ga naar Farao. Ik heb zijn hart en de harten van zijn dienaren verhard, zodat ik deze tekenen in zijn midden kan doen.</i></span>"
                 },
                 {
                     "verse": 2,
@@ -5631,8 +5631,8 @@
                 },
                 {
                     "verse": 32,
-                    "text": "Wilt U hun zonden toch vergeven! Maar als U dat niet doet, wis mij dan uit Uw boek dat U hebt geschreven.",
-                    "html": "<span class=\"direct-speech\"><i>Wilt U hun zonden toch vergeven! Maar als U dat niet doet, wis mij dan uit Uw boek dat U hebt geschreven.</i></span>"
+                    "text": "Wilt U hun zonde toch vergeven! Maar als U dat niet doet, wis mij dan uit Uw boek dat U hebt geschreven.",
+                    "html": "<span class=\"direct-speech\"><i>Wilt U hun zonde toch vergeven! Maar als U dat niet doet, wis mij dan uit Uw boek dat U hebt geschreven.</i></span>"
                 },
                 {
                     "verse": 33,

@@ -2014,8 +2014,8 @@
                 },
                 {
                     "verse": 15,
-                    "text": "Jullie oordelen naar het vlees. Ik oordeel niemand.",
-                    "html": "<span class=\"god-speaks\"><i>Jullie oordelen naar het vlees. Ik oordeel niemand.</i></span>"
+                    "text": "Jullie oordelen op een menselijke manier. Ik oordeel niemand.",
+                    "html": "<span class=\"god-speaks\"><i>Jullie oordelen op een menselijke manier. Ik oordeel niemand.</i></span>"
                 },
                 {
                     "verse": 16,
@@ -3372,8 +3372,8 @@
                 },
                 {
                     "verse": 8,
-                    "text": "Petrus zei: U zult mijn voeten nooit wassen! Jezus antwoordde: Als ik je niet was, heb je geen deel met mij.",
-                    "html": "Petrus zei: <span class=\"direct-speech\"><i>U zult mijn voeten nooit wassen!</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Als ik je niet was, heb je geen deel met mij.</i></span>"
+                    "text": "Petrus zei: U zult mijn voeten nooit wassen! Jezus antwoordde: Als ik je niet was, heb je geen deel aan mij.",
+                    "html": "Petrus zei: <span class=\"direct-speech\"><i>U zult mijn voeten nooit wassen!</i></span> Jezus antwoordde: <span class=\"god-speaks\"><i>Als ik je niet was, heb je geen deel aan mij.</i></span>"
                 },
                 {
                     "verse": 9,
